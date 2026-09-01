@@ -1,6 +1,6 @@
 {
   "corpus_snapshot_id": "corpus-92724e5fff34f6f553b5fb31",
-  "curated_snapshot_id": "curated-8b345379054740d86475d309",
+  "curated_snapshot_id": "curated-3f7f032975207509d3f39863",
   "file_count": 41,
   "files": [
     {
@@ -209,8 +209,8 @@
       "sha256": "75d74998072e0093de5f0a5fc61c2dc94188e7b5136661c5eb67f2406faeb784"
     }
   ],
-  "generated_at_utc": "2026-09-01T01:05:27.507489+00:00",
-  "git_commit": null,
+  "generated_at_utc": "2026-09-01T01:07:44.933241+00:00",
+  "git_commit": "efc516e8827a693512160deaa9b4ae22943fc096",
   "schema_version": 1,
   "source_revisions": {
     "9d-foundational-research": {
@@ -291,5 +291,5 @@
       "tracked_dirty": true
     }
   },
-  "status": "content-addressed-uncommitted"
+  "status": "git-bound"
 }

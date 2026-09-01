@@ -1,18 +1,18 @@
 ---
 type: curated-snapshot-receipt
-curated_snapshot_id: curated-8b345379054740d86475d309
+curated_snapshot_id: curated-3f7f032975207509d3f39863
 corpus_snapshot_id: corpus-92724e5fff34f6f553b5fb31
-status: content-addressed-uncommitted
+status: git-bound
 generated: true
 ---
 
 # Curated Snapshot Receipt
 
-Curated snapshot: `curated-8b345379054740d86475d309`
+Curated snapshot: `curated-3f7f032975207509d3f39863`
 
 Corpus snapshot: [[Corpus Snapshot Receipt|`corpus-92724e5fff34f6f553b5fb31`]]
 
-Git content commit: `none`
+Git content commit: `efc516e8827a693512160deaa9b4ae22943fc096`
 
 Curated Markdown files hashed: 41
 
