@@ -1,0 +1,295 @@
+{
+  "corpus_snapshot_id": "corpus-92724e5fff34f6f553b5fb31",
+  "curated_snapshot_id": "curated-8b345379054740d86475d309",
+  "file_count": 41,
+  "files": [
+    {
+      "byte_count": 3054,
+      "path": ".hermes.md",
+      "sha256": "842a720f958c43d87b34d7a3a13f8c1e1f7898fcf4595c4f8bbed66b89923c72"
+    },
+    {
+      "byte_count": 2827,
+      "path": "00 Home.md",
+      "sha256": "e3630dbbf4404875c9b520479e61a3e2f0e6b60342b4f3d5c441579efcc6c8e3"
+    },
+    {
+      "byte_count": 1256,
+      "path": "README.md",
+      "sha256": "1ab8c91e86771c21111edddd4c63a2ef0c8c5d806ebb4640d400d3cf01403781"
+    },
+    {
+      "byte_count": 1536,
+      "path": "claims/CLM-LRN-BIF-SUBEPI-NOT-QUALIFIED.md",
+      "sha256": "56c658f0fcbd20ef35339942501024bbd7152d8c6a1f0db6542994aaed113607"
+    },
+    {
+      "byte_count": 1178,
+      "path": "claims/CLM-LRN-CLOSED-LOOP-NOT-INTERPRETABLE.md",
+      "sha256": "25d35c9b2832cf047ff541900d1e1c1883f5efb96162addc5a1f3673005415f5"
+    },
+    {
+      "byte_count": 1249,
+      "path": "claims/CLM-LRN-ROBOTWIN-NONINSTANTIABLE.md",
+      "sha256": "37a86ea10d8c78dc0a5a68a71ea43501e4a96af7a92c2c38545efcb4e32075a0"
+    },
+    {
+      "byte_count": 893,
+      "path": "claims/README.md",
+      "sha256": "ec9da8589dbd04db282f8367a3e37c1010a8c4909cb3f9efcf7638b430f0a8f0"
+    },
+    {
+      "byte_count": 3043,
+      "path": "experiments/EXP-LRN-BIF-QUERY-WIDE.md",
+      "sha256": "2f628b426e7897f9e1599964c2bde444394082ee173d41aaeebf49d62e51bc02"
+    },
+    {
+      "byte_count": 2600,
+      "path": "experiments/EXP-LRN-CLOSED-LOOP-SELECTOR-AUDIT.md",
+      "sha256": "a53a1d5d219836fcb5567ead2ae541fc6ff286eda0b4004bf9b43da08a9e02e2"
+    },
+    {
+      "byte_count": 2467,
+      "path": "experiments/EXP-LRN-ROBOTWIN-GROUP-TRUTH.md",
+      "sha256": "c17a1fd754555150c6e854343b9541b0e3819af696d595e5e25064bae215147c"
+    },
+    {
+      "byte_count": 575,
+      "path": "experiments/README.md",
+      "sha256": "b3e53cea615a8834b74970179efbf8fb5aa2925553247a5ee016cf2d596936ae"
+    },
+    {
+      "byte_count": 4454,
+      "path": "maps/Corpus Semantics.md",
+      "sha256": "9784830cbb519ba838cca66bca21c7275c770af004cf725430cd01ceb6228449"
+    },
+    {
+      "byte_count": 2164,
+      "path": "maps/Cross-Reference Workflow.md",
+      "sha256": "d671c71b64af8c87b43304a58a880c5627779b6e7f09c4ad4b9e2a1877646f21"
+    },
+    {
+      "byte_count": 2587,
+      "path": "maps/Duplicate and Lineage Map.md",
+      "sha256": "be477fb3c86c59b753de0fb7b754e99959a07970d5751b171e44ed70b1273071"
+    },
+    {
+      "byte_count": 1242,
+      "path": "maps/Evidence Map.md",
+      "sha256": "d14695454ee75a0a7dc4d6e05e958af765878a5d4893ddb4e216cd48b58df169"
+    },
+    {
+      "byte_count": 6744,
+      "path": "maps/External Identifier Registry.md",
+      "sha256": "590e23b9b412236c14fd84e9c61b1f6f7c44f9a73b0b62da9bac177b7ce05bba"
+    },
+    {
+      "byte_count": 7522,
+      "path": "maps/External Literature Corpora.md",
+      "sha256": "ad2c43e730c4ac4710ae1f9370a386fc66675780a325683cea562f23498a0d2b"
+    },
+    {
+      "byte_count": 3848,
+      "path": "maps/Independent Review Corrections.md",
+      "sha256": "3302f09c0b3bc3b29561bcf6725a8cffc65db2387bf6e462dabc3d234810d43d"
+    },
+    {
+      "byte_count": 2081,
+      "path": "maps/Ingestion Status.md",
+      "sha256": "0b217dcca4eebc3534a2407a3029b2634b188b6ed47efdd837126cecab373379"
+    },
+    {
+      "byte_count": 1722,
+      "path": "maps/Literature Map.md",
+      "sha256": "d6de695de0ebbb5458bd1a8610d0ec8843f9a1fb84541e196d44a8b65b9f70df"
+    },
+    {
+      "byte_count": 3185,
+      "path": "maps/Next Ingestion Queue.md",
+      "sha256": "d0ea76050a23d004cefc9543c4ad09328aafd5d0819f07d05533660ba9206abb"
+    },
+    {
+      "byte_count": 4301,
+      "path": "maps/Note Creation and ID Rules.md",
+      "sha256": "84595b1c2858b77a3df37f9478527520f44426d5ad8cf760376e600f7c5bd46e"
+    },
+    {
+      "byte_count": 904,
+      "path": "maps/Research Programs.md",
+      "sha256": "b046f6eda8036fd9bef8ce1202f107fb396b05330c2eb1c3a2c52f072a69255c"
+    },
+    {
+      "byte_count": 4690,
+      "path": "maps/Source Coverage.md",
+      "sha256": "e77fb8f62754ddca94644053dea2f47b3081124e8ac7157d7cbb051e8d061a28"
+    },
+    {
+      "byte_count": 936,
+      "path": "maps/Source Repositories.md",
+      "sha256": "1d6d027a87c24363248671b8fe02739941c5fd87d427ee17fc03f4e2c3035d60"
+    },
+    {
+      "byte_count": 1404,
+      "path": "maps/Theory Map.md",
+      "sha256": "c750686a1cb203da4b5a1941eb668c1100acae4525df0ebd8b74801ce5a6e197"
+    },
+    {
+      "byte_count": 2949,
+      "path": "maps/Vault Architecture.md",
+      "sha256": "25ce8acf97d2960157b4c460533bb27ace0dc71249cbc086fee67d2f9e39f5fe"
+    },
+    {
+      "byte_count": 677,
+      "path": "papers/README.md",
+      "sha256": "567e07f771b7994d2d347e1db227dc65e448bee6ca7bddb5d34111fddccb1694"
+    },
+    {
+      "byte_count": 4178,
+      "path": "programs/Foundational Research Program.md",
+      "sha256": "503d5407e8379be1302b6fce8ad327e14947fd3528a3ad96aecc93a8d4a6aec8"
+    },
+    {
+      "byte_count": 5391,
+      "path": "programs/Learnability Program.md",
+      "sha256": "2e6f87a78489aba1101bc115bd3c586571ae4b4e5aef243ec8c2ada59e304aa8"
+    },
+    {
+      "byte_count": 5748,
+      "path": "programs/Memory Program.md",
+      "sha256": "c864100e6e509ac76fb1b67b19b790f57bd188faa968e0b884bb28cbca8f7507"
+    },
+    {
+      "byte_count": 4362,
+      "path": "programs/Reasoning Program.md",
+      "sha256": "ad2b107311438e7b9215ef917196e183d1ffc131a5d76c1a3f61d825b3735b8a"
+    },
+    {
+      "byte_count": 4218,
+      "path": "programs/Spectral Research Program.md",
+      "sha256": "24304d7742dfbcd928f86b204e55baf4c5c3f18e14e27907e6cde257f975bdd5"
+    },
+    {
+      "byte_count": 483,
+      "path": "syntheses/README.md",
+      "sha256": "87b149dec4558c23158390f715c456602d281ed789da79fa587fb5c742aa78a2"
+    },
+    {
+      "byte_count": 523,
+      "path": "templates/Claim Template.md",
+      "sha256": "c5ba3e6c1652897b9289100ae6bf6849a5c2e5d3f778462acc1cdacf78c77247"
+    },
+    {
+      "byte_count": 1026,
+      "path": "templates/Experiment Template.md",
+      "sha256": "cd658a439ca8aa5644c4c13706aa1af256e919a3e20a64d29887f00175d4ce03"
+    },
+    {
+      "byte_count": 1142,
+      "path": "templates/External Claim Template.md",
+      "sha256": "76b31f35bec9fbedd2ed8984b8e99c9deac666b9d032f74b4c0592371257dc98"
+    },
+    {
+      "byte_count": 1577,
+      "path": "templates/First-Party Claim Template.md",
+      "sha256": "816b013c7620e8e7c5d5fd1b5ac5a4847cd0a0b35ed849d7383194023fd48c4f"
+    },
+    {
+      "byte_count": 832,
+      "path": "templates/Paper Template.md",
+      "sha256": "bc9f43b7b073447b06067375db6c726c1170a26c321d976f7d7d1d76822c6823"
+    },
+    {
+      "byte_count": 1051,
+      "path": "templates/Synthesis Template.md",
+      "sha256": "fe34df37528b420cfbe733cec904337f4e81d2e0594a09f48c1b38086a235b80"
+    },
+    {
+      "byte_count": 521,
+      "path": "templates/Theory Template.md",
+      "sha256": "75d74998072e0093de5f0a5fc61c2dc94188e7b5136661c5eb67f2406faeb784"
+    }
+  ],
+  "generated_at_utc": "2026-09-01T01:05:27.507489+00:00",
+  "git_commit": null,
+  "schema_version": 1,
+  "source_revisions": {
+    "9d-foundational-research": {
+      "branch": "nined-memory-clean-merge-plan",
+      "git_root": "/Users/jonathangorbachev/Documents/9d-foundational-research",
+      "head": "a806d0686c1b224ebda6733d4768e9beb1cb76aa",
+      "is_git": true,
+      "tracked_dirty": null
+    },
+    "9d-learnability": {
+      "branch": "master",
+      "git_root": "/Users/jonathangorbachev/dev/9d-learnability",
+      "head": "781cb0b45e14fff65beb155e65011174586d7151",
+      "is_git": true,
+      "tracked_dirty": true
+    },
+    "9d-learnability-integration": {
+      "branch": "jonat-2",
+      "git_root": "/Users/jonathangorbachev/dev/9d-learnability-integration",
+      "head": "0f66186fd29d264b6ae33803a4e13160ef2d4b43",
+      "is_git": true,
+      "tracked_dirty": false
+    },
+    "9d-learnability-jonat": {
+      "branch": "jonat",
+      "git_root": "/Users/jonathangorbachev/dev/9d-learnability-jonat",
+      "head": "9116abf1d09aee262ef6b49411ab495687696405",
+      "is_git": true,
+      "tracked_dirty": false
+    },
+    "9d-learnability-research": {
+      "branch": "main",
+      "git_root": "/Users/jonathangorbachev/dev/9d-learnability-research",
+      "head": "343f487f8c9a45903bcc700d66a8d2b461a6ab99",
+      "is_git": true,
+      "tracked_dirty": false
+    },
+    "9d-learnability-robotwin": {
+      "branch": "jonat-robotwin",
+      "git_root": "/Users/jonathangorbachev/dev/9d-learnability-robotwin",
+      "head": "f48e0677ee9aca72d4e71e0ae27fec50a2ea6e26",
+      "is_git": true,
+      "tracked_dirty": true
+    },
+    "9d-memory-dev": {
+      "branch": "main",
+      "git_root": "/Users/jonathangorbachev/dev/9d-memory",
+      "head": "770e08927389d0225d8bd0c6e8e813ad1b9ebca1",
+      "is_git": true,
+      "tracked_dirty": true
+    },
+    "9d-memory-full": {
+      "branch": "agent/eventvla-causal-memory",
+      "git_root": "/Users/jonathangorbachev/Documents/9d-memory-full",
+      "head": "a3435e00e57aaba85b6f25b818e6af89ed6a45df",
+      "is_git": true,
+      "tracked_dirty": null
+    },
+    "9d-memory-theory": {
+      "branch": "main",
+      "git_root": "/Users/jonathangorbachev/Documents/9d-memory",
+      "head": "7ccfd19e3e5a3aad73026e99137ac695e22f02ca",
+      "is_git": true,
+      "tracked_dirty": true
+    },
+    "9d-reasoning": {
+      "branch": "agent/vum-spectral-grip-stage1",
+      "git_root": "/Users/jonathangorbachev/dev/9d-reasoning",
+      "head": "f059d5960084fb94e51ab12c8d43187f0ad9bfae",
+      "is_git": true,
+      "tracked_dirty": false
+    },
+    "9d-spectral-research": {
+      "branch": "main",
+      "git_root": "/Users/jonathangorbachev/dev/9d-spectral-research",
+      "head": "2b8b38700a5c775adf29c08c798d8e1dea550370",
+      "is_git": true,
+      "tracked_dirty": true
+    }
+  },
+  "status": "content-addressed-uncommitted"
+}

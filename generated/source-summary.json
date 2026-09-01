@@ -1,0 +1,199 @@
+{
+  "artifact_paths": {
+    "config": "/Users/jonathangorbachev/dev/cross-repo-papers/config/sources.json",
+    "database": "/Users/jonathangorbachev/dev/cross-repo-papers/.cache/corpus.sqlite",
+    "duplicate_summary": "/Users/jonathangorbachev/dev/cross-repo-papers/generated/duplicate-summary.json",
+    "generator": "/Users/jonathangorbachev/dev/cross-repo-papers/scripts/corpus.py",
+    "manifest": "/Users/jonathangorbachev/dev/cross-repo-papers/.cache/source-manifest.jsonl",
+    "warnings": "/Users/jonathangorbachev/dev/cross-repo-papers/.cache/source-warnings.json"
+  },
+  "artifact_sha256": {
+    "config": "3b5290e15160b265cff30784ee0373817b61fae37fa99a6d1b0500f99907a2bb",
+    "database": "c7544676727a70220001b8211d72f62236ef5bc9d34c19b0458da7193facd10c",
+    "duplicate_summary": "026c4ce079663734e5a6095ecbbb6a3460f04476ef751d51a4c1594ee6b40847",
+    "generator": "9ff0849f459c394a5450496ed4830a3ee759099df0e1806a10fa3f2e04ba3a15",
+    "manifest": "4ca3eace441535574075292db8d5bbe598f0061b8928f162f9cf8011b6d66246",
+    "warnings": "b64093c422fa345465b964bf40adf626953c5f9920784f41bb317fb8f39050df"
+  },
+  "built_at_utc": "2026-09-01T00:47:02.241169+00:00",
+  "content_skip_reason_counts": {
+    "content exceeds 2000000 bytes": 246,
+    "offline or sparse placeholder (zero allocated blocks)": 918,
+    "tier or vendor policy excludes body indexing": 39628
+  },
+  "content_status_counts": {
+    "excluded-size-limit": 246,
+    "indexed": 6404,
+    "not-content-indexable": 39628,
+    "offline-or-sparse": 918
+  },
+  "corpus_snapshot_id": "corpus-92724e5fff34f6f553b5fb31",
+  "duplicate_group_count": 1029,
+  "indexed_representative_count": 4378,
+  "manifest_record_count": 47196,
+  "scan_policy": {
+    "exclude_directories": [
+      ".git",
+      ".venv",
+      "venv",
+      "node_modules",
+      "__pycache__",
+      ".cache",
+      "build",
+      "dist",
+      ".tox",
+      ".mypy_cache",
+      ".pytest_cache",
+      ".ipynb_checkpoints",
+      "site-packages",
+      ".idea",
+      ".vscode"
+    ],
+    "max_content_bytes": 2000000
+  },
+  "schema_version": 2,
+  "source_count": 11,
+  "source_counts": {
+    "9d-foundational-research": 1178,
+    "9d-learnability": 671,
+    "9d-learnability-integration": 542,
+    "9d-learnability-jonat": 373,
+    "9d-learnability-research": 842,
+    "9d-learnability-robotwin": 525,
+    "9d-memory-dev": 3242,
+    "9d-memory-full": 3088,
+    "9d-memory-theory": 576,
+    "9d-reasoning": 33839,
+    "9d-spectral-research": 2320
+  },
+  "source_revisions": {
+    "9d-foundational-research": {
+      "branch": "nined-memory-clean-merge-plan",
+      "git_root": "/Users/jonathangorbachev/Documents/9d-foundational-research",
+      "head": "a806d0686c1b224ebda6733d4768e9beb1cb76aa",
+      "is_git": true,
+      "tracked_dirty": null
+    },
+    "9d-learnability": {
+      "branch": "master",
+      "git_root": "/Users/jonathangorbachev/dev/9d-learnability",
+      "head": "781cb0b45e14fff65beb155e65011174586d7151",
+      "is_git": true,
+      "tracked_dirty": true
+    },
+    "9d-learnability-integration": {
+      "branch": "jonat-2",
+      "git_root": "/Users/jonathangorbachev/dev/9d-learnability-integration",
+      "head": "0f66186fd29d264b6ae33803a4e13160ef2d4b43",
+      "is_git": true,
+      "tracked_dirty": false
+    },
+    "9d-learnability-jonat": {
+      "branch": "jonat",
+      "git_root": "/Users/jonathangorbachev/dev/9d-learnability-jonat",
+      "head": "9116abf1d09aee262ef6b49411ab495687696405",
+      "is_git": true,
+      "tracked_dirty": false
+    },
+    "9d-learnability-research": {
+      "branch": "main",
+      "git_root": "/Users/jonathangorbachev/dev/9d-learnability-research",
+      "head": "343f487f8c9a45903bcc700d66a8d2b461a6ab99",
+      "is_git": true,
+      "tracked_dirty": false
+    },
+    "9d-learnability-robotwin": {
+      "branch": "jonat-robotwin",
+      "git_root": "/Users/jonathangorbachev/dev/9d-learnability-robotwin",
+      "head": "f48e0677ee9aca72d4e71e0ae27fec50a2ea6e26",
+      "is_git": true,
+      "tracked_dirty": true
+    },
+    "9d-memory-dev": {
+      "branch": "main",
+      "git_root": "/Users/jonathangorbachev/dev/9d-memory",
+      "head": "770e08927389d0225d8bd0c6e8e813ad1b9ebca1",
+      "is_git": true,
+      "tracked_dirty": true
+    },
+    "9d-memory-full": {
+      "branch": "agent/eventvla-causal-memory",
+      "git_root": "/Users/jonathangorbachev/Documents/9d-memory-full",
+      "head": "a3435e00e57aaba85b6f25b818e6af89ed6a45df",
+      "is_git": true,
+      "tracked_dirty": null
+    },
+    "9d-memory-theory": {
+      "branch": "main",
+      "git_root": "/Users/jonathangorbachev/Documents/9d-memory",
+      "head": "7ccfd19e3e5a3aad73026e99137ac695e22f02ca",
+      "is_git": true,
+      "tracked_dirty": true
+    },
+    "9d-reasoning": {
+      "branch": "agent/vum-spectral-grip-stage1",
+      "git_root": "/Users/jonathangorbachev/dev/9d-reasoning",
+      "head": "f059d5960084fb94e51ab12c8d43187f0ad9bfae",
+      "is_git": true,
+      "tracked_dirty": false
+    },
+    "9d-spectral-research": {
+      "branch": "main",
+      "git_root": "/Users/jonathangorbachev/dev/9d-spectral-research",
+      "head": "2b8b38700a5c775adf29c08c798d8e1dea550370",
+      "is_git": true,
+      "tracked_dirty": true
+    }
+  },
+  "tier_counts": {
+    "evidence": 4936,
+    "implementation": 23456,
+    "knowledge": 4264,
+    "structured-data": 14540
+  },
+  "warning_count": 1164,
+  "warning_counts_by_source": {
+    "9d-foundational-research": 6,
+    "9d-learnability-research": 1,
+    "9d-memory-dev": 9,
+    "9d-memory-full": 724,
+    "9d-memory-theory": 196,
+    "9d-reasoning": 209,
+    "9d-spectral-research": 19
+  },
+  "warning_examples_by_source": {
+    "9d-foundational-research": [
+      "9d-foundational-research:outputs/modal_validation_20260618/training_audit_inputs/rollout_steps.jsonl: offline or sparse placeholder (zero allocated blocks)",
+      "9d-foundational-research:outputs/modal_validation_20260618/training_audit_inputs/seed0/rollout_steps.jsonl: offline or sparse placeholder (zero allocated blocks)",
+      "9d-foundational-research:outputs/modal_validation_20260618/training_audit_inputs/seed123/rollout_steps.jsonl: offline or sparse placeholder (zero allocated blocks)"
+    ],
+    "9d-learnability-research": [
+      "9d-learnability-research:previous/field-guide/perception/results/p1_input_output_exponent.json: content exceeds 2000000 bytes"
+    ],
+    "9d-memory-dev": [
+      "9d-memory-dev:action-models/results/eventvla-route/memoryfull-contract-20260804-1326/results/manifest.json: content exceeds 2000000 bytes",
+      "9d-memory-dev:action-models/results/eventvla-route/memoryfull-contract-20260804-1326/results/families/route-100000/family.json: content exceeds 2000000 bytes",
+      "9d-memory-dev:action-models/results/eventvla-route/memoryfull-contract-20260804-1326/results/families/route-100000/erased/result.json: content exceeds 2000000 bytes"
+    ],
+    "9d-memory-full": [
+      "9d-memory-full:action-models/results/eventvla-route/memoryfull-contract-20260804-1326/results/manifest.json: content exceeds 2000000 bytes",
+      "9d-memory-full:action-models/results/eventvla-route/memoryfull-contract-20260804-1326/results/families/route-100000/family.json: content exceeds 2000000 bytes",
+      "9d-memory-full:action-models/results/eventvla-route/memoryfull-contract-20260804-1326/results/families/route-100000/erased/result.json: content exceeds 2000000 bytes"
+    ],
+    "9d-memory-theory": [
+      "9d-memory-theory:docs/reports/2026-07/craftax_tmux_monitor/raw_snapshots.md: content exceeds 2000000 bytes",
+      "9d-memory-theory:experiments/native_energy_alpha2_axiom_locked/results/xland_theory_phi_km_bpa16_32_closed_form_v2_summary_ap-vGbUmn9PAM4stfXHXuK5zr.csv: offline or sparse placeholder (zero allocated blocks)",
+      "9d-memory-theory:experiments/native_energy_alpha2_axiom_locked/results/xland_theory_phi_km_bpa16_32_closed_form_v2_summary_ap-vGbUmn9PAM4stfXHXuK5zr.json: offline or sparse placeholder (zero allocated blocks)"
+    ],
+    "9d-reasoning": [
+      "9d-reasoning:action-models/results/eventvla-route/baselines-paired-20260804-0826/shard-0/results/manifest.json: content exceeds 2000000 bytes",
+      "9d-reasoning:action-models/results/eventvla-route/baselines-paired-20260804-0826/shard-0/results/baselines/clean/route-300001/result.json: content exceeds 2000000 bytes",
+      "9d-reasoning:action-models/results/eventvla-route/baselines-paired-20260804-0826/shard-0/results/baselines/clean/route-300007/result.json: content exceeds 2000000 bytes"
+    ],
+    "9d-spectral-research": [
+      "9d-spectral-research:perception/results/p1_input_output_exponent.json: content exceeds 2000000 bytes",
+      "9d-spectral-research:reasoning/results/r9_indirect_q.json: content exceeds 2000000 bytes",
+      "9d-spectral-research:statistical-mechanics/experiments/results/spectral_models_p1.json: content exceeds 2000000 bytes"
+    ]
+  }
+}

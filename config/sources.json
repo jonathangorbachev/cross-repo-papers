@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "scan": {
+    "max_content_bytes": 2000000,
+    "exclude_directories": [
+      ".git",
+      ".venv",
+      "venv",
+      "node_modules",
+      "__pycache__",
+      ".cache",
+      "build",
+      "dist",
+      ".tox",
+      ".mypy_cache",
+      ".pytest_cache",
+      ".ipynb_checkpoints",
+      "site-packages",
+      ".idea",
+      ".vscode"
+    ]
+  },
+  "sources": [
+    {
+      "id": "9d-learnability",
+      "name": "9D Learnability",
+      "family": "learnability",
+      "path": "/Users/jonathangorbachev/dev/9d-learnability"
+    },
+    {
+      "id": "9d-learnability-integration",
+      "name": "9D Learnability Integration",
+      "family": "learnability",
+      "path": "/Users/jonathangorbachev/dev/9d-learnability-integration"
+    },
+    {
+      "id": "9d-learnability-jonat",
+      "name": "9D Learnability Jonat",
+      "family": "learnability",
+      "path": "/Users/jonathangorbachev/dev/9d-learnability-jonat"
+    },
+    {
+      "id": "9d-learnability-research",
+      "name": "9D Learnability Research",
+      "family": "learnability",
+      "path": "/Users/jonathangorbachev/dev/9d-learnability-research"
+    },
+    {
+      "id": "9d-learnability-robotwin",
+      "name": "9D Learnability RoboTwin",
+      "family": "learnability",
+      "path": "/Users/jonathangorbachev/dev/9d-learnability-robotwin"
+    },
+    {
+      "id": "9d-memory-dev",
+      "name": "9D Memory Action Experiments",
+      "family": "memory",
+      "path": "/Users/jonathangorbachev/dev/9d-memory"
+    },
+    {
+      "id": "9d-spectral-research",
+      "name": "9D Spectral Research",
+      "family": "spectral",
+      "path": "/Users/jonathangorbachev/dev/9d-spectral-research"
+    },
+    {
+      "id": "9d-reasoning",
+      "name": "9D Reasoning",
+      "family": "reasoning",
+      "path": "/Users/jonathangorbachev/dev/9d-reasoning"
+    },
+    {
+      "id": "9d-foundational-research",
+      "name": "9D Foundational Research",
+      "family": "foundations",
+      "path": "/Users/jonathangorbachev/Documents/9d-foundational-research",
+      "exclude_directories": [
+        "memory",
+        "continual-learning-bench",
+        "vendor",
+        "third_party"
+      ]
+    },
+    {
+      "id": "9d-memory-theory",
+      "name": "9D Memory Canonical Core",
+      "family": "memory",
+      "path": "/Users/jonathangorbachev/Documents/9d-memory"
+    },
+    {
+      "id": "9d-memory-full",
+      "name": "9D Memory Full Archive and Integration",
+      "family": "memory",
+      "path": "/Users/jonathangorbachev/Documents/9d-memory-full"
+    }
+  ]
+}

@@ -1,0 +1,1271 @@
+{
+  "candidate_ledger_path": "/Users/jonathangorbachev/dev/cross-repo-papers/.cache/paper-candidates.jsonl",
+  "candidate_ledger_sha256": "52e046b62cb99cb3d9ba8c937865d3c93a37a9cf4be313b3ae081afa00e812ca",
+  "candidate_presence_by_root": {
+    "9d-foundational-research": 242,
+    "9d-learnability": 214,
+    "9d-learnability-integration": 175,
+    "9d-learnability-jonat": 107,
+    "9d-learnability-research": 148,
+    "9d-learnability-robotwin": 172,
+    "9d-memory-dev": 209,
+    "9d-memory-full": 226,
+    "9d-memory-theory": 43,
+    "9d-reasoning": 1344,
+    "9d-spectral-research": 164
+  },
+  "candidate_snapshot_id": "candidates-b40db4f09df4de750fb85df5",
+  "corpus_snapshot_id": "corpus-92724e5fff34f6f553b5fb31",
+  "extractor_sha256": "7ad9c2c4bc7058d67cd78d5c4ff612170d86c4bb4d2af78ebee74556cf8b5c34",
+  "generated_at_utc": "2026-09-01T00:48:27.798715+00:00",
+  "identifier_type_counts": {
+    "arxiv": 1808,
+    "doi": 176
+  },
+  "status": "identifier-candidates-unverified",
+  "top_candidates": [
+    {
+      "alias_path_count": 20,
+      "content_document_count": 14,
+      "example_source": "/Users/jonathangorbachev/Documents/9d-foundational-research/study/NextLat/ref.bib",
+      "mention_count": 17,
+      "paper_key": "arxiv:2506.09985",
+      "root_ids": [
+        "9d-foundational-research",
+        "9d-learnability-research",
+        "9d-memory-dev",
+        "9d-memory-full",
+        "9d-memory-theory",
+        "9d-reasoning",
+        "9d-spectral-research"
+      ]
+    },
+    {
+      "alias_path_count": 13,
+      "content_document_count": 13,
+      "example_source": "/Users/jonathangorbachev/Documents/9d-foundational-research/chebyshev_alternatives_for_cell.tex",
+      "mention_count": 24,
+      "paper_key": "arxiv:2411.04908",
+      "root_ids": [
+        "9d-foundational-research",
+        "9d-memory-theory",
+        "9d-reasoning"
+      ]
+    },
+    {
+      "alias_path_count": 20,
+      "content_document_count": 11,
+      "example_source": "/Users/jonathangorbachev/dev/9d-learnability-integration/foundations/applied/influence_and_attribution.md",
+      "mention_count": 22,
+      "paper_key": "arxiv:2606.16208",
+      "root_ids": [
+        "9d-learnability",
+        "9d-learnability-integration",
+        "9d-learnability-jonat",
+        "9d-learnability-robotwin",
+        "9d-reasoning"
+      ]
+    },
+    {
+      "alias_path_count": 19,
+      "content_document_count": 11,
+      "example_source": "/Users/jonathangorbachev/dev/9d-learnability-integration/foundations/applied/influence_and_attribution.md",
+      "mention_count": 20,
+      "paper_key": "arxiv:2506.19121",
+      "root_ids": [
+        "9d-learnability",
+        "9d-learnability-integration",
+        "9d-learnability-jonat",
+        "9d-learnability-research",
+        "9d-learnability-robotwin",
+        "9d-reasoning"
+      ]
+    },
+    {
+      "alias_path_count": 22,
+      "content_document_count": 11,
+      "example_source": "/Users/jonathangorbachev/Documents/9d-foundational-research/.claude/worktrees/agent-a3e5ca7747492d18b/9dlabs/founding/role-9dlabs-davidji.tex",
+      "mention_count": 15,
+      "paper_key": "arxiv:2008.02217",
+      "root_ids": [
+        "9d-foundational-research",
+        "9d-memory-dev",
+        "9d-memory-full",
+        "9d-memory-theory",
+        "9d-reasoning"
+      ]
+    },
+    {
+      "alias_path_count": 16,
+      "content_document_count": 10,
+      "example_source": "/Users/jonathangorbachev/Documents/9d-memory-full/action-model-citations.md",
+      "mention_count": 13,
+      "paper_key": "arxiv:2606.20092",
+      "root_ids": [
+        "9d-learnability-research",
+        "9d-memory-dev",
+        "9d-memory-full",
+        "9d-reasoning",
+        "9d-spectral-research"
+      ]
+    },
+    {
+      "alias_path_count": 15,
+      "content_document_count": 9,
+      "example_source": "/Users/jonathangorbachev/Documents/9d-memory-full/action-model-citations.md",
+      "mention_count": 17,
+      "paper_key": "arxiv:1909.01377",
+      "root_ids": [
+        "9d-memory-dev",
+        "9d-memory-full",
+        "9d-memory-theory",
+        "9d-reasoning"
+      ]
+    },
+    {
+      "alias_path_count": 13,
+      "content_document_count": 9,
+      "example_source": "/Users/jonathangorbachev/Documents/9d-memory-full/general/headroom_aggregate_2_plan.md",
+      "mention_count": 13,
+      "paper_key": "arxiv:2309.16042",
+      "root_ids": [
+        "9d-memory-full",
+        "9d-reasoning"
+      ]
+    },
+    {
+      "alias_path_count": 16,
+      "content_document_count": 9,
+      "example_source": "/Users/jonathangorbachev/Documents/9d-memory-full/action-model-citations.md",
+      "mention_count": 12,
+      "paper_key": "arxiv:2607.23702",
+      "root_ids": [
+        "9d-learnability-research",
+        "9d-memory-dev",
+        "9d-memory-full",
+        "9d-reasoning",
+        "9d-spectral-research"
+      ]
+    },
+    {
+      "alias_path_count": 11,
+      "content_document_count": 8,
+      "example_source": "/Users/jonathangorbachev/Documents/9d-memory-full/action-model-citations.md",
+      "mention_count": 18,
+      "paper_key": "arxiv:2502.04558",
+      "root_ids": [
+        "9d-learnability-research",
+        "9d-memory-dev",
+        "9d-memory-full",
+        "9d-reasoning",
+        "9d-spectral-research"
+      ]
+    },
+    {
+      "alias_path_count": 14,
+      "content_document_count": 8,
+      "example_source": "/Users/jonathangorbachev/Documents/9d-memory-full/action-model-citations.md",
+      "mention_count": 14,
+      "paper_key": "arxiv:2502.05171",
+      "root_ids": [
+        "9d-memory-dev",
+        "9d-memory-full",
+        "9d-reasoning"
+      ]
+    },
+    {
+      "alias_path_count": 12,
+      "content_document_count": 8,
+      "example_source": "/Users/jonathangorbachev/Documents/9d-memory-full/action-model-citations.md",
+      "mention_count": 11,
+      "paper_key": "arxiv:2504.16054",
+      "root_ids": [
+        "9d-learnability-research",
+        "9d-memory-dev",
+        "9d-memory-full",
+        "9d-reasoning",
+        "9d-spectral-research"
+      ]
+    },
+    {
+      "alias_path_count": 10,
+      "content_document_count": 7,
+      "example_source": "/Users/jonathangorbachev/Documents/9d-memory-full/action-model-citations.md",
+      "mention_count": 19,
+      "paper_key": "arxiv:2603.04639",
+      "root_ids": [
+        "9d-learnability-research",
+        "9d-memory-dev",
+        "9d-memory-full",
+        "9d-reasoning",
+        "9d-spectral-research"
+      ]
+    },
+    {
+      "alias_path_count": 9,
+      "content_document_count": 7,
+      "example_source": "/Users/jonathangorbachev/dev/9d-learnability-integration/foundations/lit.md",
+      "mention_count": 14,
+      "paper_key": "arxiv:2607.06442",
+      "root_ids": [
+        "9d-learnability-integration",
+        "9d-learnability-jonat",
+        "9d-learnability-robotwin",
+        "9d-reasoning"
+      ]
+    },
+    {
+      "alias_path_count": 11,
+      "content_document_count": 7,
+      "example_source": "/Users/jonathangorbachev/dev/9d-learnability-integration/foundations/lit.md",
+      "mention_count": 13,
+      "paper_key": "arxiv:2505.09603",
+      "root_ids": [
+        "9d-learnability",
+        "9d-learnability-integration",
+        "9d-learnability-jonat",
+        "9d-learnability-research",
+        "9d-learnability-robotwin",
+        "9d-reasoning"
+      ]
+    },
+    {
+      "alias_path_count": 11,
+      "content_document_count": 7,
+      "example_source": "/Users/jonathangorbachev/Documents/9d-memory-full/general/headroom_aggregate_2_plan.md",
+      "mention_count": 12,
+      "paper_key": "arxiv:2308.10248",
+      "root_ids": [
+        "9d-memory-full",
+        "9d-reasoning"
+      ]
+    },
+    {
+      "alias_path_count": 11,
+      "content_document_count": 7,
+      "example_source": "/Users/jonathangorbachev/dev/9d-learnability-integration/foundations/applied/frontier_2026.md",
+      "mention_count": 10,
+      "paper_key": "arxiv:2503.03707",
+      "root_ids": [
+        "9d-learnability",
+        "9d-learnability-integration",
+        "9d-learnability-jonat",
+        "9d-learnability-robotwin",
+        "9d-reasoning"
+      ]
+    },
+    {
+      "alias_path_count": 7,
+      "content_document_count": 7,
+      "example_source": "/Users/jonathangorbachev/Documents/9d-memory/docs/reports/2026-06/current-known-theory-problems.tex",
+      "mention_count": 9,
+      "paper_key": "arxiv:2406.10676",
+      "root_ids": [
+        "9d-memory-theory",
+        "9d-reasoning"
+      ]
+    },
+    {
+      "alias_path_count": 11,
+      "content_document_count": 7,
+      "example_source": "/Users/jonathangorbachev/dev/9d-learnability-integration/foundations/applied/learned_quality.md",
+      "mention_count": 8,
+      "paper_key": "arxiv:2502.08623",
+      "root_ids": [
+        "9d-learnability",
+        "9d-learnability-integration",
+        "9d-learnability-jonat",
+        "9d-learnability-robotwin",
+        "9d-reasoning"
+      ]
+    },
+    {
+      "alias_path_count": 25,
+      "content_document_count": 7,
+      "example_source": "/Users/jonathangorbachev/Documents/9d-memory-full/general/theory_of_neural_scaling_laws.tex",
+      "mention_count": 7,
+      "paper_key": "arxiv:2001.08361",
+      "root_ids": [
+        "9d-learnability",
+        "9d-learnability-integration",
+        "9d-learnability-jonat",
+        "9d-learnability-research",
+        "9d-learnability-robotwin",
+        "9d-memory-dev",
+        "9d-memory-full",
+        "9d-spectral-research"
+      ]
+    },
+    {
+      "alias_path_count": 7,
+      "content_document_count": 6,
+      "example_source": "/Users/jonathangorbachev/dev/9d-learnability-integration/foundations/lit.md",
+      "mention_count": 42,
+      "paper_key": "arxiv:2605.15675",
+      "root_ids": [
+        "9d-learnability",
+        "9d-learnability-integration",
+        "9d-learnability-research",
+        "9d-learnability-robotwin",
+        "9d-reasoning"
+      ]
+    },
+    {
+      "alias_path_count": 8,
+      "content_document_count": 6,
+      "example_source": "/Users/jonathangorbachev/Documents/9d-memory-full/action-model-citations.md",
+      "mention_count": 15,
+      "paper_key": "arxiv:2508.19236",
+      "root_ids": [
+        "9d-memory-dev",
+        "9d-memory-full",
+        "9d-reasoning"
+      ]
+    },
+    {
+      "alias_path_count": 8,
+      "content_document_count": 6,
+      "example_source": "/Users/jonathangorbachev/Documents/9d-memory-full/action-model-citations.md",
+      "mention_count": 14,
+      "paper_key": "arxiv:2405.07987",
+      "root_ids": [
+        "9d-memory-dev",
+        "9d-memory-full",
+        "9d-reasoning"
+      ]
+    },
+    {
+      "alias_path_count": 6,
+      "content_document_count": 6,
+      "example_source": "/Users/jonathangorbachev/Documents/9d-memory-full/general/headroom_aggregate_2_plan.md",
+      "mention_count": 12,
+      "paper_key": "arxiv:2603.01229",
+      "root_ids": [
+        "9d-learnability-research",
+        "9d-memory-dev",
+        "9d-memory-full",
+        "9d-reasoning"
+      ]
+    },
+    {
+      "alias_path_count": 10,
+      "content_document_count": 6,
+      "example_source": "/Users/jonathangorbachev/dev/9d-reasoning/artifacts/evidence-v2/protocol-freeze-20260731-v2-final-02/bound/paper/evidence-v2/references.bib",
+      "mention_count": 11,
+      "paper_key": "arxiv:2301.04709",
+      "root_ids": [
+        "9d-reasoning"
+      ]
+    },
+    {
+      "alias_path_count": 8,
+      "content_document_count": 6,
+      "example_source": "/Users/jonathangorbachev/Documents/9d-memory-full/action-model-citations.md",
+      "mention_count": 11,
+      "paper_key": "arxiv:2506.21734",
+      "root_ids": [
+        "9d-memory-dev",
+        "9d-memory-full",
+        "9d-reasoning"
+      ]
+    },
+    {
+      "alias_path_count": 8,
+      "content_document_count": 6,
+      "example_source": "/Users/jonathangorbachev/Documents/9d-foundational-research/docs/reports/2026-06/CRAFTAX_LEJEPA_MEMORY_OPPORTUNITY_GENERATION_PLAN.md",
+      "mention_count": 11,
+      "paper_key": "arxiv:2603.19312",
+      "root_ids": [
+        "9d-foundational-research",
+        "9d-memory-dev",
+        "9d-memory-full",
+        "9d-memory-theory",
+        "9d-reasoning"
+      ]
+    },
+    {
+      "alias_path_count": 10,
+      "content_document_count": 6,
+      "example_source": "/Users/jonathangorbachev/dev/9d-learnability-integration/foundations/applied/influence_and_attribution.md",
+      "mention_count": 10,
+      "paper_key": "arxiv:2603.09056",
+      "root_ids": [
+        "9d-learnability",
+        "9d-learnability-integration",
+        "9d-learnability-jonat",
+        "9d-learnability-research",
+        "9d-learnability-robotwin",
+        "9d-reasoning"
+      ]
+    },
+    {
+      "alias_path_count": 10,
+      "content_document_count": 6,
+      "example_source": "/Users/jonathangorbachev/dev/9d-reasoning/artifacts/evidence-v2/protocol-freeze-20260731-v2-final-02/bound/paper/evidence-v2/references.bib",
+      "mention_count": 9,
+      "paper_key": "arxiv:2502.20914",
+      "root_ids": [
+        "9d-reasoning"
+      ]
+    },
+    {
+      "alias_path_count": 9,
+      "content_document_count": 6,
+      "example_source": "/Users/jonathangorbachev/Documents/9d-memory-full/action-model-citations.md",
+      "mention_count": 9,
+      "paper_key": "arxiv:2601.04137",
+      "root_ids": [
+        "9d-learnability-research",
+        "9d-memory-dev",
+        "9d-memory-full",
+        "9d-reasoning",
+        "9d-spectral-research"
+      ]
+    },
+    {
+      "alias_path_count": 11,
+      "content_document_count": 6,
+      "example_source": "/Users/jonathangorbachev/Documents/9d-memory-full/action-model-citations.md",
+      "mention_count": 7,
+      "paper_key": "arxiv:2605.10094",
+      "root_ids": [
+        "9d-learnability-research",
+        "9d-memory-dev",
+        "9d-memory-full",
+        "9d-reasoning",
+        "9d-spectral-research"
+      ]
+    },
+    {
+      "alias_path_count": 10,
+      "content_document_count": 6,
+      "example_source": "/Users/jonathangorbachev/dev/9d-reasoning/artifacts/evidence-v2/protocol-freeze-20260731-v2-final-02/bound/paper/evidence-v2/references.bib",
+      "mention_count": 7,
+      "paper_key": "arxiv:1905.00414",
+      "root_ids": [
+        "9d-reasoning"
+      ]
+    },
+    {
+      "alias_path_count": 10,
+      "content_document_count": 6,
+      "example_source": "/Users/jonathangorbachev/dev/9d-reasoning/artifacts/evidence-v2/protocol-freeze-20260731-v2-final-02/bound/paper/evidence-v2/references.bib",
+      "mention_count": 7,
+      "paper_key": "arxiv:2311.17030",
+      "root_ids": [
+        "9d-reasoning"
+      ]
+    },
+    {
+      "alias_path_count": 9,
+      "content_document_count": 6,
+      "example_source": "/Users/jonathangorbachev/Documents/9d-memory-full/action-model-citations.md",
+      "mention_count": 7,
+      "paper_key": "arxiv:2303.04137",
+      "root_ids": [
+        "9d-memory-dev",
+        "9d-memory-full",
+        "9d-reasoning"
+      ]
+    },
+    {
+      "alias_path_count": 26,
+      "content_document_count": 6,
+      "example_source": "/Users/jonathangorbachev/dev/9d-learnability-integration/previous/papers/backward_bottleneck/paper/backward_bottleneck.tex",
+      "mention_count": 6,
+      "paper_key": "arxiv:1812.05994",
+      "root_ids": [
+        "9d-learnability",
+        "9d-learnability-integration",
+        "9d-learnability-jonat",
+        "9d-learnability-research",
+        "9d-learnability-robotwin",
+        "9d-spectral-research"
+      ]
+    },
+    {
+      "alias_path_count": 7,
+      "content_document_count": 6,
+      "example_source": "/Users/jonathangorbachev/Documents/9d-memory-full/general/headroom_aggregate_2_plan.md",
+      "mention_count": 6,
+      "paper_key": "arxiv:2410.24164",
+      "root_ids": [
+        "9d-memory-dev",
+        "9d-memory-full",
+        "9d-reasoning"
+      ]
+    },
+    {
+      "alias_path_count": 7,
+      "content_document_count": 5,
+      "example_source": "/Users/jonathangorbachev/Documents/9d-memory-full/action-model-citations.md",
+      "mention_count": 29,
+      "paper_key": "arxiv:2603.19183",
+      "root_ids": [
+        "9d-memory-dev",
+        "9d-memory-full",
+        "9d-reasoning"
+      ]
+    },
+    {
+      "alias_path_count": 7,
+      "content_document_count": 5,
+      "example_source": "/Users/jonathangorbachev/Documents/9d-memory-full/action-model-citations.md",
+      "mention_count": 26,
+      "paper_key": "arxiv:2303.02536",
+      "root_ids": [
+        "9d-memory-dev",
+        "9d-memory-full",
+        "9d-reasoning"
+      ]
+    },
+    {
+      "alias_path_count": 6,
+      "content_document_count": 5,
+      "example_source": "/Users/jonathangorbachev/dev/9d-learnability-integration/benchmarks/robomimic_model_free_defect_bakeoff_v1/RESULT.json",
+      "mention_count": 22,
+      "paper_key": "arxiv:2606.18043",
+      "root_ids": [
+        "9d-learnability",
+        "9d-learnability-integration",
+        "9d-learnability-robotwin"
+      ]
+    },
+    {
+      "alias_path_count": 6,
+      "content_document_count": 5,
+      "example_source": "/Users/jonathangorbachev/dev/9d-learnability-integration/foundations/lit.md",
+      "mention_count": 17,
+      "paper_key": "arxiv:2605.26349",
+      "root_ids": [
+        "9d-learnability",
+        "9d-learnability-integration",
+        "9d-learnability-jonat",
+        "9d-learnability-robotwin",
+        "9d-reasoning"
+      ]
+    },
+    {
+      "alias_path_count": 10,
+      "content_document_count": 5,
+      "example_source": "/Users/jonathangorbachev/dev/9d-learnability-integration/foundations/applied/cheap_and_coverage.md",
+      "mention_count": 16,
+      "paper_key": "arxiv:2303.09540",
+      "root_ids": [
+        "9d-learnability",
+        "9d-learnability-integration",
+        "9d-learnability-jonat",
+        "9d-learnability-research",
+        "9d-learnability-robotwin"
+      ]
+    },
+    {
+      "alias_path_count": 5,
+      "content_document_count": 5,
+      "example_source": "/Users/jonathangorbachev/dev/9d-reasoning/citations/citations.md",
+      "mention_count": 14,
+      "paper_key": "arxiv:2411.04105",
+      "root_ids": [
+        "9d-reasoning"
+      ]
+    },
+    {
+      "alias_path_count": 5,
+      "content_document_count": 5,
+      "example_source": "/Users/jonathangorbachev/dev/9d-learnability-integration/research/pipeline-new.md",
+      "mention_count": 13,
+      "paper_key": "arxiv:2601.13548",
+      "root_ids": [
+        "9d-learnability",
+        "9d-learnability-integration",
+        "9d-learnability-research",
+        "9d-learnability-robotwin"
+      ]
+    },
+    {
+      "alias_path_count": 5,
+      "content_document_count": 5,
+      "example_source": "/Users/jonathangorbachev/dev/9d-reasoning/citations/citations.md",
+      "mention_count": 12,
+      "paper_key": "arxiv:2404.05971",
+      "root_ids": [
+        "9d-reasoning"
+      ]
+    },
+    {
+      "alias_path_count": 5,
+      "content_document_count": 5,
+      "example_source": "/Users/jonathangorbachev/dev/9d-reasoning/citations/citations.md",
+      "mention_count": 12,
+      "paper_key": "arxiv:2410.06672",
+      "root_ids": [
+        "9d-reasoning"
+      ]
+    },
+    {
+      "alias_path_count": 5,
+      "content_document_count": 5,
+      "example_source": "/Users/jonathangorbachev/dev/9d-reasoning/citations/citations.md",
+      "mention_count": 12,
+      "paper_key": "arxiv:2412.11299",
+      "root_ids": [
+        "9d-reasoning"
+      ]
+    },
+    {
+      "alias_path_count": 9,
+      "content_document_count": 5,
+      "example_source": "/Users/jonathangorbachev/dev/9d-reasoning/artifacts/evidence-v2/protocol-freeze-20260731-v2-final-02/bound/paper/evidence-v2/references.bib",
+      "mention_count": 10,
+      "paper_key": "arxiv:2605.20613",
+      "root_ids": [
+        "9d-reasoning"
+      ]
+    },
+    {
+      "alias_path_count": 8,
+      "content_document_count": 5,
+      "example_source": "/Users/jonathangorbachev/Documents/9d-memory-full/action-model-citations.md",
+      "mention_count": 10,
+      "paper_key": "arxiv:2605.12090",
+      "root_ids": [
+        "9d-learnability-research",
+        "9d-memory-dev",
+        "9d-memory-full",
+        "9d-reasoning",
+        "9d-spectral-research"
+      ]
+    },
+    {
+      "alias_path_count": 5,
+      "content_document_count": 5,
+      "example_source": "/Users/jonathangorbachev/dev/9d-reasoning/citations/citations.md",
+      "mention_count": 10,
+      "paper_key": "arxiv:2505.12514",
+      "root_ids": [
+        "9d-reasoning"
+      ]
+    },
+    {
+      "alias_path_count": 5,
+      "content_document_count": 5,
+      "example_source": "/Users/jonathangorbachev/dev/9d-reasoning/citations/citations.md",
+      "mention_count": 10,
+      "paper_key": "arxiv:2506.19140",
+      "root_ids": [
+        "9d-reasoning"
+      ]
+    },
+    {
+      "alias_path_count": 5,
+      "content_document_count": 5,
+      "example_source": "/Users/jonathangorbachev/dev/9d-reasoning/citations/citations.md",
+      "mention_count": 10,
+      "paper_key": "arxiv:2507.08799",
+      "root_ids": [
+        "9d-reasoning"
+      ]
+    },
+    {
+      "alias_path_count": 5,
+      "content_document_count": 5,
+      "example_source": "/Users/jonathangorbachev/dev/9d-reasoning/citations/citations.md",
+      "mention_count": 10,
+      "paper_key": "arxiv:2602.04925",
+      "root_ids": [
+        "9d-reasoning"
+      ]
+    },
+    {
+      "alias_path_count": 9,
+      "content_document_count": 5,
+      "example_source": "/Users/jonathangorbachev/dev/9d-reasoning/artifacts/evidence-v2/protocol-freeze-20260731-v2-final-02/bound/paper/evidence-v2/references.bib",
+      "mention_count": 9,
+      "paper_key": "doi:10.1037/h0020071",
+      "root_ids": [
+        "9d-reasoning"
+      ]
+    },
+    {
+      "alias_path_count": 5,
+      "content_document_count": 5,
+      "example_source": "/Users/jonathangorbachev/dev/9d-reasoning/citations/citations.md",
+      "mention_count": 9,
+      "paper_key": "arxiv:2602.14486",
+      "root_ids": [
+        "9d-reasoning"
+      ]
+    },
+    {
+      "alias_path_count": 6,
+      "content_document_count": 5,
+      "example_source": "/Users/jonathangorbachev/Documents/9d-memory-full/general/draft.bib",
+      "mention_count": 8,
+      "paper_key": "doi:10.1126/science.aaw4325",
+      "root_ids": [
+        "9d-memory-dev",
+        "9d-memory-full"
+      ]
+    },
+    {
+      "alias_path_count": 5,
+      "content_document_count": 5,
+      "example_source": "/Users/jonathangorbachev/dev/9d-reasoning/citations/citations.md",
+      "mention_count": 8,
+      "paper_key": "arxiv:2412.06769",
+      "root_ids": [
+        "9d-reasoning"
+      ]
+    },
+    {
+      "alias_path_count": 9,
+      "content_document_count": 5,
+      "example_source": "/Users/jonathangorbachev/dev/9d-reasoning/artifacts/evidence-v2/protocol-freeze-20260731-v2-final-02/bound/paper/evidence-v2/references.bib",
+      "mention_count": 7,
+      "paper_key": "arxiv:2412.15115",
+      "root_ids": [
+        "9d-reasoning"
+      ]
+    },
+    {
+      "alias_path_count": 8,
+      "content_document_count": 5,
+      "example_source": "/Users/jonathangorbachev/Documents/9d-memory-full/action-model-citations.md",
+      "mention_count": 7,
+      "paper_key": "arxiv:2306.00840",
+      "root_ids": [
+        "9d-learnability-research",
+        "9d-memory-dev",
+        "9d-memory-full",
+        "9d-reasoning",
+        "9d-spectral-research"
+      ]
+    },
+    {
+      "alias_path_count": 8,
+      "content_document_count": 5,
+      "example_source": "/Users/jonathangorbachev/Documents/9d-memory-full/action-model-citations.md",
+      "mention_count": 7,
+      "paper_key": "arxiv:2603.19233",
+      "root_ids": [
+        "9d-learnability-research",
+        "9d-memory-dev",
+        "9d-memory-full",
+        "9d-reasoning",
+        "9d-spectral-research"
+      ]
+    },
+    {
+      "alias_path_count": 8,
+      "content_document_count": 5,
+      "example_source": "/Users/jonathangorbachev/Documents/9d-memory-full/action-model-citations.md",
+      "mention_count": 6,
+      "paper_key": "arxiv:2505.09040",
+      "root_ids": [
+        "9d-learnability-research",
+        "9d-memory-dev",
+        "9d-memory-full",
+        "9d-reasoning",
+        "9d-spectral-research"
+      ]
+    },
+    {
+      "alias_path_count": 8,
+      "content_document_count": 5,
+      "example_source": "/Users/jonathangorbachev/Documents/9d-memory-full/action-model-citations.md",
+      "mention_count": 6,
+      "paper_key": "arxiv:2510.10181",
+      "root_ids": [
+        "9d-learnability-research",
+        "9d-memory-dev",
+        "9d-memory-full",
+        "9d-reasoning",
+        "9d-spectral-research"
+      ]
+    },
+    {
+      "alias_path_count": 5,
+      "content_document_count": 5,
+      "example_source": "/Users/jonathangorbachev/Documents/9d-foundational-research/study/SkyJEPA/references.bib",
+      "mention_count": 6,
+      "paper_key": "arxiv:2511.08544",
+      "root_ids": [
+        "9d-foundational-research",
+        "9d-memory-full",
+        "9d-memory-theory",
+        "9d-spectral-research"
+      ]
+    },
+    {
+      "alias_path_count": 30,
+      "content_document_count": 5,
+      "example_source": "/Users/jonathangorbachev/dev/9d-learnability-integration/previous/papers/backward_bottleneck/theory/gap2_self_reinforcing_bottleneck.md",
+      "mention_count": 5,
+      "paper_key": "arxiv:2605.14258",
+      "root_ids": [
+        "9d-learnability",
+        "9d-learnability-integration",
+        "9d-learnability-jonat",
+        "9d-learnability-research",
+        "9d-learnability-robotwin",
+        "9d-spectral-research"
+      ]
+    },
+    {
+      "alias_path_count": 23,
+      "content_document_count": 5,
+      "example_source": "/Users/jonathangorbachev/Documents/9d-memory-full/general/theory_of_neural_scaling_laws.tex",
+      "mention_count": 5,
+      "paper_key": "arxiv:2203.15556",
+      "root_ids": [
+        "9d-learnability",
+        "9d-learnability-integration",
+        "9d-learnability-jonat",
+        "9d-learnability-research",
+        "9d-learnability-robotwin",
+        "9d-memory-dev",
+        "9d-memory-full",
+        "9d-spectral-research"
+      ]
+    },
+    {
+      "alias_path_count": 9,
+      "content_document_count": 5,
+      "example_source": "/Users/jonathangorbachev/dev/9d-reasoning/artifacts/evidence-v2/protocol-freeze-20260731-v2-final-02/bound/paper/evidence-v2/references.bib",
+      "mention_count": 5,
+      "paper_key": "arxiv:1410.3916",
+      "root_ids": [
+        "9d-reasoning"
+      ]
+    },
+    {
+      "alias_path_count": 8,
+      "content_document_count": 5,
+      "example_source": "/Users/jonathangorbachev/Documents/9d-memory-full/action-model-citations.md",
+      "mention_count": 5,
+      "paper_key": "arxiv:2603.15257",
+      "root_ids": [
+        "9d-learnability-research",
+        "9d-memory-dev",
+        "9d-memory-full",
+        "9d-reasoning",
+        "9d-spectral-research"
+      ]
+    },
+    {
+      "alias_path_count": 7,
+      "content_document_count": 5,
+      "example_source": "/Users/jonathangorbachev/dev/9d-learnability-integration/full-toolkit.md",
+      "mention_count": 5,
+      "paper_key": "arxiv:2601.03220",
+      "root_ids": [
+        "9d-learnability",
+        "9d-learnability-integration",
+        "9d-learnability-research",
+        "9d-learnability-robotwin"
+      ]
+    },
+    {
+      "alias_path_count": 5,
+      "content_document_count": 5,
+      "example_source": "/Users/jonathangorbachev/dev/9d-reasoning/paper/manuscript/references.bib",
+      "mention_count": 5,
+      "paper_key": "arxiv:2406.11179",
+      "root_ids": [
+        "9d-reasoning"
+      ]
+    },
+    {
+      "alias_path_count": 4,
+      "content_document_count": 4,
+      "example_source": "/Users/jonathangorbachev/Documents/9d-memory-full/general/JEPA_plan.md",
+      "mention_count": 23,
+      "paper_key": "arxiv:2410.05898",
+      "root_ids": [
+        "9d-memory-full"
+      ]
+    },
+    {
+      "alias_path_count": 4,
+      "content_document_count": 4,
+      "example_source": "/Users/jonathangorbachev/Documents/9d-memory-full/general/JEPA_plan.md",
+      "mention_count": 20,
+      "paper_key": "arxiv:2310.02557",
+      "root_ids": [
+        "9d-memory-full"
+      ]
+    },
+    {
+      "alias_path_count": 5,
+      "content_document_count": 4,
+      "example_source": "/Users/jonathangorbachev/dev/9d-learnability-integration/foundations/lit.md",
+      "mention_count": 19,
+      "paper_key": "arxiv:2506.18123",
+      "root_ids": [
+        "9d-learnability",
+        "9d-learnability-integration",
+        "9d-learnability-robotwin",
+        "9d-reasoning"
+      ]
+    },
+    {
+      "alias_path_count": 4,
+      "content_document_count": 4,
+      "example_source": "/Users/jonathangorbachev/Documents/9d-memory-full/general/headroom_aggregate_2_plan.md",
+      "mention_count": 18,
+      "paper_key": "arxiv:2403.19647",
+      "root_ids": [
+        "9d-memory-full",
+        "9d-reasoning"
+      ]
+    },
+    {
+      "alias_path_count": 4,
+      "content_document_count": 4,
+      "example_source": "/Users/jonathangorbachev/Documents/9d-memory-full/general/headroom_aggregate_2_plan.md",
+      "mention_count": 14,
+      "paper_key": "arxiv:2410.19750",
+      "root_ids": [
+        "9d-memory-full",
+        "9d-reasoning"
+      ]
+    },
+    {
+      "alias_path_count": 4,
+      "content_document_count": 4,
+      "example_source": "/Users/jonathangorbachev/Documents/9d-memory-full/general/headroom_aggregate_2_plan.md",
+      "mention_count": 14,
+      "paper_key": "arxiv:2510.20328",
+      "root_ids": [
+        "9d-memory-full",
+        "9d-reasoning"
+      ]
+    },
+    {
+      "alias_path_count": 8,
+      "content_document_count": 4,
+      "example_source": "/Users/jonathangorbachev/dev/9d-learnability-integration/foundations/applied/cheap_and_coverage.md",
+      "mention_count": 13,
+      "paper_key": "arxiv:2308.12284",
+      "root_ids": [
+        "9d-learnability",
+        "9d-learnability-integration",
+        "9d-learnability-jonat",
+        "9d-learnability-robotwin"
+      ]
+    },
+    {
+      "alias_path_count": 6,
+      "content_document_count": 4,
+      "example_source": "/Users/jonathangorbachev/dev/9d-learnability-integration/foundations/lit.md",
+      "mention_count": 13,
+      "paper_key": "arxiv:2206.14486",
+      "root_ids": [
+        "9d-learnability",
+        "9d-learnability-integration",
+        "9d-learnability-research",
+        "9d-learnability-robotwin"
+      ]
+    },
+    {
+      "alias_path_count": 5,
+      "content_document_count": 4,
+      "example_source": "/Users/jonathangorbachev/dev/9d-learnability-integration/foundations/lit.md",
+      "mention_count": 13,
+      "paper_key": "arxiv:2001.10528",
+      "root_ids": [
+        "9d-learnability",
+        "9d-learnability-integration",
+        "9d-learnability-robotwin",
+        "9d-reasoning"
+      ]
+    },
+    {
+      "alias_path_count": 5,
+      "content_document_count": 4,
+      "example_source": "/Users/jonathangorbachev/dev/9d-learnability-integration/foundations/lit.md",
+      "mention_count": 13,
+      "paper_key": "arxiv:2211.09283",
+      "root_ids": [
+        "9d-learnability",
+        "9d-learnability-integration",
+        "9d-learnability-robotwin",
+        "9d-reasoning"
+      ]
+    },
+    {
+      "alias_path_count": 5,
+      "content_document_count": 4,
+      "example_source": "/Users/jonathangorbachev/dev/9d-learnability-integration/foundations/lit.md",
+      "mention_count": 13,
+      "paper_key": "arxiv:2303.04947",
+      "root_ids": [
+        "9d-learnability",
+        "9d-learnability-integration",
+        "9d-learnability-robotwin",
+        "9d-reasoning"
+      ]
+    },
+    {
+      "alias_path_count": 5,
+      "content_document_count": 4,
+      "example_source": "/Users/jonathangorbachev/Documents/9d-foundational-research/study/NextLat/ref.bib",
+      "mention_count": 13,
+      "paper_key": "arxiv:2409.05816",
+      "root_ids": [
+        "9d-foundational-research",
+        "9d-learnability",
+        "9d-learnability-integration",
+        "9d-learnability-robotwin"
+      ]
+    },
+    {
+      "alias_path_count": 5,
+      "content_document_count": 4,
+      "example_source": "/Users/jonathangorbachev/dev/9d-learnability-integration/foundations/lit.md",
+      "mention_count": 11,
+      "paper_key": "arxiv:2205.15466",
+      "root_ids": [
+        "9d-learnability",
+        "9d-learnability-integration",
+        "9d-learnability-robotwin",
+        "9d-reasoning"
+      ]
+    },
+    {
+      "alias_path_count": 9,
+      "content_document_count": 4,
+      "example_source": "/Users/jonathangorbachev/dev/9d-learnability-integration/previous/papers/scaling_law/paper/scaling_laws.tex",
+      "mention_count": 8,
+      "paper_key": "arxiv:2308.03296",
+      "root_ids": [
+        "9d-learnability",
+        "9d-learnability-integration",
+        "9d-learnability-jonat",
+        "9d-learnability-research",
+        "9d-learnability-robotwin",
+        "9d-reasoning",
+        "9d-spectral-research"
+      ]
+    },
+    {
+      "alias_path_count": 4,
+      "content_document_count": 4,
+      "example_source": "/Users/jonathangorbachev/Documents/9d-memory-full/general/headroom_aggregate_2_plan.md",
+      "mention_count": 7,
+      "paper_key": "arxiv:2309.08600",
+      "root_ids": [
+        "9d-memory-full",
+        "9d-reasoning"
+      ]
+    },
+    {
+      "alias_path_count": 8,
+      "content_document_count": 4,
+      "example_source": "/Users/jonathangorbachev/dev/9d-learnability-integration/foundations/applied/influence_and_attribution.md",
+      "mention_count": 6,
+      "paper_key": "arxiv:2303.14186",
+      "root_ids": [
+        "9d-learnability",
+        "9d-learnability-integration",
+        "9d-learnability-jonat",
+        "9d-learnability-research",
+        "9d-learnability-robotwin",
+        "9d-reasoning"
+      ]
+    },
+    {
+      "alias_path_count": 5,
+      "content_document_count": 4,
+      "example_source": "/Users/jonathangorbachev/dev/9d-learnability-integration/foundations/lit.md",
+      "mention_count": 6,
+      "paper_key": "arxiv:2410.04555",
+      "root_ids": [
+        "9d-learnability",
+        "9d-learnability-integration",
+        "9d-learnability-robotwin"
+      ]
+    },
+    {
+      "alias_path_count": 9,
+      "content_document_count": 4,
+      "example_source": "/Users/jonathangorbachev/Documents/9d-foundational-research/.claude/worktrees/agent-a3e5ca7747492d18b/research/computational/README.md",
+      "mention_count": 5,
+      "paper_key": "arxiv:1410.5401",
+      "root_ids": [
+        "9d-foundational-research",
+        "9d-memory-theory",
+        "9d-reasoning",
+        "9d-spectral-research"
+      ]
+    },
+    {
+      "alias_path_count": 6,
+      "content_document_count": 4,
+      "example_source": "/Users/jonathangorbachev/Documents/9d-memory-full/action-model-citations.md",
+      "mention_count": 5,
+      "paper_key": "arxiv:2307.15818",
+      "root_ids": [
+        "9d-memory-dev",
+        "9d-memory-full",
+        "9d-reasoning"
+      ]
+    },
+    {
+      "alias_path_count": 6,
+      "content_document_count": 4,
+      "example_source": "/Users/jonathangorbachev/Documents/9d-foundational-research/study/NextLat/ref.bib",
+      "mention_count": 5,
+      "paper_key": "arxiv:2310.16828",
+      "root_ids": [
+        "9d-foundational-research",
+        "9d-memory-dev",
+        "9d-memory-full",
+        "9d-reasoning"
+      ]
+    },
+    {
+      "alias_path_count": 6,
+      "content_document_count": 4,
+      "example_source": "/Users/jonathangorbachev/Documents/9d-memory-full/action-model-citations.md",
+      "mention_count": 5,
+      "paper_key": "arxiv:2507.02092",
+      "root_ids": [
+        "9d-memory-dev",
+        "9d-memory-full",
+        "9d-reasoning"
+      ]
+    },
+    {
+      "alias_path_count": 4,
+      "content_document_count": 4,
+      "example_source": "/Users/jonathangorbachev/Documents/9d-memory-full/general/headroom_aggregate_2_plan.md",
+      "mention_count": 5,
+      "paper_key": "arxiv:2508.01415",
+      "root_ids": [
+        "9d-memory-full",
+        "9d-reasoning"
+      ]
+    },
+    {
+      "alias_path_count": 24,
+      "content_document_count": 4,
+      "example_source": "/Users/jonathangorbachev/dev/9d-learnability-integration/previous/papers/kronecker_spectral_identity/paper/kronecker_spectral_identity.tex",
+      "mention_count": 4,
+      "paper_key": "arxiv:2010.04261",
+      "root_ids": [
+        "9d-learnability",
+        "9d-learnability-integration",
+        "9d-learnability-jonat",
+        "9d-learnability-research",
+        "9d-learnability-robotwin",
+        "9d-spectral-research"
+      ]
+    },
+    {
+      "alias_path_count": 10,
+      "content_document_count": 4,
+      "example_source": "/Users/jonathangorbachev/Documents/9d-foundational-research/.claude/worktrees/agent-a3e5ca7747492d18b/9dlabs/founding/role-9dlabs-davidji.tex",
+      "mention_count": 4,
+      "paper_key": "arxiv:physics/0004057",
+      "root_ids": [
+        "9d-foundational-research",
+        "9d-learnability",
+        "9d-learnability-research"
+      ]
+    },
+    {
+      "alias_path_count": 6,
+      "content_document_count": 4,
+      "example_source": "/Users/jonathangorbachev/Documents/9d-memory-full/action-model-citations.md",
+      "mention_count": 4,
+      "paper_key": "arxiv:2406.09246",
+      "root_ids": [
+        "9d-memory-dev",
+        "9d-memory-full",
+        "9d-reasoning"
+      ]
+    },
+    {
+      "alias_path_count": 6,
+      "content_document_count": 4,
+      "example_source": "/Users/jonathangorbachev/Documents/9d-memory-full/action-model-citations.md",
+      "mention_count": 4,
+      "paper_key": "arxiv:2603.21546",
+      "root_ids": [
+        "9d-memory-dev",
+        "9d-memory-full",
+        "9d-reasoning"
+      ]
+    },
+    {
+      "alias_path_count": 5,
+      "content_document_count": 4,
+      "example_source": "/Users/jonathangorbachev/Documents/9d-memory-full/action-models-state-of-field.md",
+      "mention_count": 4,
+      "paper_key": "arxiv:2605.06481",
+      "root_ids": [
+        "9d-learnability-research",
+        "9d-memory-dev",
+        "9d-memory-full",
+        "9d-reasoning",
+        "9d-spectral-research"
+      ]
+    },
+    {
+      "alias_path_count": 4,
+      "content_document_count": 4,
+      "example_source": "/Users/jonathangorbachev/dev/9d-reasoning/paper/manuscript/references.bib",
+      "mention_count": 4,
+      "paper_key": "arxiv:1503.00075",
+      "root_ids": [
+        "9d-reasoning"
+      ]
+    },
+    {
+      "alias_path_count": 4,
+      "content_document_count": 4,
+      "example_source": "/Users/jonathangorbachev/Documents/9d-memory-full/general/headroom_aggregate_2_plan.md",
+      "mention_count": 4,
+      "paper_key": "arxiv:2501.18564",
+      "root_ids": [
+        "9d-memory-full",
+        "9d-reasoning"
+      ]
+    },
+    {
+      "alias_path_count": 4,
+      "content_document_count": 4,
+      "example_source": "/Users/jonathangorbachev/Documents/9d-memory-full/general/headroom_aggregate_2_plan.md",
+      "mention_count": 4,
+      "paper_key": "arxiv:2603.03596",
+      "root_ids": [
+        "9d-memory-full",
+        "9d-reasoning"
+      ]
+    },
+    {
+      "alias_path_count": 4,
+      "content_document_count": 4,
+      "example_source": "/Users/jonathangorbachev/dev/9d-reasoning/paper/manuscript/references.bib",
+      "mention_count": 4,
+      "paper_key": "doi:10.18653/v1/2025.findings-acl.525",
+      "root_ids": [
+        "9d-reasoning"
+      ]
+    },
+    {
+      "alias_path_count": 4,
+      "content_document_count": 3,
+      "example_source": "/Users/jonathangorbachev/dev/9d-learnability-integration/foundations/lit.md",
+      "mention_count": 24,
+      "paper_key": "arxiv:2606.04233",
+      "root_ids": [
+        "9d-learnability",
+        "9d-learnability-integration",
+        "9d-learnability-robotwin"
+      ]
+    }
+  ],
+  "unique_identifier_candidates": 1984
+}
