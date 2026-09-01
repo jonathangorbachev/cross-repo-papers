@@ -9,7 +9,7 @@ tags: [map, deduplication, provenance]
 
 Byte-identical files get one retrieval representative and any number of aliases. The representative is a search convenience—not a declaration that its repository is scientifically authoritative. Consensus counts studies and independent lineages, never file copies.
 
-Evidence cut: [[Corpus Snapshot Receipt|`corpus-92724e5fff34f6f553b5fb31`]].
+Evidence cut: [[Corpus Snapshot Receipt|`corpus-7ca780b83ff718e813410163`]].
 
 ## Measured exact duplication
 

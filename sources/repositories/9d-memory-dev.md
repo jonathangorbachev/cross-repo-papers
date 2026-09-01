@@ -5,7 +5,7 @@ family: memory
 git_branch: "main"
 git_head: "770e08927389d0225d8bd0c6e8e813ad1b9ebca1"
 tracked_dirty: true
-corpus_snapshot_id: corpus-92724e5fff34f6f553b5fb31
+corpus_snapshot_id: corpus-7ca780b83ff718e813410163
 generated: true
 ---
 
@@ -16,7 +16,7 @@ Source root: [/Users/jonathangorbachev/dev/9d-memory](file:///Users/jonathangorb
 Git revision: `main@770e08927389`; tracked working tree dirty.
 
 > This is a generated inventory card. It identifies candidates; it does not certify scientific claims.
-> Corpus snapshot: [[Corpus Snapshot Receipt|`corpus-92724e5fff34f6f553b5fb31`]].
+> Corpus snapshot: [[Corpus Snapshot Receipt|`corpus-7ca780b83ff718e813410163`]].
 
 ## Coverage
 

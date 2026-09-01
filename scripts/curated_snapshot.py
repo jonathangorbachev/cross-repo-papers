@@ -14,21 +14,77 @@ from typing import Any
 SKIP_TOP_LEVEL = {".cache", ".git", ".obsidian", "generated"}
 
 
-def _is_generated_markdown(path: Path, vault: Path) -> bool:
-    relative = path.relative_to(vault)
+def _is_generated_markdown_text(relative: Path, text: str) -> bool:
     if relative.parts[:2] == ("sources", "repositories"):
         return True
-    text = path.read_text(encoding="utf-8")
     if not text.startswith("---\n"):
         return False
     frontmatter = text.split("---", 2)[1]
     return any(line.strip().lower() == "generated: true" for line in frontmatter.splitlines())
 
 
+def _is_generated_markdown(path: Path, vault: Path) -> bool:
+    return _is_generated_markdown_text(
+        path.relative_to(vault), path.read_text(encoding="utf-8")
+    )
+
+
+def _curated_paths_at_head(vault: Path) -> set[str] | None:
+    try:
+        completed = subprocess.run(
+            ["git", "-C", str(vault), "ls-tree", "-r", "-z", "HEAD"],
+            check=False,
+            capture_output=True,
+            timeout=10,
+        )
+    except (OSError, subprocess.TimeoutExpired):
+        return None
+    if completed.returncode != 0:
+        return None
+    curated: set[str] = set()
+    for entry in completed.stdout.split(b"\0"):
+        if not entry:
+            continue
+        metadata, raw_path = entry.split(b"\t", 1)
+        relative_text = raw_path.decode("utf-8")
+        relative = Path(relative_text)
+        if relative.suffix.lower() != ".md":
+            continue
+        object_id = metadata.split()[2].decode("ascii")
+        try:
+            blob = subprocess.run(
+                ["git", "-C", str(vault), "cat-file", "-p", object_id],
+                check=False,
+                capture_output=True,
+                timeout=10,
+            )
+        except (OSError, subprocess.TimeoutExpired):
+            return None
+        if blob.returncode != 0:
+            return None
+        try:
+            text = blob.stdout.decode("utf-8")
+        except UnicodeDecodeError:
+            return None
+        if not _is_generated_markdown_text(relative, text):
+            curated.add(relative.as_posix())
+    return curated
+
+
 def _git_commit_for_paths(vault: Path, relative_paths: list[str]) -> str | None:
     if not relative_paths:
         return None
+    committed_paths = _curated_paths_at_head(vault)
+    if committed_paths is None or committed_paths != set(relative_paths):
+        return None
     try:
+        clean = subprocess.run(
+            ["git", "-C", str(vault), "diff", "--quiet", "HEAD", "--", *relative_paths],
+            check=False,
+            timeout=10,
+        )
+        if clean.returncode != 0:
+            return None
         completed = subprocess.run(
             ["git", "-C", str(vault), "log", "-1", "--format=%H", "--", *relative_paths],
             check=False,
@@ -49,6 +105,8 @@ def build_curated_snapshot(vault: Path) -> dict[str, Any]:
     for path in sorted(vault.rglob("*.md")):
         relative = path.relative_to(vault)
         if relative.parts and relative.parts[0] in SKIP_TOP_LEVEL:
+            continue
+        if path.is_symlink() or not path.is_file():
             continue
         if _is_generated_markdown(path, vault):
             continue

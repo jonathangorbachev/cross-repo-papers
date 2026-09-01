@@ -23,7 +23,7 @@ Use `/Users/jonathangorbachev/dev/9d-learnability` as the human-facing program h
 
 The program-home README explicitly separates external knowledge (`foundations/`), first-party prior work (`previous/`), and future work (`research/`). Preserve that separation in this vault.
 
-Evidence cut for measured lineage counts: [[Corpus Snapshot Receipt|`corpus-92724e5fff34f6f553b5fb31`]].
+Evidence cut for measured lineage counts: [[Corpus Snapshot Receipt|`corpus-7ca780b83ff718e813410163`]].
 
 ## Canonical reading path
 

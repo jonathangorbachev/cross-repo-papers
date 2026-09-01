@@ -5,7 +5,7 @@ family: learnability
 git_branch: "jonat"
 git_head: "9116abf1d09aee262ef6b49411ab495687696405"
 tracked_dirty: false
-corpus_snapshot_id: corpus-92724e5fff34f6f553b5fb31
+corpus_snapshot_id: corpus-7ca780b83ff718e813410163
 generated: true
 ---
 
@@ -16,7 +16,7 @@ Source root: [/Users/jonathangorbachev/dev/9d-learnability-jonat](file:///Users/
 Git revision: `jonat@9116abf1d09a`; tracked working tree clean.
 
 > This is a generated inventory card. It identifies candidates; it does not certify scientific claims.
-> Corpus snapshot: [[Corpus Snapshot Receipt|`corpus-92724e5fff34f6f553b5fb31`]].
+> Corpus snapshot: [[Corpus Snapshot Receipt|`corpus-7ca780b83ff718e813410163`]].
 
 ## Coverage
 

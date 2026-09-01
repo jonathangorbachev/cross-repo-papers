@@ -5,7 +5,7 @@ family: learnability
 git_branch: "jonat-robotwin"
 git_head: "f48e0677ee9aca72d4e71e0ae27fec50a2ea6e26"
 tracked_dirty: true
-corpus_snapshot_id: corpus-92724e5fff34f6f553b5fb31
+corpus_snapshot_id: corpus-7ca780b83ff718e813410163
 generated: true
 ---
 
@@ -16,7 +16,7 @@ Source root: [/Users/jonathangorbachev/dev/9d-learnability-robotwin](file:///Use
 Git revision: `jonat-robotwin@f48e0677ee9a`; tracked working tree dirty.
 
 > This is a generated inventory card. It identifies candidates; it does not certify scientific claims.
-> Corpus snapshot: [[Corpus Snapshot Receipt|`corpus-92724e5fff34f6f553b5fb31`]].
+> Corpus snapshot: [[Corpus Snapshot Receipt|`corpus-7ca780b83ff718e813410163`]].
 
 ## Coverage
 

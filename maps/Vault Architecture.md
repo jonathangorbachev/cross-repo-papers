@@ -9,7 +9,7 @@ tags: [map, architecture, provenance]
 
 Do not mirror 12.12 GiB of source trees into Obsidian. Keep originals authoritative, build a disposable local retrieval layer, and Git-version only the small curated semantic layer.
 
-Evidence cut: [[Corpus Snapshot Receipt|`corpus-92724e5fff34f6f553b5fb31`]]. The curated layer is content-addressed by [[Curated Snapshot Receipt]]; consult that receipt for its current Git-binding state because content hashes alone are not repository history.
+Evidence cut: [[Corpus Snapshot Receipt|`corpus-7ca780b83ff718e813410163`]]. The curated layer is content-addressed by [[Curated Snapshot Receipt]]; consult that receipt for its current Git-binding state because content hashes alone are not repository history.
 
 ```text
 READ-ONLY SOURCE TREES (11 roots)

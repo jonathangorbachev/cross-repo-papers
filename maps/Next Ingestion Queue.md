@@ -7,7 +7,7 @@ tags: [queue, ingestion, evaluation]
 
 ## Decision
 
-Curate papers and claims only when they answer a frozen experiment proposition. Do not convert all 1,984 identifier candidates (`candidates-b40db4f09df4de750fb85df5`) into empty notes.
+Curate papers and claims only when they answer a frozen experiment proposition. Do not convert all 1,984 identifier candidates (`candidates-298a42f2471c81b1d2456951`) into empty notes.
 
 ## Queue A — learnability evidence
 

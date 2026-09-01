@@ -1,8 +1,8 @@
 ---
 type: generated-registry
 tags: [generated, literature, identifiers]
-corpus_snapshot_id: corpus-92724e5fff34f6f553b5fb31
-candidate_snapshot_id: candidates-b40db4f09df4de750fb85df5
+corpus_snapshot_id: corpus-7ca780b83ff718e813410163
+candidate_snapshot_id: candidates-298a42f2471c81b1d2456951
 ---
 
 # External Identifier Registry
@@ -13,8 +13,8 @@ These are DOI/arXiv strings found in byte-deduplicated source documents. They ar
 
 ## Measured candidates
 
-- Corpus snapshot: [[Corpus Snapshot Receipt|`corpus-92724e5fff34f6f553b5fb31`]]
-- Candidate snapshot: `candidates-b40db4f09df4de750fb85df5`
+- Corpus snapshot: [[Corpus Snapshot Receipt|`corpus-7ca780b83ff718e813410163`]]
+- Candidate snapshot: `candidates-298a42f2471c81b1d2456951`
 - Unique identifier candidates: 1,984
 - arxiv: 1,808
 - doi: 176

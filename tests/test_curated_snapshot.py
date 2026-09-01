@@ -8,6 +8,27 @@ from scripts.curated_snapshot import build_curated_snapshot, write_curated_snaps
 
 
 class CuratedSnapshotTests(unittest.TestCase):
+    def _initialize_git_vault(self, vault: Path) -> str:
+        (vault / "generated").mkdir(parents=True)
+        (vault / "generated" / "source-summary.json").write_text(
+            json.dumps(
+                {
+                    "corpus_snapshot_id": "corpus-test",
+                    "source_revisions": {"repo-a": {"head": "abc"}},
+                }
+            ),
+            encoding="utf-8",
+        )
+        (vault / "README.md").write_text("# Manual\n", encoding="utf-8")
+        subprocess.run(["git", "init", "-q"], cwd=vault, check=True)
+        subprocess.run(["git", "config", "user.name", "Test"], cwd=vault, check=True)
+        subprocess.run(["git", "config", "user.email", "test@example.com"], cwd=vault, check=True)
+        subprocess.run(["git", "add", "README.md", "generated/source-summary.json"], cwd=vault, check=True)
+        subprocess.run(["git", "commit", "-q", "-m", "curated content"], cwd=vault, check=True)
+        return subprocess.run(
+            ["git", "rev-parse", "HEAD"], cwd=vault, check=True, capture_output=True, text=True
+        ).stdout.strip()
+
     def test_snapshot_hashes_manual_notes_and_excludes_generated_derivatives(self):
         with tempfile.TemporaryDirectory() as temporary:
             vault = Path(temporary)
@@ -81,6 +102,46 @@ class CuratedSnapshotTests(unittest.TestCase):
             second = build_curated_snapshot(vault)
             self.assertEqual(second["git_commit"], content_commit)
             self.assertEqual(second["curated_snapshot_id"], first["curated_snapshot_id"])
+
+    def test_external_markdown_symlink_is_excluded(self):
+        with tempfile.TemporaryDirectory() as directory:
+            base = Path(directory)
+            vault = base / "vault"
+            vault.mkdir()
+            (vault / "generated").mkdir()
+            (vault / "generated" / "source-summary.json").write_text(
+                json.dumps({"corpus_snapshot_id": "corpus-test", "source_revisions": {}}),
+                encoding="utf-8",
+            )
+            outside = base / "outside.md"
+            outside.write_text("# Outside\n", encoding="utf-8")
+            (vault / "linked.md").symlink_to(outside)
+
+            snapshot = build_curated_snapshot(vault)
+
+            self.assertNotIn("linked.md", [item["path"] for item in snapshot["files"]])
+
+    def test_dirty_curated_markdown_is_not_git_bound(self):
+        with tempfile.TemporaryDirectory() as directory:
+            vault = Path(directory)
+            self._initialize_git_vault(vault)
+            (vault / "README.md").write_text("# Dirty\n", encoding="utf-8")
+
+            snapshot = build_curated_snapshot(vault)
+
+            self.assertIsNone(snapshot["git_commit"])
+            self.assertEqual(snapshot["status"], "content-addressed-uncommitted")
+
+    def test_untracked_curated_markdown_is_not_git_bound(self):
+        with tempfile.TemporaryDirectory() as directory:
+            vault = Path(directory)
+            self._initialize_git_vault(vault)
+            (vault / "NEW.md").write_text("# New\n", encoding="utf-8")
+
+            snapshot = build_curated_snapshot(vault)
+
+            self.assertIsNone(snapshot["git_commit"])
+            self.assertEqual(snapshot["status"], "content-addressed-uncommitted")
 
 
 if __name__ == "__main__":

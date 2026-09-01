@@ -62,7 +62,7 @@ class VaultGovernanceTests(unittest.TestCase):
                 text = card.read_text(encoding="utf-8")
                 self.assertIn("High-signal source-file preview (up to 40)", text)
                 self.assertIn("not exhaustive and not a scientific ranking", text)
-                self.assertIn("corpus_snapshot_id: corpus-92724e5fff34f6f553b5fb31", text)
+                self.assertIn("corpus_snapshot_id: corpus-7ca780b83ff718e813410163", text)
 
 
 if __name__ == "__main__":

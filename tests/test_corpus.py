@@ -3,10 +3,13 @@ import sqlite3
 import subprocess
 import tempfile
 import unittest
+from contextlib import closing
 from copy import deepcopy
 from pathlib import Path
 
 from scripts.corpus import (
+    _corpus_snapshot_id,
+    _sha256_file,
     assign_duplicate_representatives,
     build_corpus,
     build_sqlite_index,
@@ -220,6 +223,60 @@ class CorpusBuildTests(unittest.TestCase):
         self.assertFalse(report["ok"])
         self.assertTrue(any("source_counts" in item for item in report["failures"]))
 
+    def test_verify_rejects_forged_configured_source_count(self):
+        (self.root_a / "README.md").write_text("# Repo A\n", encoding="utf-8")
+        vault = self._build_test_vault()
+        summary_path = vault / "generated" / "source-summary.json"
+        summary = json.loads(summary_path.read_text(encoding="utf-8"))
+        summary["source_count"] = 999
+        summary_path.write_text(json.dumps(summary) + "\n", encoding="utf-8")
+
+        report = verify_corpus(vault)
+
+        self.assertFalse(report["ok"])
+        self.assertTrue(any("source_count" in item for item in report["failures"]))
+
+    def test_verify_binds_source_count_and_revisions_to_config(self):
+        (self.root_a / "README.md").write_text("# Repo A\n", encoding="utf-8")
+        vault = self._build_test_vault()
+        summary_path = vault / "generated" / "source-summary.json"
+        summary = json.loads(summary_path.read_text(encoding="utf-8"))
+        summary["source_revisions"].pop("repo-b")
+        summary["source_count"] = 1
+        summary["corpus_snapshot_id"] = _corpus_snapshot_id(
+            summary["artifact_sha256"], summary["source_revisions"], summary["scan_policy"]
+        )
+        summary_path.write_text(json.dumps(summary) + "\n", encoding="utf-8")
+
+        report = verify_corpus(vault)
+
+        self.assertFalse(report["ok"])
+        self.assertTrue(any("config source IDs" in item for item in report["failures"]))
+
+    def test_verify_rejects_resealed_duplicate_alias_drift(self):
+        duplicate_text = "# Same bytes\n"
+        (self.root_a / "paper.md").write_text(duplicate_text, encoding="utf-8")
+        (self.root_b / "copy.md").write_text(duplicate_text, encoding="utf-8")
+        vault = self._build_test_vault()
+        duplicate_path = vault / "generated" / "duplicate-summary.json"
+        summary_path = vault / "generated" / "source-summary.json"
+        duplicates = json.loads(duplicate_path.read_text(encoding="utf-8"))
+        self.assertEqual(len(duplicates), 1)
+        duplicates[0]["aliases"][0] = "/forged/outside-vault.md"
+        duplicate_path.write_text(json.dumps(duplicates) + "\n", encoding="utf-8")
+
+        summary = json.loads(summary_path.read_text(encoding="utf-8"))
+        summary["artifact_sha256"]["duplicate_summary"] = _sha256_file(duplicate_path)
+        summary["corpus_snapshot_id"] = _corpus_snapshot_id(
+            summary["artifact_sha256"], summary["source_revisions"], summary["scan_policy"]
+        )
+        summary_path.write_text(json.dumps(summary) + "\n", encoding="utf-8")
+
+        report = verify_corpus(vault)
+
+        self.assertFalse(report["ok"])
+        self.assertTrue(any("duplicate summary" in item for item in report["failures"]))
+
     def test_build_emits_sealed_snapshot_receipt(self):
         (self.root_a / "README.md").write_text("# Repo A\n", encoding="utf-8")
         vault = self._build_test_vault()
@@ -236,7 +293,7 @@ class CorpusBuildTests(unittest.TestCase):
         (self.root_a / "README.md").write_text("# Repo A\n", encoding="utf-8")
         vault = self._build_test_vault()
         database = vault / ".cache" / "corpus.sqlite"
-        with sqlite3.connect(database) as connection:
+        with closing(sqlite3.connect(database)) as connection:
             rowid = connection.execute("SELECT rowid FROM documents_fts LIMIT 1").fetchone()[0]
             original = connection.execute(
                 "SELECT title, body, absolute_path, root_id, family, tier, sha256, "
@@ -244,16 +301,18 @@ class CorpusBuildTests(unittest.TestCase):
                 (rowid,),
             ).fetchone()
             connection.execute("DELETE FROM documents_fts WHERE rowid = ?", (rowid,))
+            connection.commit()
         missing_report = verify_corpus(vault)
         self.assertFalse(missing_report["ok"])
         self.assertTrue(any("FTS rowid set" in item for item in missing_report["failures"]))
 
-        with sqlite3.connect(database) as connection:
+        with closing(sqlite3.connect(database)) as connection:
             connection.execute(
                 "INSERT INTO documents_fts(rowid, title, body, absolute_path, root_id, family, tier, sha256, body_sha256, duplicate_count) "
                 "VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
                 (rowid, original[0], "tampered", *original[2:]),
             )
+            connection.commit()
         tampered_report = verify_corpus(vault)
         self.assertFalse(tampered_report["ok"])
         self.assertTrue(any("FTS body hash" in item for item in tampered_report["failures"]))

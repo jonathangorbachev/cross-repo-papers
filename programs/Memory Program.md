@@ -17,7 +17,7 @@ Use three layers rather than choosing one directory as “the memory repo”:
 
 `9d-spectral-research` is a fourth, separate first-party lineage for spectral memory and historical paper packages; it should be linked, not folded into the canonical memory core.
 
-Evidence cut for measured counts: [[Corpus Snapshot Receipt|`corpus-92724e5fff34f6f553b5fb31`]].
+Evidence cut for measured counts: [[Corpus Snapshot Receipt|`corpus-7ca780b83ff718e813410163`]].
 
 ## Source roles
 

@@ -929,6 +929,7 @@ def verify_corpus(vault_path: Path) -> dict[str, Any]:
     manifest_source_counts: Counter[str] = Counter()
     manifest_tier_counts: Counter[str] = Counter()
     manifest_skip_reason_counts: Counter[str] = Counter()
+    manifest_duplicate_groups: dict[str, list[dict[str, Any]]] = defaultdict(list)
     if manifest.is_file():
         with manifest.open(encoding="utf-8") as handle:
             for line_number, line in enumerate(handle, start=1):
@@ -972,6 +973,14 @@ def verify_corpus(vault_path: Path) -> dict[str, Any]:
                         int(bool(value["is_representative"])),
                         int(value["duplicate_count"]),
                     )
+                    if value["sha256"] and int(value["duplicate_count"]) > 1:
+                        manifest_duplicate_groups[str(value["sha256"])].append(
+                            {
+                                "absolute_path": str(value["absolute_path"]),
+                                "is_representative": bool(value["is_representative"]),
+                                "duplicate_count": int(value["duplicate_count"]),
+                            }
+                        )
                 except (json.JSONDecodeError, TypeError, ValueError) as exc:
                     failures.append(f"manifest line {line_number}: {exc}")
                     break
@@ -998,15 +1007,39 @@ def verify_corpus(vault_path: Path) -> dict[str, Any]:
             failures.append(f"FTS body hash mismatch at rowid {rowid}")
             break
 
+    expected_duplicate_summary: list[dict[str, Any]] = []
+    for sha256, items in manifest_duplicate_groups.items():
+        representatives = [item["absolute_path"] for item in items if item["is_representative"]]
+        if len(representatives) != 1:
+            failures.append(
+                f"manifest duplicate group {sha256} has {len(representatives)} representatives"
+            )
+            continue
+        if any(item["duplicate_count"] != len(items) for item in items):
+            failures.append(f"manifest duplicate group {sha256} has inconsistent duplicate_count")
+        expected_duplicate_summary.append(
+            {
+                "sha256": sha256,
+                "copies": len(items),
+                "representative": representatives[0],
+                "aliases": [item["absolute_path"] for item in items],
+            }
+        )
+    expected_duplicate_summary.sort(key=lambda item: (-item["copies"], item["representative"]))
+
     duplicate_count: int | None = None
+    duplicates: list[dict[str, Any]] | None = None
     if duplicate_path.is_file():
         try:
-            duplicates = json.loads(duplicate_path.read_text(encoding="utf-8"))
-            if not isinstance(duplicates, list):
+            loaded_duplicates = json.loads(duplicate_path.read_text(encoding="utf-8"))
+            if not isinstance(loaded_duplicates, list):
                 raise ValueError("root must be a list")
+            duplicates = loaded_duplicates
             duplicate_count = len(duplicates)
         except (json.JSONDecodeError, OSError, ValueError) as exc:
             failures.append(f"invalid duplicate summary: {exc}")
+    if duplicates is not None and duplicates != expected_duplicate_summary:
+        failures.append("duplicate summary does not match manifest hash groups and aliases")
     warning_count: int | None = None
     if warning_path.is_file():
         try:
@@ -1019,6 +1052,9 @@ def verify_corpus(vault_path: Path) -> dict[str, Any]:
 
     if summary and not (required_summary - summary.keys()):
         measured = {
+            "source_count": len(summary["source_revisions"])
+            if isinstance(summary.get("source_revisions"), dict)
+            else None,
             "manifest_record_count": manifest_lines,
             "indexed_representative_count": len(expected_fts),
             "duplicate_group_count": duplicate_count,
@@ -1064,6 +1100,29 @@ def verify_corpus(vault_path: Path) -> dict[str, Any]:
                 failures.append("source summary artifact path/hash key mismatch")
             source_revisions = summary.get("source_revisions")
             scan_policy = summary.get("scan_policy")
+            try:
+                config_path = Path(str(artifact_paths["config"])).expanduser().resolve()
+                verified_config = json.loads(config_path.read_text(encoding="utf-8"))
+                validate_config(verified_config)
+                config_source_ids = {
+                    str(source["id"]) for source in verified_config["sources"]
+                }
+                revision_source_ids = (
+                    set(source_revisions) if isinstance(source_revisions, dict) else set()
+                )
+                if revision_source_ids != config_source_ids:
+                    failures.append(
+                        "source summary config source IDs do not match source revision IDs"
+                    )
+                if summary.get("source_count") != len(config_source_ids):
+                    failures.append(
+                        f"source summary source_count={summary.get('source_count')!r} "
+                        f"!= configured {len(config_source_ids)}"
+                    )
+                if not set(manifest_source_counts).issubset(config_source_ids):
+                    failures.append("manifest contains root IDs absent from config source IDs")
+            except (KeyError, json.JSONDecodeError, OSError, TypeError, ValueError) as exc:
+                failures.append(f"invalid configured source identity set: {exc}")
             if isinstance(source_revisions, dict) and isinstance(scan_policy, dict):
                 snapshot_id = _corpus_snapshot_id(actual_hashes, source_revisions, scan_policy)
                 if summary.get("corpus_snapshot_id") != snapshot_id:

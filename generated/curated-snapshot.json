@@ -1,6 +1,6 @@
 {
-  "corpus_snapshot_id": "corpus-92724e5fff34f6f553b5fb31",
-  "curated_snapshot_id": "curated-3f7f032975207509d3f39863",
+  "corpus_snapshot_id": "corpus-7ca780b83ff718e813410163",
+  "curated_snapshot_id": "curated-225d36d7aa3642051c44d291",
   "file_count": 41,
   "files": [
     {
@@ -71,7 +71,7 @@
     {
       "byte_count": 2587,
       "path": "maps/Duplicate and Lineage Map.md",
-      "sha256": "be477fb3c86c59b753de0fb7b754e99959a07970d5751b171e44ed70b1273071"
+      "sha256": "b21df123ba19a4e7423e6318f62167bec81f0334d2c4566691d96a31a2c302a9"
     },
     {
       "byte_count": 1242,
@@ -81,32 +81,32 @@
     {
       "byte_count": 6744,
       "path": "maps/External Identifier Registry.md",
-      "sha256": "590e23b9b412236c14fd84e9c61b1f6f7c44f9a73b0b62da9bac177b7ce05bba"
+      "sha256": "2d8068468f19d373d4359f5c0ca9fbdb1257ca5f87dc8ff5d410eaeaaba851c2"
     },
     {
       "byte_count": 7522,
       "path": "maps/External Literature Corpora.md",
-      "sha256": "ad2c43e730c4ac4710ae1f9370a386fc66675780a325683cea562f23498a0d2b"
+      "sha256": "44d418cde9089dec93cfe8a5458fad77f4e63e8e44f6182fee1a0190b9fb0410"
     },
     {
-      "byte_count": 3848,
+      "byte_count": 5150,
       "path": "maps/Independent Review Corrections.md",
-      "sha256": "3302f09c0b3bc3b29561bcf6725a8cffc65db2387bf6e462dabc3d234810d43d"
+      "sha256": "012ac9d19ca188b630d48829523fb98cf93f6fe7f79405e47bbeaf6d0e0adeb0"
     },
     {
       "byte_count": 2081,
       "path": "maps/Ingestion Status.md",
-      "sha256": "0b217dcca4eebc3534a2407a3029b2634b188b6ed47efdd837126cecab373379"
+      "sha256": "db9d2a3b5d6eb991dd9bb27bebbe424b0a72857db040e62a43def21b0111a517"
     },
     {
       "byte_count": 1722,
       "path": "maps/Literature Map.md",
-      "sha256": "d6de695de0ebbb5458bd1a8610d0ec8843f9a1fb84541e196d44a8b65b9f70df"
+      "sha256": "297eb05cc2244e213dd8e343c88574688aa5fa67f79c298eeef6e9144b485fdc"
     },
     {
       "byte_count": 3185,
       "path": "maps/Next Ingestion Queue.md",
-      "sha256": "d0ea76050a23d004cefc9543c4ad09328aafd5d0819f07d05533660ba9206abb"
+      "sha256": "bd5885194b15915114129d1fde2e3f67fc392855a87570d7fab2ac75f7872285"
     },
     {
       "byte_count": 4301,
@@ -121,7 +121,7 @@
     {
       "byte_count": 4690,
       "path": "maps/Source Coverage.md",
-      "sha256": "e77fb8f62754ddca94644053dea2f47b3081124e8ac7157d7cbb051e8d061a28"
+      "sha256": "d7f5f44b591327e0d986c2aa2a527bde9ffff226c879b3e829337d378bd26847"
     },
     {
       "byte_count": 936,
@@ -136,7 +136,7 @@
     {
       "byte_count": 2949,
       "path": "maps/Vault Architecture.md",
-      "sha256": "25ce8acf97d2960157b4c460533bb27ace0dc71249cbc086fee67d2f9e39f5fe"
+      "sha256": "a6d93774f46439cb11acd5c0ac65bca723cb7443065bb36dca5ab63b6fd21a61"
     },
     {
       "byte_count": 677,
@@ -146,27 +146,27 @@
     {
       "byte_count": 4178,
       "path": "programs/Foundational Research Program.md",
-      "sha256": "503d5407e8379be1302b6fce8ad327e14947fd3528a3ad96aecc93a8d4a6aec8"
+      "sha256": "0802197c7402e61375755992bde61c1e36c6e234303f56a5e4a885de4d4f7755"
     },
     {
       "byte_count": 5391,
       "path": "programs/Learnability Program.md",
-      "sha256": "2e6f87a78489aba1101bc115bd3c586571ae4b4e5aef243ec8c2ada59e304aa8"
+      "sha256": "ad7a96f628c135ef748761d5b3366ba33d00bff80b7818f7aeb015f62a5be92b"
     },
     {
       "byte_count": 5748,
       "path": "programs/Memory Program.md",
-      "sha256": "c864100e6e509ac76fb1b67b19b790f57bd188faa968e0b884bb28cbca8f7507"
+      "sha256": "55393a5b59d05d069a7204fd616092c9c6dec11d68e4b4cb7e01faa46db29a8b"
     },
     {
       "byte_count": 4362,
       "path": "programs/Reasoning Program.md",
-      "sha256": "ad2b107311438e7b9215ef917196e183d1ffc131a5d76c1a3f61d825b3735b8a"
+      "sha256": "4e63b258a8039d2d519803f9173849f404e24f6a10c68298535a24ac78c0215c"
     },
     {
       "byte_count": 4218,
       "path": "programs/Spectral Research Program.md",
-      "sha256": "24304d7742dfbcd928f86b204e55baf4c5c3f18e14e27907e6cde257f975bdd5"
+      "sha256": "4a01059fe7c9275ad3cdfba7c091394e360b09bfbb995a86b12e1eddc6b2f368"
     },
     {
       "byte_count": 483,
@@ -209,8 +209,8 @@
       "sha256": "75d74998072e0093de5f0a5fc61c2dc94188e7b5136661c5eb67f2406faeb784"
     }
   ],
-  "generated_at_utc": "2026-09-01T01:07:44.933241+00:00",
-  "git_commit": "efc516e8827a693512160deaa9b4ae22943fc096",
+  "generated_at_utc": "2026-09-01T01:26:05.718491+00:00",
+  "git_commit": null,
   "schema_version": 1,
   "source_revisions": {
     "9d-foundational-research": {
@@ -291,5 +291,5 @@
       "tracked_dirty": true
     }
   },
-  "status": "git-bound"
+  "status": "content-addressed-uncommitted"
 }

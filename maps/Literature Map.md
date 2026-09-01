@@ -20,7 +20,7 @@ See [[External Literature Corpora]] for canonical paths, roles, duplicate lineag
 
 [[External Identifier Registry]] contains 1,984 unverified identity candidates extracted from the byte-deduplicated corpus: 1,808 arXiv IDs and 176 DOI strings. This is a discovery ceiling, not a study count. One paper may have both identifiers; the same ID may occur in many copied or first-party documents.
 
-Evidence cuts: [[Corpus Snapshot Receipt|`corpus-92724e5fff34f6f553b5fb31`]] and candidate ledger `candidates-b40db4f09df4de750fb85df5`.
+Evidence cuts: [[Corpus Snapshot Receipt|`corpus-7ca780b83ff718e813410163`]] and candidate ledger `candidates-298a42f2471c81b1d2456951`.
 
 The full path-bearing ledger is `.cache/paper-candidates.jsonl`. Regenerate it with:
 

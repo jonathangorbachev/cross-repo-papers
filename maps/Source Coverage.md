@@ -9,7 +9,7 @@ tags: [status, coverage, corpus]
 
 The corpus is broad enough for exact local retrieval, but not yet curated enough for automatic consensus. It manifests code and artifacts for navigation while indexing only readable knowledge/evidence candidates. Offline files remain visible as paths but were not force-downloaded.
 
-Evidence cut: [[Corpus Snapshot Receipt|`corpus-92724e5fff34f6f553b5fb31`]]. All counts below are sealed to that receipt.
+Evidence cut: [[Corpus Snapshot Receipt|`corpus-7ca780b83ff718e813410163`]]. All counts below are sealed to that receipt.
 
 ## Corpus totals
 

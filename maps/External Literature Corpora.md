@@ -9,7 +9,7 @@ tags: [map, literature, corpora, provenance]
 
 Ingest a small number of canonical literature corpora by scientific role. Do not create paper notes from every file named `paper`, and do not treat copied bibliographies, first-party manuscripts, or embedded upstream repositories as separate evidence.
 
-Evidence cuts: [[Corpus Snapshot Receipt|`corpus-92724e5fff34f6f553b5fb31`]] and candidate ledger `candidates-b40db4f09df4de750fb85df5`.
+Evidence cuts: [[Corpus Snapshot Receipt|`corpus-7ca780b83ff718e813410163`]] and candidate ledger `candidates-298a42f2471c81b1d2456951`.
 
 ## Tier 1 — direct cross-reference corpora
 
@@ -74,4 +74,4 @@ Evidence cuts: [[Corpus Snapshot Receipt|`corpus-92724e5fff34f6f553b5fb31`]] and
 
 ## Limits
 
-The deterministic identifier pass at `candidates-b40db4f09df4de750fb85df5` found 1,984 candidates (1,808 arXiv IDs and 176 DOI strings), not 1,984 verified papers. It misses papers without DOI/arXiv strings and does not resolve DOI↔arXiv aliases. Several literature notes describe papers released after the local author’s scan date; metadata and empirical details must be checked against originals before use.
+The deterministic identifier pass at `candidates-298a42f2471c81b1d2456951` found 1,984 candidates (1,808 arXiv IDs and 176 DOI strings), not 1,984 verified papers. It misses papers without DOI/arXiv strings and does not resolve DOI↔arXiv aliases. Several literature notes describe papers released after the local author’s scan date; metadata and empirical details must be checked against originals before use.

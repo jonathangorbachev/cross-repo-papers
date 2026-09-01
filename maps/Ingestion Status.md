@@ -9,7 +9,7 @@ The deterministic scanner inventories configured source roots and creates one FT
 
 ## Current measured state
 
-Evidence cut: [[Corpus Snapshot Receipt|`corpus-92724e5fff34f6f553b5fb31`]]. Identifier cut: [[External Identifier Registry|`candidates-b40db4f09df4de750fb85df5`]].
+Evidence cut: [[Corpus Snapshot Receipt|`corpus-7ca780b83ff718e813410163`]]. Identifier cut: [[External Identifier Registry|`candidates-298a42f2471c81b1d2456951`]].
 
 - 11 configured source roots
 - 47,196 selected source records manifested

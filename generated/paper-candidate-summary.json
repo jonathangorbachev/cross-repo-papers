@@ -14,10 +14,10 @@
     "9d-reasoning": 1344,
     "9d-spectral-research": 164
   },
-  "candidate_snapshot_id": "candidates-b40db4f09df4de750fb85df5",
-  "corpus_snapshot_id": "corpus-92724e5fff34f6f553b5fb31",
+  "candidate_snapshot_id": "candidates-298a42f2471c81b1d2456951",
+  "corpus_snapshot_id": "corpus-7ca780b83ff718e813410163",
   "extractor_sha256": "7ad9c2c4bc7058d67cd78d5c4ff612170d86c4bb4d2af78ebee74556cf8b5c34",
-  "generated_at_utc": "2026-09-01T00:48:27.798715+00:00",
+  "generated_at_utc": "2026-09-01T01:20:29.802552+00:00",
   "identifier_type_counts": {
     "arxiv": 1808,
     "doi": 176

@@ -12,7 +12,7 @@ Treat `/Users/jonathangorbachev/dev/9d-reasoning` as a multi-lane working tree, 
 
 Index high-level first-party documents, explicit literature corpora, and selected result receipts. Manifest but demote vendor/authority trees and benchmark clones.
 
-Evidence cut for measured counts: [[Corpus Snapshot Receipt|`corpus-92724e5fff34f6f553b5fb31`]].
+Evidence cut for measured counts: [[Corpus Snapshot Receipt|`corpus-7ca780b83ff718e813410163`]].
 
 ## Source role
 

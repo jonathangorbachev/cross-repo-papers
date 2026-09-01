@@ -16,7 +16,7 @@ Use `/Users/jonathangorbachev/Documents/9d-foundational-research` as the histori
 
 The root README describes an early learned-memory program: active v0 implementation, literature foundations, and a portable prior v3 stack. The current branch (`nined-memory-clean-merge-plan`) also contains the later clean package, theory-to-implementation maps, reports, and study trees.
 
-Evidence cut for measured counts: [[Corpus Snapshot Receipt|`corpus-92724e5fff34f6f553b5fb31`]].
+Evidence cut for measured counts: [[Corpus Snapshot Receipt|`corpus-7ca780b83ff718e813410163`]].
 
 ## Measured coverage
 

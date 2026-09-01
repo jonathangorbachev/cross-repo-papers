@@ -11,7 +11,7 @@ tags: [program, spectral, optimization, scaling, memory]
 
 Treat `/Users/jonathangorbachev/dev/9d-spectral-research` as the canonical source for the first-party spectral paper lineage and its supporting experiments. Treat copies under learnability repositories as lineage aliases, not independent confirmations.
 
-Evidence cut for measured counts: [[Corpus Snapshot Receipt|`corpus-92724e5fff34f6f553b5fb31`]].
+Evidence cut for measured counts: [[Corpus Snapshot Receipt|`corpus-7ca780b83ff718e813410163`]].
 
 ## Source role
 

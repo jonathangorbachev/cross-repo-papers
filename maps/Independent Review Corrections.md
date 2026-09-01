@@ -1,9 +1,9 @@
 ---
 type: audit-correction
-status: corrected-with-one-user-decision
+status: corrections-implemented
 review_date: 2026-08-31
-corpus_snapshot_id: corpus-92724e5fff34f6f553b5fb31
-candidate_snapshot_id: candidates-b40db4f09df4de750fb85df5
+corpus_snapshot_id: corpus-7ca780b83ff718e813410163
+candidate_snapshot_id: candidates-298a42f2471c81b1d2456951
 tags: [audit, corrections, provenance]
 ---
 
@@ -24,8 +24,16 @@ The independent review found material fail-closed, provenance, and navigation de
 | CR-005 — exact-byte deduplication erased identifier aliases | Candidate records now retain every root/path alias while counting unique content documents separately from alias paths |
 | CR-006 — DOI extraction missed BibTeX and plain DOI fields | Conservative bare-token DOI extraction with positive and near-match negative tests |
 | CR-007 — read commands created missing SQLite files | Search and identifier loading require an existing regular file and use SQLite URI `mode=ro` |
+| CR-008 — a resealed duplicate summary could replace real aliases with forged paths | Verification now reconstructs every duplicate group, representative, copy count, and ordered alias list from the manifest and requires exact equality |
+| CR-009 — `source_count` and source revisions were not bound back to configured source IDs | Verification now requires exact config/revision ID equality, the configured source count, and manifest root-ID containment |
+| CR-010 — curated snapshots followed Markdown symlinks outside the vault | Symlinked Markdown is excluded before any read or hash operation, with an external-target regression test |
+| CR-011 — dirty or untracked curated bytes could be labeled `git-bound` | Current curated paths must exactly equal curated paths in `HEAD`, and every tracked curated path must be byte-clean before a content commit is reported |
 
-The corrected corpus is sealed by [[Corpus Snapshot Receipt|`corpus-92724e5fff34f6f553b5fb31`]]. The corrected identifier ledger is sealed as `candidates-b40db4f09df4de750fb85df5`.
+The corrected corpus is sealed by [[Corpus Snapshot Receipt|`corpus-7ca780b83ff718e813410163`]]. The corrected identifier ledger is sealed as `candidates-298a42f2471c81b1d2456951`.
+
+## Timeout-review boundary
+
+A final staged reviewer ran for 600 seconds and timed out without returning its required verdict, so the timeout is **not** counted as approval or as an exhaustive review. Its partial transcript did contain reproducible adversarial probes for CR-008 through CR-011. Those probes were converted into failing regression tests before the fixes; the corrected suite contains 40 passing tests.
 
 ## Scientific organization
 
@@ -48,4 +56,4 @@ The corrected corpus is sealed by [[Corpus Snapshot Receipt|`corpus-92724e5fff34
 
 ## Git binding
 
-At review time, `cross-repo-papers` had no valid Git `HEAD`. [[Curated Snapshot Receipt]] provides exact curated-file hashes and records the current Git-binding state; after an initial commit, regenerate that receipt so the commit and content cut are connected. No source repository was modified by this correction pass.
+At the first review, `cross-repo-papers` had no valid Git `HEAD`. The initial content commit and a generated-receipt binding commit subsequently established the baseline. [[Curated Snapshot Receipt]] remains the authority for the current content hash and Git-binding state. No source repository was modified by either correction pass.
