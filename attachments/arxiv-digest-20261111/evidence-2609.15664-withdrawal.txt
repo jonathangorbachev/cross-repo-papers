@@ -1,0 +1,37 @@
+# Withdrawal evidence — arXiv:2609.15664
+
+Frozen 2026-11-11 for the cross-repo-papers import of the November 11 2026 digest.
+This record appears only in the digest's withdrawals audit trail, not in its annotated ledger;
+the note written for it is ineligible for positive evidence.
+
+## Record
+
+- Title (official API bytes): CIDERS: Cloud-Edge LLM Collaborative Learning via Accelerating Personalized Bilevel Optimization
+- Current version (official API bytes): v3
+- Live abstract page version label: v3
+- Submitted (API `<published>`): 2026-09-14T14:45:24Z
+
+## Official API comment (verbatim bytes; upstream mojibake preserved, not repaired)
+
+There are several key inssues in our experiment that we must withdraw as soon as possible to avoid any misleading
+
+## Live abstract page withdrawal statement (verbatim text)
+
+This paper has been withdrawn by Yi Yuan Dr [Submitted on 14 Sep 2026 ( v1 ), last revised 10 Nov 2026 (this version, v3)]
+
+## Digest audit trail (verbatim row)
+
+- `attachments/arxiv-digest-20261111/digest.md` line 415:
+
+| Withdrawals | A case-insensitive search for `withdr` over the listing comment, API comment and abstract found 6 records, all replacements: `2611.11551`, `2609.15664`, `2512.20113`, `2602.07961`, `2610.18370` and `2611.01482`. None reached the shortlist or was annotated; all remain in the screening record with their scores. |
+
+## Capture bindings
+
+- Export API batch: `.cache/arxiv-digest-20261109-20261111/arxiv/batch-08.xml` sha256 `87cf011cd66e43488e59e6c376c5bcbc56a84ec8feadf908467421a475dae19f`
+- DataCite record: `.cache/arxiv-digest-20261109-20261111/datacite/2609.15664.json` sha256 `50dd4caaf86e9267a9cecca5175c8701e870db600063061fbd66b35899143247`
+- Live abs page: `.cache/arxiv-digest-20261109-20261111/abs/2609.15664.html` sha256 `778d685fc2eafb4b8b9ecc110a1161c11a7d9d6cbcdb4fb827770cd7611c6a32`
+
+## Boundary
+
+This file records what the official bytes state about the record's status. It does not audit the
+paper, and a withdrawn record supports no claim in this vault.

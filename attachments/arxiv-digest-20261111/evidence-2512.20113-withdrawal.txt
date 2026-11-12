@@ -1,0 +1,37 @@
+# Withdrawal evidence — arXiv:2512.20113
+
+Frozen 2026-11-11 for the cross-repo-papers import of the November 11 2026 digest.
+This record appears only in the digest's withdrawals audit trail, not in its annotated ledger;
+the note written for it is ineligible for positive evidence.
+
+## Record
+
+- Title (official API bytes): Attention Fusion for Bridge Deck Delamination Detection
+- Current version (official API bytes): v5
+- Live abstract page version label: v5
+- Submitted (API `<published>`): 2025-12-23T07:16:18Z
+
+## Official API comment (verbatim bytes; upstream mojibake preserved, not repaired)
+
+Withdrawn by the authors: the experimental results are overstated because of a flaw in the train/test split and are not reproducible under corrected evaluation
+
+## Live abstract page withdrawal statement (verbatim text)
+
+This paper has been withdrawn by Alireza Moayedikia [Submitted on 23 Dec 2025 ( v1 ), last revised 10 Nov 2026 (this version, v5)]
+
+## Digest audit trail (verbatim row)
+
+- `attachments/arxiv-digest-20261111/digest.md` line 415:
+
+| Withdrawals | A case-insensitive search for `withdr` over the listing comment, API comment and abstract found 6 records, all replacements: `2611.11551`, `2609.15664`, `2512.20113`, `2602.07961`, `2610.18370` and `2611.01482`. None reached the shortlist or was annotated; all remain in the screening record with their scores. |
+
+## Capture bindings
+
+- Export API batch: `.cache/arxiv-digest-20261109-20261111/arxiv/batch-00.xml` sha256 `0938292880cdfb17990f15053c6adb7a4143c562ec73b016efbf2291436b7b03`
+- DataCite record: `.cache/arxiv-digest-20261109-20261111/datacite/2512.20113.json` sha256 `3b95b7d031d6f3730ec9ddea5eadc516d9f221b22764e9eb0b205ae44874fabd`
+- Live abs page: `.cache/arxiv-digest-20261109-20261111/abs/2512.20113.html` sha256 `f136be22994998b363b62522f9712f4f633d43f42ac4eb5b903519594dd44e73`
+
+## Boundary
+
+This file records what the official bytes state about the record's status. It does not audit the
+paper, and a withdrawn record supports no claim in this vault.

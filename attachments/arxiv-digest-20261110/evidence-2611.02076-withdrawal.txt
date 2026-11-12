@@ -1,0 +1,37 @@
+# Withdrawal evidence — arXiv:2611.02076
+
+Frozen 2026-11-11 for the cross-repo-papers import of the November 10 2026 digest.
+This record appears only in the digest's withdrawals audit trail, not in its annotated ledger;
+the note written for it is ineligible for positive evidence.
+
+## Record
+
+- Title (official API bytes): Scene-Adaptive Readout and Decoding in Diffusion Driving VLAs
+- Current version (official API bytes): v2
+- Live abstract page version label: v2
+- Submitted (API `<published>`): 2026-11-01T17:30:51Z
+
+## Official API comment (verbatim bytes; upstream mojibake preserved, not repaired)
+
+The manuscript requires substantial revisions to its methodology, experimental analysis, and presentation of the findings. The authors believe that the current version may not accurately reflect the intended research contributions and could potentially mislead or confuse readers. Therefore, we request withdrawal of this version to avoid further dissemination of potentially misleading information.
+
+## Live abstract page withdrawal statement (verbatim text)
+
+This paper has been withdrawn by Seungjun Yu [Submitted on 1 Nov 2026 ( v1 ), last revised 9 Nov 2026 (this version, v2)]
+
+## Digest audit trail (verbatim row)
+
+- `attachments/arxiv-digest-20261110/digest.md` line 526:
+
+| Withdrawals | A case-insensitive search for `withdr` over the listing comments, the API comment and the abstract found 20 records. Reading each hit, two are papers withdrawn by their authors that also reached the shortlist: `2610.07891` ("This paper is withdrawn pending acquisition of the required data-use license") and `2611.02076` (withdrawn pending substantial revisions). Neither is annotated; both stand in the appendix and should be skipped. The other hits withdraw a comparison or a claim inside a paper, or are temporary withdrawals the listing still carries, and are not treated as withdrawals of the record. Three records carry an arXiv admin withdrawal note and none of them reached the shortlist. |
+
+## Capture bindings
+
+- Export API batch: `.cache/arxiv-digest-20261109-20261111/arxiv/batch-11.xml` sha256 `f2fdaca68c5c1ff01639e01b3ea7d3ea21bf88d879ac98f9ac1c7fc060897892`
+- DataCite record: `.cache/arxiv-digest-20261109-20261111/datacite/2611.02076.json` sha256 `6ea8c8d09c6120f60d3787ec6122cc8556bc591a23bf78de8eee7311c87fdd8d`
+- Live abs page: `.cache/arxiv-digest-20261109-20261111/abs/2611.02076.html` sha256 `8d8a9cee529bed4f6b8d646db02d345f6753742520e3d2d44591d2a61ce5668d`
+
+## Boundary
+
+This file records what the official bytes state about the record's status. It does not audit the
+paper, and a withdrawn record supports no claim in this vault.

@@ -1,0 +1,42 @@
+{
+ "artifact": "digest.md",
+ "files": {
+  "digest.md": {
+   "sha256": "503e712aee4840c8b7eb225b581fd4008b72a854aa66e8a4d2f94f8dc1759d3d",
+   "bytes": 258753
+  },
+  "annotations.jsonl": {
+   "sha256": "d2f244088f8d85fc3fdd575b1facbc49624938678c2a89a8cce8d3ae5767c439",
+   "bytes": 1429966
+  },
+  "appendix-shortlist.md": {
+   "sha256": "f91914e4f3a79e8295f0e46f5f077d1afe8a210b758009861312a82d5261240a",
+   "bytes": 59602
+  },
+  "digest-receipt.md": {
+   "sha256": "d27e5e3fadd5661972af34ef578f917756d1113366775020095d2fa8de5df5bf",
+   "bytes": 8613
+  }
+ },
+ "copied_from": {
+  "digest.md": "/Users/jonathangorbachev/.hermes/evidence/lit-search-20261111/stageB/DIGEST-v2.md",
+  "annotations.jsonl": "/Users/jonathangorbachev/.hermes/evidence/lit-search-20261111/stageB/ANNOTATIONS.jsonl",
+  "appendix-shortlist.md": "/Users/jonathangorbachev/.hermes/evidence/lit-search-20261111/stageB/APPENDIX-SHORTLIST.md",
+  "digest-receipt.md": "/Users/jonathangorbachev/.hermes/evidence/lit-search-20261111/stageB/DIGEST-RECEIPT.md"
+ },
+ "digest_of_record": "stageB/DIGEST-v2.md",
+ "producer": "Hermes literature-window-digests pipeline (first-party search artifact; screening and annotation agent-drafted, parent-verified inside the run); not external literature",
+ "run_directory": "/Users/jonathangorbachev/.hermes/evidence/lit-search-20261111/",
+ "listing": "Wednesday 11 November 2026 listing (one day of submissions, joined onto the 10 November digest's coverage)",
+ "user_window": null,
+ "screened_records": null,
+ "shortlist": null,
+ "annotated": 168,
+ "full_text_reads": 52,
+ "receipt_of_record": "stageB/DIGEST-RECEIPT.md",
+ "receipt_note": "DIGEST-RECEIPT.md line 3 states that stageB/DIGEST-v2.md, and no other file, is the deliverable. stageB/receipt.json names `DIGEST.md` in digest_of_record and is superseded.",
+ "deviation_from_skill_reference": "The reference procedure says to copy stageB/DIGEST.md. For this run DIGEST.md (sha256 6ba18600..., 258810 bytes) is the pre-heading-fix assembly; DIGEST-RECEIPT.md line 3 designates DIGEST-v2.md as the digest of record, so DIGEST-v2.md is frozen as digest.md. stageB/receipt.json is superseded and is not carried.",
+ "note": "annotations.jsonl carries the agent-drafted annotations behind every ledger row. Every file is copied byte-exact; nothing appended, removed or normalized. The run directories under ~/.hermes/evidence/ are read-only inputs and were not modified.",
+ "frozen_at_utc": "2026-11-11T22:54:09+00:00",
+ "frozen_by": "parent agent (Hermes); vault branch curate/arxiv-digest-20261109-20261111"
+}

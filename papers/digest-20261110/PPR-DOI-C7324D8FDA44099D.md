@@ -1,0 +1,109 @@
+---
+type: paper
+provenance: external-literature
+paper_id: PPR-DOI-C7324D8FDA44099D
+title: "Introspective Coupling: Self-Explanation Training Tracks Behavioral Change Despite Fixed Supervision"
+authors: ["Zifan Carl Guo", "Laura Ruis", "Jacob Andreas", "Belinda Z. Li"]
+year: 2026
+doi: "10.48550/arxiv.2606.32038"
+doi_type: arxiv-repository-doi
+arxiv: "2606.32038v2"
+arxiv_version: v2
+url: "https://doi.org/10.48550/arxiv.2606.32038"
+latest_url: "https://arxiv.org/abs/2606.32038"
+identity_status: verified-arxiv-api+datacite-doi-identity
+doi_identity_verified: true
+record_status: active
+withdrawal_notice: null
+positive_evidence_eligible: false
+positive_evidence_eligibility: not-assessed-metadata-only
+scientific_claim_eligibility: not-assessed
+publication_status: arxiv-preprint
+peer_review_status: not-established-by-repository-doi
+independence_group: unresolved
+datasets: []
+models: []
+tasks: []
+categories: ["cs.CL", "cs.AI", "cs.LG"]
+primary_category: "cs.CL"
+digest_date: 2026-11-10
+digest_section: "Representation-space visualization and mechanistic interpretation"
+digest_listing_type: Revision
+digest_version_cell: v2
+digest_priority: P2
+digest_dagger: false
+digest_listing: Tue listing
+digest_prior_coverage_flag: false
+digest_role: annotated-ledger
+review_depth: abstract-level-by-search-pipeline
+digest_sha256: "8097b8468a76c617fe06e74cb6aa244dce3568d722fdb0806a352ba646ac9fc9"
+arxiv_api_bytes_sha256: "27f339e87da7e60d07c18f7040da098a155b524c4852a619b89dfce9d9be3846"
+datacite_json_sha256: "7bb03983b5a5c12171d92e2b8eef6eae126bac6158b816f84aec2abb361d5ced"
+arxiv_abs_html_sha256: "5cfa0cce7a49b18df50330fddbb2b6196d59702073045d1cd4b5ae325a062577"
+metadata_verified_on: 2026-11-11
+created_from_corpus: corpus-92b04db81c08890e2d3e26df
+nomination_status: first-party-search-pipeline-digest-20261110
+digest_source: "[[syntheses/digest-20261110/SYN-ALL-TOPICS-ARXIV-DIGEST-20261110|November 10 digest import synthesis]]"
+tags: [paper, external-literature, all-topics-arxiv-digest, digest-20261110, metadata-only]
+---
+
+# Introspective Coupling: Self-Explanation Training Tracks Behavioral Change Despite Fixed Supervision
+
+> **Verification boundary:** identity, ordered listed authors, year, current version and landing page were
+> re-derived from the retrieved official arXiv export-API bytes and DataCite bytes, with the live abstract page
+> captured for the version label. This digest is **first-party**: produced by this vault's own
+> literature-window-digests pipeline (screening and annotation drafted by agent readers, parent-verified),
+> not supplied by an outside author; its cells remain triage, not evidence. The paper text, tables, figures,
+> methods and results have **not** been audited for this note. Repository DOI establishes no journal
+> publication and no peer review.
+
+## Record status
+
+- **Active arXiv record** (no withdrawal statement in the retrieved API comment, title or abstract bytes).
+- Positive-evidence eligibility: **not assessed**. Scientific claim eligibility: **not assessed**.
+
+## Digest-reported triage (NOT verified by this note)
+
+- `Digest: November 10`; ledger line 364; section: Representation-space visualization and mechanistic interpretation; priority: P2; review depth: abstract level by the search pipeline; last upload predates window: false
+- `Digest: November 10` paper/priority cell (verbatim): **Introspective Coupling: Self-Explanation Training Tracks Behavioral Change Despite Fixed Supervision** · P2
+- `Digest: November 10` status/evidence cell (verbatim): Revision; v2; abstract; Tue listing
+- `Digest: November 10` finding cell (verbatim): Trains language models to explain which input features influenced their behaviour, using their counterfactual behaviour on modified inputs as supervision, and finds that models trained on fixed explanations from earlier checkpoints, or even from behaviourally similar models in other families, frequently produce explanations more faithful to their own current behaviour than to their training targets. The authors report that this introspective coupling tracks behaviour shifts when explanation training runs concurrently with other post-training objectives, including for sycophancy and refusal, and that it is robust to label noise. ([abstract](https://arxiv.org/abs/2606.32038))
+- `Digest: November 10` relevance and boundary cell (verbatim): A faithfulness result that undermines the assumption that a fixed explanation dataset fixes what an explanation means, and a caution for any programme that would treat a model's self-report as a monitor. Abstract-only: the abstract gives no faithfulness metric, no model sizes and no test of whether the coupling holds when behaviour changes in a direction absent from the explanation data. ([abstract](https://arxiv.org/abs/2606.32038))
+
+The digest's cells are frozen first-party triage, reproduced for provenance. They are not
+independently extracted paper findings, and the digest states that no experiment was reproduced.
+
+## Contribution
+
+Not independently extracted. Official metadata only (title, ordered listed authors, year, version,
+identifiers, categories above); no author abstract is reproduced here and no paper-reported result is restated as verified.
+
+## System and setting
+
+Not independently extracted beyond official metadata.
+
+## Empirical findings
+
+No external claim note was created. Numerical, causal and comparative statements stay ineligible for
+load-bearing synthesis until checked against immutable full text.
+
+## Exact source locations
+
+- Current record page: https://arxiv.org/abs/2606.32038
+- Versioned PDF: https://arxiv.org/pdf/2606.32038v2
+- Official export API batch bytes: `.cache/arxiv-digest-20261109-20261111/arxiv/batch-06.xml` (SHA-256 `27f339e87da7e60d07c18f7040da098a155b524c4852a619b89dfce9d9be3846`)
+- DataCite repository DOI record: https://api.datacite.org/dois/10.48550/arxiv.2606.32038 (captured bytes SHA-256 `7bb03983b5a5c12171d92e2b8eef6eae126bac6158b816f84aec2abb361d5ced`)
+- Frozen digest artifact: `attachments/arxiv-digest-20261110/digest.md` SHA-256 `8097b8468a76c617fe06e74cb6aa244dce3568d722fdb0806a352ba646ac9fc9`
+- Digest ledger line: 364
+
+## Extraction audit
+
+- [x] Identity re-derived from retrieved official API and DataCite bytes
+- [x] Current version and withdrawal status recorded
+- [x] Ordered listed authors and year compared against DataCite
+- [x] Metadata captures hashed
+- [ ] Full-text quotations checked
+- [ ] Tables/figures checked
+- [ ] Conditions and comparators captured
+- [ ] Research-group/dataset/model lineage resolved
+

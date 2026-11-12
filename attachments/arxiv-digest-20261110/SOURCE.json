@@ -1,0 +1,42 @@
+{
+ "artifact": "digest.md",
+ "files": {
+  "digest.md": {
+   "sha256": "8097b8468a76c617fe06e74cb6aa244dce3568d722fdb0806a352ba646ac9fc9",
+   "bytes": 412838
+  },
+  "annotations.jsonl": {
+   "sha256": "44e806f69e615206e38884499cf813d021c5b1e5c2e132b9f0bad162e9a85658",
+   "bytes": 2259605
+  },
+  "appendix-shortlist.md": {
+   "sha256": "7a3b0cf60f1aa21998e532a5501afe8434e26a1ceed2909286f0794dc96a0943",
+   "bytes": 163536
+  },
+  "digest-receipt.md": {
+   "sha256": "4c850d4461b0f839a4819b54b331218ff02ab0fc8e712b06c9d6b4a10f01364c",
+   "bytes": 7267
+  }
+ },
+ "copied_from": {
+  "digest.md": "/Users/jonathangorbachev/.hermes/evidence/lit-search-20261110/stageB/DIGEST-v2-b.md",
+  "annotations.jsonl": "/Users/jonathangorbachev/.hermes/evidence/lit-search-20261110/stageB/ANNOTATIONS.jsonl",
+  "appendix-shortlist.md": "/Users/jonathangorbachev/.hermes/evidence/lit-search-20261110/stageB/APPENDIX-SHORTLIST.md",
+  "digest-receipt.md": "/Users/jonathangorbachev/.hermes/evidence/lit-search-20261110/stageB/DIGEST-RECEIPT-e.md"
+ },
+ "digest_of_record": "stageB/DIGEST-v2-b.md",
+ "producer": "Hermes literature-window-digests pipeline (first-party search artifact; screening and annotation agent-drafted, parent-verified inside the run); not external literature",
+ "run_directory": "/Users/jonathangorbachev/.hermes/evidence/lit-search-20261110/",
+ "listing": "Tuesday 10 November 2026 listing (three days of submissions, chained onto the 9 November digest's coverage)",
+ "user_window": null,
+ "screened_records": null,
+ "shortlist": null,
+ "annotated": 295,
+ "full_text_reads": 52,
+ "receipt_of_record": "stageB/DIGEST-RECEIPT-e.md",
+ "receipt_note": "DIGEST-RECEIPT-e.md line 3 names stageB/DIGEST-v2-b.md with sha256 8097b846... as the file of record.",
+ "deviation_from_skill_reference": "Two deviations. (1) The reference procedure says to copy stageB/DIGEST.md; for this run DIGEST.md (sha256 63451aaa..., 412887 bytes) is the pre-heading-fix assembly and DIGEST-v2-b.md is the digest of record, so DIGEST-v2-b.md is frozen as digest.md. (2) DIGEST-RECEIPT-e.md carries a known internal defect, recorded and NOT edited: its line 3 correctly names DIGEST-v2-b.md, but its Products table (line 52) labels the same hash 8097b846... as `stageB/DIGEST-v2.md`. The receipt is frozen byte-exact with the defect in place.",
+ "note": "annotations.jsonl carries the agent-drafted annotations behind every ledger row. Every file is copied byte-exact; nothing appended, removed or normalized. The run directories under ~/.hermes/evidence/ are read-only inputs and were not modified.",
+ "frozen_at_utc": "2026-11-11T22:54:09+00:00",
+ "frozen_by": "parent agent (Hermes); vault branch curate/arxiv-digest-20261109-20261111"
+}
