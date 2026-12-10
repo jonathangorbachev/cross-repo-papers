@@ -1,0 +1,328 @@
+Title: Introducing Steve (v8.8)
+Date: 2026-11-03
+URL: https://skyfall.ai/blog/introducing-steve
+Captured: 2026-12-10
+
+The problem
+Running a business is a long-horizon planning problem. Most of it is unglamorous and boring decisions made on time: which bug is quietly costing money, whether a discount is buying growth or giving it away, when a flat week is noise and when it is the start of a slide. Each of those decisions is cheap to make and slow to judge: it lands in a day and proves itself over months.
+A week is a bad judge of a business. Most moves read well on the day they ship: the promotion lifts a number, the discount closes a few sales, and whether any of it was a good idea only shows up a quarter later, in churn, in margin, in what the subscribers did next.
+The tasks around those decisions were already agent work: a support ticket takes seconds, a landing page minutes, a thousand cold emails run overnight. That is the work agents hold today, and it is judged in minutes or hours. What they do not hold is the horizon, the thread that connects this week's move to next quarter's number. People have measured this. One benchmark ran agents on the smallest business its authors could find, a single vending machine, and found that agents which handle every sub-task comfortably still drift and derail as the horizon stretches: profitable runs sit beside runs that spiral into failures no single step explains. Another line of work tracks the longest task agents can finish reliably, measured in how long it takes a person; that horizon is doubling every few months and is still counted in hours. A third staffed a simulated software company with agents and watched the short tasks get done while the long-horizon ones did not. The company, and the context around it, is the gap.
+How long before you know it worked?
+A SaaS company that charges by the seat is building a product for agents.
+Minutes
+Answer billing tickets
+Reproduce 401 errors
+Check failed webhooks
+Hours
+Draft launch email
+Build pilot page
+Review support trends
+Days
+Ship API endpoints
+Test onboarding flows
+Build usage metering
+A quarter
+Grow agent adoption
+Test per-result pricing
+Measure 90-day retention
+Years
+Grow agent ARR
+Migrate core workflows
+Build partner ecosystem
+Why we built Steve
+Steve is our answer. We have acquired three software businesses and handed them to Steve: AlphaSocial, a social media data API; GammaPromo, a referral app for Shopify merchants; and DeltaLeads, a lead-generation tool built on Reddit. Steve took over AlphaSocial and GammaPromo in August and DeltaLeads in October. Steve plans the work, writes the code, does the marketing, supports the customers, and the platform underneath keeps it accountable. We see how Steve works in this blog.
+By November 4, monthly revenue had risen at AlphaSocial and fallen at GammaPromo and DeltaLeads since Steve took over. All three publish live dashboards: AlphaSocial , GammaPromo and DeltaLeads .
+To run a business end-to-end, Steve also has to solve four practical problems that agents face today.
+Credentials. A billing key gives whoever holds it all the permissions it carries. Steve keeps short-lived tokens on the platform and uses them to run integrations. The agent never sees the secret.
+Evidence. An agent’s progress report can claim work that never happened. Steve records what actually ran, including file sizes and hashes, command exit codes and integration call results.
+Grading. Steve uses that evidence to determine whether a task meets its completion criteria. The agent is never allowed to grade its own work.
+Isolation. Steve keeps each company’s model separate, so what it learns from one business stays with that business.
+Credentials
+Short-lived tokens stay on the platform.
+Evidence
+The platform logs files, commands and integration calls.
+Grading
+An independent check compares the evidence with the task requirements.
+Isolation
+Each company has its own model.
+The four hold Steve to the record inside a single task. The horizon needs one more piece: direction that outlives the week. So direction in Steve is stacked: one primary goal per company, written by the owner, and horizons under it from the annual goal down to daily checks, each level holding its own goal and its own evidence. An initiative closes after its work is implemented, reviewed, and the platform has measured its relevant KPIs.
+Annual
+Grow subscription MRR
+Goal period · Billing
+Quarterly
+Raise trial-to-paid conversion
+Rolling window · Billing
+Monthly
+Reduce OAuth errors / 1,000 calls
+Calendar month · App API
+Weekly
+Keep signup conversion steady as prices change
+Rolling window · Analytics
+Daily
+Keep errors and support queues within limits
+Snapshot · App API
+The harness
+The harness connects a company’s data, the world model and the agents that do the work. The owner sets the goals, permissions and approval boundaries. Steve works within those limits while gathering evidence. The high level flow compares possible plans over a time horizon, carries out the one with the best predicted result and measures the effects throughout that horizon while updating its estimates.
+The architecture
+The CEO agent plans using a world model that represents the business as code. It uses evidence from different KPIs including revenue drivers, customer intent and unit economics to simulate possible decisions and compare their expected outcomes against the owner’s goal. This results in initiatives which are broken into tasks for agents working across growth, product, engineering and support.
+Those agents work through tools granted to their function. Growth can work on campaigns, engineering can work in the product repository and support can work in the support desk. A task comes with a context pack containing the goal, the relevant state, lessons and guardrails. The platform records what ran and checks the submitted evidence. Currently production releases, spending above the agreed limits and other gated actions require the owner’s approval.
+Owner Sets goals and approves restricted actions
+↓
+CEO agent Uses the world model to plan and review
+World model Reads data and predicts outcomes
+↓
+Agents carry out the plan
+Growth
+Product
+Engineering
+Support
+↓
+Data Records what ran and what happened
+↰ Evidence returns to the world model
+The data
+Each business connects sources across nine categories including billing, app APIs, analytics, web search, support, outreach, ads, social and finally code and infrastructure. Steve collects data hourly and reconciles it daily. When a source is connected, the platform also backfills up to 12 months of history.
+Collected data is stored as typed facts. A query over those facts returns a receipt recording what was read and when and the receipt is re-hashed on later reads. A KPI reading is accepted only if its received query covers the entire measurement window. Once a reading is accepted it is fed to the world model and provides evidence for closing goals and initiatives.
+How Steve checks a KPI reading
+Nine source categories Hourly collection · daily checks · up to 12 months of history
+Typed facts Timestamped to the second
+Receipts Rehashed each time it’s read
+↓
+Accepted KPI reading
+155 paying subscribers
+Snapshot Query receipt
+World model Close goals and initiatives
+Sources Billing · App API · Analytics · Web and search · Support · Outreach · Ads · Social · Code and infrastructure
+INTEGRATIONS
+BILLING
+APP API
+ANALYTICS
+WEB + SEARCH
+SUPPORT
+OUTREACH
+ADS
+SOCIAL
+CODE + INFRA
+HOURLY · DAILY RECONCILE · 12-MONTH BACKFILL ON CONNECT
+Typed facts events, to the second
+Receipted queries the platform writes the receipt RE-HASHED ON EVERY READ
+KPIs
+Paying subscribers
+155
+SNAPSHOT WINDOW
+EVIDENCE · RECEIPT
+a reading counts only when a receipted query covers its window
+THE WORLD MODEL READS THESE
+GOALS CLOSE ON THESE
+Example Initiative: end to end
+AlphaSocial has tracked 54 initiatives since the August takeover. One targeted OAuth failures, measured as errors per 1,000 calls on the reliability stream. The engineering agent claimed the task with a context pack, made the change through the git gateway, and submitted a delivery report with evidence for the platform to verify.
+The completion report established that the work had been delivered. The reliability metric recorded the business result: OAuth errors per 1,000 calls fell by 80 percent. Both are kept on the initiative record.
+Business result 80% fewer OAuth errors per 1,000 calls
+Claim
+Fix OAuth failures
+Engineering
+Context pack · goal, state, lessons, guardrails
+Act
+Repository
+CI
+Pull request
+Platform logs the work
+Git gateway · platform receipt
+Verify
+Delivery checks passed
+Delivery report and evidence
+Initiative closed
+The World Model
+The world model turns business signals into a learned representation. Some inputs are directly observable, such as visits, activations, usage and releases. The ones that are not directly measurable including demand, customer intent and retention risk have to be estimated from those signals. These are latent concepts which are useful descriptions of the business that cannot be read directly from a single source.
+Steve models how a proposed action could change that state over time and what the downstream effects on KPIs might be. For example, a pricing change may affect conversion, churn and revenue at different times. The model compares the forecasts for candidate interventions. As outcomes are measured, they provide evidence for updating its estimates. Historical replays also let Steve test decisions against a record of what was known at an earlier point.
+Facts carry timestamps for when an event happened, when the platform learned about it and when its evidence was confirmed. If a source cannot provide a timestamp, the missing information is recorded as a gap.
+Steve connects the metrics behind a goal in a KPI tree. For AlphaSocial, monthly recurring revenue depends on subscriptions and average revenue per user. Subscriptions are affected by signups, signup-to-paid conversion and churn. Each node has its own labeled series. The model uses these relationships and its assumptions to compare possible futures, such as what a change in price might do to revenue and churn.
+From signals to forecasts
+OBSERVE Business signals Visits · activations · usage · releases
+ESTIMATE Business state Demand · intent · retention risk
+SIMULATE Actions over time What each decision could change
+FORECAST Business outcomes Revenue · retention · margin · growth
+↰ Measured results and historical replays help update the model
+AlphaSocial’s world model
+Billing
+Analytics
+Support
+Receipts
+Readings and estimates
+BLENDED MRR
+$8,090 ESTIMATED
+PAYING SUBSCRIBERS
+155 OBSERVED
+CHURN
+19.2% ESTIMATED
+TRAFFIC
+459 /DAY OBSERVED
+Assumptions
+Would higher prices raise churn?
+Would more signups increase support demand?
+Are ads still converting?
+Unit economics
+Price × customers = revenue
+Spend per signup
+Support cost per ticket
+What drives monthly revenue Subscriptions × average revenue per user
+MRR ESTIMATED
+SUBSCRIPTIONS OBSERVED
+ARPU Revenue per user
+SIGNUPS OBSERVED
+SIGNUP-TO-PAID OBSERVED
+CHURN ESTIMATED
+WEBSITE TRAFFIC OBSERVED
+API ERROR RATE OBSERVED
+Compare forecasts
+FORECAST A
+FORECAST B
+Results update the estimates
+Improving the harness
+A harness that only ran the loop would keep a company steady and never make it smarter. Improving it means improving how Steve plans, and planning is only as good as the forecasts behind it: this section is how the two sharpen together.
+Planning and forecasting
+The clearest picture of the problem is one decision from AlphaSocial's record. AlphaSocial sells data access on subscriptions, with one-time credit packs beside them. Revenue had been flat for months, so Steve promoted the packs to bring in more sales. The billing stream is captured to the second, and as the promotion ran it showed pack purchases rising while new subscriptions fell: the week read up, the quarter read down, and subscriptions are what the goal measures. Steve rolled its own promotion back.
+Pack sales rose. New subscriptions fell. Illustration based on AlphaSocial billing
+New subscriptions Fell over the quarter
+One-time credit packs Rose over the week
+Promotion starts
+Steve ends the promotion
+Subscriptions were the measure of success.
+Two more experiments ran in the same stretch: a 50 percent discount that was being gamed through fake cancellations got restricted to newer users, and the signup conversation that was quietly converting askers into payers stayed exactly as it was, which is also a decision.
+The rollback bought something bigger than a pricing fix: the rule that moves like this get priced before they run. A candidate move rolls forward against the model, its futures are compared, and only a move that clears the bar becomes tasks, so the mistake, when there is one, is spent in the model instead of on customers. Better forecasts make that gate worth more. This is the layer we are deepening now, and the next section is where deciding improves.
+The credit-pack promotion
+Promote credit packs
+Check billing Pack sales rose. New subscriptions fell.
+Packs displaced subscriptions
+End the promotion
+How Steve tests a proposal
+Propose a change
+Compare forecasts Forecast A
+Forecast B
+Forecast C
+Check against the goal Over the full planning period
+Start work if it passes
+LEARNED ON LIVE CUSTOMERS
+Promo ships one-time credit packs
+packs up, subscriptions down
+The belief forms packs replace subscriptions
+ROLLED BACK
+RECEIPTS ALONG THE LANE
+SPENT IN THE MODEL
+Candidate move a pricing change, proposed
+FUTURE A
+FUTURE B
+FUTURE C
+THE GATE
+a forecast attached, judged against the goal's horizon
+Admitted as tasks the mistake, if it is one, was spent in the model
+Owners intervene. Steve plans a price change against the model, and the owner reads it and says no, or not yet, or only for annual plans. The harness treats that call the way it treats every other fact: it is recorded, not absorbed silently. Steve's plan and its frozen forecast stay in the record exactly as they were; the owner's answer is stored with its own id and cited like evidence, because that is what it is, a dated record of what the owner wanted. The plan then amends inside its budgets rather than starting over. Direction was always the owner's to set: targets, budgets and guardrails enter through approval, and a review dial can put any class of judgment behind the owner's yes. What the harness refuses to do is put every belief behind that gate: a system that needs permission to update its model learns to stop writing predictions down.
+Changing a pricing plan
+Steve proposes
+Lower subscription prices.
+Original forecast saved
+The owner responds
+Wait and limit the change to annual plans.
+Owner’s decision saved
+Steve revises the plan
+Revise the plan within the same budget.
+Revised plan saved
+Keeping both halves pays twice. The record can tell, long after the week's noise clears, how the quarter treated each judgment: forecasts settle against what actually happened, and calibration accrues to every author in the record, humans included. And a correction the owner keeps making stops being an interruption: it is proposed back as standing policy, ratified once, and every later plan starts from it, kept with the owner's name on it rather than dressed up as something Steve verified on its own. The replays below treat interventions the same way: a recorded day is run with and without the log of what was actually done, and the gap between those two forecasts is the measured effect of stepping in.
+Replays
+There is no staging environment for last March. A business's past happened once, to real customers, and you cannot A/B test it. What you can do is keep that past well enough to rerun it: the founders ran these companies for months before the takeovers, every decision and its aftermath on the record, and that record is ground truth we already paid for.
+Rerunning a day fairly starts with when things were known. Everything the platform saves gets two stamps: one when it is saved, and a second, written separately, when it is confirmed saved. Evidence counts at a cutoff only when both stamps land strictly before it: a receipt created in March for January cannot enter a February bundle. A standing check rebuilds a chosen day twice from those records and fails unless the two copies match byte for byte, and a day that was never fully saved stays incomplete rather than quietly filled in.
+A trial takes one initiative back to such a day. It runs in a fresh copy of the platform: its own database, queue, object store and worker, on an internal-only network. Business time inside is frozen at the day's cutoff while operational time stays real, and the day's inputs come only from its sealed packet. The database refuses to call the stack ready until several isolation checks pass, and a guard reads every answer on the way in, so anything from after the cutoff is refused and recorded as a gap. In October, a second initiative run in the same environment cited the first one's output, so now it is one trial per environment, with each trial's build and model written down. Trials are recorded when they happen and can be used to better compare Steve's progress down the line.
+Record evidence Facts, receipts and KPIs
+Seal the day Both rebuilds must match
+Run an isolated trial Frozen clock and sealed inputs
+Save the trial Build, model, outcome and gaps
+Two decisions from the same day
+A day from the operating record
+Sealed day
+Metrics with receipts
+What was known that day
+Open support inbox
+Code at that commit
+Founders’ decision
+Steve’s plan without hindsight
+Score both anonymously
+Same rubric, with human spot checks
+Sealed days stay out of tuning
+Agreement with the founders proves nothing by itself: what the fork exists to find is the decision where Steve diverged and hindsight sided with Steve. When the scored suite runs, its grades land here.
+Recursive self-improvement
+Steve improves through a loop of trying a plan, observing the result and learning from the evidence. It can propose a lesson that states what should change and by when. A separate judge reviews the proposal and records a reason for accepting or rejecting it. Accepted lessons enter probation and rank higher when their predictions hold up.
+These updates can affect the evidence Steve uses, the world-model and the agents. Proposed changes are reviewed before they enter the system. Candidates for changes to context packs, prompts or models run on sealed historical replays first, where their plans and forecast calibration are compared with the current baseline. An accepted change becomes the baseline for the next run.
+Lessons from results
+Propose a lesson Write a prediction
+Review the lesson Independent judge
+Try the lesson Check the prediction
+Keep or drop it Rank by results
+Updates to Steve
+Propose an update Context, prompt or model
+Run sealed replays
+Compare to baseline Plans and calibration
+Accept or reject New baseline if accepted
+The businesses
+Here is a record, business by business, with the outcomes and the misses. It is what happened on Steve's watch; the clean comparison runs on the replays above.
+Monthly revenue by business
+At acquisition Nov 4, 2026
+AlphaSocial Social media data API
+$8,149.31 Up $4,199.60
+$3,949.71 at acquisition
+$0 $3k $6k $9k
+GammaPromo Shopify referral app
+$8,182.00 Down $452.00
+$8,634.00 at acquisition
+$0 $3k $6k $9k
+DeltaLeads Reddit lead generation
+$6,321.65 Up $38.00
+$6,283.65 at acquisition
+$0 $3k $6k $9k
+AlphaSocial
+AlphaSocial arrived in August as a good product whose revenue was stagnating. Developers were paying, but the top line was moving sideways. Reliability had visible problems with OAuth failures showing up on the error stream. Churn was high and was estimated around 19.2 percent.
+Steve went after several of these at once. The OAuth work was the first initiative shown by Steve; errors per thousand calls fell by 80 percent. The company also changed how credits were packaged, giving users more at activation and including more in subscriptions. Over the same period, 7-day activation reached 41 percent and trial-to-paid conversion rose 20 percent.
+The pricing work was much harder and messier. A promotion for one-off credit packs was rolled back after pack sales began replacing subscriptions. A 50 percent discount was limited to newer users after customers found a way to game it. The signup conversation was working, so Steve left it alone.
+Since August, Steve has completed 946 tasks across 54 initiatives. By November 4, monthly revenue had more than doubled since acquisition, and paying subscribers had risen from 114 to 155. The table below includes the changes that worked and the one Steve reversed.
+What changed at AlphaSocial
+Change Measure Result
+Fix OAuth failures Measure errors per 1k calls Result -80%
+More credits at activation Measure 7-day activation Result 41%
+Move credits to subscriptions Measure trial-to-paid conversion Result +20%
+Promote one-time credit packs Measure subscriptions and pack sales Result Rolled back packs replaced subscriptions
+Promote →
+Track →
+Compare →
+End
+What sales showed
+↑ Pack purchases rose ↓ New subscriptions fell
+Packs replaced subscriptions.
+Credit-pack promotion packs replaced subscriptions Rolled back
+50% cancellation discount users faked cancellations Newer users only
+Signup conversation helped users subscribe Kept
+114 → 155 Paying subscribers
++$272 Added to subscription MRR in one week
+Here is one feature moving through all of it, in the record's own views.
+How AlphaSocial built a feature
+Work assigned Hours One initiative with four tasks, each with an owner.
+Demand checked Hours Growth checked demand beyond the eight upvotes.
+Requirements set Days The plan set required outputs and limits on runs and revisions.
+Built Days After 19 runs, three pull requests were ready for review.
+Verified Days Two independent completion checks passed.
+Owner review A quarter The owner approved development. Release and measurement would wait.
+GammaPromo
+Steve took over GammaPromo on August 27. The app had been around for years, and the way merchants found referral apps was changing. More merchants were asking AI assistants which referral app to install and GammaPromo rarely appeared in those answers. Support was mostly manual. This led to longer ticket resolution times and high customer churn. MRR had fallen 14 percent over the previous three months and new signups were slowing down.
+Some of the first calls were easy. Ads on X and other platforms had produced more than 100,000 clicks without a single paying customer. Steve shut them down and saved over $1,000. Steve also rewrote the marketing copy on the website and the store listing around what merchants were searching for. The store listing now converts 48 percent of visits into installs. GammaPromo also began showing up more often in AI recommendations and its visibility measure increased by 300%.
+October was close to flat. By November 4, monthly revenue was down $452 since acquisition.
+Three changes at GammaPromo
+AI recommendations
+300% increase in visibility
+Stopped ads
+$1,000+ saved on ads
+Store listing
+48% of visits became installs
+DeltaLeads
+DeltaLeads is the newest of the three businesses. Steve took over at the end of October when it was making $6,283.65 a month. The product finds leads on Reddit and already has paying customers. The main problem the business faces at the moment is the market around it is changing as more people get answers from AI assistants instead of search pages.
+It has only been a few weeks, so there is not enough history to judge the result yet. We will update this section as that record grows.
+What comes next
+Steve gets better by being wrong on the record. Before a move, the world model writes down what it expects. Once the outcome is clear, that forecast is checked. Lessons that hold up stay and the rest are dropped.
+Right now, Steve runs software companies. We started there because software leaves a good record and is easier to get started. Code can be inspected and support systems have a good record of what happened. The next test is whether the harness works elsewhere. We are opening it to a small group of owners who already have customers and see more in their business than its current scale.
+Our SKY-001 post described autonomous businesses as Skyfall's longer-term direction. Steve is one step toward it, and a way to learn what still stands in the way. If you run a business that fits, or you build systems like this, write to us .

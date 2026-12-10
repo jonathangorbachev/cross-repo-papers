@@ -1,0 +1,93 @@
+{
+  "sweep_id": "skyfall-20261210",
+  "captured_on": "2026-12-10",
+  "blog_index_url": "https://skyfall.ai/blog",
+  "nominated_urls": [
+    "https://arxiv.org/pdf/2601.22130",
+    "https://openreview.net/pdf?id=31P1VAfLkJ"
+  ],
+  "openreview_31P1VAfLkJ_status": "blocked-by-openreview-browser-verification-anti-bot-not-bypassed",
+  "blog_posts_captured": [
+    {
+      "slug": "building-the-foundations-of-an-ai-ceo",
+      "title": "MAPS: Building the foundations of an 'AI CEO'",
+      "date": "2025-11-19",
+      "url": "https://skyfall.ai/blog/building-the-foundations-of-an-ai-ceo",
+      "attachment": "attachments/skyfall-20261210/building-the-foundations-of-an-ai-ceo.txt",
+      "sha256": "6d175a2f36540cd6ce75b795f6758dafdd05ed96b914e139a4e03ec25128a36e",
+      "chars": 25747
+    },
+    {
+      "slug": "claude-gpt-arc-agi-vs-business-failure",
+      "title": "Introducing OpenRCT2: Why can Claude & GPT ace ARC-AGI but fail running a business?",
+      "date": "2026-03-30",
+      "url": "https://skyfall.ai/blog/claude-gpt-arc-agi-vs-business-failure",
+      "attachment": "attachments/skyfall-20261210/claude-gpt-arc-agi-vs-business-failure.txt",
+      "sha256": "5b03c95e362055ac1b880534fb67bb410435398e61e188fa4cf0f708bdcbcb67",
+      "chars": 26975
+    },
+    {
+      "slug": "how-enterprise-world-models-lead-to-eudaimonia-and-global-prosperity",
+      "title": "How will Enterprise World Models lead to Eudaimonia and Global Prosperity?",
+      "date": "2026-10-05",
+      "url": "https://skyfall.ai/blog/how-enterprise-world-models-lead-to-eudaimonia-and-global-prosperity",
+      "attachment": "attachments/skyfall-20261210/how-enterprise-world-models-lead-to-eudaimonia-and-global-prosperity.txt",
+      "sha256": "b805107a20b878dad7d7c9c18e16e93b44f608b1c87c39f744b60f18faaaad71",
+      "chars": 24522
+    },
+    {
+      "slug": "introducing-sky-001",
+      "title": "Introducing SKY-001: The First World Model for Engineering",
+      "date": "2026-10-19",
+      "url": "https://skyfall.ai/blog/introducing-sky-001",
+      "attachment": "attachments/skyfall-20261210/introducing-sky-001.txt",
+      "sha256": "40fbfdba3f3ba95e143599b299505d991023713425724fa8decd1201705e8e65",
+      "chars": 22460
+    },
+    {
+      "slug": "introducing-steve",
+      "title": "Introducing Steve (v8.8)",
+      "date": "2026-11-03",
+      "url": "https://skyfall.ai/blog/introducing-steve",
+      "attachment": "attachments/skyfall-20261210/introducing-steve.txt",
+      "sha256": "a61296beae7881a823938a2921767df0201823f1abfc821096c23189ad540737",
+      "chars": 24429
+    },
+    {
+      "slug": "llms-are-not-continual-learners",
+      "title": "Why Large Language Models Are Not Continual Learners",
+      "date": "2026-07-10",
+      "url": "https://skyfall.ai/blog/llms-are-not-continual-learners",
+      "attachment": "attachments/skyfall-20261210/llms-are-not-continual-learners.txt",
+      "sha256": "30b3042c05f88c2be5d55d2248286d8086ee532f68a6803bcab43776b61c7f81",
+      "chars": 20330
+    },
+    {
+      "slug": "pioneering-steps-towards-building-world-models-for-planning-in-enterprise",
+      "title": "Pioneering steps towards building World Models for Planning in Enterprise",
+      "date": "2025-12-01",
+      "url": "https://skyfall.ai/blog/pioneering-steps-towards-building-world-models-for-planning-in-enterprise",
+      "attachment": "attachments/skyfall-20261210/pioneering-steps-towards-building-world-models-for-planning-in-enterprise.txt",
+      "sha256": "71c4ef08a27d57029c326b45fa6d7a5647e9a16b8be978c8d5315b7f791da52b",
+      "chars": 22362
+    },
+    {
+      "slug": "scope-hierarchical-planner-55x-faster-than-llms",
+      "title": "SCOPE: A Hierarchical Planner That Outperforms LLMs While Running 55x Faster at 1/160,000th the Size",
+      "date": "2026-01-07",
+      "url": "https://skyfall.ai/blog/scope-hierarchical-planner-55x-faster-than-llms",
+      "attachment": "attachments/skyfall-20261210/scope-hierarchical-planner-55x-faster-than-llms.txt",
+      "sha256": "183e9b42a08d55f235bbb88c45a3e4c86eb1c0b066970e04d1b0535101f3e47c",
+      "chars": 19309
+    },
+    {
+      "slug": "wow-bridging-ai-safety-gap-in-enterprises-via-world-models",
+      "title": "WOW: Bridging the AI Safety gap in Enterprises via World Models",
+      "date": "2026-02-02",
+      "url": "https://skyfall.ai/blog/wow-bridging-ai-safety-gap-in-enterprises-via-world-models",
+      "attachment": "attachments/skyfall-20261210/wow-bridging-ai-safety-gap-in-enterprises-via-world-models.txt",
+      "sha256": "69334c938efbdbf807bb5d8e65f5af01ba4fe7f01579fc6c58613a7fb24cb1d7",
+      "chars": 22224
+    }
+  ]
+}

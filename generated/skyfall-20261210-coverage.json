@@ -1,0 +1,650 @@
+{
+  "receipt_type": "blog-and-nominated-papers-sweep",
+  "operation_id": "skyfall-20261210",
+  "date": "2026-12-10",
+  "corpus_snapshot": "corpus-92b04db81c08890e2d3e26df",
+  "created_from_corpus": "corpus-92b04db81c08890e2d3e26df",
+  "source_blog": "https://skyfall.ai/blog",
+  "blog_posts_audited": 9,
+  "blog_posts_captured": [
+    {
+      "slug": "building-the-foundations-of-an-ai-ceo",
+      "title": "MAPS: Building the foundations of an 'AI CEO'",
+      "date": "2025-11-19",
+      "url": "https://skyfall.ai/blog/building-the-foundations-of-an-ai-ceo",
+      "attachment": "attachments/skyfall-20261210/building-the-foundations-of-an-ai-ceo.txt",
+      "sha256": "6d175a2f36540cd6ce75b795f6758dafdd05ed96b914e139a4e03ec25128a36e",
+      "chars": 25747
+    },
+    {
+      "slug": "claude-gpt-arc-agi-vs-business-failure",
+      "title": "Introducing OpenRCT2: Why can Claude & GPT ace ARC-AGI but fail running a business?",
+      "date": "2026-03-30",
+      "url": "https://skyfall.ai/blog/claude-gpt-arc-agi-vs-business-failure",
+      "attachment": "attachments/skyfall-20261210/claude-gpt-arc-agi-vs-business-failure.txt",
+      "sha256": "5b03c95e362055ac1b880534fb67bb410435398e61e188fa4cf0f708bdcbcb67",
+      "chars": 26975
+    },
+    {
+      "slug": "how-enterprise-world-models-lead-to-eudaimonia-and-global-prosperity",
+      "title": "How will Enterprise World Models lead to Eudaimonia and Global Prosperity?",
+      "date": "2026-10-05",
+      "url": "https://skyfall.ai/blog/how-enterprise-world-models-lead-to-eudaimonia-and-global-prosperity",
+      "attachment": "attachments/skyfall-20261210/how-enterprise-world-models-lead-to-eudaimonia-and-global-prosperity.txt",
+      "sha256": "b805107a20b878dad7d7c9c18e16e93b44f608b1c87c39f744b60f18faaaad71",
+      "chars": 24522
+    },
+    {
+      "slug": "introducing-sky-001",
+      "title": "Introducing SKY-001: The First World Model for Engineering",
+      "date": "2026-10-19",
+      "url": "https://skyfall.ai/blog/introducing-sky-001",
+      "attachment": "attachments/skyfall-20261210/introducing-sky-001.txt",
+      "sha256": "40fbfdba3f3ba95e143599b299505d991023713425724fa8decd1201705e8e65",
+      "chars": 22460
+    },
+    {
+      "slug": "introducing-steve",
+      "title": "Introducing Steve (v8.8)",
+      "date": "2026-11-03",
+      "url": "https://skyfall.ai/blog/introducing-steve",
+      "attachment": "attachments/skyfall-20261210/introducing-steve.txt",
+      "sha256": "a61296beae7881a823938a2921767df0201823f1abfc821096c23189ad540737",
+      "chars": 24429
+    },
+    {
+      "slug": "llms-are-not-continual-learners",
+      "title": "Why Large Language Models Are Not Continual Learners",
+      "date": "2026-07-10",
+      "url": "https://skyfall.ai/blog/llms-are-not-continual-learners",
+      "attachment": "attachments/skyfall-20261210/llms-are-not-continual-learners.txt",
+      "sha256": "30b3042c05f88c2be5d55d2248286d8086ee532f68a6803bcab43776b61c7f81",
+      "chars": 20330
+    },
+    {
+      "slug": "pioneering-steps-towards-building-world-models-for-planning-in-enterprise",
+      "title": "Pioneering steps towards building World Models for Planning in Enterprise",
+      "date": "2025-12-01",
+      "url": "https://skyfall.ai/blog/pioneering-steps-towards-building-world-models-for-planning-in-enterprise",
+      "attachment": "attachments/skyfall-20261210/pioneering-steps-towards-building-world-models-for-planning-in-enterprise.txt",
+      "sha256": "71c4ef08a27d57029c326b45fa6d7a5647e9a16b8be978c8d5315b7f791da52b",
+      "chars": 22362
+    },
+    {
+      "slug": "scope-hierarchical-planner-55x-faster-than-llms",
+      "title": "SCOPE: A Hierarchical Planner That Outperforms LLMs While Running 55x Faster at 1/160,000th the Size",
+      "date": "2026-01-07",
+      "url": "https://skyfall.ai/blog/scope-hierarchical-planner-55x-faster-than-llms",
+      "attachment": "attachments/skyfall-20261210/scope-hierarchical-planner-55x-faster-than-llms.txt",
+      "sha256": "183e9b42a08d55f235bbb88c45a3e4c86eb1c0b066970e04d1b0535101f3e47c",
+      "chars": 19309
+    },
+    {
+      "slug": "wow-bridging-ai-safety-gap-in-enterprises-via-world-models",
+      "title": "WOW: Bridging the AI Safety gap in Enterprises via World Models",
+      "date": "2026-02-02",
+      "url": "https://skyfall.ai/blog/wow-bridging-ai-safety-gap-in-enterprises-via-world-models",
+      "attachment": "attachments/skyfall-20261210/wow-bridging-ai-safety-gap-in-enterprises-via-world-models.txt",
+      "sha256": "69334c938efbdbf807bb5d8e65f5af01ba4fe7f01579fc6c58613a7fb24cb1d7",
+      "chars": 22224
+    }
+  ],
+  "nominated_urls": [
+    {
+      "url": "https://arxiv.org/pdf/2601.22130",
+      "disposition": "new-canonical-note-doi-verified",
+      "paper_id": "PPR-DOI-B6371D6C4E0B341D"
+    },
+    {
+      "url": "https://openreview.net/pdf?id=31P1VAfLkJ",
+      "disposition": "url-only-openreview-anti-bot-not-bypassed",
+      "paper_id": null
+    }
+  ],
+  "records_disposition_counts": {
+    "new-canonical-note-doi-verified": 11,
+    "reused-canonical-note-not-duplicated": 0,
+    "url-only-no-invented-ppr-id": 4,
+    "excluded-out-of-scope": 4
+  },
+  "records": [
+    {
+      "arxiv_id": "2601.22130",
+      "versioned": "2601.22130v2",
+      "paper_id": "PPR-DOI-B6371D6C4E0B341D",
+      "title": "World of Workflows: A Benchmark for Bringing World Models to Enterprise Systems",
+      "authors": [
+        "Lakshya Gupta",
+        "Litao Li",
+        "Yizhe Liu",
+        "Sriram Ganapathi Subramanian",
+        "Kaheer Suleman",
+        "Zichen Zhang",
+        "Haoye Lu",
+        "Sumit Pasupalak"
+      ],
+      "year": 2026,
+      "doi": "10.48550/arxiv.2601.22130",
+      "doi_identity_verified": true,
+      "disposition": "new-canonical-note-doi-verified",
+      "group": "Skyfall AI (User-Nominated)",
+      "topic": "AI safety and alignment / World models",
+      "blog_slug": "wow-bridging-ai-safety-gap-in-enterprises-via-world-models",
+      "review_depth": "full-text-extracted-in-memory-by-first-party-sweep",
+      "openreview_id": null,
+      "canonical_relative_path": "papers/skyfall-20261210/PPR-DOI-B6371D6C4E0B341D.md",
+      "canonical_note_sha256": "944e5c85f67584780ded43f06a45a5bb30a4fccb44466d78a8011721fbf8aacb",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/skyfall-20261210/arxiv/batch-00.xml",
+        "api_batch_bytes_sha256": "d3a914de64d4951e0c5e42cae760b2b2c5fb5d60b0c774193dc9164f4f8d21d6",
+        "datacite_path": ".cache/skyfall-20261210/datacite/2601.22130.json",
+        "datacite_sha256": "603936e5ccc2207d1c0476208e26945244339404be8ae82271302020637367f5",
+        "abs_page_path": ".cache/skyfall-20261210/abs/2601.22130.html",
+        "abs_page_sha256": "cddba2c314a96c8dd7d70af82e1ced377f6e5933a498a6263cb5e38ac8d24d47",
+        "extracted_full_text_sha256": "06f17e240d41abf6b926f6ae7589e83add3e9b7cc8bd154f6548c5ab22b4ff09"
+      }
+    },
+    {
+      "arxiv_id": "2512.09897",
+      "versioned": "2512.09897v1",
+      "paper_id": "PPR-DOI-300D8657EFD7AD0C",
+      "title": "SCOPE: Language Models as One-Time Teacher for Hierarchical Planning in Text Environments",
+      "authors": [
+        "Haoye Lu",
+        "Pavan Seshadri",
+        "Kaheer Suleman"
+      ],
+      "year": 2025,
+      "doi": "10.48550/arxiv.2512.09897",
+      "doi_identity_verified": true,
+      "disposition": "new-canonical-note-doi-verified",
+      "group": "Skyfall AI",
+      "topic": "Post-training / Hierarchical planning",
+      "blog_slug": "scope-hierarchical-planner-55x-faster-than-llms",
+      "review_depth": "full-text-extracted-in-memory-by-first-party-sweep",
+      "openreview_id": null,
+      "canonical_relative_path": "papers/skyfall-20261210/PPR-DOI-300D8657EFD7AD0C.md",
+      "canonical_note_sha256": "31285c3a7524852edf248595a18cedf084c1723bdae34fe5a5d237560b89ac6f",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/skyfall-20261210/arxiv/batch-00.xml",
+        "api_batch_bytes_sha256": "d3a914de64d4951e0c5e42cae760b2b2c5fb5d60b0c774193dc9164f4f8d21d6",
+        "datacite_path": ".cache/skyfall-20261210/datacite/2512.09897.json",
+        "datacite_sha256": "a7815f6b5db2f2e559f9f35c5584236a38ec106c8d98916efa629a78865a6d24",
+        "abs_page_path": ".cache/skyfall-20261210/abs/2512.09897.html",
+        "abs_page_sha256": "950802f6b2227eaca3fa5c8faf4c0ff5905a6e7a6446762d12d087c22a75806b",
+        "extracted_full_text_sha256": "0b9d4164d86bbaa7ca6feb43571fa6b0606b6b7304995a20643afb5ea8027ddd"
+      }
+    },
+    {
+      "arxiv_id": "2601.18620",
+      "versioned": "2601.18620v1",
+      "paper_id": "PPR-DOI-175AB58B33A4768B",
+      "title": "CASSANDRA: Programmatic and Probabilistic Learning and Inference for Stochastic World Modeling",
+      "authors": [
+        "Panagiotis Lymperopoulos",
+        "Abhiramon Rajasekharan",
+        "Ian Berlot-Attwell",
+        "Stéphane Aroca-Ouellette",
+        "Kaheer Suleman"
+      ],
+      "year": 2026,
+      "doi": "10.48550/arxiv.2601.18620",
+      "doi_identity_verified": true,
+      "disposition": "new-canonical-note-doi-verified",
+      "group": "Skyfall AI",
+      "topic": "Broader ML / Neurosymbolic world models",
+      "blog_slug": "pioneering-steps-towards-building-world-models-for-planning-in-enterprise",
+      "review_depth": "full-text-extracted-in-memory-by-first-party-sweep",
+      "openreview_id": "NuV7Vb3yZz",
+      "canonical_relative_path": "papers/skyfall-20261210/PPR-DOI-175AB58B33A4768B.md",
+      "canonical_note_sha256": "5a9f7758da61d8ba7f68127021c35013cf9da320f355baefb582c71aa7d4dfc3",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/skyfall-20261210/arxiv/batch-00.xml",
+        "api_batch_bytes_sha256": "d3a914de64d4951e0c5e42cae760b2b2c5fb5d60b0c774193dc9164f4f8d21d6",
+        "datacite_path": ".cache/skyfall-20261210/datacite/2601.18620.json",
+        "datacite_sha256": "8e465627fc7322517dc83cc1ebe2cf7bd8d69d4092cf5e5931fbbe6340b22c8a",
+        "abs_page_path": ".cache/skyfall-20261210/abs/2601.18620.html",
+        "abs_page_sha256": "67d8b0f959b153c367316494c7904666dc6b099415a52ee371c47e97898fc02d",
+        "extracted_full_text_sha256": "663f8d876e8bf1bcc2f20a0c094ca0f1c8b33fc48fc5673823ee68cdd2b4d7ac"
+      }
+    },
+    {
+      "arxiv_id": "2511.15830",
+      "versioned": "2511.15830v3",
+      "paper_id": "PPR-DOI-96F8939F5C240B80",
+      "title": "Mini Amusement Parks (MAPs): A Testbed for Modelling Business Decisions",
+      "authors": [
+        "Stéphane Aroca-Ouellette",
+        "Ian Berlot-Attwell",
+        "Panagiotis Lymperopoulos",
+        "Abhiramon Rajasekharan",
+        "Tongqi Zhu",
+        "Herin Kang",
+        "Kaheer Suleman",
+        "Sam Pasupalak"
+      ],
+      "year": 2025,
+      "doi": "10.48550/arxiv.2511.15830",
+      "doi_identity_verified": true,
+      "disposition": "new-canonical-note-doi-verified",
+      "group": "Skyfall AI",
+      "topic": "Broader ML / Decision-making benchmarks & world models",
+      "blog_slug": "building-the-foundations-of-an-ai-ceo",
+      "review_depth": "full-text-extracted-in-memory-by-first-party-sweep",
+      "openreview_id": "nJF0A933EO",
+      "canonical_relative_path": "papers/skyfall-20261210/PPR-DOI-96F8939F5C240B80.md",
+      "canonical_note_sha256": "467e46c064097803d40694d9e1f41502ae3dce919af41c00a80afe1f654e1ed4",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/skyfall-20261210/arxiv/batch-00.xml",
+        "api_batch_bytes_sha256": "d3a914de64d4951e0c5e42cae760b2b2c5fb5d60b0c774193dc9164f4f8d21d6",
+        "datacite_path": ".cache/skyfall-20261210/datacite/2511.15830.json",
+        "datacite_sha256": "dcd670605445945c2314ad7df182d43d6a49672484d1dd92335608af621d3f32",
+        "abs_page_path": ".cache/skyfall-20261210/abs/2511.15830.html",
+        "abs_page_sha256": "3b14a7ceb296b58a09967464be908a785c5636a874c729f95ff4e31de0fecf6c",
+        "extracted_full_text_sha256": "97faeb8ff345a9e3a58ac174adda8ca541e21f07c07358c75a4e677346468142"
+      }
+    },
+    {
+      "arxiv_id": "2402.10877",
+      "versioned": "2402.10877v7",
+      "paper_id": "PPR-DOI-FDDB36DEF9476537",
+      "title": "Robust agents learn causal world models",
+      "authors": [
+        "Jonathan Richens",
+        "Tom Everitt"
+      ],
+      "year": 2024,
+      "doi": "10.48550/arxiv.2402.10877",
+      "doi_identity_verified": true,
+      "disposition": "new-canonical-note-doi-verified",
+      "group": "Cited on Skyfall Blog (Theoretical Foundation)",
+      "topic": "Model dynamics and physics / AI safety and alignment",
+      "blog_slug": "building-the-foundations-of-an-ai-ceo",
+      "review_depth": "full-text-extracted-in-memory-by-first-party-sweep",
+      "openreview_id": "pOoKI3ouv1",
+      "canonical_relative_path": "papers/skyfall-20261210/PPR-DOI-FDDB36DEF9476537.md",
+      "canonical_note_sha256": "b876c4da1b99c3c318e1e299189c9c5e2fbbe1d824e3508136f803c43634011f",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/skyfall-20261210/arxiv/batch-00.xml",
+        "api_batch_bytes_sha256": "d3a914de64d4951e0c5e42cae760b2b2c5fb5d60b0c774193dc9164f4f8d21d6",
+        "datacite_path": ".cache/skyfall-20261210/datacite/2402.10877.json",
+        "datacite_sha256": "66ed092b7a7c1a8053dbe0933640958234085865982a715de7d3fc20203cf743",
+        "abs_page_path": ".cache/skyfall-20261210/abs/2402.10877.html",
+        "abs_page_sha256": "8e22f2297659a8df7d6a289fe4cf203f95cf9b36d8d838d350eb8a933dc00814",
+        "extracted_full_text_sha256": "afd043d408409732afd028e6ad52a26f597fa620a53b211a638a60883b48efe4"
+      }
+    },
+    {
+      "arxiv_id": "2504.15785",
+      "versioned": "2504.15785v1",
+      "paper_id": "PPR-DOI-56FE7399AA573B69",
+      "title": "WALL-E 2.0: World Alignment by NeuroSymbolic Learning improves World Model-based LLM Agents",
+      "authors": [
+        "Siyu Zhou",
+        "Tianyi Zhou",
+        "Yijun Yang",
+        "Guodong Long",
+        "Deheng Ye",
+        "Jing Jiang",
+        "Chengqi Zhang"
+      ],
+      "year": 2025,
+      "doi": "10.48550/arxiv.2504.15785",
+      "doi_identity_verified": true,
+      "disposition": "new-canonical-note-doi-verified",
+      "group": "Cited on Skyfall Blog",
+      "topic": "Broader ML / Neurosymbolic world models",
+      "blog_slug": "pioneering-steps-towards-building-world-models-for-planning-in-enterprise",
+      "review_depth": "abstract-level-by-first-party-sweep",
+      "openreview_id": null,
+      "canonical_relative_path": "papers/skyfall-20261210/PPR-DOI-56FE7399AA573B69.md",
+      "canonical_note_sha256": "fa91dda1298978152873d61642f819849c30a5a3433f301790ce076a0adbb18c",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/skyfall-20261210/arxiv/batch-00.xml",
+        "api_batch_bytes_sha256": "d3a914de64d4951e0c5e42cae760b2b2c5fb5d60b0c774193dc9164f4f8d21d6",
+        "datacite_path": ".cache/skyfall-20261210/datacite/2504.15785.json",
+        "datacite_sha256": "e48b23299770dad94c4d1f6aa212d71eaf5c10e28dbfaf1089fb8ad1385bb954",
+        "abs_page_path": ".cache/skyfall-20261210/abs/2504.15785.html",
+        "abs_page_sha256": "5981973b5640c0d5ed56c870e1af81d141808e90101bf3050c223da8cc85fc38",
+        "extracted_full_text_sha256": null
+      }
+    },
+    {
+      "arxiv_id": "2510.12088",
+      "versioned": "2510.12088v2",
+      "paper_id": "PPR-DOI-9F9572CAAC3C23A6",
+      "title": "One Life to Learn: Inferring Symbolic World Models for Stochastic Environments from Unguided Exploration",
+      "authors": [
+        "Zaid Khan",
+        "Archiki Prasad",
+        "Elias Stengel-Eskin",
+        "Jaemin Cho",
+        "Mohit Bansal"
+      ],
+      "year": 2025,
+      "doi": "10.48550/arxiv.2510.12088",
+      "doi_identity_verified": true,
+      "disposition": "new-canonical-note-doi-verified",
+      "group": "Cited on Skyfall Blog",
+      "topic": "Broader ML / Symbolic world models & exploration",
+      "blog_slug": "pioneering-steps-towards-building-world-models-for-planning-in-enterprise",
+      "review_depth": "abstract-level-by-first-party-sweep",
+      "openreview_id": null,
+      "canonical_relative_path": "papers/skyfall-20261210/PPR-DOI-9F9572CAAC3C23A6.md",
+      "canonical_note_sha256": "d89dc3ddd00ab42df66e0773501f5380f6ed5ec1096a0c0c804d184d1baac692",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/skyfall-20261210/arxiv/batch-00.xml",
+        "api_batch_bytes_sha256": "d3a914de64d4951e0c5e42cae760b2b2c5fb5d60b0c774193dc9164f4f8d21d6",
+        "datacite_path": ".cache/skyfall-20261210/datacite/2510.12088.json",
+        "datacite_sha256": "33407f186d9822434d9f889ee2aad3de86f73fcec054c9c08a1210b1d3b63100",
+        "abs_page_path": ".cache/skyfall-20261210/abs/2510.12088.html",
+        "abs_page_sha256": "bbc9afbcc390e4fbabfa9d5fcd965b4c851e8fee9a0815f58abe0427124753a4",
+        "extracted_full_text_sha256": null
+      }
+    },
+    {
+      "arxiv_id": "2512.24601",
+      "versioned": "2512.24601v3",
+      "paper_id": "PPR-DOI-B2FF82C47A5B3505",
+      "title": "Recursive Language Models",
+      "authors": [
+        "Alex L. Zhang",
+        "Tim Kraska",
+        "Omar Khattab"
+      ],
+      "year": 2025,
+      "doi": "10.48550/arxiv.2512.24601",
+      "doi_identity_verified": true,
+      "disposition": "new-canonical-note-doi-verified",
+      "group": "Cited on Skyfall Blog",
+      "topic": "Post-training / Test-time recursive inference",
+      "blog_slug": "claude-gpt-arc-agi-vs-business-failure",
+      "review_depth": "abstract-level-by-first-party-sweep",
+      "openreview_id": null,
+      "canonical_relative_path": "papers/skyfall-20261210/PPR-DOI-B2FF82C47A5B3505.md",
+      "canonical_note_sha256": "7e87a497425c38a96fb77531a90a05edea3c984abac7a97f698a37bac3cbae62",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/skyfall-20261210/arxiv/batch-00.xml",
+        "api_batch_bytes_sha256": "d3a914de64d4951e0c5e42cae760b2b2c5fb5d60b0c774193dc9164f4f8d21d6",
+        "datacite_path": ".cache/skyfall-20261210/datacite/2512.24601.json",
+        "datacite_sha256": "8281484d648900f130308731c390a05298407bae51b5cc9bda9a910ec5857f11",
+        "abs_page_path": ".cache/skyfall-20261210/abs/2512.24601.html",
+        "abs_page_sha256": "f05a8de5b1661c1b281f75b2eede55f0b38dba97ab7c35c4b370a1b5cde2bfab",
+        "extracted_full_text_sha256": null
+      }
+    },
+    {
+      "arxiv_id": "2405.17402",
+      "versioned": "2405.17402v2",
+      "paper_id": "PPR-DOI-614235CED262FD53",
+      "title": "THREAD: Thinking Deeper with Recursive Spawning",
+      "authors": [
+        "Philip Schroeder",
+        "Nathaniel Morgan",
+        "Hongyin Luo",
+        "James Glass"
+      ],
+      "year": 2024,
+      "doi": "10.48550/arxiv.2405.17402",
+      "doi_identity_verified": true,
+      "disposition": "new-canonical-note-doi-verified",
+      "group": "Cited on Skyfall Blog",
+      "topic": "Post-training / Recursive agent execution",
+      "blog_slug": "claude-gpt-arc-agi-vs-business-failure",
+      "review_depth": "abstract-level-by-first-party-sweep",
+      "openreview_id": null,
+      "canonical_relative_path": "papers/skyfall-20261210/PPR-DOI-614235CED262FD53.md",
+      "canonical_note_sha256": "6a8ba13defe4fdc27818824537f3f383f507b06318e7ab130d063bd394a1047e",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/skyfall-20261210/arxiv/batch-00.xml",
+        "api_batch_bytes_sha256": "d3a914de64d4951e0c5e42cae760b2b2c5fb5d60b0c774193dc9164f4f8d21d6",
+        "datacite_path": ".cache/skyfall-20261210/datacite/2405.17402.json",
+        "datacite_sha256": "8bd55210efd482f03e2d3c06508052e2ae7f23ff27c6e77d2985830b51ec76c5",
+        "abs_page_path": ".cache/skyfall-20261210/abs/2405.17402.html",
+        "abs_page_sha256": "b74c5e70e563790e6398076009801880e4d5b3d577bf87398fdeed805e77e7ee",
+        "extracted_full_text_sha256": null
+      }
+    },
+    {
+      "arxiv_id": "2402.15391",
+      "versioned": "2402.15391v1",
+      "paper_id": "PPR-DOI-35BE30533DFC3434",
+      "title": "Genie: Generative Interactive Environments",
+      "authors": [
+        "Jake Bruce",
+        "Michael Dennis",
+        "Ashley Edwards",
+        "Jack Parker-Holder",
+        "Yuge Shi",
+        "Edward Hughes",
+        "Matthew Lai",
+        "Aditi Mavalankar",
+        "Richie Steigerwald",
+        "Chris Apps",
+        "Yusuf Aytar",
+        "Sarah Bechtle",
+        "Feryal Behbahani",
+        "Stephanie Chan",
+        "Nicolas Heess",
+        "Lucy Gonzalez",
+        "Simon Osindero",
+        "Sherjil Ozair",
+        "Scott Reed",
+        "Jingwei Zhang",
+        "Konrad Zolna",
+        "Jeff Clune",
+        "Nando de Freitas",
+        "Satinder Singh",
+        "Tim Rocktäschel"
+      ],
+      "year": 2024,
+      "doi": "10.48550/arxiv.2402.15391",
+      "doi_identity_verified": true,
+      "disposition": "new-canonical-note-doi-verified",
+      "group": "Cited on Skyfall Blog",
+      "topic": "Pre-training / Generative world models",
+      "blog_slug": "pioneering-steps-towards-building-world-models-for-planning-in-enterprise",
+      "review_depth": "abstract-level-by-first-party-sweep",
+      "openreview_id": null,
+      "canonical_relative_path": "papers/skyfall-20261210/PPR-DOI-35BE30533DFC3434.md",
+      "canonical_note_sha256": "036a7f0dd94251a24f4005752ca47ac7836b134e1cd5c19dcc4e1363f47d7175",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/skyfall-20261210/arxiv/batch-00.xml",
+        "api_batch_bytes_sha256": "d3a914de64d4951e0c5e42cae760b2b2c5fb5d60b0c774193dc9164f4f8d21d6",
+        "datacite_path": ".cache/skyfall-20261210/datacite/2402.15391.json",
+        "datacite_sha256": "4af27a8bf21c51b474a0bebde3cc6013d77e2cf78952fd7011a3b947786f66db",
+        "abs_page_path": ".cache/skyfall-20261210/abs/2402.15391.html",
+        "abs_page_sha256": "8a448dbb7077b23137574dcf604651a9d5f40facd29d0427570903e8bd9a94bf",
+        "extracted_full_text_sha256": null
+      }
+    },
+    {
+      "arxiv_id": "2509.10739",
+      "versioned": "2509.10739v2",
+      "paper_id": "PPR-DOI-E9A8AD9D594AE126",
+      "title": "Reasoning Under Uncertainty: Exploring Probabilistic Reasoning Capabilities of LLMs",
+      "authors": [
+        "Mobina Pournemat",
+        "Keivan Rezaei",
+        "Gaurang Sriramanan",
+        "Arman Zarei",
+        "Jiaxiang Fu",
+        "Yang Wang",
+        "Hamid Eghbalzadeh",
+        "Soheil Feizi"
+      ],
+      "year": 2025,
+      "doi": "10.48550/arxiv.2509.10739",
+      "doi_identity_verified": true,
+      "disposition": "new-canonical-note-doi-verified",
+      "group": "Cited on Skyfall Blog",
+      "topic": "Model dynamics and physics / Probabilistic reasoning in LLMs",
+      "blog_slug": "building-the-foundations-of-an-ai-ceo",
+      "review_depth": "abstract-level-by-first-party-sweep",
+      "openreview_id": null,
+      "canonical_relative_path": "papers/skyfall-20261210/PPR-DOI-E9A8AD9D594AE126.md",
+      "canonical_note_sha256": "f85af079b6dd3cd48b8daea87dc813f2f3d4086e3cd16afa949cf2f4ad91d02f",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/skyfall-20261210/arxiv/batch-00.xml",
+        "api_batch_bytes_sha256": "d3a914de64d4951e0c5e42cae760b2b2c5fb5d60b0c774193dc9164f4f8d21d6",
+        "datacite_path": ".cache/skyfall-20261210/datacite/2509.10739.json",
+        "datacite_sha256": "f3efba6825a6d3424f26dccf3db88da92efd40f1bcd9e8f539804b5f58b8ca05",
+        "abs_page_path": ".cache/skyfall-20261210/abs/2509.10739.html",
+        "abs_page_sha256": "4ca33f2fdefbc09fad805cccca1262ad6642d35b47c4e3a413e5ccf31702f72d",
+        "extracted_full_text_sha256": null
+      }
+    }
+  ],
+  "notes_manifest": {
+    "2601.22130": "944e5c85f67584780ded43f06a45a5bb30a4fccb44466d78a8011721fbf8aacb",
+    "2512.09897": "31285c3a7524852edf248595a18cedf084c1723bdae34fe5a5d237560b89ac6f",
+    "2601.18620": "5a9f7758da61d8ba7f68127021c35013cf9da320f355baefb582c71aa7d4dfc3",
+    "2511.15830": "467e46c064097803d40694d9e1f41502ae3dce919af41c00a80afe1f654e1ed4",
+    "2402.10877": "b876c4da1b99c3c318e1e299189c9c5e2fbbe1d824e3508136f803c43634011f",
+    "2504.15785": "fa91dda1298978152873d61642f819849c30a5a3433f301790ce076a0adbb18c",
+    "2510.12088": "d89dc3ddd00ab42df66e0773501f5380f6ed5ec1096a0c0c804d184d1baac692",
+    "2512.24601": "7e87a497425c38a96fb77531a90a05edea3c984abac7a97f698a37bac3cbae62",
+    "2405.17402": "6a8ba13defe4fdc27818824537f3f383f507b06318e7ab130d063bd394a1047e",
+    "2402.15391": "036a7f0dd94251a24f4005752ca47ac7836b134e1cd5c19dcc4e1363f47d7175",
+    "2509.10739": "f85af079b6dd3cd48b8daea87dc813f2f3d4086e3cd16afa949cf2f4ad91d02f"
+  },
+  "url_only_resources": [
+    {
+      "title": "MORPHEUS: A Persistent Enterprise Benchmark for Continual Reinforcement Learning in the Big World",
+      "authors": "Pavan Seshadri, Ankit Kumar, Anish Chhabra, Shashank Tonpekar, Sriram Ganapathi Subramanian, Kaheer Suleman, Sam Pasupalak, Sumit Pasupalak (Skyfall AI)",
+      "venue": "RLC Big Worlds Workshop (OpenReview `31P1VAfLkJ`)",
+      "url": "https://openreview.net/forum?id=31P1VAfLkJ",
+      "pdf_url": "https://openreview.net/pdf?id=31P1VAfLkJ",
+      "blog_url": "https://skyfall.ai/blog/llms-are-not-continual-learners",
+      "platform_url": "https://skyfall.ai/morpheus",
+      "local_capture": "attachments/skyfall-20261210/llms-are-not-continual-learners.txt",
+      "nominated_by_user": true,
+      "id_rule_status": "URL-only (no arXiv ID or DOI; no invented PPR-* ID per Note Creation and ID Rules)",
+      "access_boundary": "OpenReview PDF and API2 returned HTTP 403 / browser-verification anti-bot challenge (`Verifying your browser | OpenReview`), which was NOT bypassed. Summary numbers are sourced strictly from Skyfall's own blog post (`llms-are-not-continual-learners`, frozen locally).",
+      "summary": "Persistent non-resetting enterprise continual RL platform grounded in the Big World Hypothesis (2 tasks: Dynamic Resource Allocation & Scheduling Under Drift × Process-Outbound/Process-Inbound across 3 configuration regimes: normal, EDI failure spike, WMS capacity drop). Skyfall's blog reports that off-the-shelf GPT-5.5 and Gemini 3.1 Pro hold flat reward on Task 1 (0.918 and 0.864 overall, 1.0 adaptation speed — reflecting pre-training coverage rather than policy updates, with persistent 8–13% unrealised reward gaps), while on Task 2 delayed-credit shifts Gemini inbound reward collapses 95% and GPT-5.5 IN exhibits >25-step detection lag and hits zero twice (93–98% unrealised reward), whereas PPO closes 99.3% (Task 1) and 99.96% (Task 2) of the upper-bound gap and the best CRL method halves PPO's adaptation speed (21.8 vs 45.2 steps)."
+    },
+    {
+      "title": "Introducing SKY-001: The First World Model for Engineering",
+      "authors": "Skyfall AI",
+      "venue": "Skyfall AI Technical Blog (2026-10-19; no arXiv/OpenReview paper)",
+      "url": "https://skyfall.ai/blog/introducing-sky-001",
+      "local_capture": "attachments/skyfall-20261210/introducing-sky-001.txt",
+      "nominated_by_user": false,
+      "id_rule_status": "URL-only (blog technical report; no arXiv ID or DOI; no invented PPR-* ID)",
+      "access_boundary": "Frozen blog text only; no peer-reviewed paper or released weights/evals verified here.",
+      "summary": "Hierarchical spatial world model planning directly in visual/geometric space for CAD (image -> hierarchy of assemblies, parts, sketches, and construction operations) and BIM (building outline -> unit layouts -> rooms), maintaining geometric consistency across hundreds to thousands of construction steps."
+    },
+    {
+      "title": "Introducing OpenRCT2: Why can Claude & GPT ace ARC-AGI but fail running a business?",
+      "authors": "Skyfall AI",
+      "venue": "Skyfall AI Technical Blog (2026-03-30; code: https://github.com/Skyfall-Research/OpenRCT2-public)",
+      "url": "https://skyfall.ai/blog/claude-gpt-arc-agi-vs-business-failure",
+      "local_capture": "attachments/skyfall-20261210/claude-gpt-arc-agi-vs-business-failure.txt",
+      "nominated_by_user": false,
+      "id_rule_status": "URL-only (blog technical report & open-source harness; no arXiv ID or DOI; no invented PPR-* ID)",
+      "access_boundary": "Frozen blog text only; no benchmark runs reproduced here.",
+      "summary": "Critiques REPL + recursive LLM methods (citing RLMs `2512.24601` and THREAD `2405.17402`) by testing frontier models on an OpenRCT2 business-management environment: argues trial-and-error REPL loops work in forgiving ARC puzzles but fail under irreversible business risk, spatial reasoning, and long-horizon safety constraints."
+    },
+    {
+      "title": "Introducing Steve (v8.8)",
+      "authors": "Skyfall AI",
+      "venue": "Skyfall AI Technical Blog (2026-11-03; no arXiv/OpenReview paper)",
+      "url": "https://skyfall.ai/blog/introducing-steve",
+      "local_capture": "attachments/skyfall-20261210/introducing-steve.txt",
+      "nominated_by_user": false,
+      "id_rule_status": "URL-only (product/research blog post; no arXiv ID or DOI; no invented PPR-* ID)",
+      "access_boundary": "Frozen blog text only; product announcement without paper benchmarks.",
+      "summary": "Describes Skyfall's multi-function enterprise agent ('Steve') framing business operation as a multi-quarter long-horizon planning problem rather than isolated minutes-to-hours agent subtasks (citing Vending-Bench, METR task-horizon curves, and TheAgentCompany)."
+    }
+  ],
+  "excluded_references": [
+    {
+      "identifier": "arXiv:2412.19808v1",
+      "title": "AI-driven Automation as a Pre-condition for Eudaimonia",
+      "blog_slug": "how-enterprise-world-models-lead-to-eudaimonia-and-global-prosperity",
+      "reason": "Out of technical ML/safety scope (philosophy / future-of-work thesis cited in Skyfall's philosophical essay)."
+    },
+    {
+      "identifier": "arXiv:2502.12769v4",
+      "title": "How Much Do LLMs Hallucinate across Languages? On Multilingual Estimation of LLM Hallucination in the Wild",
+      "blog_slug": "building-the-foundations-of-an-ai-ceo",
+      "reason": "Narrow multilingual hallucination survey cited tangentially as background on LLM unreliability; outside core scope."
+    },
+    {
+      "identifier": "arXiv:2403.18802v4",
+      "title": "Long-form factuality in large language models",
+      "blog_slug": "building-the-foundations-of-an-ai-ceo",
+      "reason": "General open-domain factuality benchmark (SAFE) cited tangentially as background; outside core scope."
+    },
+    {
+      "identifier": "Historical / Non-ML (4 items)",
+      "title": "Turing (1936), Shannon (1948), Dartmouth Proposal (1956), Nature Comms Eng s44172-024-00175-7",
+      "blog_slug": "how-enterprise-world-models-lead-to-eudaimonia-and-global-prosperity",
+      "reason": "Historical/background essay citations rather than current ML/safety research papers."
+    }
+  ],
+  "attachments_manifest_sha256": "a0f0200617f75358830dfc5f04a958628ff9cc750cf6decb98268267d5e654cd",
+  "pre_edit_snapshot_id": "curated-53ddb3448b20580ca3ff08e9",
+  "pre_edit_curated_file_count": 3471,
+  "curated_snapshot": {
+    "file": "generated/curated-snapshot-skyfall-20261210.json",
+    "status": "content-addressed-uncommitted",
+    "id": "curated-ff99d16eadf58345121ecabe"
+  },
+  "curated_snapshot_id": "curated-ff99d16eadf58345121ecabe",
+  "curated_file_count": 3484,
+  "entry_point_diffs": {
+    "papers/README.md": {
+      "added_lines": 7,
+      "removed_lines": 0,
+      "insert_only": true
+    },
+    "syntheses/README.md": {
+      "added_lines": 1,
+      "removed_lines": 0,
+      "insert_only": true
+    },
+    "maps/Literature Map.md": {
+      "added_lines": 1,
+      "removed_lines": 0,
+      "insert_only": true
+    }
+  },
+  "verification": {
+    "verify_vault": {
+      "file_links": 543,
+      "baseline_file_links": 543,
+      "new_missing_count": 0,
+      "missing_set_equal_to_baseline": true,
+      "new_missing": []
+    },
+    "tests": {
+      "total": 62,
+      "failures": 22,
+      "new_failures": [],
+      "failures_all_pre_existing": true
+    },
+    "wikilinks": {
+      "files_checked": 17,
+      "links_checked": 627,
+      "unresolved": 0,
+      "unresolved_list": []
+    },
+    "zero_file_scheme_in_new_md": true,
+    "file_scheme_hits": [],
+    "uniqueness": {
+      "new_notes": 11,
+      "total_vault_arxiv_papers": 3148,
+      "new_duplicates": 0
+    },
+    "disk_free_gib": 87.2
+  },
+  "referenced_note_hashes": {
+    "syntheses/skyfall-20261210/SYN-SKYFALL-WORLD-MODELS-AND-CONTINUAL-RL-20261210.md": "9e49df02c90dc1e9c9791f200d2e7cb6c2059b14905c08b2712ee57068bc01eb",
+    "papers/skyfall-20261210/README.md": "b2afd5f9e3a5c153db7e0504735b1f49f861207916f42e25d4c22c4b718c03c3",
+    "papers/README.md": "d47025aae4c92821a99dc82c2c17c0c1d49b3ba91329bd9d481ea193272a48f8",
+    "syntheses/README.md": "83ae7859775b4a8986e7265bc313674db7b6b6f5205dfe9adc7e5fda9902b468",
+    "maps/Literature Map.md": "d554e4de33248c6bf9595b5a164893bb2dc6b00368bedfa7bb39c77d2b958b29",
+    "maps/Curated Snapshot Receipt Skyfall 20261210.md": "8efcdd08f3530d633284100526df2c942e2ccbc22b256c4f9bffc2e5c4dcd792"
+  }
+}
