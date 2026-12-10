@@ -1,0 +1,55 @@
+{
+ "artifact": "digest.md",
+ "files": {
+  "digest.md": {
+   "sha256": "0784e9e938b474bed8cc48545354aa19632ab1c5989e35f72b3fc2b1d521340a",
+   "bytes": 601902
+  },
+  "annotations.jsonl": {
+   "sha256": "20140f63591c647940ee71420b84d80e6adb0da337c17afdfbe4fc5f9d4cff57",
+   "bytes": 839762
+  },
+  "appendix-shortlist.md": {
+   "sha256": "4db33c09c4b2a469f441da88de1edfc63509638c3805a3db575425ead788afca",
+   "bytes": 348840
+  },
+  "digest-receipt.md": {
+   "sha256": "d0931ac89d8f71bcb62db8066767a74bc932329bdc38bcb0774ef5d252a87f27",
+   "bytes": 3703
+  },
+  "coverage.md": {
+   "sha256": "1577982edf45e4003b933e1af27038a937c8fa4d1481a97f0c0a060c2d154007",
+   "bytes": 2366
+  },
+  "lesswrong-digest.md": {
+   "sha256": "faf732192f1ef9e5599dcf09f5e8569eaa38c2c9c4d9e359b419e1d18d062ab3",
+   "bytes": 58983
+  },
+  "lesswrong-annotations.jsonl": {
+   "sha256": "1b04f7b442a16e4bdc71902c2e9db5348b7d9d0a2aca53e58e6e55f01544bb23",
+   "bytes": 65881
+  }
+ },
+ "copied_from": {
+  "digest.md": "/Users/jonathangorbachev/dev/lit-search-20261130-20261203/stageB/DIGEST.md",
+  "annotations.jsonl": "/Users/jonathangorbachev/dev/lit-search-20261130-20261203/stageB/ANNOTATIONS.jsonl",
+  "appendix-shortlist.md": "/Users/jonathangorbachev/dev/lit-search-20261130-20261203/stageB/APPENDIX-SHORTLIST.md",
+  "digest-receipt.md": "/Users/jonathangorbachev/dev/lit-search-20261130-20261203/stageB/DIGEST-RECEIPT.md",
+  "coverage.md": "/Users/jonathangorbachev/dev/lit-search-20261130-20261203/stageB/COVERAGE.md",
+  "lesswrong-digest.md": "/Users/jonathangorbachev/dev/lit-search-20261204/lesswrong/LESSWRONG-DIGEST-20261130-20261203.md",
+  "lesswrong-annotations.jsonl": "/Users/jonathangorbachev/dev/lit-search-20261204/lesswrong/lw_annotations.jsonl"
+ },
+ "digest_of_record": "stageB/DIGEST.md",
+ "producer": "Antigravity literature-window-digests pipeline (first-party search artifact; 7 topic-scoped domains + LessWrong/Alignment Forum; screening and annotation agent-drafted, parent-verified inside the run); not external literature",
+ "run_directory": "/Users/jonathangorbachev/dev/lit-search-20261130-20261203/",
+ "listing": "November 30–December 3, 2026 topic-scoped arXiv digest (+ 36 LessWrong/Alignment Forum posts for Nov 30–Dec 3, 2026)",
+ "screened_records": 8583,
+ "shortlist": 1613,
+ "annotated": 457,
+ "full_text_reads": 64,
+ "lesswrong_posts": 36,
+ "receipt_of_record": "stageB/DIGEST-RECEIPT.md",
+ "note": "Every file is copied byte-exact; nothing appended, removed, or normalized. Source run directories under /Users/jonathangorbachev/dev/lit-search-* are read-only inputs and were not modified.",
+ "frozen_at_utc": "2026-12-09T23:01:19.990074+00:00",
+ "frozen_by": "subagent (Vault Ingestor 20261130-20261203)"
+}

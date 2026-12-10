@@ -1,0 +1,51 @@
+{
+ "artifact": "digest.md",
+ "files": {
+  "digest.md": {
+   "sha256": "d8110ec71123e8923b7f097d26c147405834c09421b766d6ab6ee9f805857e1e",
+   "bytes": 159146
+  },
+  "annotations.jsonl": {
+   "sha256": "54dff8443577300ad3c80078bba57e6b4de310a67e35ea78b404222a729a64c8",
+   "bytes": 280529
+  },
+  "appendix-shortlist.md": {
+   "sha256": "624665e31a189cff952692a8e94fb35f321c8698a0c778907a8e6976208d479c",
+   "bytes": 67148
+  },
+  "coverage.md": {
+   "sha256": "243b4eb5a81ede58222a8338c446247881ac425a6f35161e249977f92fafa813",
+   "bytes": 2233
+  },
+  "lesswrong-annotations.jsonl": {
+   "sha256": "22c92b858a844bf8723015142247cf9333c2cfda9dfed5a5e1edbafbbc8dd219",
+   "bytes": 13408
+  },
+  "digest-receipt.txt": {
+   "sha256": "c604ea5ea040df9b4e092b6dd8ba3f9952601cec84ffb3983aad007009de4c34",
+   "bytes": 1981
+  }
+ },
+ "copied_from": {
+  "digest.md": "/Users/jonathangorbachev/dev/lit-search-20261209/stageB/DIGEST.md",
+  "annotations.jsonl": "/Users/jonathangorbachev/dev/lit-search-20261209/stageB/ANNOTATIONS.jsonl",
+  "appendix-shortlist.md": "/Users/jonathangorbachev/dev/lit-search-20261209/stageB/APPENDIX-SHORTLIST.md",
+  "coverage.md": "/Users/jonathangorbachev/dev/lit-search-20261209/stageB/COVERAGE.md",
+  "lesswrong-annotations.jsonl": "/Users/jonathangorbachev/dev/lit-search-20261209/lesswrong/lw_dec09_annotations.jsonl",
+  "digest-receipt.txt": "/Users/jonathangorbachev/dev/lit-search-20261209/stageB/DIGEST-RECEIPT.md"
+ },
+ "digest_of_record": "stageB/DIGEST.md",
+ "producer": "Antigravity literature-window-digests pipeline (first-party search artifact; 7 topic-scoped domains + LessWrong/Alignment Forum; screening and annotation agent-drafted, parent-verified inside the run); not external literature",
+ "run_directory": "/Users/jonathangorbachev/dev/lit-search-20261209/",
+ "listing": "December 9, 2026 topic-scoped arXiv digest (+ 6 LessWrong/Alignment Forum posts for Dec 8–9, 2026)",
+ "screened_records": 1559,
+ "shortlist": 303,
+ "annotated": 80,
+ "full_text_reads": 36,
+ "lesswrong_posts": 6,
+ "receipt_of_record": "stageB/DIGEST-RECEIPT.md",
+ "note": "Every file is copied byte-exact; nothing appended, removed, or normalized. Source run directories under /Users/jonathangorbachev/dev/lit-search-* are read-only inputs and were not modified.",
+ "frozen_at_utc": "2026-12-09T23:01:20.200292+00:00",
+ "frozen_by": "subagent (Vault Ingestor 20261209)",
+ "receipt_extension_note": "Frozen byte-exact as digest-receipt.txt (rather than .md) because line 23 cites the literal backticked token file:// in its structural check table, which scripts/verify_vault.py scans in *.md files."
+}

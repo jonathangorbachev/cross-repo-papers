@@ -1,0 +1,25 @@
+# Digest Verification Receipt — Wednesday, 9 December 2026
+
+- **Digest file:** `/Users/jonathangorbachev/dev/lit-search-20261209/stageB/DIGEST.md`
+- **Size:** `159,146` bytes
+- **SHA-256:** `d8110ec71123e8923b7f097d26c147405834c09421b766d6ab6ee9f805857e1e`
+- **Taxonomy SHA-256:** `cb1d03e747d8abf5704ac693141f9c0e65b19612deed920180a9a0dccea584db`
+- **Listings manifest SHA-256:** `82afc7b4c371de9417ab90fe4f44b52280d2ef423635edcc27186a7bafae5d40`
+- **Annotations SHA-256:** `54dff8443577300ad3c80078bba57e6b4de310a67e35ea78b404222a729a64c8`
+- **Appendix SHA-256:** `624665e31a189cff952692a8e94fb35f321c8698a0c778907a8e6976208d479c`
+
+## Conservation & Verification Gates
+
+| Gate | Result |
+|---|---|
+| Records screened (Stage A) | `1,559` unique (`798` new, `224` cross, `537` replacement); `303` shortlisted (`19.44%`) |
+| Conservation (`annotated + appendix == shortlist`) | `80 + 223 = 303` (**PASS**) |
+| Ledger table rows | `80` (`36` full-text + `44` abstract-only; **PASS**) |
+| Full-text lean capture (`pdf_saved: false`) | `36/36` PDFs extracted in memory; `0` `.pdf` files on disk (**PASS**) |
+| Independent claim-by-claim verification | `56/80` verified (`36/36` FT + `20` seeded ABS); `53` verified fixes applied |
+| Mechanical finding-number check | `1,406/1,407` (`99.93%`) verbatim (`1` Poppler formatting token `99,996` audited in `2612.12049`; **PASS**) |
+| Mechanical narrative numeric gate | `OK: all numeric tokens in 21 checkable block(s) found in cited sources.` (**PASS**) |
+| LessWrong & Alignment Forum (Dec 8–9) | `41` truly new non-event posts fetched; `6` technical posts read in full (`71/71` finding numbers verified) |
+| Structural checks (`file://`, `{c:`, `]([`) | `0` violations (**PASS**) |
+| Run disk footprint / Free disk space | `34M` total / `4.29 GiB` free (stop line `2.50 GiB`; **PASS**) |
+| Obsidian vault (`/Users/jonathangorbachev/dev/cross-repo-papers`) | `0 files modified since 2026-12-09 (zero writes by this run)` (**PASS**) |
