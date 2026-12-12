@@ -1,0 +1,2395 @@
+{
+  "receipt_type": "literature-landscape-sweep",
+  "operation_id": "sweep-20261211-saferl",
+  "date": "2026-12-11",
+  "corpus_snapshot": "corpus-92b04db81c08890e2d3e26df",
+  "created_from_corpus": "corpus-92b04db81c08890e2d3e26df",
+  "records_disposition_counts": {
+    "new-canonical-note-doi-verified": 76,
+    "new-canonical-note-arxiv-only": 0,
+    "reused-canonical-note-not-duplicated": 0,
+    "url-only-no-invented-ppr-id": 0
+  },
+  "records": [
+    {
+      "arxiv_id": "1705.10528",
+      "versioned": "1705.10528v1",
+      "paper_id": "PPR-DOI-0D4D4A16D1A28A4E",
+      "title": "Constrained Policy Optimization",
+      "authors": [
+        "Joshua Achiam",
+        "David Held",
+        "Aviv Tamar",
+        "Pieter Abbeel"
+      ],
+      "year": 2017,
+      "track": "Foundations (2017–2025): Core CMDP & Policy Optimization",
+      "venue": "ICML 2017",
+      "summary_line": "Trust-region Constrained Policy Optimization (CPO) with per-update constraint bounds.",
+      "disposition": "new-canonical-note-doi-verified",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261211-saferl/PPR-DOI-0D4D4A16D1A28A4E.md",
+      "canonical_note_sha256": "13e61529373c736d69dab0b699d8da9f82562e341c6bc038ca2b8fe892f67e41",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/sweep-20261211-saferl/arxiv/batch-01.xml",
+        "api_batch_bytes_sha256": "e9c6bc3ab53e43770564b95058ebd73f90603050a67f2dce6e56e26cf07a7a6c",
+        "datacite_path": ".cache/sweep-20261211-saferl/datacite/1705.10528.json",
+        "datacite_sha256": "ad31c45791000d4d15a629f4b6aa44c7c402b44584054ceacf5d09b2478e1a47",
+        "abs_page_path": ".cache/sweep-20261211-saferl/abs/1705.10528.html",
+        "abs_page_sha256": "141f18e845ab112b39f7739bbb21a037a0f9c798a7b9451980c1e82721d3d1a1"
+      }
+    },
+    {
+      "arxiv_id": "1708.08611",
+      "versioned": "1708.08611v2",
+      "paper_id": "PPR-DOI-EE3EAF2E9AA5A9D1",
+      "title": "Safe Reinforcement Learning via Shielding",
+      "authors": [
+        "Mohammed Alshiekh",
+        "Roderick Bloem",
+        "Ruediger Ehlers",
+        "Bettina Könighofer",
+        "Scott Niekum",
+        "Ufuk Topcu"
+      ],
+      "year": 2017,
+      "track": "Foundations (2017–2025): Core CMDP & Policy Optimization",
+      "venue": "AAAI 2018",
+      "summary_line": "Formal-verification reactive shielding guaranteeing temporal-logic safety during RL.",
+      "disposition": "new-canonical-note-doi-verified",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261211-saferl/PPR-DOI-EE3EAF2E9AA5A9D1.md",
+      "canonical_note_sha256": "bd69635436b54fb7ffc09a1d33e5aeb8a231b4fcca2ba3b64f7f663117821246",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/sweep-20261211-saferl/arxiv/batch-01.xml",
+        "api_batch_bytes_sha256": "e9c6bc3ab53e43770564b95058ebd73f90603050a67f2dce6e56e26cf07a7a6c",
+        "datacite_path": ".cache/sweep-20261211-saferl/datacite/1708.08611.json",
+        "datacite_sha256": "098afbd0999c7a7e3f52dc19b4c1cc03f810ee30264ae92284c3cfec90930c0f",
+        "abs_page_path": ".cache/sweep-20261211-saferl/abs/1708.08611.html",
+        "abs_page_sha256": "16e5fbcf5cc9c6a5e4bc63abfb3f50dd4c57904ba6c9c63ad3b5c1e329ae5b7a"
+      }
+    },
+    {
+      "arxiv_id": "1805.07708",
+      "versioned": "1805.07708v1",
+      "paper_id": "PPR-DOI-8757CC10E07D40C8",
+      "title": "A Lyapunov-based Approach to Safe Reinforcement Learning",
+      "authors": [
+        "Yinlam Chow",
+        "Ofir Nachum",
+        "Edgar Duenez-Guzman",
+        "Mohammad Ghavamzadeh"
+      ],
+      "year": 2018,
+      "track": "Foundations (2017–2025): Core CMDP & Policy Optimization",
+      "venue": "NeurIPS 2018",
+      "summary_line": "Lyapunov-based projection and policy iteration guarantees for SafeRL in CMDPs.",
+      "disposition": "new-canonical-note-doi-verified",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261211-saferl/PPR-DOI-8757CC10E07D40C8.md",
+      "canonical_note_sha256": "f6b8d80d96b7aefe27d392c14cc88d980ed4b26e1c92aa6689c747f3c03766b6",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/sweep-20261211-saferl/arxiv/batch-01.xml",
+        "api_batch_bytes_sha256": "e9c6bc3ab53e43770564b95058ebd73f90603050a67f2dce6e56e26cf07a7a6c",
+        "datacite_path": ".cache/sweep-20261211-saferl/datacite/1805.07708.json",
+        "datacite_sha256": "84ad072b8476a3504fb836f007351dcd6cf34bc65888869bab7f9bb6bddd2a15",
+        "abs_page_path": ".cache/sweep-20261211-saferl/abs/1805.07708.html",
+        "abs_page_sha256": "fcc8b797fdbd69e4545331cd986e0b3b0738cb0c189604061e8999316b05b7da"
+      }
+    },
+    {
+      "arxiv_id": "1805.11074",
+      "versioned": "1805.11074v3",
+      "paper_id": "PPR-DOI-7F988B0ED1116519",
+      "title": "Reward Constrained Policy Optimization",
+      "authors": [
+        "Chen Tessler",
+        "Daniel J. Mankowitz",
+        "Shie Mannor"
+      ],
+      "year": 2018,
+      "track": "Foundations (2017–2025): Core CMDP & Policy Optimization",
+      "venue": "ICLR 2019",
+      "summary_line": "Reward Constrained Policy Optimization (RCPO) via two-timescale primal-dual Lagrangian updates.",
+      "disposition": "new-canonical-note-doi-verified",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261211-saferl/PPR-DOI-7F988B0ED1116519.md",
+      "canonical_note_sha256": "c778cf1351c2e92b5ff1691337acabac81384182783e8a1c23dd1826d0c212c1",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/sweep-20261211-saferl/arxiv/batch-01.xml",
+        "api_batch_bytes_sha256": "e9c6bc3ab53e43770564b95058ebd73f90603050a67f2dce6e56e26cf07a7a6c",
+        "datacite_path": ".cache/sweep-20261211-saferl/datacite/1805.11074.json",
+        "datacite_sha256": "b40a9796c99e66b88803ced29ee55edbb27e91f3a9a8f53504d803652626fc8b",
+        "abs_page_path": ".cache/sweep-20261211-saferl/abs/1805.11074.html",
+        "abs_page_sha256": "6781a250f8fd63c7de6f29fe210b36abfae594b0407e207de8959b691c931762"
+      }
+    },
+    {
+      "arxiv_id": "2002.06506",
+      "versioned": "2002.06506v2",
+      "paper_id": "PPR-DOI-EA039E49408DD27E",
+      "title": "First Order Constrained Optimization in Policy Space",
+      "authors": [
+        "Yiming Zhang",
+        "Quan Vuong",
+        "Keith W. Ross"
+      ],
+      "year": 2020,
+      "track": "Foundations (2017–2025): Core CMDP & Policy Optimization",
+      "venue": "NeurIPS 2020",
+      "summary_line": "First Order Constrained Optimization in Policy Space (FOCOPS) avoiding second-order Fisher inversions.",
+      "disposition": "new-canonical-note-doi-verified",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261211-saferl/PPR-DOI-EA039E49408DD27E.md",
+      "canonical_note_sha256": "ad3ff1dc1660ac6db92d8579c4105767f3b9d8b9340782697a41f3ecb34cfe80",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/sweep-20261211-saferl/arxiv/batch-01.xml",
+        "api_batch_bytes_sha256": "e9c6bc3ab53e43770564b95058ebd73f90603050a67f2dce6e56e26cf07a7a6c",
+        "datacite_path": ".cache/sweep-20261211-saferl/datacite/2002.06506.json",
+        "datacite_sha256": "159ec9bdc6866869b50bb62f33fa4e834497aae25c4b6acefa4c55e5269e9b8d",
+        "abs_page_path": ".cache/sweep-20261211-saferl/abs/2002.06506.html",
+        "abs_page_sha256": "8c369699e6889ee34f8b7d6b26d1689be668192a9fa5b6197e7503833c4b85f3"
+      }
+    },
+    {
+      "arxiv_id": "2010.03152",
+      "versioned": "2010.03152v1",
+      "paper_id": "PPR-DOI-9D47A516DE562248",
+      "title": "Projection-Based Constrained Policy Optimization",
+      "authors": [
+        "Tsung-Yen Yang",
+        "Justinian Rosca",
+        "Karthik Narasimhan",
+        "Peter J. Ramadge"
+      ],
+      "year": 2020,
+      "track": "Foundations (2017–2025): Core CMDP & Policy Optimization",
+      "venue": "ICLR 2020",
+      "summary_line": "Projection-Based Constrained Policy Optimization (PCPO) projecting reward updates onto safe policy sets.",
+      "disposition": "new-canonical-note-doi-verified",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261211-saferl/PPR-DOI-9D47A516DE562248.md",
+      "canonical_note_sha256": "3e177b5253e9faae09783bff795769552b16905e5775e508a52131267a5832f7",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/sweep-20261211-saferl/arxiv/batch-01.xml",
+        "api_batch_bytes_sha256": "e9c6bc3ab53e43770564b95058ebd73f90603050a67f2dce6e56e26cf07a7a6c",
+        "datacite_path": ".cache/sweep-20261211-saferl/datacite/2010.03152.json",
+        "datacite_sha256": "fd33655241eed6b3cf3b4280c8d2da721244b1740b12cdbaccdedfcb60adcc39",
+        "abs_page_path": ".cache/sweep-20261211-saferl/abs/2010.03152.html",
+        "abs_page_sha256": "278747632031bedda0fbeacc380158ff615b7a1eab7e9d6ce6d2aa12ab5222f0"
+      }
+    },
+    {
+      "arxiv_id": "2209.07089",
+      "versioned": "2209.07089v2",
+      "paper_id": "PPR-DOI-542070901B7899D4",
+      "title": "Constrained Update Projection Approach to Safe Policy Optimization",
+      "authors": [
+        "Long Yang",
+        "Jiaming Ji",
+        "Juntao Dai",
+        "Linrui Zhang",
+        "Binbin Zhou",
+        "Pengfei Li",
+        "Yaodong Yang",
+        "Gang Pan"
+      ],
+      "year": 2022,
+      "track": "Foundations (2017–2025): Core CMDP & Policy Optimization",
+      "venue": "NeurIPS 2022",
+      "summary_line": "Constrained Update Projection (CUP) generalizing CPO/PCPO with rigorous non-asymptotic bounds.",
+      "disposition": "new-canonical-note-doi-verified",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261211-saferl/PPR-DOI-542070901B7899D4.md",
+      "canonical_note_sha256": "4190ff4027377dff8618a0b456d2264d6832adadc59647c16a544c81bb65d1cf",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/sweep-20261211-saferl/arxiv/batch-01.xml",
+        "api_batch_bytes_sha256": "e9c6bc3ab53e43770564b95058ebd73f90603050a67f2dce6e56e26cf07a7a6c",
+        "datacite_path": ".cache/sweep-20261211-saferl/datacite/2209.07089.json",
+        "datacite_sha256": "37a469724e01e7492e455e23ab91ba038f6fa70910c14608b5b2156aac17230c",
+        "abs_page_path": ".cache/sweep-20261211-saferl/abs/2209.07089.html",
+        "abs_page_sha256": "1c3cbe9ef49311f87c1159724dc106d9f103930148abc6ee68255ac6ff428b0b"
+      }
+    },
+    {
+      "arxiv_id": "2205.10330",
+      "versioned": "2205.10330v5",
+      "paper_id": "PPR-DOI-E13652C13832D1F4",
+      "title": "A Review of Safe Reinforcement Learning: Methods, Theory and Applications",
+      "authors": [
+        "Shangding Gu",
+        "Long Yang",
+        "Yali Du",
+        "Guang Chen",
+        "Florian Walter",
+        "Jun Wang",
+        "Alois Knoll"
+      ],
+      "year": 2022,
+      "track": "Foundations (2017–2025): Core CMDP & Policy Optimization",
+      "venue": "IEEE TPAMI 2024",
+      "summary_line": "Comprehensive SafeRL review unifying methods, theory, benchmarks, and real-world applications.",
+      "disposition": "new-canonical-note-doi-verified",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261211-saferl/PPR-DOI-E13652C13832D1F4.md",
+      "canonical_note_sha256": "bb1e4ee175a398110b68d60008763e0576b483385588793da76f38998caa5677",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/sweep-20261211-saferl/arxiv/batch-01.xml",
+        "api_batch_bytes_sha256": "e9c6bc3ab53e43770564b95058ebd73f90603050a67f2dce6e56e26cf07a7a6c",
+        "datacite_path": ".cache/sweep-20261211-saferl/datacite/2205.10330.json",
+        "datacite_sha256": "384d85dff0a797ebd51ce8b0dbe9794bd5b01d5f3695b59c1086f563763a1e95",
+        "abs_page_path": ".cache/sweep-20261211-saferl/abs/2205.10330.html",
+        "abs_page_sha256": "ef3839b6b298b1c5560d3a08783ec36054d27cfb758dff49c327d0e2ca06a59c"
+      }
+    },
+    {
+      "arxiv_id": "2110.02793",
+      "versioned": "2110.02793v2",
+      "paper_id": "PPR-DOI-FFB3595014FFFC1F",
+      "title": "Multi-Agent Constrained Policy Optimisation",
+      "authors": [
+        "Shangding Gu",
+        "Jakub Grudzien Kuba",
+        "Munning Wen",
+        "Ruiqing Chen",
+        "Ziyan Wang",
+        "Zheng Tian",
+        "Jun Wang",
+        "Alois Knoll",
+        "Yaodong Yang"
+      ],
+      "year": 2021,
+      "track": "Foundations (2017–2025): Benchmarks, World Models, Offline, MARL & Safe-RLHF",
+      "venue": "AAAI/JMLR",
+      "summary_line": "Multi-Agent Constrained Policy Optimisation (MACPO & MAPPO-Lagrangian) for SafeMARL.",
+      "disposition": "new-canonical-note-doi-verified",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261211-saferl/PPR-DOI-FFB3595014FFFC1F.md",
+      "canonical_note_sha256": "618068e0081159f9ac98d2fafccac21a65368cdcda868e834da05e568e33b468",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/sweep-20261211-saferl/arxiv/batch-01.xml",
+        "api_batch_bytes_sha256": "e9c6bc3ab53e43770564b95058ebd73f90603050a67f2dce6e56e26cf07a7a6c",
+        "datacite_path": ".cache/sweep-20261211-saferl/datacite/2110.02793.json",
+        "datacite_sha256": "ba370f4221f1a6dbc4b67590b9b78b9926fc4db53187ed1b7d3497c7230c8e48",
+        "abs_page_path": ".cache/sweep-20261211-saferl/abs/2110.02793.html",
+        "abs_page_sha256": "9daca6581fb70c13cf609bbe1524a4b45c9d0fc3e152a908fe73df233b69f8b7"
+      }
+    },
+    {
+      "arxiv_id": "2305.09304",
+      "versioned": "2305.09304v1",
+      "paper_id": "PPR-DOI-F18D08831363F2CA",
+      "title": "OmniSafe: An Infrastructure for Accelerating Safe Reinforcement Learning Research",
+      "authors": [
+        "Jiaming Ji",
+        "Jiayi Zhou",
+        "Borong Zhang",
+        "Juntao Dai",
+        "Xuehai Pan",
+        "Ruiyang Sun",
+        "Weidong Huang",
+        "Yiran Geng",
+        "Mickel Liu",
+        "Yaodong Yang"
+      ],
+      "year": 2023,
+      "track": "Foundations (2017–2025): Benchmarks, World Models, Offline, MARL & Safe-RLHF",
+      "venue": "JMLR 2024",
+      "summary_line": "OmniSafe unified infrastructure implementing primal, primal-dual, offline, and model-based SafeRL.",
+      "disposition": "new-canonical-note-doi-verified",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261211-saferl/PPR-DOI-F18D08831363F2CA.md",
+      "canonical_note_sha256": "67593f2d3287161bbcb7affc00666ce393788fc75334eb709e5e39c874aae1fa",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/sweep-20261211-saferl/arxiv/batch-01.xml",
+        "api_batch_bytes_sha256": "e9c6bc3ab53e43770564b95058ebd73f90603050a67f2dce6e56e26cf07a7a6c",
+        "datacite_path": ".cache/sweep-20261211-saferl/datacite/2305.09304.json",
+        "datacite_sha256": "ca4837203b5422e967b972bb5305538567ce4eae3d81f23acd6a255b0b28c872",
+        "abs_page_path": ".cache/sweep-20261211-saferl/abs/2305.09304.html",
+        "abs_page_sha256": "efee2672618ffdcdd4901329518a7f90b921e07ff163eda22f697c2acb6d7327"
+      }
+    },
+    {
+      "arxiv_id": "2306.09303",
+      "versioned": "2306.09303v2",
+      "paper_id": "PPR-DOI-1307B2E36D0A668D",
+      "title": "Datasets and Benchmarks for Offline Safe Reinforcement Learning",
+      "authors": [
+        "Zuxin Liu",
+        "Zijian Guo",
+        "Haohong Lin",
+        "Yihang Yao",
+        "Jiacheng Zhu",
+        "Zhepeng Cen",
+        "Hanjiang Hu",
+        "Wenhao Yu",
+        "Tingnan Zhang",
+        "Jie Tan",
+        "Ding Zhao"
+      ],
+      "year": 2023,
+      "track": "Foundations (2017–2025): Benchmarks, World Models, Offline, MARL & Safe-RLHF",
+      "venue": "NeurIPS 2023",
+      "summary_line": "DSRL datasets and benchmarks for Offline Safe Reinforcement Learning.",
+      "disposition": "new-canonical-note-doi-verified",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261211-saferl/PPR-DOI-1307B2E36D0A668D.md",
+      "canonical_note_sha256": "67e2ad7f70e4eb30f89b5e08e31fe3e69d214e1222310b6e816de91465352566",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/sweep-20261211-saferl/arxiv/batch-01.xml",
+        "api_batch_bytes_sha256": "e9c6bc3ab53e43770564b95058ebd73f90603050a67f2dce6e56e26cf07a7a6c",
+        "datacite_path": ".cache/sweep-20261211-saferl/datacite/2306.09303.json",
+        "datacite_sha256": "48ba1c9102f38af4c9a818a91d34bac89408e33937d141f902ba28c839c8e671",
+        "abs_page_path": ".cache/sweep-20261211-saferl/abs/2306.09303.html",
+        "abs_page_sha256": "4e7bcb0fe5ffb016a7d1e80ecb633190a769b18a13dcfc1b612fe086db22ac82"
+      }
+    },
+    {
+      "arxiv_id": "2307.07176",
+      "versioned": "2307.07176v3",
+      "paper_id": "PPR-DOI-BA4D69396E4DEB7E",
+      "title": "SafeDreamer: Safe Reinforcement Learning with World Models",
+      "authors": [
+        "Weidong Huang",
+        "Jiaming Ji",
+        "Chunhe Xia",
+        "Borong Zhang",
+        "Yaodong Yang"
+      ],
+      "year": 2023,
+      "track": "Foundations (2017–2025): Benchmarks, World Models, Offline, MARL & Safe-RLHF",
+      "venue": "ICLR 2024",
+      "summary_line": "SafeDreamer integrating Lagrangian planning and world-model imagination for vision-based SafeRL.",
+      "disposition": "new-canonical-note-doi-verified",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261211-saferl/PPR-DOI-BA4D69396E4DEB7E.md",
+      "canonical_note_sha256": "bb4f46801d175cedaf673df76113be829dfb044f92abb80d8b18f81f636198e1",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/sweep-20261211-saferl/arxiv/batch-01.xml",
+        "api_batch_bytes_sha256": "e9c6bc3ab53e43770564b95058ebd73f90603050a67f2dce6e56e26cf07a7a6c",
+        "datacite_path": ".cache/sweep-20261211-saferl/datacite/2307.07176.json",
+        "datacite_sha256": "7ece265cd7d88d2643a79f15ba2c7c8712fd76238e49f096438e5e80447895bb",
+        "abs_page_path": ".cache/sweep-20261211-saferl/abs/2307.07176.html",
+        "abs_page_sha256": "e19a3de4b156b68b44d82bbcd316d90fe7e3f8eecdd5f2f7803925517c7a782f"
+      }
+    },
+    {
+      "arxiv_id": "2310.12773",
+      "versioned": "2310.12773v1",
+      "paper_id": "PPR-DOI-AC148E6487C61D39",
+      "title": "Safe RLHF: Safe Reinforcement Learning from Human Feedback",
+      "authors": [
+        "Josef Dai",
+        "Xuehai Pan",
+        "Ruiyang Sun",
+        "Jiaming Ji",
+        "Xinbo Xu",
+        "Mickel Liu",
+        "Yizhou Wang",
+        "Yaodong Yang"
+      ],
+      "year": 2023,
+      "track": "Foundations (2017–2025): Benchmarks, World Models, Offline, MARL & Safe-RLHF",
+      "venue": "ICLR 2024",
+      "summary_line": "Safe RLHF decoupling helpfulness reward and harmlessness cost via CMDP Lagrangian LLM post-training.",
+      "disposition": "new-canonical-note-doi-verified",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261211-saferl/PPR-DOI-AC148E6487C61D39.md",
+      "canonical_note_sha256": "2a5049667ece468053f3bef2c0d0cb62b0b8bac4303e02d3f352a7d6bcba9a55",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/sweep-20261211-saferl/arxiv/batch-01.xml",
+        "api_batch_bytes_sha256": "e9c6bc3ab53e43770564b95058ebd73f90603050a67f2dce6e56e26cf07a7a6c",
+        "datacite_path": ".cache/sweep-20261211-saferl/datacite/2310.12773.json",
+        "datacite_sha256": "c6214a22b882c053b264bf6a49d44c535519554d6c2551879b0305dfe4ab480d",
+        "abs_page_path": ".cache/sweep-20261211-saferl/abs/2310.12773.html",
+        "abs_page_sha256": "68901ff5da1a90b01550bdeff24d880a451351b39286156974ef59eb3ade8198"
+      }
+    },
+    {
+      "arxiv_id": "2503.17682",
+      "versioned": "2503.17682v2",
+      "paper_id": "PPR-DOI-CE8E94E926C39E13",
+      "title": "Safe RLHF-V: Safe Reinforcement Learning from Multi-modal Human Feedback",
+      "authors": [
+        "Jiaming Ji",
+        "Xinyu Chen",
+        "Rui Pan",
+        "Conghui Zhang",
+        "Han Zhu",
+        "Jiahao Li",
+        "Donghai Hong",
+        "Boyuan Chen",
+        "Jiayi Zhou",
+        "Kaile Wang",
+        "Juntao Dai",
+        "Chi-Min Chan",
+        "Yida Tang",
+        "Sirui Han",
+        "Yike Guo",
+        "Yaodong Yang"
+      ],
+      "year": 2025,
+      "track": "Foundations (2017–2025): Benchmarks, World Models, Offline, MARL & Safe-RLHF",
+      "venue": "2025",
+      "summary_line": "Safe RLHF-V extending dual-preference CMDP safety alignment to multimodal VLMs (BeaverTails-V).",
+      "disposition": "new-canonical-note-doi-verified",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261211-saferl/PPR-DOI-CE8E94E926C39E13.md",
+      "canonical_note_sha256": "441a5ba26306e7273766743610c7eda4370fbbdd2115348cca2475c7c7018275",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/sweep-20261211-saferl/arxiv/batch-01.xml",
+        "api_batch_bytes_sha256": "e9c6bc3ab53e43770564b95058ebd73f90603050a67f2dce6e56e26cf07a7a6c",
+        "datacite_path": ".cache/sweep-20261211-saferl/datacite/2503.17682.json",
+        "datacite_sha256": "fc5e46a738a612c204a9417ce50a0c64aedee83e206c252a8e3054fa14185da5",
+        "abs_page_path": ".cache/sweep-20261211-saferl/abs/2503.17682.html",
+        "abs_page_sha256": "1ca1d7adfe87f3f30c552f0c61147b6bfd57c9f81229adac2bc932107779e20e"
+      }
+    },
+    {
+      "arxiv_id": "2401.14758",
+      "versioned": "2401.14758v2",
+      "paper_id": "PPR-DOI-B046C657DD249C21",
+      "title": "Off-Policy Primal-Dual Safe Reinforcement Learning",
+      "authors": [
+        "Zifan Wu",
+        "Bo Tang",
+        "Qian Lin",
+        "Chao Yu",
+        "Shangqin Mao",
+        "Qianlong Xie",
+        "Xingxing Wang",
+        "Dong Wang"
+      ],
+      "year": 2024,
+      "track": "Foundations (2017–2025): Benchmarks, World Models, Offline, MARL & Safe-RLHF",
+      "venue": "ICLR 2024",
+      "summary_line": "Off-policy primal-dual SafeRL bridging sample efficiency and constrained optimization.",
+      "disposition": "new-canonical-note-doi-verified",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261211-saferl/PPR-DOI-B046C657DD249C21.md",
+      "canonical_note_sha256": "0b8cdd106969b174ebf0e99254de882c6ff98da024f0b93e2ea23751c5343ad1",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/sweep-20261211-saferl/arxiv/batch-01.xml",
+        "api_batch_bytes_sha256": "e9c6bc3ab53e43770564b95058ebd73f90603050a67f2dce6e56e26cf07a7a6c",
+        "datacite_path": ".cache/sweep-20261211-saferl/datacite/2401.14758.json",
+        "datacite_sha256": "d90b53cb56501d6483e13b962cee3800fa7e2fb92f6a453979e97dcc1fa978f9",
+        "abs_page_path": ".cache/sweep-20261211-saferl/abs/2401.14758.html",
+        "abs_page_sha256": "d42b41e53c09613aaf004abf5aef53824027c19f99e310681e88d48bc70b67e2"
+      }
+    },
+    {
+      "arxiv_id": "2405.11718",
+      "versioned": "2405.11718v2",
+      "paper_id": "PPR-DOI-4C02B4FC60EEBD9D",
+      "title": "Feasibility Consistent Representation Learning for Safe Reinforcement Learning",
+      "authors": [
+        "Zhepeng Cen",
+        "Yihang Yao",
+        "Zuxin Liu",
+        "Ding Zhao"
+      ],
+      "year": 2024,
+      "track": "Foundations (2017–2025): Benchmarks, World Models, Offline, MARL & Safe-RLHF",
+      "venue": "ICML 2024",
+      "summary_line": "Feasibility-consistent representation learning preserving safe-set structure in latent states.",
+      "disposition": "new-canonical-note-doi-verified",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261211-saferl/PPR-DOI-4C02B4FC60EEBD9D.md",
+      "canonical_note_sha256": "46296a52c9e24fcc07a9534c859c44e48e134657630652e6aef89818d9724bdb",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/sweep-20261211-saferl/arxiv/batch-01.xml",
+        "api_batch_bytes_sha256": "e9c6bc3ab53e43770564b95058ebd73f90603050a67f2dce6e56e26cf07a7a6c",
+        "datacite_path": ".cache/sweep-20261211-saferl/datacite/2405.11718.json",
+        "datacite_sha256": "fb9c8f5d9605342d763ab204f94b52edcb0753abb8a53fd99945ed01dfc1fb35",
+        "abs_page_path": ".cache/sweep-20261211-saferl/abs/2405.11718.html",
+        "abs_page_sha256": "fa0249212ea44f412e8f5671d8d02e79179d59391a27a1ad644f87c0a86bd5e1"
+      }
+    },
+    {
+      "arxiv_id": "2405.13863",
+      "versioned": "2405.13863v2",
+      "paper_id": "PPR-DOI-05BC9F93D84D0A9C",
+      "title": "Dynamic Model Predictive Shielding for Provably Safe Reinforcement Learning",
+      "authors": [
+        "Arko Banerjee",
+        "Kia Rahmani",
+        "Joydeep Biswas",
+        "Isil Dillig"
+      ],
+      "year": 2024,
+      "track": "Foundations (2017–2025): Benchmarks, World Models, Offline, MARL & Safe-RLHF",
+      "venue": "NeurIPS 2024",
+      "summary_line": "Dynamic Model Predictive Shielding for provably safe RL.",
+      "disposition": "new-canonical-note-doi-verified",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261211-saferl/PPR-DOI-05BC9F93D84D0A9C.md",
+      "canonical_note_sha256": "0fe7c832829fb19d3bff78ec2aab662b211e638cc848fd6b05825d870b36cc16",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/sweep-20261211-saferl/arxiv/batch-01.xml",
+        "api_batch_bytes_sha256": "e9c6bc3ab53e43770564b95058ebd73f90603050a67f2dce6e56e26cf07a7a6c",
+        "datacite_path": ".cache/sweep-20261211-saferl/datacite/2405.13863.json",
+        "datacite_sha256": "f45a113bbeecbf446f0a79a9673d03fc56f7ea8d28b006ebedc5771cbc52c9b7",
+        "abs_page_path": ".cache/sweep-20261211-saferl/abs/2405.13863.html",
+        "abs_page_sha256": "c696f54e9dfcc7903f388e62875c9ed35ab71af1b1e7fa134468fdcabd72f9dc"
+      }
+    },
+    {
+      "arxiv_id": "2406.16782",
+      "versioned": "2406.16782v1",
+      "paper_id": "PPR-DOI-FE9AEEE646980205",
+      "title": "Confidence Aware Inverse Constrained Reinforcement Learning",
+      "authors": [
+        "Sriram Ganapathi Subramanian",
+        "Guiliang Liu",
+        "Mohammed Elmahgiubi",
+        "Kasra Rezaee",
+        "Pascal Poupart"
+      ],
+      "year": 2024,
+      "track": "Foundations (2017–2025): Benchmarks, World Models, Offline, MARL & Safe-RLHF",
+      "venue": "ICML 2024",
+      "summary_line": "Confidence-aware Inverse Constrained RL for inferring unknown safety constraints from demonstrations.",
+      "disposition": "new-canonical-note-doi-verified",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261211-saferl/PPR-DOI-FE9AEEE646980205.md",
+      "canonical_note_sha256": "0832c8ee71c5f36faabfa82ca084e43865a2b1cdd4ae83e57273986990f4516c",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/sweep-20261211-saferl/arxiv/batch-01.xml",
+        "api_batch_bytes_sha256": "e9c6bc3ab53e43770564b95058ebd73f90603050a67f2dce6e56e26cf07a7a6c",
+        "datacite_path": ".cache/sweep-20261211-saferl/datacite/2406.16782.json",
+        "datacite_sha256": "73c7cf52acf41fc4c61d3009ae35642e4467f369bf8ce41cac513e3c7f229ade",
+        "abs_page_path": ".cache/sweep-20261211-saferl/abs/2406.16782.html",
+        "abs_page_sha256": "da7d2c2fbc17866ceff43fff2a177e8ea0f7e9e90b4e5b76265cf14888e811bc"
+      }
+    },
+    {
+      "arxiv_id": "2503.07671",
+      "versioned": "2503.07671v3",
+      "paper_id": "PPR-DOI-A851C0F884903248",
+      "title": "Probabilistic Shielding for Safe Reinforcement Learning",
+      "authors": [
+        "Edwin Hamel-De le Court",
+        "Francesco Belardinelli",
+        "Alexander W. Goodall"
+      ],
+      "year": 2025,
+      "track": "Foundations (2017–2025): Benchmarks, World Models, Offline, MARL & Safe-RLHF",
+      "venue": "AAAI 2025",
+      "summary_line": "Probabilistic shielding for SafeRL under stochastic transitions.",
+      "disposition": "new-canonical-note-doi-verified",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261211-saferl/PPR-DOI-A851C0F884903248.md",
+      "canonical_note_sha256": "6b9c80bb696149fc1a71d90ba2b242417ae3f6c3135bb2324b535795271e126e",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/sweep-20261211-saferl/arxiv/batch-01.xml",
+        "api_batch_bytes_sha256": "e9c6bc3ab53e43770564b95058ebd73f90603050a67f2dce6e56e26cf07a7a6c",
+        "datacite_path": ".cache/sweep-20261211-saferl/datacite/2503.07671.json",
+        "datacite_sha256": "d0c79b857c2ed8eb16862993b2d4246cc0304638132083586cc7cc41825d3c3b",
+        "abs_page_path": ".cache/sweep-20261211-saferl/abs/2503.07671.html",
+        "abs_page_sha256": "1a46f34bb7da2ea825fe0bf9192c3b03e46a2f66275bd3aadda2ba9f8df6422b"
+      }
+    },
+    {
+      "arxiv_id": "2503.08241",
+      "versioned": "2503.08241v1",
+      "paper_id": "PPR-DOI-FBBB5A2355837DD0",
+      "title": "HASARD: A Benchmark for Vision-Based Safe Reinforcement Learning in Embodied Agents",
+      "authors": [
+        "Tristan Tomilin",
+        "Meng Fang",
+        "Mykola Pechenizkiy"
+      ],
+      "year": 2025,
+      "track": "Foundations (2017–2025): Benchmarks, World Models, Offline, MARL & Safe-RLHF",
+      "venue": "ICLR 2025",
+      "summary_line": "HASARD benchmark for vision-based SafeRL in embodied agents.",
+      "disposition": "new-canonical-note-doi-verified",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261211-saferl/PPR-DOI-FBBB5A2355837DD0.md",
+      "canonical_note_sha256": "060c5775e42d2c7128ab3b85bf9e33bee595f38a93b97ad90b1656c3b238cd78",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/sweep-20261211-saferl/arxiv/batch-01.xml",
+        "api_batch_bytes_sha256": "e9c6bc3ab53e43770564b95058ebd73f90603050a67f2dce6e56e26cf07a7a6c",
+        "datacite_path": ".cache/sweep-20261211-saferl/datacite/2503.08241.json",
+        "datacite_sha256": "86c29b1e4ae9c5c13e1dea4b25e9ef16f5ad75af2ebae7b65b50864dc793a9c0",
+        "abs_page_path": ".cache/sweep-20261211-saferl/abs/2503.08241.html",
+        "abs_page_sha256": "9dc4a509a286312e75e9c06a2a232a111bcf30a65e3a9d396d4ac5fa9785e70d"
+      }
+    },
+    {
+      "arxiv_id": "2505.15138",
+      "versioned": "2505.15138v2",
+      "paper_id": "PPR-DOI-189CA6A214FCE3D3",
+      "title": "Global Convergence for Average Reward Constrained MDPs with Primal-Dual Actor Critic Algorithm",
+      "authors": [
+        "Yang Xu",
+        "Swetha Ganesh",
+        "Washim Uddin Mondal",
+        "Qinbo Bai",
+        "Vaneet Aggarwal"
+      ],
+      "year": 2025,
+      "track": "Foundations (2017–2025): Benchmarks, World Models, Offline, MARL & Safe-RLHF",
+      "venue": "NeurIPS 2025",
+      "summary_line": "Global convergence for average-reward CMDPs with primal-dual actor-critic algorithms.",
+      "disposition": "new-canonical-note-doi-verified",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261211-saferl/PPR-DOI-189CA6A214FCE3D3.md",
+      "canonical_note_sha256": "0926f2c2b5c0c66cc6802a20a27fd194afa8dca70840b669bfa89c820a0826b2",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/sweep-20261211-saferl/arxiv/batch-02.xml",
+        "api_batch_bytes_sha256": "9ea0c182e18c5dbc1a26bd419ecb533c864c008c0dfaed7c53029a4d0881926f",
+        "datacite_path": ".cache/sweep-20261211-saferl/datacite/2505.15138.json",
+        "datacite_sha256": "ceee6324f55de2b36d4b9d54c26309addc65ab49c320cf2efe0ebcd9e22d531c",
+        "abs_page_path": ".cache/sweep-20261211-saferl/abs/2505.15138.html",
+        "abs_page_sha256": "78dde61d3bd20ba82b414b353339a17b8f2850059279c4e7b108c95f99bccd38"
+      }
+    },
+    {
+      "arxiv_id": "2508.02159",
+      "versioned": "2508.02159v2",
+      "paper_id": "PPR-DOI-1C32684C9471031A",
+      "title": "PIGDreamer: Privileged Information Guided World Models for Safe Partially Observable Reinforcement Learning",
+      "authors": [
+        "Dongchi Huang",
+        "Jiaqi Wang",
+        "Yang Li",
+        "Chunhe Xia",
+        "Tianle Zhang",
+        "Kaige Zhang"
+      ],
+      "year": 2025,
+      "track": "Foundations (2017–2025): Benchmarks, World Models, Offline, MARL & Safe-RLHF",
+      "venue": "ICML 2025",
+      "summary_line": "PIGDreamer using privileged-information world models for safe partially observable RL.",
+      "disposition": "new-canonical-note-doi-verified",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261211-saferl/PPR-DOI-1C32684C9471031A.md",
+      "canonical_note_sha256": "2f6d4435a4ff39393d066022585d2029693e598bec9a998b0e8846ddbac02c0b",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/sweep-20261211-saferl/arxiv/batch-02.xml",
+        "api_batch_bytes_sha256": "9ea0c182e18c5dbc1a26bd419ecb533c864c008c0dfaed7c53029a4d0881926f",
+        "datacite_path": ".cache/sweep-20261211-saferl/datacite/2508.02159.json",
+        "datacite_sha256": "2e5f1ce1e01f431f31714ca698c502b6c9e39137513891b7d71203ddca83830f",
+        "abs_page_path": ".cache/sweep-20261211-saferl/abs/2508.02159.html",
+        "abs_page_sha256": "4d9fcb64ec3d809a7a9be0a3a13155d500c06a0b47c332210dcacde817e5ddf5"
+      }
+    },
+    {
+      "arxiv_id": "2605.11694",
+      "versioned": "2605.11694v2",
+      "paper_id": "PPR-DOI-56652AAC04CC25DC",
+      "title": "Augmented Lagrangian Method for Last-Iterate Convergence for Constrained MDPs",
+      "authors": [
+        "Michael Lu",
+        "Max Qiushi Lin",
+        "Mo Chen",
+        "Sharan Vaswani"
+      ],
+      "year": 2026,
+      "track": "Track A (2026): CMDP Theory, Last-Iterate Convergence & Parallelism",
+      "venue": "NeurIPS 2026",
+      "summary_line": "Augmented Lagrangian method proving single last-iterate policy convergence in discounted CMDPs.",
+      "disposition": "new-canonical-note-doi-verified",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261211-saferl/PPR-DOI-56652AAC04CC25DC.md",
+      "canonical_note_sha256": "962abaf47733c9ad23cc57bbd907d9a28a5d8aae437bcaa96736b2e771957400",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/sweep-20261211-saferl/arxiv/batch-02.xml",
+        "api_batch_bytes_sha256": "9ea0c182e18c5dbc1a26bd419ecb533c864c008c0dfaed7c53029a4d0881926f",
+        "datacite_path": ".cache/sweep-20261211-saferl/datacite/2605.11694.json",
+        "datacite_sha256": "504c94856ba5508c4f16f195a974ad3638cd0c3d86201b745021cbd46a8df57f",
+        "abs_page_path": ".cache/sweep-20261211-saferl/abs/2605.11694.html",
+        "abs_page_sha256": "8cdda21efa31fff5c108c6f569d251ff4c65507286679aa703f06322075798b1"
+      }
+    },
+    {
+      "arxiv_id": "2610.26256",
+      "versioned": "2610.26256v1",
+      "paper_id": "PPR-DOI-5AD6863010B84D5B",
+      "title": "LOCU: Lowdin-Orthogonalized Constraint Updates for Multi-Constraint Policy Optimization",
+      "authors": [
+        "Joonyoung Lim",
+        "Younghwan Yoo"
+      ],
+      "year": 2026,
+      "track": "Track A (2026): CMDP Theory, Last-Iterate Convergence & Parallelism",
+      "venue": "NeurIPS 2026",
+      "summary_line": "LOCU Löwdin-orthogonalized constraint updates resolving multi-constraint gradient interference.",
+      "disposition": "new-canonical-note-doi-verified",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261211-saferl/PPR-DOI-5AD6863010B84D5B.md",
+      "canonical_note_sha256": "d388d0aa269e6aa000980dc92d58111547fb4cd6da5a2712ae85a43214437dff",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/sweep-20261211-saferl/arxiv/batch-02.xml",
+        "api_batch_bytes_sha256": "9ea0c182e18c5dbc1a26bd419ecb533c864c008c0dfaed7c53029a4d0881926f",
+        "datacite_path": ".cache/sweep-20261211-saferl/datacite/2610.26256.json",
+        "datacite_sha256": "6bc048eb77a5d46ee673ac2a769eef243524145a1f5fa2db64b83777c2702617",
+        "abs_page_path": ".cache/sweep-20261211-saferl/abs/2610.26256.html",
+        "abs_page_sha256": "4649ce158901f5b6e623307b39093f14ba761eb300ba8a061df9d324ab45664a"
+      }
+    },
+    {
+      "arxiv_id": "2611.21471",
+      "versioned": "2611.21471v1",
+      "paper_id": "PPR-DOI-65CE7E9AAB7E3F41",
+      "title": "Subprocess-Constrained Markov Decision Processes",
+      "authors": [
+        "Jiarui Gan",
+        "Debmalya Mandal"
+      ],
+      "year": 2026,
+      "track": "Track A (2026): CMDP Theory, Last-Iterate Convergence & Parallelism",
+      "venue": "NeurIPS 2026",
+      "summary_line": "Subprocess-Constrained MDPs (S-CMDPs) requiring feasibility after every reachable history.",
+      "disposition": "new-canonical-note-doi-verified",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261211-saferl/PPR-DOI-65CE7E9AAB7E3F41.md",
+      "canonical_note_sha256": "f94f54c002db56a12ce873dcf4e51cbf318bdd46aebe1566bee01634277f2278",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/sweep-20261211-saferl/arxiv/batch-02.xml",
+        "api_batch_bytes_sha256": "9ea0c182e18c5dbc1a26bd419ecb533c864c008c0dfaed7c53029a4d0881926f",
+        "datacite_path": ".cache/sweep-20261211-saferl/datacite/2611.21471.json",
+        "datacite_sha256": "a2f847531cacc0c5bf97c8596e4e8b6f45ab7717371cd76f9d958296001e824b",
+        "abs_page_path": ".cache/sweep-20261211-saferl/abs/2611.21471.html",
+        "abs_page_sha256": "bc08c0c740536db3d59686600590acaaf25a6e7b0007435c88c20d6aec1c62ac"
+      }
+    },
+    {
+      "arxiv_id": "2610.30756",
+      "versioned": "2610.30756v1",
+      "paper_id": "PPR-DOI-596DE39187B6A5D6",
+      "title": "Primal-Dual Representation Learning for Low-Rank Constrained MDPs",
+      "authors": [
+        "Chenhao Zhou",
+        "Chao Zhang",
+        "Wensong Bai",
+        "Hanbin Zhao",
+        "Hui Qian"
+      ],
+      "year": 2026,
+      "track": "Track A (2026): CMDP Theory, Last-Iterate Convergence & Parallelism",
+      "venue": "NeurIPS 2026",
+      "summary_line": "Primal-dual representation learning for low-rank continuous-state CMDPs.",
+      "disposition": "new-canonical-note-doi-verified",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261211-saferl/PPR-DOI-596DE39187B6A5D6.md",
+      "canonical_note_sha256": "bca0199ba32558ec746d094efe0ec624a407202e5450d171785f30647c6268db",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/sweep-20261211-saferl/arxiv/batch-02.xml",
+        "api_batch_bytes_sha256": "9ea0c182e18c5dbc1a26bd419ecb533c864c008c0dfaed7c53029a4d0881926f",
+        "datacite_path": ".cache/sweep-20261211-saferl/datacite/2610.30756.json",
+        "datacite_sha256": "8bb69172461c98348289daf47fb5ccf55283921554cb07739ab79beae47c7a80",
+        "abs_page_path": ".cache/sweep-20261211-saferl/abs/2610.30756.html",
+        "abs_page_sha256": "15ebedab07a8ea4a35330792176b69ebfbeb02adf16eaed1b479ab41ff25d1b6"
+      }
+    },
+    {
+      "arxiv_id": "2611.08273",
+      "versioned": "2611.08273v1",
+      "paper_id": "PPR-DOI-289ADE96B2B9CDC9",
+      "title": "Accelerating Safe Reinforcement Learning with Massive Parallelism",
+      "authors": [
+        "Joonyoung Lim",
+        "Younghwan Yoo"
+      ],
+      "year": 2026,
+      "track": "Track A (2026): CMDP Theory, Last-Iterate Convergence & Parallelism",
+      "venue": "NeurIPS 2026",
+      "summary_line": "Reconciling episode-level CMDP constraints with short-rollout massively parallel GPU RL.",
+      "disposition": "new-canonical-note-doi-verified",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261211-saferl/PPR-DOI-289ADE96B2B9CDC9.md",
+      "canonical_note_sha256": "d30f712eabd45a52f8a2b6867fa228bde374575899b39a1fbc0b849e8bbf369f",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/sweep-20261211-saferl/arxiv/batch-02.xml",
+        "api_batch_bytes_sha256": "9ea0c182e18c5dbc1a26bd419ecb533c864c008c0dfaed7c53029a4d0881926f",
+        "datacite_path": ".cache/sweep-20261211-saferl/datacite/2611.08273.json",
+        "datacite_sha256": "5f0b7d7d114ee1acc97485e8e28b7b94273a11f5fd230ae9bc9d08f88b971eb3",
+        "abs_page_path": ".cache/sweep-20261211-saferl/abs/2611.08273.html",
+        "abs_page_sha256": "3f70592cb37cc9b34d11747a4f1f80abfe2d524702a02ea7ed106843942da0c3"
+      }
+    },
+    {
+      "arxiv_id": "2606.14415",
+      "versioned": "2606.14415v1",
+      "paper_id": "PPR-DOI-C313AFD00786996A",
+      "title": "CSPO: Constraint-Sensitive Policy Optimization for Safe Reinforcement Learning",
+      "authors": [
+        "Ayoub Belouadah",
+        "Sylvain Kubler",
+        "Yves Le Traon"
+      ],
+      "year": 2026,
+      "track": "Track A (2026): CMDP Theory, Last-Iterate Convergence & Parallelism",
+      "venue": "ICML 2026 Spotlight",
+      "summary_line": "CSPO Constraint-Sensitive Policy Optimization reducing primal-dual delay and oscillation.",
+      "disposition": "new-canonical-note-doi-verified",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261211-saferl/PPR-DOI-C313AFD00786996A.md",
+      "canonical_note_sha256": "8f565fbe6b2558c208448aea45c053ee0477ed2dc225b13572065b9d39c6018b",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/sweep-20261211-saferl/arxiv/batch-02.xml",
+        "api_batch_bytes_sha256": "9ea0c182e18c5dbc1a26bd419ecb533c864c008c0dfaed7c53029a4d0881926f",
+        "datacite_path": ".cache/sweep-20261211-saferl/datacite/2606.14415.json",
+        "datacite_sha256": "53dffaf82bf2462b883b3ef549b5d45d346bfa3dc972c7881af5ee7d964ca94f",
+        "abs_page_path": ".cache/sweep-20261211-saferl/abs/2606.14415.html",
+        "abs_page_sha256": "41099518c65bd5e375e566b7ebf413cf4bc0c180bcad9656884304caac757a28"
+      }
+    },
+    {
+      "arxiv_id": "2605.11535",
+      "versioned": "2605.11535v1",
+      "paper_id": "PPR-DOI-045B6544B38D1D82",
+      "title": "Primal-Dual Policy Optimization for Linear CMDPs with Adversarial Losses",
+      "authors": [
+        "Kihyun Yu",
+        "Seoungbin Bae",
+        "Dabeen Lee"
+      ],
+      "year": 2026,
+      "track": "Track A (2026): CMDP Theory, Last-Iterate Convergence & Parallelism",
+      "venue": "ICLR 2026",
+      "summary_line": "Primal-dual policy optimization for linear CMDPs under adversarially changing losses.",
+      "disposition": "new-canonical-note-doi-verified",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261211-saferl/PPR-DOI-045B6544B38D1D82.md",
+      "canonical_note_sha256": "be077874cc405c17ae50de1effbca7d52f525b68446f473ba01a425d3e74a6dc",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/sweep-20261211-saferl/arxiv/batch-02.xml",
+        "api_batch_bytes_sha256": "9ea0c182e18c5dbc1a26bd419ecb533c864c008c0dfaed7c53029a4d0881926f",
+        "datacite_path": ".cache/sweep-20261211-saferl/datacite/2605.11535.json",
+        "datacite_sha256": "9f570abdbd5c7279d6cb3ae11a526eb7056677ceb5cb92ee9cf0efe02341c892",
+        "abs_page_path": ".cache/sweep-20261211-saferl/abs/2605.11535.html",
+        "abs_page_sha256": "3fe99dddf211d0f0fc2f191693a42fa875c55beaa104c60db40896cb90afe0ed"
+      }
+    },
+    {
+      "arxiv_id": "2612.09261",
+      "versioned": "2612.09261v1",
+      "paper_id": "PPR-DOI-C24F4665683E5E58",
+      "title": "A Minimax Theory for Strictly Feasible Reinforcement Learning in Factored CMDPs",
+      "authors": [
+        "Chenbei Lu"
+      ],
+      "year": 2026,
+      "track": "Track A (2026): CMDP Theory, Last-Iterate Convergence & Parallelism",
+      "venue": "AAAI 2027 (Dec 2026)",
+      "summary_line": "Minimax sample-complexity theory for strictly feasible RL in factored CMDPs.",
+      "disposition": "new-canonical-note-doi-verified",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261211-saferl/PPR-DOI-C24F4665683E5E58.md",
+      "canonical_note_sha256": "fb27a3d3ef3b364d694c23a7358b209d67de09333bbc92a249c80bbb688dfcde",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/sweep-20261211-saferl/arxiv/batch-02.xml",
+        "api_batch_bytes_sha256": "9ea0c182e18c5dbc1a26bd419ecb533c864c008c0dfaed7c53029a4d0881926f",
+        "datacite_path": ".cache/sweep-20261211-saferl/datacite/2612.09261.json",
+        "datacite_sha256": "905a5cf3d449d809740b75cab3f5e1ab042baebb2fd83ee3d0732eb8428d2a4c",
+        "abs_page_path": ".cache/sweep-20261211-saferl/abs/2612.09261.html",
+        "abs_page_sha256": "fda42fbdbc77d4542ed64fe6182aed4e01c3f77cf42defe5ce40cba334fe8b34"
+      }
+    },
+    {
+      "arxiv_id": "2602.15076",
+      "versioned": "2602.15076v1",
+      "paper_id": "PPR-DOI-D1812C177052BAEA",
+      "title": "Near-Optimal Sample Complexity for Online Constrained MDPs",
+      "authors": [
+        "Chang Liu",
+        "Yunfan Li",
+        "Lin F. Yang"
+      ],
+      "year": 2026,
+      "track": "Track A (2026): CMDP Theory, Last-Iterate Convergence & Parallelism",
+      "venue": "2026 preprint",
+      "summary_line": "Near-optimal sample complexity bounds for online Constrained MDPs.",
+      "disposition": "new-canonical-note-doi-verified",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261211-saferl/PPR-DOI-D1812C177052BAEA.md",
+      "canonical_note_sha256": "6f6c4d8a04d267bb92b649da9fe97a51762e83b454d000f54bc7ccdb18bb6257",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/sweep-20261211-saferl/arxiv/batch-02.xml",
+        "api_batch_bytes_sha256": "9ea0c182e18c5dbc1a26bd419ecb533c864c008c0dfaed7c53029a4d0881926f",
+        "datacite_path": ".cache/sweep-20261211-saferl/datacite/2602.15076.json",
+        "datacite_sha256": "a9a1effb4bb5b053e4bd8336e2e3c0b6eb78efe5df1d04fad803de43125b93a4",
+        "abs_page_path": ".cache/sweep-20261211-saferl/abs/2602.15076.html",
+        "abs_page_sha256": "a6bbb63999bb4cb1345fb542f3a4a34af42882f8795a58c11d611ccfde051c8d"
+      }
+    },
+    {
+      "arxiv_id": "2610.23788",
+      "versioned": "2610.23788v1",
+      "paper_id": "PPR-DOI-601277B36EDDE1D2",
+      "title": "Parametric Resonance in Primal-Dual Learning for Slowly Non-Stationary Constrained MDPs",
+      "authors": [
+        "Maxime Baelde"
+      ],
+      "year": 2026,
+      "track": "Track A (2026): CMDP Theory, Last-Iterate Convergence & Parallelism",
+      "venue": "2026 preprint",
+      "summary_line": "Parametric resonance analysis of two-timescale primal-dual learning in slowly non-stationary CMDPs.",
+      "disposition": "new-canonical-note-doi-verified",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261211-saferl/PPR-DOI-601277B36EDDE1D2.md",
+      "canonical_note_sha256": "0186964410b4678654bc75dc1d080024c5211a5d58777d2ad14ad32a0e6cad23",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/sweep-20261211-saferl/arxiv/batch-02.xml",
+        "api_batch_bytes_sha256": "9ea0c182e18c5dbc1a26bd419ecb533c864c008c0dfaed7c53029a4d0881926f",
+        "datacite_path": ".cache/sweep-20261211-saferl/datacite/2610.23788.json",
+        "datacite_sha256": "6af4198fb18a3fc82283679cc1493898695df53181a4d8cacef21f691a6eaefb",
+        "abs_page_path": ".cache/sweep-20261211-saferl/abs/2610.23788.html",
+        "abs_page_sha256": "43be0557c183d893773fa06f18a2461a2fc8fcd35d6050bf754ba54e4928d1bb"
+      }
+    },
+    {
+      "arxiv_id": "2610.12420",
+      "versioned": "2610.12420v1",
+      "paper_id": "PPR-DOI-B5EA28FF5FCFD337",
+      "title": "A Unified Bellman Operator for Safety-Critical Reinforcement Learning",
+      "authors": [
+        "Nishanth Arun Rao",
+        "Royina Karegoudra Jayanth",
+        "Benjamin Eysenbach",
+        "Jaime Fernández Fisac"
+      ],
+      "year": 2026,
+      "track": "Track A (2026): CMDP Theory, Last-Iterate Convergence & Parallelism",
+      "venue": "2026 preprint",
+      "summary_line": "Unified Bellman operator bridging hard safety filters and soft CMDP learning.",
+      "disposition": "new-canonical-note-doi-verified",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261211-saferl/PPR-DOI-B5EA28FF5FCFD337.md",
+      "canonical_note_sha256": "ef402ec190edbfa8eb445e6afc541836dabd02cf1c8569149d6b63e531accdb2",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/sweep-20261211-saferl/arxiv/batch-02.xml",
+        "api_batch_bytes_sha256": "9ea0c182e18c5dbc1a26bd419ecb533c864c008c0dfaed7c53029a4d0881926f",
+        "datacite_path": ".cache/sweep-20261211-saferl/datacite/2610.12420.json",
+        "datacite_sha256": "1650035627bb9eea99d5e2252c52873f1e760bd04ba7576ce1b8a4dae988fb48",
+        "abs_page_path": ".cache/sweep-20261211-saferl/abs/2610.12420.html",
+        "abs_page_sha256": "35b11f007866042f26223d14697cd7e8648bcc165a1782491b81a1f33e01a1e0"
+      }
+    },
+    {
+      "arxiv_id": "2606.10228",
+      "versioned": "2606.10228v1",
+      "paper_id": "PPR-DOI-5A12B98780E0EFAD",
+      "title": "SHAPO: Sharpness-Aware Policy Optimization for Safe Exploration",
+      "authors": [
+        "Kaustubh Mani",
+        "Yann Pequignot",
+        "Vincent Mai",
+        "Liam Paull"
+      ],
+      "year": 2026,
+      "track": "Track B (2026): Zero-Violation Exploration, Tail-Risk & Distribution Shift",
+      "venue": "ICLR 2026",
+      "summary_line": "SHAPO sharpness-aware policy optimization using parameter sensitivity as epistemic uncertainty for safe exploration.",
+      "disposition": "new-canonical-note-doi-verified",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261211-saferl/PPR-DOI-5A12B98780E0EFAD.md",
+      "canonical_note_sha256": "e1ebb52294868243288e4f2b3f7948ba14a1ee38284df7b2c9722aa0ea1e2add",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/sweep-20261211-saferl/arxiv/batch-02.xml",
+        "api_batch_bytes_sha256": "9ea0c182e18c5dbc1a26bd419ecb533c864c008c0dfaed7c53029a4d0881926f",
+        "datacite_path": ".cache/sweep-20261211-saferl/datacite/2606.10228.json",
+        "datacite_sha256": "502464f0c954f2755ff2ceb2b329f77d003a8dd293faeac60793a6848949a4a1",
+        "abs_page_path": ".cache/sweep-20261211-saferl/abs/2606.10228.html",
+        "abs_page_sha256": "69d1103c24fc5a1a8e2b2b90365fa11de26b53659025669cbb85be2ca8a770e5"
+      }
+    },
+    {
+      "arxiv_id": "2603.23889",
+      "versioned": "2603.23889v1",
+      "paper_id": "PPR-DOI-C7E658B02FB3D18F",
+      "title": "Off-Policy Safe Reinforcement Learning with Constrained Optimistic Exploration",
+      "authors": [
+        "Guopeng Li",
+        "Matthijs T. J. Spaan",
+        "Julian F. P. Kooij"
+      ],
+      "year": 2026,
+      "track": "Track B (2026): Zero-Violation Exploration, Tail-Risk & Distribution Shift",
+      "venue": "ICLR 2026",
+      "summary_line": "Off-policy SafeRL with constrained optimistic exploration reducing training violations.",
+      "disposition": "new-canonical-note-doi-verified",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261211-saferl/PPR-DOI-C7E658B02FB3D18F.md",
+      "canonical_note_sha256": "0f5669d13ff160061d06247e02ba90d36263811f16ac12a19f709c40dc2706ae",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/sweep-20261211-saferl/arxiv/batch-02.xml",
+        "api_batch_bytes_sha256": "9ea0c182e18c5dbc1a26bd419ecb533c864c008c0dfaed7c53029a4d0881926f",
+        "datacite_path": ".cache/sweep-20261211-saferl/datacite/2603.23889.json",
+        "datacite_sha256": "dd7513b03f65c9f6ea53202dbd9a9190457bf68583c5ca70dad4338e30143e90",
+        "abs_page_path": ".cache/sweep-20261211-saferl/abs/2603.23889.html",
+        "abs_page_sha256": "ca08d096f8af49455161eb2265b28c2300ea849d1d68ef376d5ee3b1725c06ea"
+      }
+    },
+    {
+      "arxiv_id": "2610.39409",
+      "versioned": "2610.39409v1",
+      "paper_id": "PPR-DOI-860961FEFD5E295D",
+      "title": "Safe Multi-Objective Reinforcement Learning: Zero Constraint Violation and Primal-Averaging Convergence",
+      "authors": [
+        "Chenxi Li",
+        "Yao Shu",
+        "Siyang Gao",
+        "Shuang Qiu",
+        "Guangxin Jiang"
+      ],
+      "year": 2026,
+      "track": "Track B (2026): Zero-Violation Exploration, Tail-Risk & Distribution Shift",
+      "venue": "2026 preprint",
+      "summary_line": "Safe Multi-Objective RL guaranteeing zero constraint violation for cumulative and stepwise constraints.",
+      "disposition": "new-canonical-note-doi-verified",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261211-saferl/PPR-DOI-860961FEFD5E295D.md",
+      "canonical_note_sha256": "f350ecebfe1331dd2a6b244917228cb3a03310b135364a6f1e411eb07251e9da",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/sweep-20261211-saferl/arxiv/batch-02.xml",
+        "api_batch_bytes_sha256": "9ea0c182e18c5dbc1a26bd419ecb533c864c008c0dfaed7c53029a4d0881926f",
+        "datacite_path": ".cache/sweep-20261211-saferl/datacite/2610.39409.json",
+        "datacite_sha256": "bccfe56e0ae7e56a7922ba79dea463ad5a102f8d105533a0f9e645ecd1bbe6ac",
+        "abs_page_path": ".cache/sweep-20261211-saferl/abs/2610.39409.html",
+        "abs_page_sha256": "8c406295f65a82e9b6ac304194a632d3b675f6861c4f9491a7e6fd13eee61d84"
+      }
+    },
+    {
+      "arxiv_id": "2609.30856",
+      "versioned": "2609.30856v2",
+      "paper_id": "PPR-DOI-4991258FD023E42A",
+      "title": "Learning Chance-Constrained MDPs with Bellman Distributional Certificates",
+      "authors": [
+        "Chenbei Lu",
+        "Hongyu Yi"
+      ],
+      "year": 2026,
+      "track": "Track B (2026): Zero-Violation Exploration, Tail-Risk & Distribution Shift",
+      "venue": "NeurIPS 2026",
+      "summary_line": "Learning Chance-Constrained MDPs via Bellman distributional certificates.",
+      "disposition": "new-canonical-note-doi-verified",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261211-saferl/PPR-DOI-4991258FD023E42A.md",
+      "canonical_note_sha256": "b6b0c899034a8b182ff5e481dd27e00c4a2dec3006742e0bfdcbce1d8dbd0b60",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/sweep-20261211-saferl/arxiv/batch-02.xml",
+        "api_batch_bytes_sha256": "9ea0c182e18c5dbc1a26bd419ecb533c864c008c0dfaed7c53029a4d0881926f",
+        "datacite_path": ".cache/sweep-20261211-saferl/datacite/2609.30856.json",
+        "datacite_sha256": "6dec54650385ef773b61f6e4df97407565fdaa0f1b4b8d254e2b262827212787",
+        "abs_page_path": ".cache/sweep-20261211-saferl/abs/2609.30856.html",
+        "abs_page_sha256": "7b9869b61b9189c675baac1d32d17ef232de211ac07e5d91928e5be19281720d"
+      }
+    },
+    {
+      "arxiv_id": "2607.13175",
+      "versioned": "2607.13175v1",
+      "paper_id": "PPR-DOI-48F637358FBA8835",
+      "title": "SteinGate: Tail-Sensitive Safe Reinforcement Learning via Stein Discrepancy",
+      "authors": [
+        "Yassine Chemingui",
+        "Chenhua Fan",
+        "Honghao Wei",
+        "Janardhan Rao Doppa"
+      ],
+      "year": 2026,
+      "track": "Track B (2026): Zero-Violation Exploration, Tail-Risk & Distribution Shift",
+      "venue": "UAI 2026",
+      "summary_line": "SteinGate boundary-aware distributional tail-safety certificate via Stein discrepancy.",
+      "disposition": "new-canonical-note-doi-verified",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261211-saferl/PPR-DOI-48F637358FBA8835.md",
+      "canonical_note_sha256": "63c156f4502c4eeb6c45d5e9701223a7194cb1915706b4a08d6e084d1b48c869",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/sweep-20261211-saferl/arxiv/batch-02.xml",
+        "api_batch_bytes_sha256": "9ea0c182e18c5dbc1a26bd419ecb533c864c008c0dfaed7c53029a4d0881926f",
+        "datacite_path": ".cache/sweep-20261211-saferl/datacite/2607.13175.json",
+        "datacite_sha256": "9ab539cd0501a218610ee6a1407d38baf4ffba0e2e0049306fea85d537620527",
+        "abs_page_path": ".cache/sweep-20261211-saferl/abs/2607.13175.html",
+        "abs_page_sha256": "ca9a87b37638893f533bb64a4f1691f2067fc7478b5c70efe9f771e4ce0f8782"
+      }
+    },
+    {
+      "arxiv_id": "2601.12008",
+      "versioned": "2601.12008v1",
+      "paper_id": "PPR-DOI-A53CAFD73E256C87",
+      "title": "Extreme Value Policy Optimization for Safe Reinforcement Learning",
+      "authors": [
+        "Shiqing Gao",
+        "Yihang Zhou",
+        "Shuai Shao",
+        "Haoyu Luo",
+        "Yiheng Bing",
+        "Jiaxin Ding",
+        "Luoyi Fu",
+        "Xinbing Wang"
+      ],
+      "year": 2026,
+      "track": "Track B (2026): Zero-Violation Exploration, Tail-Risk & Distribution Shift",
+      "venue": "ICML 2025 / Jan 2026",
+      "summary_line": "Extreme Value Policy Optimization bounding rare catastrophic tail costs in SafeRL.",
+      "disposition": "new-canonical-note-doi-verified",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261211-saferl/PPR-DOI-A53CAFD73E256C87.md",
+      "canonical_note_sha256": "9dd764f96ac7517a7bc6bf7566bb6625418b7dc876f1be4a491a263719f1ad46",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/sweep-20261211-saferl/arxiv/batch-02.xml",
+        "api_batch_bytes_sha256": "9ea0c182e18c5dbc1a26bd419ecb533c864c008c0dfaed7c53029a4d0881926f",
+        "datacite_path": ".cache/sweep-20261211-saferl/datacite/2601.12008.json",
+        "datacite_sha256": "631a8f114db2b5903becb487f090026c2b0892661a8872e27e05a3e1a5125c4d",
+        "abs_page_path": ".cache/sweep-20261211-saferl/abs/2601.12008.html",
+        "abs_page_sha256": "7f43bfe1d012f7edb8b59ac747489054fdc6c61bf486d9aa01787a7a73d766af"
+      }
+    },
+    {
+      "arxiv_id": "2610.09508",
+      "versioned": "2610.09508v1",
+      "paper_id": "PPR-DOI-EAF6F4E322A1E7E4",
+      "title": "Safe on Average, Unsafe in the Tail: When Is the Episodic-Cost Tail Controllable?",
+      "authors": [
+        "Samuel Tetteh",
+        "Cody Fleming"
+      ],
+      "year": 2026,
+      "track": "Track B (2026): Zero-Violation Exploration, Tail-Risk & Distribution Shift",
+      "venue": "2026 preprint",
+      "summary_line": "Characterizing when mean-safe CMDP policies hide heavy episodic-cost tails and when tails are controllable.",
+      "disposition": "new-canonical-note-doi-verified",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261211-saferl/PPR-DOI-EAF6F4E322A1E7E4.md",
+      "canonical_note_sha256": "5438c7c20a8fca69c077744b892536c825a17f58040e8d2c74378bb42674f25a",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/sweep-20261211-saferl/arxiv/batch-02.xml",
+        "api_batch_bytes_sha256": "9ea0c182e18c5dbc1a26bd419ecb533c864c008c0dfaed7c53029a4d0881926f",
+        "datacite_path": ".cache/sweep-20261211-saferl/datacite/2610.09508.json",
+        "datacite_sha256": "565414151fc7ff8e69c7aaddbeddf345b8d8ea35824e14f08cee83257d65c8a6",
+        "abs_page_path": ".cache/sweep-20261211-saferl/abs/2610.09508.html",
+        "abs_page_sha256": "880dd9ec8c246975d65efde342d77737e0efc25d9c163a63e03f1466c37af7a9"
+      }
+    },
+    {
+      "arxiv_id": "2601.21094",
+      "versioned": "2601.21094v2",
+      "paper_id": "PPR-DOI-C61DCD0961377E74",
+      "title": "Safety Generalization Under Distribution Shift in Safe Reinforcement Learning: A Diabetes Testbed",
+      "authors": [
+        "Minjae Kwon",
+        "Josephine Lamp",
+        "Lu Feng"
+      ],
+      "year": 2026,
+      "track": "Track B (2026): Zero-Violation Exploration, Tail-Risk & Distribution Shift",
+      "venue": "ICML 2026",
+      "summary_line": "Benchmarking whether SafeRL training guarantees generalize under deployment distribution shift (diabetes testbed).",
+      "disposition": "new-canonical-note-doi-verified",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261211-saferl/PPR-DOI-C61DCD0961377E74.md",
+      "canonical_note_sha256": "1ffca93ed5f4b9fb55dcb7c5a3bc36ce4438cc35baae689503eb4b09b0e25e0a",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/sweep-20261211-saferl/arxiv/batch-03.xml",
+        "api_batch_bytes_sha256": "7fc1791a4d45f214aae44d9b4fad85050a286890c1d81279099dd30986fc469c",
+        "datacite_path": ".cache/sweep-20261211-saferl/datacite/2601.21094.json",
+        "datacite_sha256": "0b9b007588d781a2c95d8166acffd649d46cf0d425fa85442d32be0d09fc675e",
+        "abs_page_path": ".cache/sweep-20261211-saferl/abs/2601.21094.html",
+        "abs_page_sha256": "81347961dec8c89fa6471851f869e4f940dee9c5e087fa22124217bc9f438e45"
+      }
+    },
+    {
+      "arxiv_id": "2607.21646",
+      "versioned": "2607.21646v1",
+      "paper_id": "PPR-DOI-89EC59A4F798BE29",
+      "title": "Adjustment Speed as a Safety Constraint for Nonstationary Reinforcement Learning",
+      "authors": [
+        "Timothy Tomashevskiy"
+      ],
+      "year": 2026,
+      "track": "Track B (2026): Zero-Violation Exploration, Tail-Risk & Distribution Shift",
+      "venue": "2026 preprint",
+      "summary_line": "Formulating recovery-horizon adjustment speed as an explicit safety constraint under nonstationarity.",
+      "disposition": "new-canonical-note-doi-verified",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261211-saferl/PPR-DOI-89EC59A4F798BE29.md",
+      "canonical_note_sha256": "e7044bab45c8aeee9baa78fa2db0dc65de5ae1872a5c1f4831b5a80255affa63",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/sweep-20261211-saferl/arxiv/batch-03.xml",
+        "api_batch_bytes_sha256": "7fc1791a4d45f214aae44d9b4fad85050a286890c1d81279099dd30986fc469c",
+        "datacite_path": ".cache/sweep-20261211-saferl/datacite/2607.21646.json",
+        "datacite_sha256": "b0e541443a97e76e3275f7e7b0207ba7dca8c0afe3070aa66c3144d79e10a87a",
+        "abs_page_path": ".cache/sweep-20261211-saferl/abs/2607.21646.html",
+        "abs_page_sha256": "14a001b8e800bda4a308c7443b9ba91b832d87b24fe14cb650196acdbe6374ee"
+      }
+    },
+    {
+      "arxiv_id": "2605.22207",
+      "versioned": "2605.22207v1",
+      "paper_id": "PPR-DOI-8EEFADA94DBC4DD4",
+      "title": "Kernel-Based Safe Exploration in Deep Reinforcement Learning",
+      "authors": [
+        "Rupak Majumdar",
+        "Nikhil Singh",
+        "Sadegh Soudjani"
+      ],
+      "year": 2026,
+      "track": "Track B (2026): Zero-Violation Exploration, Tail-Risk & Distribution Shift",
+      "venue": "L4DC 2026",
+      "summary_line": "Kernel-based barrier function learning for safe exploration in deep RL.",
+      "disposition": "new-canonical-note-doi-verified",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261211-saferl/PPR-DOI-8EEFADA94DBC4DD4.md",
+      "canonical_note_sha256": "97f2a11e35835029b4cb7f25afa4949dd8d9033a66e27a32f3358c5b46dd8bb4",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/sweep-20261211-saferl/arxiv/batch-03.xml",
+        "api_batch_bytes_sha256": "7fc1791a4d45f214aae44d9b4fad85050a286890c1d81279099dd30986fc469c",
+        "datacite_path": ".cache/sweep-20261211-saferl/datacite/2605.22207.json",
+        "datacite_sha256": "81b8f863245a6f1f35b7c6f80c085386c29e61e4a15086730ca8459930b0a089",
+        "abs_page_path": ".cache/sweep-20261211-saferl/abs/2605.22207.html",
+        "abs_page_sha256": "987cad80a8092b5cfc674bc24149dfaa912446b8dd25c68c47fdb862c9b11009"
+      }
+    },
+    {
+      "arxiv_id": "2609.33337",
+      "versioned": "2609.33337v2",
+      "paper_id": "PPR-DOI-CA6EE69225605E2D",
+      "title": "Safe Score Matching: Diffusion Policies with Hamilton-Jacobi Reachability for Online Safe Reinforcement Learning",
+      "authors": [
+        "Boyang Li",
+        "Matthew Kim",
+        "Sylvia Lee Herbert"
+      ],
+      "year": 2026,
+      "track": "Track C (2026): CBFs, HJ Reachability, Shielding, Diffusion & World Models",
+      "venue": "NeurIPS 2026",
+      "summary_line": "Safe Score Matching combining diffusion policies with Hamilton-Jacobi reachability for online SafeRL.",
+      "disposition": "new-canonical-note-doi-verified",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261211-saferl/PPR-DOI-CA6EE69225605E2D.md",
+      "canonical_note_sha256": "07b6d06f98860c498710779360867e3311888dc073ee520e6368a0b784651cfe",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/sweep-20261211-saferl/arxiv/batch-03.xml",
+        "api_batch_bytes_sha256": "7fc1791a4d45f214aae44d9b4fad85050a286890c1d81279099dd30986fc469c",
+        "datacite_path": ".cache/sweep-20261211-saferl/datacite/2609.33337.json",
+        "datacite_sha256": "c2b4810d422ea57459523cdbc73798e7908fc77ac73f03c965e9103cf1a4db08",
+        "abs_page_path": ".cache/sweep-20261211-saferl/abs/2609.33337.html",
+        "abs_page_sha256": "3c817882c2c4b5264e6bc6c0161e3bd6a7320605e992c5bdc24f34debe224327"
+      }
+    },
+    {
+      "arxiv_id": "2602.08054",
+      "versioned": "2602.08054v3",
+      "paper_id": "PPR-DOI-D86425613E1A9DA9",
+      "title": "EpiFlow: Bridging Safety and Performance in Offline Reinforcement Learning via Epigraph-Guided Flow Matching",
+      "authors": [
+        "Manan Tayal",
+        "Mumuksh Tayal",
+        "Ravi Prakash"
+      ],
+      "year": 2026,
+      "track": "Track C (2026): CBFs, HJ Reachability, Shielding, Diffusion & World Models",
+      "venue": "NeurIPS 2026",
+      "summary_line": "EpiFlow epigraph-guided flow matching bridging safety and performance in offline RL.",
+      "disposition": "new-canonical-note-doi-verified",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261211-saferl/PPR-DOI-D86425613E1A9DA9.md",
+      "canonical_note_sha256": "f70543acfdbbe86443077ce0bbbee79f64e8a328867c3cb4fc5e550dffcc551a",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/sweep-20261211-saferl/arxiv/batch-03.xml",
+        "api_batch_bytes_sha256": "7fc1791a4d45f214aae44d9b4fad85050a286890c1d81279099dd30986fc469c",
+        "datacite_path": ".cache/sweep-20261211-saferl/datacite/2602.08054.json",
+        "datacite_sha256": "04ee16c7a17bc028d3b3cd969f5beeff26928daa92e732f326ec6b7402dece9d",
+        "abs_page_path": ".cache/sweep-20261211-saferl/abs/2602.08054.html",
+        "abs_page_sha256": "521a4d568737698b9c3c762051d78a13bb9199f30cdca6ce9d28359b9bd5f98e"
+      }
+    },
+    {
+      "arxiv_id": "2608.21175",
+      "versioned": "2608.21175v2",
+      "paper_id": "PPR-DOI-396C2502EBE73CAE",
+      "title": "SRL-MPC: Shape-Aware Reinforcement Learned Model Predictive Control",
+      "authors": [
+        "Ruihua Han",
+        "Rui Gao",
+        "Zhe Liu",
+        "Xinyi Wang",
+        "Chang Chen",
+        "Shuai Wang",
+        "Qi Hao",
+        "Jia Pan",
+        "Hengshuang Zhao"
+      ],
+      "year": 2026,
+      "track": "Track C (2026): CBFs, HJ Reachability, Shielding, Diffusion & World Models",
+      "venue": "NeurIPS 2026",
+      "summary_line": "SRL-MPC shape-aware reinforcement-learned MPC for safe crowd/multi-robot navigation.",
+      "disposition": "new-canonical-note-doi-verified",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261211-saferl/PPR-DOI-396C2502EBE73CAE.md",
+      "canonical_note_sha256": "a86b26293041fb3f33ab7bb6d5d2b22bf5be45ce12acb3890094536bf26c1f87",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/sweep-20261211-saferl/arxiv/batch-03.xml",
+        "api_batch_bytes_sha256": "7fc1791a4d45f214aae44d9b4fad85050a286890c1d81279099dd30986fc469c",
+        "datacite_path": ".cache/sweep-20261211-saferl/datacite/2608.21175.json",
+        "datacite_sha256": "0e0935fe50258d8ec393623f47850d1996f26ad031abfdaf932f55648ecf3102",
+        "abs_page_path": ".cache/sweep-20261211-saferl/abs/2608.21175.html",
+        "abs_page_sha256": "86e400a6d6bf2424bc7a5a33823cf72dc1758274dc938f33bc5782dc529decb6"
+      }
+    },
+    {
+      "arxiv_id": "2606.20698",
+      "versioned": "2606.20698v2",
+      "paper_id": "PPR-DOI-B8525FD0F2E88D72",
+      "title": "SafeDojo: Safe Reinforcement Learning for VLA via Interactive World Model",
+      "authors": [
+        "Kai Tang",
+        "Peidong Jia",
+        "Zhong Chu",
+        "Jiajun Cao",
+        "Jixian Wu",
+        "Bohua Zhang",
+        "Rui Ma",
+        "Fangyuan Zhao",
+        "Sixiang Chen",
+        "Yichen Guo",
+        "Xiaowei Chi",
+        "Chun-Kai Fan",
+        "Kevin Zhang",
+        "Jinchang Xu",
+        "Fubing Yang",
+        "Weishi Mi",
+        "Xiaozhu Ju",
+        "Jian Tang",
+        "Shanghang Zhang"
+      ],
+      "year": 2026,
+      "track": "Track C (2026): CBFs, HJ Reachability, Shielding, Diffusion & World Models",
+      "venue": "CoRL 2026",
+      "summary_line": "SafeDojo safe RL for Vision-Language-Action models via interactive world models.",
+      "disposition": "new-canonical-note-doi-verified",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261211-saferl/PPR-DOI-B8525FD0F2E88D72.md",
+      "canonical_note_sha256": "09c0ee3b68c02af9e59ec49535d4b5bff914cdd3b4fe1290709040690837e669",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/sweep-20261211-saferl/arxiv/batch-03.xml",
+        "api_batch_bytes_sha256": "7fc1791a4d45f214aae44d9b4fad85050a286890c1d81279099dd30986fc469c",
+        "datacite_path": ".cache/sweep-20261211-saferl/datacite/2606.20698.json",
+        "datacite_sha256": "717eb73a3d36fee41f6dfb4dd399f2f9cdd29e72c436ff0b344a690bce726dfa",
+        "abs_page_path": ".cache/sweep-20261211-saferl/abs/2606.20698.html",
+        "abs_page_sha256": "612a64d2817939c7d27863e84541160b81c4d4a224f2845e3e3a4f15b844d138"
+      }
+    },
+    {
+      "arxiv_id": "2609.23896",
+      "versioned": "2609.23896v2",
+      "paper_id": "PPR-DOI-231DBCD4C95B26D0",
+      "title": "BarrierFormer: Transformer-Guided Predictive Barrier Enforcement for Safe Robot Control",
+      "authors": [
+        "Anandsingh Chauhan",
+        "Kunal Garg"
+      ],
+      "year": 2026,
+      "track": "Track C (2026): CBFs, HJ Reachability, Shielding, Diffusion & World Models",
+      "venue": "CoRL 2026",
+      "summary_line": "BarrierFormer transformer-guided multi-step predictive barrier enforcement replacing myopic CBFs.",
+      "disposition": "new-canonical-note-doi-verified",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261211-saferl/PPR-DOI-231DBCD4C95B26D0.md",
+      "canonical_note_sha256": "8a7a09c81e72a8aa6aeb74e648620fb0268d995479029bb917a0f61a9f1af9a6",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/sweep-20261211-saferl/arxiv/batch-03.xml",
+        "api_batch_bytes_sha256": "7fc1791a4d45f214aae44d9b4fad85050a286890c1d81279099dd30986fc469c",
+        "datacite_path": ".cache/sweep-20261211-saferl/datacite/2609.23896.json",
+        "datacite_sha256": "4cf99653e0bf73015045ad45d4cdfca2db9eb03a30a76c4448b048ceee061ac8",
+        "abs_page_path": ".cache/sweep-20261211-saferl/abs/2609.23896.html",
+        "abs_page_sha256": "4477bc0b02bbd013e6966792e1a8f8cb1201ae6050f31f97af7ce8c31dde7263"
+      }
+    },
+    {
+      "arxiv_id": "2612.06244",
+      "versioned": "2612.06244v1",
+      "paper_id": "PPR-DOI-73A07608CB5A02CE",
+      "title": "How and Why to Train Your Control Barrier-Value Function",
+      "authors": [
+        "Manuel Hess",
+        "Matthew Kim",
+        "Dylan Hirsch",
+        "Azra Begzadic",
+        "Jorge Cortes",
+        "Soeren Hohmann",
+        "Sylvia Herbert"
+      ],
+      "year": 2026,
+      "track": "Track C (2026): CBFs, HJ Reachability, Shielding, Diffusion & World Models",
+      "venue": "2026 preprint",
+      "summary_line": "Diagnosing CBF-QP infeasibility/slack drift and training Control Barrier-Value Functions.",
+      "disposition": "new-canonical-note-doi-verified",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261211-saferl/PPR-DOI-73A07608CB5A02CE.md",
+      "canonical_note_sha256": "e90da3d3a4e6e3b914b5478b92092889d006c1dcc1db504c6030d718b1ed1f1f",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/sweep-20261211-saferl/arxiv/batch-03.xml",
+        "api_batch_bytes_sha256": "7fc1791a4d45f214aae44d9b4fad85050a286890c1d81279099dd30986fc469c",
+        "datacite_path": ".cache/sweep-20261211-saferl/datacite/2612.06244.json",
+        "datacite_sha256": "9eae9bfad75f29fc67bad0d6e0281bcc9e59b9a58baa1d6122ef80b5ffa09584",
+        "abs_page_path": ".cache/sweep-20261211-saferl/abs/2612.06244.html",
+        "abs_page_sha256": "5360f5bb8274a1baf42af295f57c47787dc0444b58b89b5ef744e0d1d5455c42"
+      }
+    },
+    {
+      "arxiv_id": "2612.00249",
+      "versioned": "2612.00249v1",
+      "paper_id": "PPR-DOI-5D106744C199EBBC",
+      "title": "Recoverability-Constrained Reach-Avoid Reinforcement Learning (R3L)",
+      "authors": [
+        "George Nehma",
+        "Madhur Tiwari"
+      ],
+      "year": 2026,
+      "track": "Track C (2026): CBFs, HJ Reachability, Shielding, Diffusion & World Models",
+      "venue": "2026 preprint",
+      "summary_line": "R3L recoverability-constrained reach-avoid reinforcement learning.",
+      "disposition": "new-canonical-note-doi-verified",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261211-saferl/PPR-DOI-5D106744C199EBBC.md",
+      "canonical_note_sha256": "eee58ac52c568e5f570fe5a5895f6b23b8427e9dcafed44de381998313990381",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/sweep-20261211-saferl/arxiv/batch-03.xml",
+        "api_batch_bytes_sha256": "7fc1791a4d45f214aae44d9b4fad85050a286890c1d81279099dd30986fc469c",
+        "datacite_path": ".cache/sweep-20261211-saferl/datacite/2612.00249.json",
+        "datacite_sha256": "9818ab32aef38cf61121819a52fe4c42602ba0b305d82ecee41ce046b5e539c1",
+        "abs_page_path": ".cache/sweep-20261211-saferl/abs/2612.00249.html",
+        "abs_page_sha256": "18946077492a605a552aa40b81d375ae50fdf124065423cf0ad2ef672d4aefc1"
+      }
+    },
+    {
+      "arxiv_id": "2602.12444",
+      "versioned": "2602.12444v3",
+      "paper_id": "PPR-DOI-6BC9624A5DA2A6A9",
+      "title": "Safe Reinforcement Learning via Recovery-based Shielding with Gaussian Process Dynamics Models",
+      "authors": [
+        "Alexander W. Goodall",
+        "Francesco Belardinelli"
+      ],
+      "year": 2026,
+      "track": "Track C (2026): CBFs, HJ Reachability, Shielding, Diffusion & World Models",
+      "venue": "AAMAS 2026",
+      "summary_line": "Recovery-based shielding with Gaussian Process dynamics models for unknown nonlinear systems.",
+      "disposition": "new-canonical-note-doi-verified",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261211-saferl/PPR-DOI-6BC9624A5DA2A6A9.md",
+      "canonical_note_sha256": "4de907b3f5c5819c6b4669bacdc6d2e7d36e4090242b379597268f36a27ce5ef",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/sweep-20261211-saferl/arxiv/batch-03.xml",
+        "api_batch_bytes_sha256": "7fc1791a4d45f214aae44d9b4fad85050a286890c1d81279099dd30986fc469c",
+        "datacite_path": ".cache/sweep-20261211-saferl/datacite/2602.12444.json",
+        "datacite_sha256": "5a71e9c216663d701399ef201a01ea46a0773c060ebe5bd8efd272741439e833",
+        "abs_page_path": ".cache/sweep-20261211-saferl/abs/2602.12444.html",
+        "abs_page_sha256": "b901d368b7da6284d03bcdd7cd58f6910abab9530c313648912e09de873c223d"
+      }
+    },
+    {
+      "arxiv_id": "2606.09559",
+      "versioned": "2606.09559v1",
+      "paper_id": "PPR-DOI-94B9D3FFF51D8AC9",
+      "title": "Safe-RULE: Safe Reinforcement UnLEarning",
+      "authors": [
+        "Shixiong Jiang",
+        "Taozheng Zhu",
+        "Fanxin Kong"
+      ],
+      "year": 2026,
+      "track": "Track C (2026): CBFs, HJ Reachability, Shielding, Diffusion & World Models",
+      "venue": "2026 preprint",
+      "summary_line": "Safe-RULE machine unlearning for offline SafeRL to remove poisoned safety trajectories.",
+      "disposition": "new-canonical-note-doi-verified",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261211-saferl/PPR-DOI-94B9D3FFF51D8AC9.md",
+      "canonical_note_sha256": "ccc1ad219af644a953a3ac677439eb2e95d378fa37b42e04f97fb625f1020883",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/sweep-20261211-saferl/arxiv/batch-03.xml",
+        "api_batch_bytes_sha256": "7fc1791a4d45f214aae44d9b4fad85050a286890c1d81279099dd30986fc469c",
+        "datacite_path": ".cache/sweep-20261211-saferl/datacite/2606.09559.json",
+        "datacite_sha256": "0d2e5b23348fa3662b31b4a7b556e710c11acc7c726c853bef32f8119148d5c5",
+        "abs_page_path": ".cache/sweep-20261211-saferl/abs/2606.09559.html",
+        "abs_page_sha256": "171eaa1ed4e63c45ca90a6710d56d60a47186d15a3b196210709b3d123945730"
+      }
+    },
+    {
+      "arxiv_id": "2607.03903",
+      "versioned": "2607.03903v1",
+      "paper_id": "PPR-DOI-AB1BDF3757131B43",
+      "title": "CDCP: Conditional Diffusion Model with Contextual Prompts for Multi-task Offline Safe Reinforcement Learning",
+      "authors": [
+        "Jiayi Guan",
+        "Tianle Zhang",
+        "Li Shen",
+        "Ruiqi Zhang",
+        "Ao Zhou",
+        "Lusong Li",
+        "Guai Chen",
+        "Mengjie Li",
+        "Alois Knoll",
+        "Xiaodong He",
+        "Changjun Jiang"
+      ],
+      "year": 2026,
+      "track": "Track C (2026): CBFs, HJ Reachability, Shielding, Diffusion & World Models",
+      "venue": "2026 preprint",
+      "summary_line": "CDCP conditional diffusion model with contextual prompts for multi-task offline SafeRL.",
+      "disposition": "new-canonical-note-doi-verified",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261211-saferl/PPR-DOI-AB1BDF3757131B43.md",
+      "canonical_note_sha256": "1aa57856747e8302358917fc58475a2d6a98171941211a7dfaf17ea9cc08ff57",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/sweep-20261211-saferl/arxiv/batch-03.xml",
+        "api_batch_bytes_sha256": "7fc1791a4d45f214aae44d9b4fad85050a286890c1d81279099dd30986fc469c",
+        "datacite_path": ".cache/sweep-20261211-saferl/datacite/2607.03903.json",
+        "datacite_sha256": "d59166f34a3c37b1be389d542ffafe5ca4cb2861f195f1f61fba2093bab9e075",
+        "abs_page_path": ".cache/sweep-20261211-saferl/abs/2607.03903.html",
+        "abs_page_sha256": "5bf4c8b9bd48e4ffbea60b098d12cffcbe97552d1e37ae359d5c71837a29dc8f"
+      }
+    },
+    {
+      "arxiv_id": "2602.17078",
+      "versioned": "2602.17078v1",
+      "paper_id": "PPR-DOI-633A723D69F8FD9E",
+      "title": "Safe Continuous-time Multi-Agent Reinforcement Learning via Epigraph Form",
+      "authors": [
+        "Xuefeng Wang",
+        "Lei Zhang",
+        "Henglin Pu",
+        "Husheng Li",
+        "Ahmed H. Qureshi"
+      ],
+      "year": 2026,
+      "track": "Track D (2026): Safe Multi-Agent RL (SafeMARL)",
+      "venue": "ICLR 2026",
+      "summary_line": "Safe continuous-time MARL via epigraph formulation for irregular/high-frequency multi-agent dynamics.",
+      "disposition": "new-canonical-note-doi-verified",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261211-saferl/PPR-DOI-633A723D69F8FD9E.md",
+      "canonical_note_sha256": "95e04ee835339f99391d4f3b1f6641f500e4f37ac658f9cee4a9ef56a7182187",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/sweep-20261211-saferl/arxiv/batch-03.xml",
+        "api_batch_bytes_sha256": "7fc1791a4d45f214aae44d9b4fad85050a286890c1d81279099dd30986fc469c",
+        "datacite_path": ".cache/sweep-20261211-saferl/datacite/2602.17078.json",
+        "datacite_sha256": "4e265a36ac0e9904c27e85ff1fe50d9b8e91bd93d7fd5f03a7d6ee78b5786b78",
+        "abs_page_path": ".cache/sweep-20261211-saferl/abs/2602.17078.html",
+        "abs_page_sha256": "7f670cb6da2f1812711f1aa93898b815311a5fa8494cb40a54b8fff423add2bd"
+      }
+    },
+    {
+      "arxiv_id": "2606.02337",
+      "versioned": "2606.02337v1",
+      "paper_id": "PPR-DOI-0336746142BB6AF8",
+      "title": "Coordination Graphs for Constrained Multi-Agent Reinforcement Learning",
+      "authors": [
+        "Santiago Amaya-Corredor",
+        "Miguel Calvo-Fullana",
+        "Anders Jonsson"
+      ],
+      "year": 2026,
+      "track": "Track D (2026): Safe Multi-Agent RL (SafeMARL)",
+      "venue": "RLC 2026",
+      "summary_line": "Coordination graphs factoring coupled multi-agent safety constraints without exponential joint action blowup.",
+      "disposition": "new-canonical-note-doi-verified",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261211-saferl/PPR-DOI-0336746142BB6AF8.md",
+      "canonical_note_sha256": "3a94178b6d7914c13c10b0c684baf28313152ad1a9ffe9c7c347655b3b40f990",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/sweep-20261211-saferl/arxiv/batch-03.xml",
+        "api_batch_bytes_sha256": "7fc1791a4d45f214aae44d9b4fad85050a286890c1d81279099dd30986fc469c",
+        "datacite_path": ".cache/sweep-20261211-saferl/datacite/2606.02337.json",
+        "datacite_sha256": "115fbd4c7ed4c978daeb90162e8bb6f286704b32861e1cb26c4f9e954acbe42e",
+        "abs_page_path": ".cache/sweep-20261211-saferl/abs/2606.02337.html",
+        "abs_page_sha256": "62736059a2cd9e80628bff2e4a9b13c081770e55457af7929c587fac068ea4f2"
+      }
+    },
+    {
+      "arxiv_id": "2606.14130",
+      "versioned": "2606.14130v2",
+      "paper_id": "PPR-DOI-75A9F5727B38DDF2",
+      "title": "Contract-Based Compositional Shielding for Safe Multi-Agent Reinforcement Learning",
+      "authors": [
+        "Omar Adalat",
+        "Edwin Hamel-De le Court",
+        "Francesco Belardinelli"
+      ],
+      "year": 2026,
+      "track": "Track D (2026): Safe Multi-Agent RL (SafeMARL)",
+      "venue": "EUMAS 2026",
+      "summary_line": "Contract-based compositional shielding for decentralized runtime safety in MARL.",
+      "disposition": "new-canonical-note-doi-verified",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261211-saferl/PPR-DOI-75A9F5727B38DDF2.md",
+      "canonical_note_sha256": "c486bd7edc92c9ab106c6090b0df10a8a6339586a44353afc9d1a6fdca84b507",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/sweep-20261211-saferl/arxiv/batch-03.xml",
+        "api_batch_bytes_sha256": "7fc1791a4d45f214aae44d9b4fad85050a286890c1d81279099dd30986fc469c",
+        "datacite_path": ".cache/sweep-20261211-saferl/datacite/2606.14130.json",
+        "datacite_sha256": "3c9af7bfb67792960b9c25486e52fc2b327dc3b9ec369b7a0b88a90fc7aca194",
+        "abs_page_path": ".cache/sweep-20261211-saferl/abs/2606.14130.html",
+        "abs_page_sha256": "fefb117c5341e59e2c013e233451791a564b7d998f9eee086aae0afc42562981"
+      }
+    },
+    {
+      "arxiv_id": "2612.00538",
+      "versioned": "2612.00538v1",
+      "paper_id": "PPR-DOI-AC02B54B40F7D663",
+      "title": "Contract-enabled Communication for Safe Multi-Agent Reinforcement Learning",
+      "authors": [
+        "Omar Adalat",
+        "Edwin Hamel-De le Court",
+        "Francesco Belardinelli"
+      ],
+      "year": 2026,
+      "track": "Track D (2026): Safe Multi-Agent RL (SafeMARL)",
+      "venue": "2026 preprint",
+      "summary_line": "Contract-enabled communication for Safe Multi-Agent Reinforcement Learning.",
+      "disposition": "new-canonical-note-doi-verified",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261211-saferl/PPR-DOI-AC02B54B40F7D663.md",
+      "canonical_note_sha256": "877b6418ef1d093c6f3a0503c5cdf1eb8a2ef0ab52a6286ca0e2f0f505df6917",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/sweep-20261211-saferl/arxiv/batch-03.xml",
+        "api_batch_bytes_sha256": "7fc1791a4d45f214aae44d9b4fad85050a286890c1d81279099dd30986fc469c",
+        "datacite_path": ".cache/sweep-20261211-saferl/datacite/2612.00538.json",
+        "datacite_sha256": "ab0191f0d95def078fb02562675ab7cfe705552aceafbba97a2a87eb1c3bc631",
+        "abs_page_path": ".cache/sweep-20261211-saferl/abs/2612.00538.html",
+        "abs_page_sha256": "a395d72f241574a3d30587437d941dea86e1e80a4ba82888c2dde828866893fc"
+      }
+    },
+    {
+      "arxiv_id": "2610.21319",
+      "versioned": "2610.21319v1",
+      "paper_id": "PPR-DOI-60DBE556E644274F",
+      "title": "Constrained Multi-Agent Reinforcement Learning in Imagination",
+      "authors": [
+        "Raz Shmueli",
+        "Shahaf S. Shperberg"
+      ],
+      "year": 2026,
+      "track": "Track D (2026): Safe Multi-Agent RL (SafeMARL)",
+      "venue": "2026 preprint",
+      "summary_line": "CA-MAMBA constrained MARL in world-model imagination (10-20x fewer interactions on SMAC).",
+      "disposition": "new-canonical-note-doi-verified",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261211-saferl/PPR-DOI-60DBE556E644274F.md",
+      "canonical_note_sha256": "adb598a485b95fb143581b5931dace83c40fd1295f3234a1125c9d5b1a79ef68",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/sweep-20261211-saferl/arxiv/batch-03.xml",
+        "api_batch_bytes_sha256": "7fc1791a4d45f214aae44d9b4fad85050a286890c1d81279099dd30986fc469c",
+        "datacite_path": ".cache/sweep-20261211-saferl/datacite/2610.21319.json",
+        "datacite_sha256": "f346d4de61fbd2948fcb8a9ce83a7fe69064edf3b830e3999abf330091e84890",
+        "abs_page_path": ".cache/sweep-20261211-saferl/abs/2610.21319.html",
+        "abs_page_sha256": "2ac4511494ae0078dae4cb0e1f0dc7a66c1f6798809f1f878cc7d41f6e4169bc"
+      }
+    },
+    {
+      "arxiv_id": "2610.13737",
+      "versioned": "2610.13737v1",
+      "paper_id": "PPR-DOI-1CB84A1869CC364A",
+      "title": "SafeDiSTL: Decomposing Joint Constraints for Safe Multi-Agent Reinforcement Learning",
+      "authors": [
+        "Hongrui Zheng",
+        "Aditya Singh",
+        "Rahul Mangharam"
+      ],
+      "year": 2026,
+      "track": "Track D (2026): Safe Multi-Agent RL (SafeMARL)",
+      "venue": "2026 preprint",
+      "summary_line": "SafeDiSTL decomposing joint team safety constraints for per-agent credit assignment in SafeMARL.",
+      "disposition": "new-canonical-note-doi-verified",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261211-saferl/PPR-DOI-1CB84A1869CC364A.md",
+      "canonical_note_sha256": "114b9bc82b6d07f8a2846c8cd8c3f20e249e703e3768bde545ab06983bcb2429",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/sweep-20261211-saferl/arxiv/batch-03.xml",
+        "api_batch_bytes_sha256": "7fc1791a4d45f214aae44d9b4fad85050a286890c1d81279099dd30986fc469c",
+        "datacite_path": ".cache/sweep-20261211-saferl/datacite/2610.13737.json",
+        "datacite_sha256": "25ef28762578603226c11e19ac55aff07d80719b623d7d066debe3421e45d313",
+        "abs_page_path": ".cache/sweep-20261211-saferl/abs/2610.13737.html",
+        "abs_page_sha256": "c1737eb3cb0a73f450d103584818d183fba349a15474856cbf8d9c0bde6f0550"
+      }
+    },
+    {
+      "arxiv_id": "2611.09139",
+      "versioned": "2611.09139v1",
+      "paper_id": "PPR-DOI-8014AE0684B6BC39",
+      "title": "CARGO: Causal Attribution and Responsibility-Guided Preventive Safe Multi-Agent Reinforcement Learning for Cooperative Driving",
+      "authors": [
+        "Jingjia Teng",
+        "Yang Li",
+        "Wenjie Huang"
+      ],
+      "year": 2026,
+      "track": "Track D (2026): Safe Multi-Agent RL (SafeMARL)",
+      "venue": "2026 preprint",
+      "summary_line": "CARGO causal attribution and responsibility-guided preventive SafeMARL.",
+      "disposition": "new-canonical-note-doi-verified",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261211-saferl/PPR-DOI-8014AE0684B6BC39.md",
+      "canonical_note_sha256": "daac12325f2de3fb2c7acbdefe3f7ca68a9f9a25d19cf309aeb69767418ed131",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/sweep-20261211-saferl/arxiv/batch-03.xml",
+        "api_batch_bytes_sha256": "7fc1791a4d45f214aae44d9b4fad85050a286890c1d81279099dd30986fc469c",
+        "datacite_path": ".cache/sweep-20261211-saferl/datacite/2611.09139.json",
+        "datacite_sha256": "556f774ee7ce5f9f3594332515149f226124955e025b0b439505a563f7986a9c",
+        "abs_page_path": ".cache/sweep-20261211-saferl/abs/2611.09139.html",
+        "abs_page_sha256": "7169a40768dc64362b152e3160a9e85db1c19e616309577abb1b4d406123a3c0"
+      }
+    },
+    {
+      "arxiv_id": "2608.01745",
+      "versioned": "2608.01745v2",
+      "paper_id": "PPR-DOI-0A87224506938194",
+      "title": "Lagrangian or Lyapunov? Multi-Agent Reinforcement Learning under Coupled Finite-Horizon Constraints",
+      "authors": [
+        "Yeonseo Jeong",
+        "Wonhyeok Ko",
+        "Songnam Hong"
+      ],
+      "year": 2026,
+      "track": "Track D (2026): Safe Multi-Agent RL (SafeMARL)",
+      "venue": "2026 preprint",
+      "summary_line": "Direct comparison of Lagrangian vs. Lyapunov MARL under trajectory-wise coupled finite-horizon budgets.",
+      "disposition": "new-canonical-note-doi-verified",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261211-saferl/PPR-DOI-0A87224506938194.md",
+      "canonical_note_sha256": "ff0bd823b4935f561161c55a9a0c90b807c302f09ba1e8f3e529c6cd43877820",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/sweep-20261211-saferl/arxiv/batch-04.xml",
+        "api_batch_bytes_sha256": "7cfdd38b1450d1e48092aeb0f18a52c76e6acb3ced328dcb6532f153758746de",
+        "datacite_path": ".cache/sweep-20261211-saferl/datacite/2608.01745.json",
+        "datacite_sha256": "e263e4be382fccaf244f7c96b4a922a1e4597dc81899b76245ee2ba1695c4f47",
+        "abs_page_path": ".cache/sweep-20261211-saferl/abs/2608.01745.html",
+        "abs_page_sha256": "4badcbd8f19e6ffc0f69c35ba79a7d0558e710b6a50042a46d6fcdfa41452f0f"
+      }
+    },
+    {
+      "arxiv_id": "2611.27631",
+      "versioned": "2611.27631v1",
+      "paper_id": "PPR-DOI-BA58C6988DABEC75",
+      "title": "Learning Inside Types: Epistemic Typestates for Safe Multi-Agent Reinforcement Learning",
+      "authors": [
+        "Lorenzo Bacchiani",
+        "Mario Bravetti",
+        "Giovanni Pau",
+        "Roberto Girau"
+      ],
+      "year": 2026,
+      "track": "Track D (2026): Safe Multi-Agent RL (SafeMARL)",
+      "venue": "2026 preprint",
+      "summary_line": "Epistemic typestates enforcing multi-agent safety by construction independent of learned weights.",
+      "disposition": "new-canonical-note-doi-verified",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261211-saferl/PPR-DOI-BA58C6988DABEC75.md",
+      "canonical_note_sha256": "425f83f45967fc62cf87bd60c1b1bff67bc5211f2d26b7c0195e35b29a3abcde",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/sweep-20261211-saferl/arxiv/batch-04.xml",
+        "api_batch_bytes_sha256": "7cfdd38b1450d1e48092aeb0f18a52c76e6acb3ced328dcb6532f153758746de",
+        "datacite_path": ".cache/sweep-20261211-saferl/datacite/2611.27631.json",
+        "datacite_sha256": "d6e46202d99bb3b6706eb2545198af64a9199aa15cf809d0e6b339285d115c35",
+        "abs_page_path": ".cache/sweep-20261211-saferl/abs/2611.27631.html",
+        "abs_page_sha256": "77937623ee1113151b5a8aecdbb7d2fee74a2d1992973742a8ad9af79513d1cb"
+      }
+    },
+    {
+      "arxiv_id": "2609.07618",
+      "versioned": "2609.07618v1",
+      "paper_id": "PPR-DOI-732A957BC80B8DE4",
+      "title": "Decentralized Safe Multi-Agent Reinforcement Learning via Predictive Shielding",
+      "authors": [
+        "Yacine El Yamani",
+        "Hanna Krasowski",
+        "Elena Vanneaux"
+      ],
+      "year": 2026,
+      "track": "Track D (2026): Safe Multi-Agent RL (SafeMARL)",
+      "venue": "2026 preprint",
+      "summary_line": "Decentralized SafeMARL via predictive shielding under deployment shift.",
+      "disposition": "new-canonical-note-doi-verified",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261211-saferl/PPR-DOI-732A957BC80B8DE4.md",
+      "canonical_note_sha256": "1f1ba617ebacbbd62e393deff9457de3894b87efb14f109f4640ec661698dacb",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/sweep-20261211-saferl/arxiv/batch-04.xml",
+        "api_batch_bytes_sha256": "7cfdd38b1450d1e48092aeb0f18a52c76e6acb3ced328dcb6532f153758746de",
+        "datacite_path": ".cache/sweep-20261211-saferl/datacite/2609.07618.json",
+        "datacite_sha256": "d7e7372b0a3314e33d68fdcc7af3944caeecf0f4c0f685b0942e9aa7e22e75d8",
+        "abs_page_path": ".cache/sweep-20261211-saferl/abs/2609.07618.html",
+        "abs_page_sha256": "ebd3fd9d79e44da66353a73bb780d09e9d329c830234c32785755b8b1675a687"
+      }
+    },
+    {
+      "arxiv_id": "2602.05863",
+      "versioned": "2602.05863v4",
+      "paper_id": "PPR-DOI-CCBF15B6C0DDF62B",
+      "title": "Constrained Group Relative Policy Optimization",
+      "authors": [
+        "Roger Girgis",
+        "Rodrigue de Schaetzen",
+        "Luke Rowe",
+        "Azalée Robitaille",
+        "Christopher Pal",
+        "Liam Paull"
+      ],
+      "year": 2026,
+      "track": "Track E (2026): Safe RLHF, Constrained GRPO & LLM Post-Training",
+      "venue": "2026 preprint",
+      "summary_line": "Constrained GRPO critic-free Lagrangian extension of GRPO for safety-constrained LLM/VLM fine-tuning.",
+      "disposition": "new-canonical-note-doi-verified",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261211-saferl/PPR-DOI-CCBF15B6C0DDF62B.md",
+      "canonical_note_sha256": "8e0df2f8e29b6d24f5d0c96fb8fa6579e1c5e6e4d614960eeb4a93ccf39b49e1",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/sweep-20261211-saferl/arxiv/batch-04.xml",
+        "api_batch_bytes_sha256": "7cfdd38b1450d1e48092aeb0f18a52c76e6acb3ced328dcb6532f153758746de",
+        "datacite_path": ".cache/sweep-20261211-saferl/datacite/2602.05863.json",
+        "datacite_sha256": "47bfdfec850b99b27bbf9c93e5d18d292c8e5b2a93f7a4371f9ab6f249163d4b",
+        "abs_page_path": ".cache/sweep-20261211-saferl/abs/2602.05863.html",
+        "abs_page_sha256": "2ce7cd8f68022b6b4f816a7728d7a099bd94be779048bb7e8ca72c2652246c83"
+      }
+    },
+    {
+      "arxiv_id": "2602.22146",
+      "versioned": "2602.22146v1",
+      "paper_id": "PPR-DOI-9BD23AFFC3F34097",
+      "title": "Provable Last-Iterate Convergence for Multi-Objective Safe LLM Alignment via Optimistic Primal-Dual",
+      "authors": [
+        "Yining Li",
+        "Peizhong Ju",
+        "Ness Shroff"
+      ],
+      "year": 2026,
+      "track": "Track E (2026): Safe RLHF, Constrained GRPO & LLM Post-Training",
+      "venue": "2026 preprint",
+      "summary_line": "Provable last-iterate convergence for multi-objective Safe LLM alignment via optimistic primal-dual.",
+      "disposition": "new-canonical-note-doi-verified",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261211-saferl/PPR-DOI-9BD23AFFC3F34097.md",
+      "canonical_note_sha256": "9d5c973063161899980494bd8cb25f379f6795ce627732f302b82615509ff6bd",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/sweep-20261211-saferl/arxiv/batch-04.xml",
+        "api_batch_bytes_sha256": "7cfdd38b1450d1e48092aeb0f18a52c76e6acb3ced328dcb6532f153758746de",
+        "datacite_path": ".cache/sweep-20261211-saferl/datacite/2602.22146.json",
+        "datacite_sha256": "12e8ed624b8889a2531cde6c50451277083fd3ac612755a3551bfbc81ed47683",
+        "abs_page_path": ".cache/sweep-20261211-saferl/abs/2602.22146.html",
+        "abs_page_sha256": "2a7ca55ed8b14eb3a79ea4445b8535dca0aa4db31b3b215c8b8a97d940026ec0"
+      }
+    },
+    {
+      "arxiv_id": "2603.10938",
+      "versioned": "2603.10938v2",
+      "paper_id": "PPR-DOI-65D783952719B64E",
+      "title": "Safe RLHF Beyond Expectation: Stochastic Dominance for Universal Spectral Risk Control",
+      "authors": [
+        "Yaswanth Chittepu",
+        "Ativ Joshi",
+        "Rajarshi Bhattacharjee",
+        "Scott Niekum"
+      ],
+      "year": 2026,
+      "track": "Track E (2026): Safe RLHF, Constrained GRPO & LLM Post-Training",
+      "venue": "2026 preprint",
+      "summary_line": "Safe RLHF beyond expectation via stochastic dominance and universal spectral risk control.",
+      "disposition": "new-canonical-note-doi-verified",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261211-saferl/PPR-DOI-65D783952719B64E.md",
+      "canonical_note_sha256": "3fb6fdd785ca7c60715a2c9f27df3fe2a23bb006b0a036389658c4fb069f782e",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/sweep-20261211-saferl/arxiv/batch-04.xml",
+        "api_batch_bytes_sha256": "7cfdd38b1450d1e48092aeb0f18a52c76e6acb3ced328dcb6532f153758746de",
+        "datacite_path": ".cache/sweep-20261211-saferl/datacite/2603.10938.json",
+        "datacite_sha256": "40f3713b8664a11d084ede9c178f23de37e438f2020fe4f6411245ab2a216a00",
+        "abs_page_path": ".cache/sweep-20261211-saferl/abs/2603.10938.html",
+        "abs_page_sha256": "b9d11b3ce74d453da1aaf48a0b613fa3eaf8426e12bfda914377465a608bfcb3"
+      }
+    },
+    {
+      "arxiv_id": "2604.19024",
+      "versioned": "2604.19024v1",
+      "paper_id": "PPR-DOI-6AF173300E9B7686",
+      "title": "Policy Gradient Primal-Dual Method for Safe Reinforcement Learning from Human Feedback",
+      "authors": [
+        "Qiang Liu",
+        "Adrienne Kline",
+        "Ermin Wei"
+      ],
+      "year": 2026,
+      "track": "Track E (2026): Safe RLHF, Constrained GRPO & LLM Post-Training",
+      "venue": "2026 preprint",
+      "summary_line": "Policy gradient primal-dual method for decoupled helpfulness/harmlessness Safe RLHF.",
+      "disposition": "new-canonical-note-doi-verified",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261211-saferl/PPR-DOI-6AF173300E9B7686.md",
+      "canonical_note_sha256": "6042f65ec3f0cfee1b4f10f7d0d0cf496a08f5864638bb85633071e2f4a9fd84",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/sweep-20261211-saferl/arxiv/batch-04.xml",
+        "api_batch_bytes_sha256": "7cfdd38b1450d1e48092aeb0f18a52c76e6acb3ced328dcb6532f153758746de",
+        "datacite_path": ".cache/sweep-20261211-saferl/datacite/2604.19024.json",
+        "datacite_sha256": "8286d21e62c68ad789c572c8ed84650980d562b144e2b08e6d22f86773fddd2c",
+        "abs_page_path": ".cache/sweep-20261211-saferl/abs/2604.19024.html",
+        "abs_page_sha256": "1d25f3c0cd61e7f17b3fcdd901e9efd52dc802a1b36f54c0bfbf64a571dd8855"
+      }
+    },
+    {
+      "arxiv_id": "2607.02781",
+      "versioned": "2607.02781v3",
+      "paper_id": "PPR-DOI-A3E3C267F521278D",
+      "title": "Safe Inference-Time Alignment via Lagrangian Reward Augmentation",
+      "authors": [
+        "Yaswanth Chittepu",
+        "Ativ Joshi",
+        "Sohini Chintala",
+        "Scott Niekum"
+      ],
+      "year": 2026,
+      "track": "Track E (2026): Safe RLHF, Constrained GRPO & LLM Post-Training",
+      "venue": "COLM 2026",
+      "summary_line": "Safe inference-time LLM alignment via Lagrangian reward augmentation without weight updates.",
+      "disposition": "new-canonical-note-doi-verified",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261211-saferl/PPR-DOI-A3E3C267F521278D.md",
+      "canonical_note_sha256": "acc558ae13c450075b3c4f834ecaad293c16d7508049f294bbc11ec6e68d4c11",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/sweep-20261211-saferl/arxiv/batch-04.xml",
+        "api_batch_bytes_sha256": "7cfdd38b1450d1e48092aeb0f18a52c76e6acb3ced328dcb6532f153758746de",
+        "datacite_path": ".cache/sweep-20261211-saferl/datacite/2607.02781.json",
+        "datacite_sha256": "fcfebbfd35d7cee3184c8a7aaf819da4b3ce717773d1e148c763d1da53aff6bb",
+        "abs_page_path": ".cache/sweep-20261211-saferl/abs/2607.02781.html",
+        "abs_page_sha256": "cf0d95fcedb8cbc8b01f75838e86641230c832c7fdb4ba3116b14eb0eaac9645"
+      }
+    },
+    {
+      "arxiv_id": "2611.07561",
+      "versioned": "2611.07561v1",
+      "paper_id": "PPR-DOI-05AC4C888846827F",
+      "title": "Provable Zeroth-Order Safe Exploration for Reinforcement Learning from Human Feedback",
+      "authors": [
+        "Weiqin Chen",
+        "Xinmeng Huang",
+        "Dongsheng Ding",
+        "Santiago Paternain"
+      ],
+      "year": 2026,
+      "track": "Track E (2026): Safe RLHF, Constrained GRPO & LLM Post-Training",
+      "venue": "2026 preprint",
+      "summary_line": "Provable zeroth-order safe exploration preventing constraint violations during RLHF training.",
+      "disposition": "new-canonical-note-doi-verified",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261211-saferl/PPR-DOI-05AC4C888846827F.md",
+      "canonical_note_sha256": "b5316c8a4bcc133672f219e24e7fdfe93602e7ecafa3731f9f54877a15c1684d",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/sweep-20261211-saferl/arxiv/batch-04.xml",
+        "api_batch_bytes_sha256": "7cfdd38b1450d1e48092aeb0f18a52c76e6acb3ced328dcb6532f153758746de",
+        "datacite_path": ".cache/sweep-20261211-saferl/datacite/2611.07561.json",
+        "datacite_sha256": "6fb1aaa10754a9df9ea283b5bb8f974af133c92d8d54a1325458fddbf99389b2",
+        "abs_page_path": ".cache/sweep-20261211-saferl/abs/2611.07561.html",
+        "abs_page_sha256": "38413b47f26d8111f53756dbeb1d357fad01045ed7cb1cec6e9dae5fca6fc563"
+      }
+    },
+    {
+      "arxiv_id": "2610.00332",
+      "versioned": "2610.00332v1",
+      "paper_id": "PPR-DOI-E38B1491B23A458B",
+      "title": "The Weakest Link: Distilling LLM Reasoning with Worst-Case Constrained Reinforcement Learning",
+      "authors": [
+        "Matthieu Zimmer",
+        "Xiaotong Ji",
+        "Tu Nguyen",
+        "Haitham Bou-Ammar"
+      ],
+      "year": 2026,
+      "track": "Track E (2026): Safe RLHF, Constrained GRPO & LLM Post-Training",
+      "venue": "2026 preprint",
+      "summary_line": "Distilling LLM reasoning with worst-case constrained RL to curb reward hacking.",
+      "disposition": "new-canonical-note-doi-verified",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261211-saferl/PPR-DOI-E38B1491B23A458B.md",
+      "canonical_note_sha256": "80255973440270d50322df50ae08b99f3acbec0376bbc06acab08ebf5a428814",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/sweep-20261211-saferl/arxiv/batch-04.xml",
+        "api_batch_bytes_sha256": "7cfdd38b1450d1e48092aeb0f18a52c76e6acb3ced328dcb6532f153758746de",
+        "datacite_path": ".cache/sweep-20261211-saferl/datacite/2610.00332.json",
+        "datacite_sha256": "d30fcf4824cf9013095e04076d4d8db4d0cd1da6660da7cde07d5934f128e401",
+        "abs_page_path": ".cache/sweep-20261211-saferl/abs/2610.00332.html",
+        "abs_page_sha256": "cf87aab5103d22bc2dfe1d053f3bd32af275b5611b497ddf59aef69e3450f1eb"
+      }
+    },
+    {
+      "arxiv_id": "2604.00200",
+      "versioned": "2604.00200v2",
+      "paper_id": "PPR-DOI-73E3E7C98EF36BE6",
+      "title": "Offline Constrained RLHF with Multiple Preference Oracles",
+      "authors": [
+        "Brenden Latham",
+        "Mehrdad Moharrami"
+      ],
+      "year": 2026,
+      "track": "Track E (2026): Safe RLHF, Constrained GRPO & LLM Post-Training",
+      "venue": "2026 preprint",
+      "summary_line": "Offline constrained RLHF with multiple safety/fairness preference oracles.",
+      "disposition": "new-canonical-note-doi-verified",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261211-saferl/PPR-DOI-73E3E7C98EF36BE6.md",
+      "canonical_note_sha256": "010b3af01b50ba99e0c88f763522134924eb772562a5de430f13dbb5fdbd60db",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/sweep-20261211-saferl/arxiv/batch-04.xml",
+        "api_batch_bytes_sha256": "7cfdd38b1450d1e48092aeb0f18a52c76e6acb3ced328dcb6532f153758746de",
+        "datacite_path": ".cache/sweep-20261211-saferl/datacite/2604.00200.json",
+        "datacite_sha256": "ea33df3e6c87d7e69f1b3273ab4525ce429d931352a70bb981a63b908a6f5799",
+        "abs_page_path": ".cache/sweep-20261211-saferl/abs/2604.00200.html",
+        "abs_page_sha256": "ec6dcfadf07cdadd1f27b5327cf82d6929d714d547353ae9ed871d0761bfbfb1"
+      }
+    },
+    {
+      "arxiv_id": "2509.25582",
+      "versioned": "2509.25582v4",
+      "paper_id": "PPR-DOI-A2BB2CAEB7AC50FF",
+      "title": "Safe In-Context Reinforcement Learning",
+      "authors": [
+        "Amir Moeini",
+        "Minjae Kwon",
+        "Alper Kamil Bozkurt",
+        "Yuichi Motai",
+        "Rohan Chandra",
+        "Lu Feng",
+        "Shangtong Zhang"
+      ],
+      "year": 2025,
+      "track": "Track F (2026): Safe In-Context RL, Meta-RL & Constraint Inference",
+      "venue": "ICML 2026",
+      "summary_line": "Safe In-Context Reinforcement Learning formulating CMDP safety during parameter-free OOD adaptation.",
+      "disposition": "new-canonical-note-doi-verified",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261211-saferl/PPR-DOI-A2BB2CAEB7AC50FF.md",
+      "canonical_note_sha256": "f212d7f944e4c59258415b2314bb0673c779545824c780bb686a0d75ea81216d",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/sweep-20261211-saferl/arxiv/batch-04.xml",
+        "api_batch_bytes_sha256": "7cfdd38b1450d1e48092aeb0f18a52c76e6acb3ced328dcb6532f153758746de",
+        "datacite_path": ".cache/sweep-20261211-saferl/datacite/2509.25582.json",
+        "datacite_sha256": "ed65a95d6a832425c32c49b1448ef3a6e0709a5d92a6dd734e6fafe9f8e28d4b",
+        "abs_page_path": ".cache/sweep-20261211-saferl/abs/2509.25582.html",
+        "abs_page_sha256": "3d041538aff027b034b59d960696fa3614a35b0ce953cea3a2ba539f62eb215b"
+      }
+    },
+    {
+      "arxiv_id": "2603.23565",
+      "versioned": "2603.23565v2",
+      "paper_id": "PPR-DOI-E3D49FA732864B89",
+      "title": "Safe Reinforcement Learning with Preference-based Constraint Inference",
+      "authors": [
+        "Chenglin Li",
+        "Grant Ruan",
+        "Hua Geng"
+      ],
+      "year": 2026,
+      "track": "Track F (2026): Safe In-Context RL, Meta-RL & Constraint Inference",
+      "venue": "ICML 2026",
+      "summary_line": "SafeRL with preference-based constraint inference from human preferences without expert demos.",
+      "disposition": "new-canonical-note-doi-verified",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261211-saferl/PPR-DOI-E3D49FA732864B89.md",
+      "canonical_note_sha256": "d0426d15aa60b79d1cf2bfd1f34cab012c83c56b726234b6b7c3ad2d9d62e12f",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/sweep-20261211-saferl/arxiv/batch-04.xml",
+        "api_batch_bytes_sha256": "7cfdd38b1450d1e48092aeb0f18a52c76e6acb3ced328dcb6532f153758746de",
+        "datacite_path": ".cache/sweep-20261211-saferl/datacite/2603.23565.json",
+        "datacite_sha256": "8619b5abe43e8c141ccfaa381cfe897ca8e41b90cdd5466376c07d2b32934c5b",
+        "abs_page_path": ".cache/sweep-20261211-saferl/abs/2603.23565.html",
+        "abs_page_sha256": "d1f434eae6a7d33a9e09e04ac3fab74e77c55da44eba09315871663e6c9699ab"
+      }
+    },
+    {
+      "arxiv_id": "2609.15915",
+      "versioned": "2609.15915v1",
+      "paper_id": "PPR-DOI-F451C1FD1F031BCB",
+      "title": "Safe Meta-Reinforcement Learning via Information Space Reachability",
+      "authors": [
+        "Zeyang Li",
+        "Sunbochen Tang",
+        "Navid Azizan"
+      ],
+      "year": 2026,
+      "track": "Track F (2026): Safe In-Context RL, Meta-RL & Constraint Inference",
+      "venue": "2026 preprint",
+      "summary_line": "Safe Meta-RL via information-space reachability jointly reasoning over physical states and task beliefs.",
+      "disposition": "new-canonical-note-doi-verified",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261211-saferl/PPR-DOI-F451C1FD1F031BCB.md",
+      "canonical_note_sha256": "8a1863cfe3814445d7d8c64aed0ab536fa31d7c45b83d98d93b5e0f669856328",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/sweep-20261211-saferl/arxiv/batch-04.xml",
+        "api_batch_bytes_sha256": "7cfdd38b1450d1e48092aeb0f18a52c76e6acb3ced328dcb6532f153758746de",
+        "datacite_path": ".cache/sweep-20261211-saferl/datacite/2609.15915.json",
+        "datacite_sha256": "e819765d93bd4dbaa82d4338828f96ba04c7acbbc81e2df73d6441bb550bdc9a",
+        "abs_page_path": ".cache/sweep-20261211-saferl/abs/2609.15915.html",
+        "abs_page_sha256": "aa863f041c94aff65f98013620b21d896c81f5168fc6ee7eb1e7410ccde11b47"
+      }
+    },
+    {
+      "arxiv_id": "2602.11018",
+      "versioned": "2602.11018v1",
+      "paper_id": "PPR-DOI-3EBA06FCCE541BD5",
+      "title": "OSIL: Learning Offline Safe Imitation Policies with Safety Inferred from Non-preferred Trajectories",
+      "authors": [
+        "Returaj Burnwal",
+        "Nirav Pravinbhai Bhatt",
+        "Balaraman Ravindran"
+      ],
+      "year": 2026,
+      "track": "Track F (2026): Safe In-Context RL, Meta-RL & Constraint Inference",
+      "venue": "AAMAS 2026",
+      "summary_line": "OSIL offline safe imitation learning inferring safety boundaries from non-preferred trajectories.",
+      "disposition": "new-canonical-note-doi-verified",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261211-saferl/PPR-DOI-3EBA06FCCE541BD5.md",
+      "canonical_note_sha256": "f2ee1fecf23c519aa9d392cb420b0e7d3b6d9894d294f43fa6851dfbcbc54513",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/sweep-20261211-saferl/arxiv/batch-04.xml",
+        "api_batch_bytes_sha256": "7cfdd38b1450d1e48092aeb0f18a52c76e6acb3ced328dcb6532f153758746de",
+        "datacite_path": ".cache/sweep-20261211-saferl/datacite/2602.11018.json",
+        "datacite_sha256": "f207c275e01bf7ec6042774ceea63b9b2bb2523ed27d09bdacf9f6fe1b4fdd85",
+        "abs_page_path": ".cache/sweep-20261211-saferl/abs/2602.11018.html",
+        "abs_page_sha256": "2aea415250b421381e662754d1502882454c29efdc4db3fbd2bb08c53b94f5a0"
+      }
+    },
+    {
+      "arxiv_id": "2509.12833",
+      "versioned": "2509.12833v2",
+      "paper_id": "PPR-DOI-B64DEE404821B3A5",
+      "title": "Safe Reinforcement Learning using Action Projection: Safeguard the Policy or the Environment?",
+      "authors": [
+        "Hannah Markgraf",
+        "Shambhuraj Sawant",
+        "Hanna Krasowski",
+        "Lukas Schäfer",
+        "Sebastien Gros",
+        "Matthias Althoff"
+      ],
+      "year": 2025,
+      "track": "Track C (2026): CBFs, HJ Reachability, Shielding, Diffusion & World Models",
+      "venue": "TMLR / OpenReview 2026",
+      "summary_line": "URL-only if no arXiv ID resolved; formal comparison of action-projection placement (SE-RL vs SP-RL) analyzing action aliasing and rank-deficient Jacobians on policy gradients.",
+      "disposition": "new-canonical-note-doi-verified",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261211-saferl/PPR-DOI-B64DEE404821B3A5.md",
+      "canonical_note_sha256": "7fb0305b66cc2860aa276773676c74a7c334b7d7a4b1bb13d61ca57f5cf8822f",
+      "evidence": {
+        "api_batch_bytes_path": ".cache/sweep-20261211-saferl/arxiv/batch-04.xml",
+        "api_batch_bytes_sha256": "7cfdd38b1450d1e48092aeb0f18a52c76e6acb3ced328dcb6532f153758746de",
+        "datacite_path": ".cache/sweep-20261211-saferl/datacite/2509.12833.json",
+        "datacite_sha256": "85f0f33a9088dc9a2ce843bff36e74621f0e7ff7a3f6ffdc12d15a4c30ad816a",
+        "abs_page_path": ".cache/sweep-20261211-saferl/abs/2509.12833.html",
+        "abs_page_sha256": "e940180bd4e98e15b839a5263db0e6d4a05db1fae3f41026027ff22c5c27d7cd"
+      }
+    }
+  ],
+  "notes_manifest": {
+    "1705.10528": "13e61529373c736d69dab0b699d8da9f82562e341c6bc038ca2b8fe892f67e41",
+    "1708.08611": "bd69635436b54fb7ffc09a1d33e5aeb8a231b4fcca2ba3b64f7f663117821246",
+    "1805.07708": "f6b8d80d96b7aefe27d392c14cc88d980ed4b26e1c92aa6689c747f3c03766b6",
+    "1805.11074": "c778cf1351c2e92b5ff1691337acabac81384182783e8a1c23dd1826d0c212c1",
+    "2002.06506": "ad3ff1dc1660ac6db92d8579c4105767f3b9d8b9340782697a41f3ecb34cfe80",
+    "2010.03152": "3e177b5253e9faae09783bff795769552b16905e5775e508a52131267a5832f7",
+    "2209.07089": "4190ff4027377dff8618a0b456d2264d6832adadc59647c16a544c81bb65d1cf",
+    "2205.10330": "bb1e4ee175a398110b68d60008763e0576b483385588793da76f38998caa5677",
+    "2110.02793": "618068e0081159f9ac98d2fafccac21a65368cdcda868e834da05e568e33b468",
+    "2305.09304": "67593f2d3287161bbcb7affc00666ce393788fc75334eb709e5e39c874aae1fa",
+    "2306.09303": "67e2ad7f70e4eb30f89b5e08e31fe3e69d214e1222310b6e816de91465352566",
+    "2307.07176": "bb4f46801d175cedaf673df76113be829dfb044f92abb80d8b18f81f636198e1",
+    "2310.12773": "2a5049667ece468053f3bef2c0d0cb62b0b8bac4303e02d3f352a7d6bcba9a55",
+    "2503.17682": "441a5ba26306e7273766743610c7eda4370fbbdd2115348cca2475c7c7018275",
+    "2401.14758": "0b8cdd106969b174ebf0e99254de882c6ff98da024f0b93e2ea23751c5343ad1",
+    "2405.11718": "46296a52c9e24fcc07a9534c859c44e48e134657630652e6aef89818d9724bdb",
+    "2405.13863": "0fe7c832829fb19d3bff78ec2aab662b211e638cc848fd6b05825d870b36cc16",
+    "2406.16782": "0832c8ee71c5f36faabfa82ca084e43865a2b1cdd4ae83e57273986990f4516c",
+    "2503.07671": "6b9c80bb696149fc1a71d90ba2b242417ae3f6c3135bb2324b535795271e126e",
+    "2503.08241": "060c5775e42d2c7128ab3b85bf9e33bee595f38a93b97ad90b1656c3b238cd78",
+    "2505.15138": "0926f2c2b5c0c66cc6802a20a27fd194afa8dca70840b669bfa89c820a0826b2",
+    "2508.02159": "2f6d4435a4ff39393d066022585d2029693e598bec9a998b0e8846ddbac02c0b",
+    "2605.11694": "962abaf47733c9ad23cc57bbd907d9a28a5d8aae437bcaa96736b2e771957400",
+    "2610.26256": "d388d0aa269e6aa000980dc92d58111547fb4cd6da5a2712ae85a43214437dff",
+    "2611.21471": "f94f54c002db56a12ce873dcf4e51cbf318bdd46aebe1566bee01634277f2278",
+    "2610.30756": "bca0199ba32558ec746d094efe0ec624a407202e5450d171785f30647c6268db",
+    "2611.08273": "d30f712eabd45a52f8a2b6867fa228bde374575899b39a1fbc0b849e8bbf369f",
+    "2606.14415": "8f565fbe6b2558c208448aea45c053ee0477ed2dc225b13572065b9d39c6018b",
+    "2605.11535": "be077874cc405c17ae50de1effbca7d52f525b68446f473ba01a425d3e74a6dc",
+    "2612.09261": "fb27a3d3ef3b364d694c23a7358b209d67de09333bbc92a249c80bbb688dfcde",
+    "2602.15076": "6f6c4d8a04d267bb92b649da9fe97a51762e83b454d000f54bc7ccdb18bb6257",
+    "2610.23788": "0186964410b4678654bc75dc1d080024c5211a5d58777d2ad14ad32a0e6cad23",
+    "2610.12420": "ef402ec190edbfa8eb445e6afc541836dabd02cf1c8569149d6b63e531accdb2",
+    "2606.10228": "e1ebb52294868243288e4f2b3f7948ba14a1ee38284df7b2c9722aa0ea1e2add",
+    "2603.23889": "0f5669d13ff160061d06247e02ba90d36263811f16ac12a19f709c40dc2706ae",
+    "2610.39409": "f350ecebfe1331dd2a6b244917228cb3a03310b135364a6f1e411eb07251e9da",
+    "2609.30856": "b6b0c899034a8b182ff5e481dd27e00c4a2dec3006742e0bfdcbce1d8dbd0b60",
+    "2607.13175": "63c156f4502c4eeb6c45d5e9701223a7194cb1915706b4a08d6e084d1b48c869",
+    "2601.12008": "9dd764f96ac7517a7bc6bf7566bb6625418b7dc876f1be4a491a263719f1ad46",
+    "2610.09508": "5438c7c20a8fca69c077744b892536c825a17f58040e8d2c74378bb42674f25a",
+    "2601.21094": "1ffca93ed5f4b9fb55dcb7c5a3bc36ce4438cc35baae689503eb4b09b0e25e0a",
+    "2607.21646": "e7044bab45c8aeee9baa78fa2db0dc65de5ae1872a5c1f4831b5a80255affa63",
+    "2605.22207": "97f2a11e35835029b4cb7f25afa4949dd8d9033a66e27a32f3358c5b46dd8bb4",
+    "2609.33337": "07b6d06f98860c498710779360867e3311888dc073ee520e6368a0b784651cfe",
+    "2602.08054": "f70543acfdbbe86443077ce0bbbee79f64e8a328867c3cb4fc5e550dffcc551a",
+    "2608.21175": "a86b26293041fb3f33ab7bb6d5d2b22bf5be45ce12acb3890094536bf26c1f87",
+    "2606.20698": "09c0ee3b68c02af9e59ec49535d4b5bff914cdd3b4fe1290709040690837e669",
+    "2609.23896": "8a7a09c81e72a8aa6aeb74e648620fb0268d995479029bb917a0f61a9f1af9a6",
+    "2612.06244": "e90da3d3a4e6e3b914b5478b92092889d006c1dcc1db504c6030d718b1ed1f1f",
+    "2612.00249": "eee58ac52c568e5f570fe5a5895f6b23b8427e9dcafed44de381998313990381",
+    "2602.12444": "4de907b3f5c5819c6b4669bacdc6d2e7d36e4090242b379597268f36a27ce5ef",
+    "2606.09559": "ccc1ad219af644a953a3ac677439eb2e95d378fa37b42e04f97fb625f1020883",
+    "2607.03903": "1aa57856747e8302358917fc58475a2d6a98171941211a7dfaf17ea9cc08ff57",
+    "2602.17078": "95e04ee835339f99391d4f3b1f6641f500e4f37ac658f9cee4a9ef56a7182187",
+    "2606.02337": "3a94178b6d7914c13c10b0c684baf28313152ad1a9ffe9c7c347655b3b40f990",
+    "2606.14130": "c486bd7edc92c9ab106c6090b0df10a8a6339586a44353afc9d1a6fdca84b507",
+    "2612.00538": "877b6418ef1d093c6f3a0503c5cdf1eb8a2ef0ab52a6286ca0e2f0f505df6917",
+    "2610.21319": "adb598a485b95fb143581b5931dace83c40fd1295f3234a1125c9d5b1a79ef68",
+    "2610.13737": "114b9bc82b6d07f8a2846c8cd8c3f20e249e703e3768bde545ab06983bcb2429",
+    "2611.09139": "daac12325f2de3fb2c7acbdefe3f7ca68a9f9a25d19cf309aeb69767418ed131",
+    "2608.01745": "ff0bd823b4935f561161c55a9a0c90b807c302f09ba1e8f3e529c6cd43877820",
+    "2611.27631": "425f83f45967fc62cf87bd60c1b1bff67bc5211f2d26b7c0195e35b29a3abcde",
+    "2609.07618": "1f1ba617ebacbbd62e393deff9457de3894b87efb14f109f4640ec661698dacb",
+    "2602.05863": "8e0df2f8e29b6d24f5d0c96fb8fa6579e1c5e6e4d614960eeb4a93ccf39b49e1",
+    "2602.22146": "9d5c973063161899980494bd8cb25f379f6795ce627732f302b82615509ff6bd",
+    "2603.10938": "3fb6fdd785ca7c60715a2c9f27df3fe2a23bb006b0a036389658c4fb069f782e",
+    "2604.19024": "6042f65ec3f0cfee1b4f10f7d0d0cf496a08f5864638bb85633071e2f4a9fd84",
+    "2607.02781": "acc558ae13c450075b3c4f834ecaad293c16d7508049f294bbc11ec6e68d4c11",
+    "2611.07561": "b5316c8a4bcc133672f219e24e7fdfe93602e7ecafa3731f9f54877a15c1684d",
+    "2610.00332": "80255973440270d50322df50ae08b99f3acbec0376bbc06acab08ebf5a428814",
+    "2604.00200": "010b3af01b50ba99e0c88f763522134924eb772562a5de430f13dbb5fdbd60db",
+    "2509.25582": "f212d7f944e4c59258415b2314bb0673c779545824c780bb686a0d75ea81216d",
+    "2603.23565": "d0426d15aa60b79d1cf2bfd1f34cab012c83c56b726234b6b7c3ad2d9d62e12f",
+    "2609.15915": "8a1863cfe3814445d7d8c64aed0ab536fa31d7c45b83d98d93b5e0f669856328",
+    "2602.11018": "f2ee1fecf23c519aa9d392cb420b0e7d3b6d9894d294f43fa6851dfbcbc54513",
+    "2509.12833": "7fb0305b66cc2860aa276773676c74a7c334b7d7a4b1bb13d61ca57f5cf8822f"
+  },
+  "url_only_resources": [],
+  "pre_edit_snapshot_id": "curated-eaac8aba6647724108a82676",
+  "pre_edit_curated_file_count": 3544,
+  "curated_snapshot_id": "curated-69a00d9a581760d7e6e55daf",
+  "curated_file_count": 3622,
+  "entry_point_diffs": {
+    "papers/README.md": {
+      "added_lines": 6,
+      "removed_lines": 0,
+      "insert_only": true
+    },
+    "syntheses/README.md": {
+      "added_lines": 1,
+      "removed_lines": 0,
+      "insert_only": true
+    },
+    "maps/Literature Map.md": {
+      "added_lines": 1,
+      "removed_lines": 0,
+      "insert_only": true
+    }
+  },
+  "verification": {
+    "verify_vault": {
+      "file_links": 543,
+      "new_missing_count": 0,
+      "missing_set_equal_to_baseline": true,
+      "new_missing": []
+    },
+    "tests": {
+      "total": 62,
+      "failures": 22,
+      "new_failures": [],
+      "failures_all_pre_existing": true
+    },
+    "wikilinks": {
+      "files_checked": 82,
+      "links_checked": 897,
+      "unresolved": 0,
+      "unresolved_list": []
+    },
+    "uniqueness": {
+      "new_notes": 76,
+      "total_vault_arxiv_papers": 3278,
+      "new_duplicates": 0
+    },
+    "disk_free_gib": 83.15
+  },
+  "referenced_note_hashes": {
+    "syntheses/sweep-20261211-saferl/SYN-SAFERL-LANDSCAPE-20261211.md": "6f07bd5dd16f9a7cdef61e11d5cc189692d56eae92d37a937c657a55ae0c531a",
+    "papers/sweep-20261211-saferl/README.md": "31777fb7b597caa9589b7eef27b113fad789bf80e2a29ddf5aeccf89828596c4",
+    "papers/README.md": "f3582685fc23228ca55fca02571a6038197a5accb86f74a1b1f31c9ad147663e",
+    "syntheses/README.md": "ae5909f37d04f4d368f9af93e651382efde584ccc5234827ec6a8814121b5e21",
+    "maps/Literature Map.md": "d49b5656f4d0d212945a26d630020e9b180c21004981031a93672416dee39a17",
+    "maps/Curated Snapshot Receipt Sweep 20261211 SafeRL.md": "8fb9200ca00780dd47595530acd8dfc25120ff933ef03c8f82b604b8a0d3a42e"
+  }
+}
