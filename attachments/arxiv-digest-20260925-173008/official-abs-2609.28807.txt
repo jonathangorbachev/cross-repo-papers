@@ -1,0 +1,23 @@
+extracted identity fields; full downloaded abstract deliberately not reproduced
+{
+ "citation_arxiv_id": "2609.28807",
+ "citation_authors": [
+  "Vitchutripop, Teeratham",
+  "Quarles, Alyssa",
+  "Zhang, Wenhe",
+  "Xue, Richard",
+  "Rakita, Daniel"
+ ],
+ "citation_date": "2026/09/23",
+ "citation_title": "An Analysis of Streaming Deep Reinforcement Learning for Adaptive Continual Learning in Robotics",
+ "doi_displayed": null,
+ "latest_version": "v1",
+ "submitted": "23 Sep 2026",
+ "this_version": null,
+ "versions_on_page": [
+  "v1"
+ ],
+ "withdrawal_text": null,
+ "withdrawn": false,
+ "year": "2026"
+}

@@ -1,0 +1,36 @@
+Source-identity conflict — arXiv 2610.03952 (captured 2026-10-07 UTC)
+
+Record metadata title (official export API and live abstract page):
+  "One-Step Curvature Probes Miss the Fitting Operator: Retained Capacity and Terminal Null-Space Correction for Continual Learning"
+
+v1 full-text title (fetched v1 HTML title/h1 and v1 PDF page 1):
+  "Curvature as Decoder State: Exact Cache–Update Frontiers for Strongly Convex Unlearning"
+
+Authors listed by both sources (three, identical):
+  Abu Sa-Adat Mohamed Moon-Im Al Ahsan, Ibne Farabi Shihab, Md Najmus Swaqeeb
+
+Status: the two titles name different works; the record is quarantined as a source-identity
+conflict and neither text is assessed for this import. The mismatch is a source-identity
+limitation, not a finding about either work's scientific correctness.
+
+Source URLs:
+  - https://arxiv.org/abs/2610.03952
+  - https://arxiv.org/html/2610.03952v1
+  - https://arxiv.org/pdf/2610.03952v1
+
+Verbatim title lines from the captures (whitespace as extracted; no normalization):
+  - v1 HTML <title>: Curvature as Decoder State:Exact Cache–Update Frontiers for Strongly Convex Unlearning
+  - v1 HTML <h1>:    Curvature as Decoder State: Exact Cache–Update Frontiers for Strongly Convex Unlearning
+  - v1 PDF page 1 (pdftotext -f 1 -l 1), first lines:
+      Curvature as Decoder State:
+      Exact Cache–Update Frontiers for Strongly Convex Unlearning
+      Abu Sa-Adat Mohamed Moon-Im Al Ahsan1 , Ibne Farabi Shihab2 , and Md Najmus Swaqeeb3
+      arXiv:2610.03952v1 [cs.LG] 2 Oct 2026
+      1
+      Department of Computer Science and Engineering, BRAC University, Bangladesh
+
+Full captures and SHA-256:
+  - abs page:  .cache/arxiv-digest-20261006/abs/2610.03952.html  de7efb7c131555a25cd0f2c6e0c8becd51a576f8b9ed38c3d95fa5dff0e0b529
+  - API batch: .cache/arxiv-digest-20261006/arxiv/batch-01.xml  cad05812a6baa344d62e0f94e3fa3a9d19ddf3c7a729a88e96601652bfdf92a4
+  - v1 HTML:   .cache/arxiv-digest-20261006/extra/2610.03952v1.html  3a92e5c787a49f6f7d4811fb5bfd43560efb2e1b6c21a0bc3a1fc91741305a26
+  - v1 PDF:    .cache/arxiv-digest-20261006/extra/2610.03952v1.pdf  29ced87c2b799af11392662c9f6c7d5583fb1845208acd42b9f533b3cb6a1a11

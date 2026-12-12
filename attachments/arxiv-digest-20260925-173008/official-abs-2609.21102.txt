@@ -1,0 +1,22 @@
+extracted identity fields; full downloaded abstract deliberately not reproduced
+{
+ "citation_arxiv_id": "2609.21102",
+ "citation_authors": [
+  "Sun, Haoran",
+  "Kang, Shucheng",
+  "Yang, Heng"
+ ],
+ "citation_date": "2026/09/17",
+ "citation_title": "Spectral Deflation for Factorization-Free Matrix Filtering in Muon and Semidefinite Programming",
+ "doi_displayed": null,
+ "latest_version": "v2",
+ "submitted": "17 Sep 2026 ( v1 ), last revised 23 Sep 2026 (this version, v2)",
+ "this_version": "v2",
+ "versions_on_page": [
+  "v1",
+  "v2"
+ ],
+ "withdrawal_text": null,
+ "withdrawn": false,
+ "year": "2026"
+}

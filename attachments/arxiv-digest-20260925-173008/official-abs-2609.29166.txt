@@ -1,0 +1,41 @@
+extracted identity fields; full downloaded abstract deliberately not reproduced
+{
+ "citation_arxiv_id": "2609.29166",
+ "citation_authors": [
+  "Wang, Xin",
+  "Wu, Wenhao",
+  "Zhang, Menghao",
+  "Wang, Zhi",
+  "Shao, Kun",
+  "Luan, Jian",
+  "Li, Yang",
+  "Li, Qing",
+  "Gu, Shangding",
+  "Zhou, Huichi",
+  "Shi, Shuqing",
+  "Ni, Fei",
+  "Lu, Shuo",
+  "Meng, Weicheng",
+  "Li, Kang",
+  "Wu, Jin",
+  "Zhao, Kang",
+  "Guo, Shangmin",
+  "Li, Gen",
+  "Tang, Yongqiang",
+  "Zhang, Zhizhong",
+  "Xie, Yuan",
+  "Qu, Heng"
+ ],
+ "citation_date": "2026/09/24",
+ "citation_title": "HarnessPAI: An Evolving Harness for Physical AI",
+ "doi_displayed": null,
+ "latest_version": "v1",
+ "submitted": "24 Sep 2026",
+ "this_version": null,
+ "versions_on_page": [
+  "v1"
+ ],
+ "withdrawal_text": null,
+ "withdrawn": false,
+ "year": "2026"
+}

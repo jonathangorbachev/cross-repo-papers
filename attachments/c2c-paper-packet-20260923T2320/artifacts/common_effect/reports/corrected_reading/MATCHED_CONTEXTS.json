@@ -1,0 +1,1537 @@
+{
+  "provenance": {
+    "post_hoc": true,
+    "title": "matched-context paired interval (NEXT_STEPS_20260923.md step 1)",
+    "operation": "c2c-s3-20260921-012257",
+    "records_sha256": "a4fdf7d06785b1b7217b09ac4134a78576ea0868bb025c4e526ff4eec18f7341",
+    "manifest_sha256": "162eec969ed48407b3c8e1d1c3e694ab21d72e054d2c70c62750f89a3ff29783",
+    "script_sha256": "57c03898c612c9e401f42a1868adfb68122099e751674bc32a2af8a8bb59d977",
+    "script": "common_effect/post/matched_contexts.py",
+    "reference_path": "/Users/jonathangorbachev/dev/9d-learnability-research/c2c_causal_audit/common_effect/reports/corrected_reading/CORRECTED_READING.json",
+    "reference_sha256": "e8ca85d6a2dec01a936d1124375ac0aa7f4e065466f5ed3113df27c98c67badd",
+    "packet_path": "/Users/jonathangorbachev/dev/cross-repo-papers/attachments/c2c-claim-reconciliation-20260923T200714Z",
+    "packet_manifest_sha256": "1f4ef13bdc96716e2b817099deda9a40e3ca900014c757d5b9205d47cb0c9789",
+    "packet_claim_evidence_sha256": "6e848af02b02716d81148f9eea72eae3d716e1dea10e9c8cb0977cf640bcf2e3",
+    "generated_utc": "2026-09-24T01:02:28Z",
+    "draws": 50000,
+    "seed": 2026091704,
+    "bootstrap": "paired family bootstrap, percentile interval 0.025/0.975, the family as the resampling unit, the four rotations averaged within the family first",
+    "out_path": "common_effect/reports/corrected_reading/MATCHED_CONTEXTS.json",
+    "verdict_note": "post hoc: no new model inference; no relabeling of conditions or populations, and adds no families, contexts or rows"
+  },
+  "matched_families": {
+    "ids": [
+      "s3-confirmation-00",
+      "s3-confirmation-01",
+      "s3-confirmation-02",
+      "s3-confirmation-03",
+      "s3-confirmation-04",
+      "s3-confirmation-05",
+      "s3-confirmation-06",
+      "s3-confirmation-07"
+    ],
+    "n_families": 8,
+    "n_units": 32,
+    "derivation": "the confirmation families that carry a blind receiver row, read from the records and taken in manifest order; never typed in",
+    "defines_membership": "blind"
+  },
+  "cells": {
+    "strict": {
+      "receiver": {
+        "context": "strict",
+        "name": "receiver",
+        "condition": "receiver",
+        "n_families": 8,
+        "n_units": 32,
+        "accuracy": {
+          "mean": 0.90625,
+          "ci95": [
+            0.8125,
+            0.96875
+          ],
+          "n_families": 8,
+          "per_family": {
+            "s3-confirmation-00": 1.0,
+            "s3-confirmation-01": 1.0,
+            "s3-confirmation-02": 1.0,
+            "s3-confirmation-03": 1.0,
+            "s3-confirmation-04": 1.0,
+            "s3-confirmation-05": 0.75,
+            "s3-confirmation-06": 0.75,
+            "s3-confirmation-07": 0.75
+          }
+        },
+        "p_target": {
+          "mean": 0.812860494479537,
+          "ci95": [
+            0.7300849151797593,
+            0.8953945836983621
+          ],
+          "n_families": 8,
+          "per_family": {
+            "s3-confirmation-00": 0.885089635848999,
+            "s3-confirmation-01": 0.9528131932020187,
+            "s3-confirmation-02": 0.9904253035783768,
+            "s3-confirmation-03": 0.8455456048250198,
+            "s3-confirmation-04": 0.7759651392698288,
+            "s3-confirmation-05": 0.7324671857059002,
+            "s3-confirmation-06": 0.6254927217960358,
+            "s3-confirmation-07": 0.695085171610117
+          }
+        }
+      },
+      "full": {
+        "context": "strict",
+        "name": "full",
+        "condition": "F/genuine",
+        "n_families": 8,
+        "n_units": 32,
+        "accuracy": {
+          "mean": 0.6875,
+          "ci95": [
+            0.53125,
+            0.84375
+          ],
+          "n_families": 8,
+          "per_family": {
+            "s3-confirmation-00": 0.25,
+            "s3-confirmation-01": 1.0,
+            "s3-confirmation-02": 1.0,
+            "s3-confirmation-03": 0.75,
+            "s3-confirmation-04": 0.5,
+            "s3-confirmation-05": 0.75,
+            "s3-confirmation-06": 0.75,
+            "s3-confirmation-07": 0.5
+          }
+        },
+        "p_target": {
+          "mean": 0.5996422474272549,
+          "ci95": [
+            0.5359469526447356,
+            0.6685372358188033
+          ],
+          "n_families": 8,
+          "per_family": {
+            "s3-confirmation-00": 0.46211255341768265,
+            "s3-confirmation-01": 0.6002658158540726,
+            "s3-confirmation-02": 0.7575654312968254,
+            "s3-confirmation-03": 0.6006293669342995,
+            "s3-confirmation-04": 0.5177323408424854,
+            "s3-confirmation-05": 0.736568383872509,
+            "s3-confirmation-06": 0.5607199519872665,
+            "s3-confirmation-07": 0.5615441352128983
+          }
+        }
+      },
+      "mean": {
+        "context": "strict",
+        "name": "mean",
+        "condition": "mean_unit",
+        "n_families": 8,
+        "n_units": 32,
+        "accuracy": {
+          "mean": 0.5625,
+          "ci95": [
+            0.4375,
+            0.6875
+          ],
+          "n_families": 8,
+          "per_family": {
+            "s3-confirmation-00": 0.25,
+            "s3-confirmation-01": 0.5,
+            "s3-confirmation-02": 0.75,
+            "s3-confirmation-03": 0.75,
+            "s3-confirmation-04": 0.5,
+            "s3-confirmation-05": 0.75,
+            "s3-confirmation-06": 0.5,
+            "s3-confirmation-07": 0.5
+          }
+        },
+        "p_target": {
+          "mean": 0.5477877859957516,
+          "ci95": [
+            0.48868168307235466,
+            0.6156111427117139
+          ],
+          "n_families": 8,
+          "per_family": {
+            "s3-confirmation-00": 0.43201996572315693,
+            "s3-confirmation-01": 0.5017360150814056,
+            "s3-confirmation-02": 0.6980353072285652,
+            "s3-confirmation-03": 0.5659310258924961,
+            "s3-confirmation-04": 0.4913489017635584,
+            "s3-confirmation-05": 0.6976456120610237,
+            "s3-confirmation-06": 0.490998100489378,
+            "s3-confirmation-07": 0.504587359726429
+          }
+        }
+      },
+      "residual": {
+        "context": "strict",
+        "name": "residual",
+        "condition": "F/genuine-mean_unit",
+        "n_families": 8,
+        "n_units": 32,
+        "accuracy": {
+          "mean": 0.90625,
+          "ci95": [
+            0.8125,
+            0.96875
+          ],
+          "n_families": 8,
+          "per_family": {
+            "s3-confirmation-00": 1.0,
+            "s3-confirmation-01": 1.0,
+            "s3-confirmation-02": 1.0,
+            "s3-confirmation-03": 1.0,
+            "s3-confirmation-04": 1.0,
+            "s3-confirmation-05": 0.75,
+            "s3-confirmation-06": 0.75,
+            "s3-confirmation-07": 0.75
+          }
+        },
+        "p_target": {
+          "mean": 0.860210744664073,
+          "ci95": [
+            0.7847179328091443,
+            0.9317750865593553
+          ],
+          "n_families": 8,
+          "per_family": {
+            "s3-confirmation-00": 0.9376403987407684,
+            "s3-confirmation-01": 0.9863184690475464,
+            "s3-confirmation-02": 0.9952680617570877,
+            "s3-confirmation-03": 0.8937357664108276,
+            "s3-confirmation-04": 0.8456435799598694,
+            "s3-confirmation-05": 0.7606473676860332,
+            "s3-confirmation-06": 0.6758590899407864,
+            "s3-confirmation-07": 0.7865732237696648
+          }
+        }
+      }
+    },
+    "permissive": {
+      "receiver": {
+        "context": "permissive",
+        "name": "receiver",
+        "condition": "receiver",
+        "n_families": 8,
+        "n_units": 32,
+        "accuracy": {
+          "mean": 0.78125,
+          "ci95": [
+            0.59375,
+            0.90625
+          ],
+          "n_families": 8,
+          "per_family": {
+            "s3-confirmation-00": 0.75,
+            "s3-confirmation-01": 1.0,
+            "s3-confirmation-02": 1.0,
+            "s3-confirmation-03": 1.0,
+            "s3-confirmation-04": 0.75,
+            "s3-confirmation-05": 0.75,
+            "s3-confirmation-06": 0.25,
+            "s3-confirmation-07": 0.75
+          }
+        },
+        "p_target": {
+          "mean": 0.7085719370661536,
+          "ci95": [
+            0.5758740770688746,
+            0.8358778926776722
+          ],
+          "n_families": 8,
+          "per_family": {
+            "s3-confirmation-00": 0.6395881026983261,
+            "s3-confirmation-01": 0.9198680520057678,
+            "s3-confirmation-02": 0.9523311406373978,
+            "s3-confirmation-03": 0.8816208839416504,
+            "s3-confirmation-04": 0.6669157687574625,
+            "s3-confirmation-05": 0.7261059284210205,
+            "s3-confirmation-06": 0.41306099120993167,
+            "s3-confirmation-07": 0.4690846288576722
+          }
+        }
+      },
+      "full": {
+        "context": "permissive",
+        "name": "full",
+        "condition": "F/genuine",
+        "n_families": 8,
+        "n_units": 32,
+        "accuracy": {
+          "mean": 0.625,
+          "ci95": [
+            0.46875,
+            0.78125
+          ],
+          "n_families": 8,
+          "per_family": {
+            "s3-confirmation-00": 0.25,
+            "s3-confirmation-01": 1.0,
+            "s3-confirmation-02": 0.75,
+            "s3-confirmation-03": 0.75,
+            "s3-confirmation-04": 0.5,
+            "s3-confirmation-05": 0.75,
+            "s3-confirmation-06": 0.5,
+            "s3-confirmation-07": 0.5
+          }
+        },
+        "p_target": {
+          "mean": 0.5224699869286269,
+          "ci95": [
+            0.45957841008785183,
+            0.585965390317142
+          ],
+          "n_families": 8,
+          "per_family": {
+            "s3-confirmation-00": 0.3900958728045225,
+            "s3-confirmation-01": 0.6351662203669548,
+            "s3-confirmation-02": 0.6535626128315926,
+            "s3-confirmation-03": 0.5332017131149769,
+            "s3-confirmation-04": 0.41795070469379425,
+            "s3-confirmation-05": 0.5894888564944267,
+            "s3-confirmation-06": 0.46204252168536186,
+            "s3-confirmation-07": 0.49825139343738556
+          }
+        }
+      },
+      "mean": {
+        "context": "permissive",
+        "name": "mean",
+        "condition": "mean_unit",
+        "n_families": 8,
+        "n_units": 32,
+        "accuracy": {
+          "mean": 0.53125,
+          "ci95": [
+            0.40625,
+            0.65625
+          ],
+          "n_families": 8,
+          "per_family": {
+            "s3-confirmation-00": 0.25,
+            "s3-confirmation-01": 0.75,
+            "s3-confirmation-02": 0.75,
+            "s3-confirmation-03": 0.75,
+            "s3-confirmation-04": 0.25,
+            "s3-confirmation-05": 0.5,
+            "s3-confirmation-06": 0.5,
+            "s3-confirmation-07": 0.5
+          }
+        },
+        "p_target": {
+          "mean": 0.4789935366716236,
+          "ci95": [
+            0.4292785245925188,
+            0.5306831088382751
+          ],
+          "n_families": 8,
+          "per_family": {
+            "s3-confirmation-00": 0.3748490232974291,
+            "s3-confirmation-01": 0.5328973457217216,
+            "s3-confirmation-02": 0.6025047898292542,
+            "s3-confirmation-03": 0.4973649624735117,
+            "s3-confirmation-04": 0.4072040971368551,
+            "s3-confirmation-05": 0.5433250665664673,
+            "s3-confirmation-06": 0.4135500602424145,
+            "s3-confirmation-07": 0.46025294810533524
+          }
+        }
+      },
+      "residual": {
+        "context": "permissive",
+        "name": "residual",
+        "condition": "F/genuine-mean_unit",
+        "n_families": 8,
+        "n_units": 32,
+        "accuracy": {
+          "mean": 0.8125,
+          "ci95": [
+            0.625,
+            0.96875
+          ],
+          "n_families": 8,
+          "per_family": {
+            "s3-confirmation-00": 0.75,
+            "s3-confirmation-01": 1.0,
+            "s3-confirmation-02": 1.0,
+            "s3-confirmation-03": 1.0,
+            "s3-confirmation-04": 0.75,
+            "s3-confirmation-05": 1.0,
+            "s3-confirmation-06": 0.25,
+            "s3-confirmation-07": 0.75
+          }
+        },
+        "p_target": {
+          "mean": 0.7734562529367395,
+          "ci95": [
+            0.6506287189549766,
+            0.885448602726683
+          ],
+          "n_families": 8,
+          "per_family": {
+            "s3-confirmation-00": 0.7451949715614319,
+            "s3-confirmation-01": 0.9665455222129822,
+            "s3-confirmation-02": 0.975752979516983,
+            "s3-confirmation-03": 0.9192657917737961,
+            "s3-confirmation-04": 0.7392409406602383,
+            "s3-confirmation-05": 0.7823697775602341,
+            "s3-confirmation-06": 0.45322223426774144,
+            "s3-confirmation-07": 0.6060578059405088
+          }
+        }
+      }
+    },
+    "blind": {
+      "receiver": {
+        "context": "blind",
+        "name": "receiver",
+        "condition": "receiver",
+        "n_families": 8,
+        "n_units": 32,
+        "accuracy": {
+          "mean": 0.25,
+          "ci95": [
+            0.25,
+            0.25
+          ],
+          "n_families": 8,
+          "per_family": {
+            "s3-confirmation-00": 0.25,
+            "s3-confirmation-01": 0.25,
+            "s3-confirmation-02": 0.25,
+            "s3-confirmation-03": 0.25,
+            "s3-confirmation-04": 0.25,
+            "s3-confirmation-05": 0.25,
+            "s3-confirmation-06": 0.25,
+            "s3-confirmation-07": 0.25
+          }
+        },
+        "p_target": {
+          "mean": 0.2510047491618934,
+          "ci95": [
+            0.2494908522348851,
+            0.2529284399893186
+          ],
+          "n_families": 8,
+          "per_family": {
+            "s3-confirmation-00": 0.25131774722831324,
+            "s3-confirmation-01": 0.25698521052254364,
+            "s3-confirmation-02": 0.24941616981232073,
+            "s3-confirmation-03": 0.2507675723391003,
+            "s3-confirmation-04": 0.24930223957198905,
+            "s3-confirmation-05": 0.25130634447486955,
+            "s3-confirmation-06": 0.25101545701909345,
+            "s3-confirmation-07": 0.24792725232691737
+          }
+        }
+      },
+      "full": {
+        "context": "blind",
+        "name": "full",
+        "condition": "F/genuine",
+        "n_families": 8,
+        "n_units": 32,
+        "accuracy": {
+          "mean": 0.34375,
+          "ci95": [
+            0.28125,
+            0.4375
+          ],
+          "n_families": 8,
+          "per_family": {
+            "s3-confirmation-00": 0.5,
+            "s3-confirmation-01": 0.25,
+            "s3-confirmation-02": 0.25,
+            "s3-confirmation-03": 0.25,
+            "s3-confirmation-04": 0.25,
+            "s3-confirmation-05": 0.5,
+            "s3-confirmation-06": 0.5,
+            "s3-confirmation-07": 0.25
+          }
+        },
+        "p_target": {
+          "mean": 0.28997700940817595,
+          "ci95": [
+            0.27703786292113364,
+            0.30004424834623933
+          ],
+          "n_families": 8,
+          "per_family": {
+            "s3-confirmation-00": 0.3017758522182703,
+            "s3-confirmation-01": 0.2945598978549242,
+            "s3-confirmation-02": 0.29220403358340263,
+            "s3-confirmation-03": 0.2815188281238079,
+            "s3-confirmation-04": 0.289704617112875,
+            "s3-confirmation-05": 0.31132620573043823,
+            "s3-confirmation-06": 0.29753777012228966,
+            "s3-confirmation-07": 0.25118887051939964
+          }
+        }
+      },
+      "mean": {
+        "context": "blind",
+        "name": "mean",
+        "condition": "mean_unit",
+        "n_families": 8,
+        "n_units": 32,
+        "accuracy": {
+          "mean": 0.3125,
+          "ci95": [
+            0.25,
+            0.40625
+          ],
+          "n_families": 8,
+          "per_family": {
+            "s3-confirmation-00": 0.5,
+            "s3-confirmation-01": 0.25,
+            "s3-confirmation-02": 0.25,
+            "s3-confirmation-03": 0.25,
+            "s3-confirmation-04": 0.25,
+            "s3-confirmation-05": 0.25,
+            "s3-confirmation-06": 0.5,
+            "s3-confirmation-07": 0.25
+          }
+        },
+        "p_target": {
+          "mean": 0.2667344599030912,
+          "ci95": [
+            0.2539409345481545,
+            0.27725472988095134
+          ],
+          "n_families": 8,
+          "per_family": {
+            "s3-confirmation-00": 0.28005072101950645,
+            "s3-confirmation-01": 0.26326485723257065,
+            "s3-confirmation-02": 0.27179317735135555,
+            "s3-confirmation-03": 0.2608982268720865,
+            "s3-confirmation-04": 0.2623162753880024,
+            "s3-confirmation-05": 0.28816286101937294,
+            "s3-confirmation-06": 0.27823665738105774,
+            "s3-confirmation-07": 0.22915290296077728
+          }
+        }
+      },
+      "residual": {
+        "context": "blind",
+        "name": "residual",
+        "condition": "F/genuine-mean_unit",
+        "n_families": 8,
+        "n_units": 32,
+        "accuracy": {
+          "mean": 0.25,
+          "ci95": [
+            0.25,
+            0.25
+          ],
+          "n_families": 8,
+          "per_family": {
+            "s3-confirmation-00": 0.25,
+            "s3-confirmation-01": 0.25,
+            "s3-confirmation-02": 0.25,
+            "s3-confirmation-03": 0.25,
+            "s3-confirmation-04": 0.25,
+            "s3-confirmation-05": 0.25,
+            "s3-confirmation-06": 0.25,
+            "s3-confirmation-07": 0.25
+          }
+        },
+        "p_target": {
+          "mean": 0.25479587194149644,
+          "ci95": [
+            0.2523442254280212,
+            0.2586000935584707
+          ],
+          "n_families": 8,
+          "per_family": {
+            "s3-confirmation-00": 0.25534280441934243,
+            "s3-confirmation-01": 0.2672883572522551,
+            "s3-confirmation-02": 0.2519831050594803,
+            "s3-confirmation-03": 0.2522838577533548,
+            "s3-confirmation-04": 0.25273916599689983,
+            "s3-confirmation-05": 0.2542233633103024,
+            "s3-confirmation-06": 0.2533641713234829,
+            "s3-confirmation-07": 0.25114215041685384
+          }
+        }
+      }
+    }
+  },
+  "contrasts": {
+    "strict": {
+      "context": "strict",
+      "residual_minus_native": {
+        "context": "strict",
+        "contrast": "residual_minus_native",
+        "condition": "F/genuine-mean_unit",
+        "unit": "accuracy(condition) - accuracy(receiver) and p_target(condition) - p_target(receiver), prediction == answer for accuracy",
+        "accuracy": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "n_families": 8,
+          "per_family": {
+            "s3-confirmation-00": 0.0,
+            "s3-confirmation-01": 0.0,
+            "s3-confirmation-02": 0.0,
+            "s3-confirmation-03": 0.0,
+            "s3-confirmation-04": 0.0,
+            "s3-confirmation-05": 0.0,
+            "s3-confirmation-06": 0.0,
+            "s3-confirmation-07": 0.0
+          }
+        },
+        "p_target": {
+          "mean": 0.04735025018453598,
+          "ci95": [
+            0.03042679838836193,
+            0.06492559006437659
+          ],
+          "n_families": 8,
+          "per_family": {
+            "s3-confirmation-00": 0.05255076289176941,
+            "s3-confirmation-01": 0.03350527584552765,
+            "s3-confirmation-02": 0.0048427581787109375,
+            "s3-confirmation-03": 0.0481901615858078,
+            "s3-confirmation-04": 0.06967844069004059,
+            "s3-confirmation-05": 0.028180181980133057,
+            "s3-confirmation-06": 0.050366368144750595,
+            "s3-confirmation-07": 0.0914880521595478
+          }
+        }
+      },
+      "full_minus_native": {
+        "context": "strict",
+        "contrast": "full_minus_native",
+        "condition": "F/genuine",
+        "unit": "accuracy(condition) - accuracy(receiver) and p_target(condition) - p_target(receiver), prediction == answer for accuracy",
+        "accuracy": {
+          "mean": -0.21875,
+          "ci95": [
+            -0.40625,
+            -0.0625
+          ],
+          "n_families": 8,
+          "per_family": {
+            "s3-confirmation-00": -0.75,
+            "s3-confirmation-01": 0.0,
+            "s3-confirmation-02": 0.0,
+            "s3-confirmation-03": -0.25,
+            "s3-confirmation-04": -0.5,
+            "s3-confirmation-05": 0.0,
+            "s3-confirmation-06": 0.0,
+            "s3-confirmation-07": -0.25
+          }
+        },
+        "p_target": {
+          "mean": -0.2132182470522821,
+          "ci95": [
+            -0.3042895835824311,
+            -0.120056027546525
+          ],
+          "n_families": 8,
+          "per_family": {
+            "s3-confirmation-00": -0.4229770824313164,
+            "s3-confirmation-01": -0.35254737734794617,
+            "s3-confirmation-02": -0.23285987228155136,
+            "s3-confirmation-03": -0.24491623789072037,
+            "s3-confirmation-04": -0.25823279842734337,
+            "s3-confirmation-05": 0.00410119816660881,
+            "s3-confirmation-06": -0.06477276980876923,
+            "s3-confirmation-07": -0.1335410363972187
+          }
+        }
+      },
+      "mean_minus_native": {
+        "context": "strict",
+        "contrast": "mean_minus_native",
+        "condition": "mean_unit",
+        "unit": "accuracy(condition) - accuracy(receiver) and p_target(condition) - p_target(receiver), prediction == answer for accuracy",
+        "accuracy": {
+          "mean": -0.34375,
+          "ci95": [
+            -0.5,
+            -0.1875
+          ],
+          "n_families": 8,
+          "per_family": {
+            "s3-confirmation-00": -0.75,
+            "s3-confirmation-01": -0.5,
+            "s3-confirmation-02": -0.25,
+            "s3-confirmation-03": -0.25,
+            "s3-confirmation-04": -0.5,
+            "s3-confirmation-05": 0.0,
+            "s3-confirmation-06": -0.25,
+            "s3-confirmation-07": -0.25
+          }
+        },
+        "p_target": {
+          "mean": -0.2650727084837854,
+          "ci95": [
+            -0.3575519695878029,
+            -0.1706768290605396
+          ],
+          "n_families": 8,
+          "per_family": {
+            "s3-confirmation-00": -0.4530696701258421,
+            "s3-confirmation-01": -0.4510771781206131,
+            "s3-confirmation-02": -0.29238999634981155,
+            "s3-confirmation-03": -0.2796145789325237,
+            "s3-confirmation-04": -0.2846162375062704,
+            "s3-confirmation-05": -0.03482157364487648,
+            "s3-confirmation-06": -0.1344946213066578,
+            "s3-confirmation-07": -0.19049781188368797
+          }
+        }
+      }
+    },
+    "permissive": {
+      "context": "permissive",
+      "residual_minus_native": {
+        "context": "permissive",
+        "contrast": "residual_minus_native",
+        "condition": "F/genuine-mean_unit",
+        "unit": "accuracy(condition) - accuracy(receiver) and p_target(condition) - p_target(receiver), prediction == answer for accuracy",
+        "accuracy": {
+          "mean": 0.03125,
+          "ci95": [
+            0.0,
+            0.09375
+          ],
+          "n_families": 8,
+          "per_family": {
+            "s3-confirmation-00": 0.0,
+            "s3-confirmation-01": 0.0,
+            "s3-confirmation-02": 0.0,
+            "s3-confirmation-03": 0.0,
+            "s3-confirmation-04": 0.0,
+            "s3-confirmation-05": 0.25,
+            "s3-confirmation-06": 0.0,
+            "s3-confirmation-07": 0.0
+          }
+        },
+        "p_target": {
+          "mean": 0.06488431587058585,
+          "ci95": [
+            0.04219355179993728,
+            0.09159396938048303
+          ],
+          "n_families": 8,
+          "per_family": {
+            "s3-confirmation-00": 0.10560686886310577,
+            "s3-confirmation-01": 0.046677470207214355,
+            "s3-confirmation-02": 0.023421838879585266,
+            "s3-confirmation-03": 0.03764490783214569,
+            "s3-confirmation-04": 0.07232517190277576,
+            "s3-confirmation-05": 0.05626384913921356,
+            "s3-confirmation-06": 0.04016124305780977,
+            "s3-confirmation-07": 0.13697317708283663
+          }
+        }
+      },
+      "full_minus_native": {
+        "context": "permissive",
+        "contrast": "full_minus_native",
+        "condition": "F/genuine",
+        "unit": "accuracy(condition) - accuracy(receiver) and p_target(condition) - p_target(receiver), prediction == answer for accuracy",
+        "accuracy": {
+          "mean": -0.15625,
+          "ci95": [
+            -0.28125,
+            0.0
+          ],
+          "n_families": 8,
+          "per_family": {
+            "s3-confirmation-00": -0.5,
+            "s3-confirmation-01": 0.0,
+            "s3-confirmation-02": -0.25,
+            "s3-confirmation-03": -0.25,
+            "s3-confirmation-04": -0.25,
+            "s3-confirmation-05": 0.0,
+            "s3-confirmation-06": 0.25,
+            "s3-confirmation-07": -0.25
+          }
+        },
+        "p_target": {
+          "mean": -0.18610195013752673,
+          "ci95": [
+            -0.2767689493484795,
+            -0.08132555618067272
+          ],
+          "n_families": 8,
+          "per_family": {
+            "s3-confirmation-00": -0.2494922298938036,
+            "s3-confirmation-01": -0.284701831638813,
+            "s3-confirmation-02": -0.2987685278058052,
+            "s3-confirmation-03": -0.3484191708266735,
+            "s3-confirmation-04": -0.24896506406366825,
+            "s3-confirmation-05": -0.13661707192659378,
+            "s3-confirmation-06": 0.04898153047543019,
+            "s3-confirmation-07": 0.029166764579713345
+          }
+        }
+      },
+      "mean_minus_native": {
+        "context": "permissive",
+        "contrast": "mean_minus_native",
+        "condition": "mean_unit",
+        "unit": "accuracy(condition) - accuracy(receiver) and p_target(condition) - p_target(receiver), prediction == answer for accuracy",
+        "accuracy": {
+          "mean": -0.25,
+          "ci95": [
+            -0.375,
+            -0.09375
+          ],
+          "n_families": 8,
+          "per_family": {
+            "s3-confirmation-00": -0.5,
+            "s3-confirmation-01": -0.25,
+            "s3-confirmation-02": -0.25,
+            "s3-confirmation-03": -0.25,
+            "s3-confirmation-04": -0.5,
+            "s3-confirmation-05": -0.25,
+            "s3-confirmation-06": 0.25,
+            "s3-confirmation-07": -0.25
+          }
+        },
+        "p_target": {
+          "mean": -0.22957840039453004,
+          "ci95": [
+            -0.32426975296402816,
+            -0.12373689573469154
+          ],
+          "n_families": 8,
+          "per_family": {
+            "s3-confirmation-00": -0.264739079400897,
+            "s3-confirmation-01": -0.3869707062840462,
+            "s3-confirmation-02": -0.3498263508081436,
+            "s3-confirmation-03": -0.3842559214681387,
+            "s3-confirmation-04": -0.2597116716206074,
+            "s3-confirmation-05": -0.18278086185455322,
+            "s3-confirmation-06": 0.0004890690324828029,
+            "s3-confirmation-07": -0.008831680752336979
+          }
+        }
+      }
+    },
+    "blind": {
+      "context": "blind",
+      "residual_minus_native": {
+        "context": "blind",
+        "contrast": "residual_minus_native",
+        "condition": "F/genuine-mean_unit",
+        "unit": "accuracy(condition) - accuracy(receiver) and p_target(condition) - p_target(receiver), prediction == answer for accuracy",
+        "accuracy": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "n_families": 8,
+          "per_family": {
+            "s3-confirmation-00": 0.0,
+            "s3-confirmation-01": 0.0,
+            "s3-confirmation-02": 0.0,
+            "s3-confirmation-03": 0.0,
+            "s3-confirmation-04": 0.0,
+            "s3-confirmation-05": 0.0,
+            "s3-confirmation-06": 0.0,
+            "s3-confirmation-07": 0.0
+          }
+        },
+        "p_target": {
+          "mean": 0.003791122779603029,
+          "ci95": [
+            0.002459858554175298,
+            0.005802789141853282
+          ],
+          "n_families": 8,
+          "per_family": {
+            "s3-confirmation-00": 0.004025057191029191,
+            "s3-confirmation-01": 0.010303146729711443,
+            "s3-confirmation-02": 0.002566935247159563,
+            "s3-confirmation-03": 0.0015162854142545257,
+            "s3-confirmation-04": 0.00343692642491078,
+            "s3-confirmation-05": 0.0029170188354328275,
+            "s3-confirmation-06": 0.002348714304389432,
+            "s3-confirmation-07": 0.0032148980899364688
+          }
+        }
+      },
+      "full_minus_native": {
+        "context": "blind",
+        "contrast": "full_minus_native",
+        "condition": "F/genuine",
+        "unit": "accuracy(condition) - accuracy(receiver) and p_target(condition) - p_target(receiver), prediction == answer for accuracy",
+        "accuracy": {
+          "mean": 0.09375,
+          "ci95": [
+            0.03125,
+            0.1875
+          ],
+          "n_families": 8,
+          "per_family": {
+            "s3-confirmation-00": 0.25,
+            "s3-confirmation-01": 0.0,
+            "s3-confirmation-02": 0.0,
+            "s3-confirmation-03": 0.0,
+            "s3-confirmation-04": 0.0,
+            "s3-confirmation-05": 0.25,
+            "s3-confirmation-06": 0.25,
+            "s3-confirmation-07": 0.0
+          }
+        },
+        "p_target": {
+          "mean": 0.03897226024628253,
+          "ci95": [
+            0.02684876216790144,
+            0.04864374167027563
+          ],
+          "n_families": 8,
+          "per_family": {
+            "s3-confirmation-00": 0.050458104989957064,
+            "s3-confirmation-01": 0.03757468733238056,
+            "s3-confirmation-02": 0.0427878637710819,
+            "s3-confirmation-03": 0.03075125578470761,
+            "s3-confirmation-04": 0.040402377540885936,
+            "s3-confirmation-05": 0.060019861255568685,
+            "s3-confirmation-06": 0.04652231310319621,
+            "s3-confirmation-07": 0.003261618192482274
+          }
+        }
+      },
+      "mean_minus_native": {
+        "context": "blind",
+        "contrast": "mean_minus_native",
+        "condition": "mean_unit",
+        "unit": "accuracy(condition) - accuracy(receiver) and p_target(condition) - p_target(receiver), prediction == answer for accuracy",
+        "accuracy": {
+          "mean": 0.0625,
+          "ci95": [
+            0.0,
+            0.15625
+          ],
+          "n_families": 8,
+          "per_family": {
+            "s3-confirmation-00": 0.25,
+            "s3-confirmation-01": 0.0,
+            "s3-confirmation-02": 0.0,
+            "s3-confirmation-03": 0.0,
+            "s3-confirmation-04": 0.0,
+            "s3-confirmation-05": 0.0,
+            "s3-confirmation-06": 0.25,
+            "s3-confirmation-07": 0.0
+          }
+        },
+        "p_target": {
+          "mean": 0.015729710741197778,
+          "ci95": [
+            0.003679235745948972,
+            0.026024301731467858
+          ],
+          "n_families": 8,
+          "per_family": {
+            "s3-confirmation-00": 0.028732973791193217,
+            "s3-confirmation-01": 0.006279646710027009,
+            "s3-confirmation-02": 0.02237700753903482,
+            "s3-confirmation-03": 0.010130654532986227,
+            "s3-confirmation-04": 0.013014035816013347,
+            "s3-confirmation-05": 0.03685651654450339,
+            "s3-confirmation-06": 0.027221200361964293,
+            "s3-confirmation-07": -0.018774349366140086
+          }
+        }
+      }
+    }
+  },
+  "cross_context": {
+    "strict_minus_blind": {
+      "first": "strict",
+      "second": "blind",
+      "contrast": "residual_minus_native",
+      "statistic": "(residual - native) in strict minus (residual - native) in blind, per family, rotations averaged first, bootstrapped on the same draw indices",
+      "same_family_order": true,
+      "same_draw_index": true,
+      "paired_families": [
+        "s3-confirmation-00",
+        "s3-confirmation-01",
+        "s3-confirmation-02",
+        "s3-confirmation-03",
+        "s3-confirmation-04",
+        "s3-confirmation-05",
+        "s3-confirmation-06",
+        "s3-confirmation-07"
+      ],
+      "draw_index_sha256": "86441f2fe86523fae7bd56a0f35a3637e1e354783bb0bdd52f2e50e93965bac1",
+      "draw_index_note": "the shared draw index matrix for these two contexts, 8 families by 50000 draws; with equal family counts and one seed the matrix is shared by construction, so the pairing follows from it, while the digest above is what makes the shared matrix auditable",
+      "accuracy": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n_families": 8,
+        "per_family": {
+          "s3-confirmation-00": 0.0,
+          "s3-confirmation-01": 0.0,
+          "s3-confirmation-02": 0.0,
+          "s3-confirmation-03": 0.0,
+          "s3-confirmation-04": 0.0,
+          "s3-confirmation-05": 0.0,
+          "s3-confirmation-06": 0.0,
+          "s3-confirmation-07": 0.0
+        }
+      },
+      "p_target": {
+        "mean": 0.04355912740493295,
+        "ci95": [
+          0.026848212260119908,
+          0.06169376650245797
+        ],
+        "n_families": 8,
+        "per_family": {
+          "s3-confirmation-00": 0.04852570570074022,
+          "s3-confirmation-01": 0.023202129115816206,
+          "s3-confirmation-02": 0.0022758229315513745,
+          "s3-confirmation-03": 0.046673876171553275,
+          "s3-confirmation-04": 0.06624151426512981,
+          "s3-confirmation-05": 0.02526316314470023,
+          "s3-confirmation-06": 0.04801765384036116,
+          "s3-confirmation-07": 0.08827315406961134
+        }
+      }
+    },
+    "permissive_minus_blind": {
+      "first": "permissive",
+      "second": "blind",
+      "contrast": "residual_minus_native",
+      "statistic": "(residual - native) in permissive minus (residual - native) in blind, per family, rotations averaged first, bootstrapped on the same draw indices",
+      "same_family_order": true,
+      "same_draw_index": true,
+      "paired_families": [
+        "s3-confirmation-00",
+        "s3-confirmation-01",
+        "s3-confirmation-02",
+        "s3-confirmation-03",
+        "s3-confirmation-04",
+        "s3-confirmation-05",
+        "s3-confirmation-06",
+        "s3-confirmation-07"
+      ],
+      "draw_index_sha256": "86441f2fe86523fae7bd56a0f35a3637e1e354783bb0bdd52f2e50e93965bac1",
+      "draw_index_note": "the shared draw index matrix for these two contexts, 8 families by 50000 draws; with equal family counts and one seed the matrix is shared by construction, so the pairing follows from it, while the digest above is what makes the shared matrix auditable",
+      "accuracy": {
+        "mean": 0.03125,
+        "ci95": [
+          0.0,
+          0.09375
+        ],
+        "n_families": 8,
+        "per_family": {
+          "s3-confirmation-00": 0.0,
+          "s3-confirmation-01": 0.0,
+          "s3-confirmation-02": 0.0,
+          "s3-confirmation-03": 0.0,
+          "s3-confirmation-04": 0.0,
+          "s3-confirmation-05": 0.25,
+          "s3-confirmation-06": 0.0,
+          "s3-confirmation-07": 0.0
+        }
+      },
+      "p_target": {
+        "mean": 0.06109319309098282,
+        "ci95": [
+          0.03876790988169887,
+          0.08747631965525215
+        ],
+        "n_families": 8,
+        "per_family": {
+          "s3-confirmation-00": 0.10158181167207658,
+          "s3-confirmation-01": 0.03637432347750291,
+          "s3-confirmation-02": 0.020854903632425703,
+          "s3-confirmation-03": 0.036128622417891165,
+          "s3-confirmation-04": 0.06888824547786498,
+          "s3-confirmation-05": 0.053346830303780735,
+          "s3-confirmation-06": 0.03781252875342034,
+          "s3-confirmation-07": 0.13375827899290016
+        }
+      }
+    },
+    "strict_minus_permissive": {
+      "first": "strict",
+      "second": "permissive",
+      "contrast": "residual_minus_native",
+      "statistic": "(residual - native) in strict minus (residual - native) in permissive, per family, rotations averaged first, bootstrapped on the same draw indices",
+      "same_family_order": true,
+      "same_draw_index": true,
+      "paired_families": [
+        "s3-confirmation-00",
+        "s3-confirmation-01",
+        "s3-confirmation-02",
+        "s3-confirmation-03",
+        "s3-confirmation-04",
+        "s3-confirmation-05",
+        "s3-confirmation-06",
+        "s3-confirmation-07"
+      ],
+      "draw_index_sha256": "86441f2fe86523fae7bd56a0f35a3637e1e354783bb0bdd52f2e50e93965bac1",
+      "draw_index_note": "the shared draw index matrix for these two contexts, 8 families by 50000 draws; with equal family counts and one seed the matrix is shared by construction, so the pairing follows from it, while the digest above is what makes the shared matrix auditable",
+      "accuracy": {
+        "mean": -0.03125,
+        "ci95": [
+          -0.09375,
+          0.0
+        ],
+        "n_families": 8,
+        "per_family": {
+          "s3-confirmation-00": 0.0,
+          "s3-confirmation-01": 0.0,
+          "s3-confirmation-02": 0.0,
+          "s3-confirmation-03": 0.0,
+          "s3-confirmation-04": 0.0,
+          "s3-confirmation-05": -0.25,
+          "s3-confirmation-06": 0.0,
+          "s3-confirmation-07": 0.0
+        }
+      },
+      "p_target": {
+        "mean": -0.01753406568604987,
+        "ci95": [
+          -0.033080758852884175,
+          -0.00265596155077219
+        ],
+        "n_families": 8,
+        "per_family": {
+          "s3-confirmation-00": -0.053056105971336365,
+          "s3-confirmation-01": -0.013172194361686707,
+          "s3-confirmation-02": -0.01857908070087433,
+          "s3-confirmation-03": 0.01054525375366211,
+          "s3-confirmation-04": -0.002646731212735176,
+          "s3-confirmation-05": -0.028083667159080505,
+          "s3-confirmation-06": 0.010205125086940825,
+          "s3-confirmation-07": -0.04548512492328882
+        }
+      }
+    }
+  },
+  "full_population_check": {
+    "context": "strict",
+    "contrast": "residual_minus_native",
+    "unit": "accuracy(F/genuine-mean_unit) - accuracy(receiver), prediction == answer",
+    "accuracy": {
+      "mean": 0.0625,
+      "ci95": [
+        0.010416666666666666,
+        0.125
+      ],
+      "n_families": 24,
+      "per_family": {
+        "s3-confirmation-00": 0.0,
+        "s3-confirmation-01": 0.0,
+        "s3-confirmation-02": 0.0,
+        "s3-confirmation-03": 0.0,
+        "s3-confirmation-04": 0.0,
+        "s3-confirmation-05": 0.0,
+        "s3-confirmation-06": 0.0,
+        "s3-confirmation-07": 0.0,
+        "s3-confirmation-08": 0.5,
+        "s3-confirmation-09": 0.0,
+        "s3-confirmation-10": 0.0,
+        "s3-confirmation-11": 0.25,
+        "s3-confirmation-12": 0.0,
+        "s3-confirmation-13": 0.0,
+        "s3-confirmation-14": 0.0,
+        "s3-confirmation-15": 0.0,
+        "s3-confirmation-16": 0.0,
+        "s3-confirmation-17": 0.0,
+        "s3-confirmation-18": 0.0,
+        "s3-confirmation-19": 0.0,
+        "s3-confirmation-20": 0.0,
+        "s3-confirmation-21": 0.25,
+        "s3-confirmation-22": 0.0,
+        "s3-confirmation-23": 0.5
+      }
+    },
+    "population": {
+      "n_families_full": 24,
+      "n_families_matched": 8,
+      "n_families_used": 24,
+      "population_mismatch": false,
+      "rule": "the guard fires when the family array bootstrapped is not the full strict confirmation population; the matched eight are a subset of it and must not be used for this check"
+    },
+    "reference": {
+      "path": "/Users/jonathangorbachev/dev/9d-learnability-research/c2c_causal_audit/common_effect/reports/corrected_reading/CORRECTED_READING.json",
+      "sha256": "e8ca85d6a2dec01a936d1124375ac0aa7f4e065466f5ed3113df27c98c67badd",
+      "keys": "contexts.strict.accuracy_contrasts.genuine_minus_mean_unit",
+      "mean": 0.0625,
+      "ci95": [
+        0.010416666666666666,
+        0.125
+      ],
+      "n_families": 24
+    },
+    "matches_reference": {
+      "mean": true,
+      "ci95": true,
+      "tolerance": 1e-09,
+      "both": true,
+      "corrupted_reference": false,
+      "rule": "mean and both interval endpoints within 1e-9 of CORRECTED_READING.json's strict residual-minus-native accuracy; `both` is false unless both comparisons were made and held, and a null or malformed reference mean or interval is flagged as corrupted rather than raising"
+    },
+    "decomposition_endpoint": {
+      "keys": "contexts.strict.decomposition.endpoints.accuracy.gain_res",
+      "mean": 0.0625,
+      "ci95": [
+        0.010416666666666666,
+        0.125
+      ],
+      "matches": true
+    }
+  },
+  "packet_cross_check": {
+    "available": true,
+    "cells": {
+      "strict": {
+        "receiver": {
+          "accuracy": {
+            "computed": 0.90625,
+            "packet": 0.90625,
+            "match": true
+          },
+          "p_target": {
+            "computed": 0.812860494479537,
+            "packet": 0.812860494479537,
+            "match": true
+          }
+        },
+        "full": {
+          "accuracy": {
+            "computed": 0.6875,
+            "packet": 0.6875,
+            "match": true
+          },
+          "p_target": {
+            "computed": 0.5996422474272549,
+            "packet": 0.5996422474272549,
+            "match": true
+          }
+        },
+        "mean": {
+          "accuracy": {
+            "computed": 0.5625,
+            "packet": 0.5625,
+            "match": true
+          },
+          "p_target": {
+            "computed": 0.5477877859957516,
+            "packet": 0.5477877859957516,
+            "match": true
+          }
+        },
+        "residual": {
+          "accuracy": {
+            "computed": 0.90625,
+            "packet": 0.90625,
+            "match": true
+          },
+          "p_target": {
+            "computed": 0.860210744664073,
+            "packet": 0.860210744664073,
+            "match": true
+          }
+        }
+      },
+      "permissive": {
+        "receiver": {
+          "accuracy": {
+            "computed": 0.78125,
+            "packet": 0.78125,
+            "match": true
+          },
+          "p_target": {
+            "computed": 0.7085719370661536,
+            "packet": 0.7085719370661536,
+            "match": true
+          }
+        },
+        "full": {
+          "accuracy": {
+            "computed": 0.625,
+            "packet": 0.625,
+            "match": true
+          },
+          "p_target": {
+            "computed": 0.5224699869286269,
+            "packet": 0.5224699869286269,
+            "match": true
+          }
+        },
+        "mean": {
+          "accuracy": {
+            "computed": 0.53125,
+            "packet": 0.53125,
+            "match": true
+          },
+          "p_target": {
+            "computed": 0.4789935366716236,
+            "packet": 0.4789935366716236,
+            "match": true
+          }
+        },
+        "residual": {
+          "accuracy": {
+            "computed": 0.8125,
+            "packet": 0.8125,
+            "match": true
+          },
+          "p_target": {
+            "computed": 0.7734562529367395,
+            "packet": 0.7734562529367395,
+            "match": true
+          }
+        }
+      },
+      "blind": {
+        "receiver": {
+          "accuracy": {
+            "computed": 0.25,
+            "packet": 0.25,
+            "match": true
+          },
+          "p_target": {
+            "computed": 0.2510047491618934,
+            "packet": 0.2510047491618934,
+            "match": true
+          }
+        },
+        "full": {
+          "accuracy": {
+            "computed": 0.34375,
+            "packet": 0.34375,
+            "match": true
+          },
+          "p_target": {
+            "computed": 0.28997700940817595,
+            "packet": 0.28997700940817595,
+            "match": true
+          }
+        },
+        "mean": {
+          "accuracy": {
+            "computed": 0.3125,
+            "packet": 0.3125,
+            "match": true
+          },
+          "p_target": {
+            "computed": 0.2667344599030912,
+            "packet": 0.2667344599030912,
+            "match": true
+          }
+        },
+        "residual": {
+          "accuracy": {
+            "computed": 0.25,
+            "packet": 0.25,
+            "match": true
+          },
+          "p_target": {
+            "computed": 0.25479587194149644,
+            "packet": 0.25479587194149644,
+            "match": true
+          }
+        }
+      }
+    },
+    "full_strict": {
+      "receiver": {
+        "computed": 0.8020833333333334,
+        "packet": 0.8020833333333334,
+        "match": true
+      },
+      "full": {
+        "computed": 0.71875,
+        "packet": 0.71875,
+        "match": true
+      },
+      "mean": {
+        "computed": 0.65625,
+        "packet": 0.65625,
+        "match": true
+      },
+      "residual": {
+        "computed": 0.8645833333333334,
+        "packet": 0.8645833333333334,
+        "match": true
+      }
+    },
+    "n_cells_checked": 16,
+    "n_values_checked": 28,
+    "all_match": true,
+    "known_spec_issue": "packet host/matched-contexts.json carries only the 12 matched accuracy and p_target cells; the 4 full-strict cells are cross-checked through CLAIM_EVIDENCE.json's S3_ALL_STRICT binding into host/s3-real-final.json, and both packet sources are recorded beside it",
+    "tolerance": 1e-09,
+    "sources": {
+      "matched": {
+        "path": "/Users/jonathangorbachev/dev/cross-repo-papers/attachments/c2c-claim-reconciliation-20260923T200714Z/host/matched-contexts.json",
+        "sha256": "024d4680f577b794b7cc0e6659539efa2a93b5a709cbed49579dca71ff34e80b",
+        "keys": "contexts.<context>.<name>.{accuracy,p_target}",
+        "available": true
+      },
+      "claim_evidence": {
+        "path": "/Users/jonathangorbachev/dev/cross-repo-papers/attachments/c2c-claim-reconciliation-20260923T200714Z/CLAIM_EVIDENCE.json",
+        "sha256": "6e848af02b02716d81148f9eea72eae3d716e1dea10e9c8cb0977cf640bcf2e3",
+        "table_rows": [
+          "S3_MATCH_STRICT",
+          "S3_MATCH_PERMISSIVE",
+          "S3_MATCH_BLIND",
+          "S3_ALL_STRICT"
+        ],
+        "available": true,
+        "matched_accuracy_percent": {
+          "strict": {
+            "receiver": 0.9062,
+            "full": 0.6875,
+            "mean": 0.5625,
+            "residual": 0.9062
+          },
+          "permissive": {
+            "receiver": 0.7812,
+            "full": 0.625,
+            "mean": 0.5312,
+            "residual": 0.8125
+          },
+          "blind": {
+            "receiver": 0.25,
+            "full": 0.34380000000000005,
+            "mean": 0.3125,
+            "residual": 0.25
+          }
+        },
+        "full_strict_accuracy_percent": {
+          "receiver": 0.8020999999999999,
+          "full": 0.7188,
+          "mean": 0.6562,
+          "residual": 0.8645999999999999
+        }
+      },
+      "s3_real_final": {
+        "path": "/Users/jonathangorbachev/dev/cross-repo-papers/attachments/c2c-claim-reconciliation-20260923T200714Z/host/s3-real-final.json",
+        "sha256": "377158d74122432c35f72c2c1a1b3142919dad46f404c60fde72fa5a4fd99200",
+        "keys": "recomputations.contexts.strict.cells.<condition|accuracy>.recomputed",
+        "available": true
+      }
+    },
+    "n_values_checked_note": "24 values on the 12 matched cells (accuracy and p_target) plus the 4 full-strict accuracy cells; the full-strict cells carry no packet p_target, so their p_target is not compared"
+  },
+  "guards": {
+    "rotations_per_family": 4,
+    "cells": {
+      "strict": {
+        "receiver": {
+          "condition": "receiver",
+          "n_families": 8,
+          "n_units": 32,
+          "rotations_ok": true,
+          "missing": []
+        },
+        "full": {
+          "condition": "F/genuine",
+          "n_families": 8,
+          "n_units": 32,
+          "rotations_ok": true,
+          "missing": []
+        },
+        "mean": {
+          "condition": "mean_unit",
+          "n_families": 8,
+          "n_units": 32,
+          "rotations_ok": true,
+          "missing": []
+        },
+        "residual": {
+          "condition": "F/genuine-mean_unit",
+          "n_families": 8,
+          "n_units": 32,
+          "rotations_ok": true,
+          "missing": []
+        }
+      },
+      "permissive": {
+        "receiver": {
+          "condition": "receiver",
+          "n_families": 8,
+          "n_units": 32,
+          "rotations_ok": true,
+          "missing": []
+        },
+        "full": {
+          "condition": "F/genuine",
+          "n_families": 8,
+          "n_units": 32,
+          "rotations_ok": true,
+          "missing": []
+        },
+        "mean": {
+          "condition": "mean_unit",
+          "n_families": 8,
+          "n_units": 32,
+          "rotations_ok": true,
+          "missing": []
+        },
+        "residual": {
+          "condition": "F/genuine-mean_unit",
+          "n_families": 8,
+          "n_units": 32,
+          "rotations_ok": true,
+          "missing": []
+        }
+      },
+      "blind": {
+        "receiver": {
+          "condition": "receiver",
+          "n_families": 8,
+          "n_units": 32,
+          "rotations_ok": true,
+          "missing": []
+        },
+        "full": {
+          "condition": "F/genuine",
+          "n_families": 8,
+          "n_units": 32,
+          "rotations_ok": true,
+          "missing": []
+        },
+        "mean": {
+          "condition": "mean_unit",
+          "n_families": 8,
+          "n_units": 32,
+          "rotations_ok": true,
+          "missing": []
+        },
+        "residual": {
+          "condition": "F/genuine-mean_unit",
+          "n_families": 8,
+          "n_units": 32,
+          "rotations_ok": true,
+          "missing": []
+        }
+      }
+    },
+    "blind_families_are_strict_families": true,
+    "matched_is_strict_subset": true,
+    "family_counts": {
+      "strict": 24,
+      "matched": 8
+    }
+  },
+  "counts": {
+    "rows": 4384,
+    "unit_contexts": 256,
+    "matched_families": 8,
+    "families_in_manifest_confirmation": 24
+  },
+  "note": "This file supports exactly two statements: a within-context bootstrap interval per contrast on the eight matched families, and a paired cross-context difference of the residual-minus-native contrast with its interval; it runs no new model inference, relabels no condition, population or prediction, and adds no families, contexts or rows."
+}

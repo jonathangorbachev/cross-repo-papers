@@ -1,0 +1,36 @@
+{
+ "brief_sha256": "7b55380fd924f50716b4468a4819558ddd8b512d6b0ed265df148e74830401d1",
+ "vault_notes": {
+  "screened": 1476,
+  "total": 1476,
+  "direct": 24,
+  "method": 9,
+  "indirect": 60,
+  "not_relevant": 1383
+ },
+ "host_checks": {
+  "coverage_missing": 0,
+  "sha_mismatch": 0,
+  "quote_line_mismatch": 0,
+  "vault_files_modified_today": 0,
+  "canonical_check": "26/28 present; OLMo excluded (not a transfer study); RegMix 2407.01492 added after arXiv check"
+ },
+ "layers_snapshots": {
+  "corpus_snapshot_id": "corpus-92b04db81c08890e2d3e26df",
+  "corpus_db_sha256_verified": true,
+  "candidate_snapshot_id": "candidates-298a42f2471c81b1d2456951",
+  "candidate_ledger_sha256": "52e046b62cb99cb3d9ba8c937865d3c93a37a9cf4be313b3ae081afa00e812ca",
+  "candidate_ledger_bound_to_corpus": "corpus-7ca780b83ff718e813410163 (older than the current receipt; paths read from the current DB where present, else from disk)",
+  "note": "Both indexes predate 2026-09-05; first-party work after that (size ladder, setup sweep) was read from live trees."
+ },
+ "external_verified": 252,
+ "unique_items": 377,
+ "subagent_outputs_sha256": {
+  "out_part_0.json": "1ea734b66251e6f066453f9ceac26e76ff0d570a35a414e2d9cba42748c1804c",
+  "out_part_1.json": "a07c7a1242676b542959274a3e09f00ed75f6630f1d88b9d697ed148ce3d3290",
+  "out_part_2.json": "a9993d8edd25943836c307062da05549ae1a56932d8d8cdd30576771587108b4",
+  "out_part_3.json": "ac9573cadd10c9bd418580d163a9d2940a196e19db382a14fdc6273f3acb2359",
+  "out_layers.json": "2796c38c6b73004e7fdd41758ff85cf45cfa30c5c883b542416744b7344aa1c4",
+  "out_external.json": "edd06df548b30b720b47e3465f47dbd621a0770aeda2c5e1b6671042dd42826b"
+ }
+}

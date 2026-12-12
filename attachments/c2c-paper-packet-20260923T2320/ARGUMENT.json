@@ -1,0 +1,131 @@
+{
+  "schema": "c2c-paper-argument/1",
+  "post_hoc": true,
+  "created_utc": "2026-09-24T01:09:04.980436+00:00",
+  "external_references": [
+    {
+      "path": "/Users/jonathangorbachev/dev/cross-repo-papers/attachments/c2c-claim-reconciliation-20260923T200714Z/REPORT.md",
+      "sha256": "22803a39dde720af7e8341f8dedae1b7213040d5b3ec4458ebc2f5b8259cdb84",
+      "role": "external reconciliation, by reference only"
+    },
+    {
+      "path": "/Users/jonathangorbachev/dev/cross-repo-papers/attachments/c2c-claim-reconciliation-20260923T200714Z/CLAIM_EVIDENCE.json",
+      "sha256": "6e848af02b02716d81148f9eea72eae3d716e1dea10e9c8cb0977cf640bcf2e3",
+      "role": "external reconciliation, by reference only"
+    },
+    {
+      "path": "/Users/jonathangorbachev/dev/cross-repo-papers/attachments/c2c-claim-reconciliation-20260923T200714Z/ARTIFACT_MANIFEST.json",
+      "sha256": "1f4ef13bdc96716e2b817099deda9a40e3ca900014c757d5b9205d47cb0c9789",
+      "role": "external reconciliation, by reference only"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "original_claim": "Mean subtraction has a local strict-background accuracy benefit on the full S3 population; the benefit is not present on its matched secondary subset.",
+      "source_claim_index": 0,
+      "status": "recomputed, retrospective",
+      "limit": "Do not infer a background interaction in the residual accuracy gain from unequal family populations.",
+      "existing_evidence_ids": [
+        "S3_ALL_STRICT",
+        "S3_MATCH_STRICT",
+        "S3_CI_STRICT_RES"
+      ],
+      "matched_interval_selectors": [
+        "full_population_check.accuracy",
+        "contrasts.strict",
+        "contrasts.permissive",
+        "cross_context"
+      ]
+    },
+    {
+      "id": "C2",
+      "original_claim": "The recorded full bridge improves blind-subset accuracy; the residual alone does not improve its argmax accuracy, while target probability changes.",
+      "source_claim_index": 1,
+      "status": "recomputed points; source-checked saved intervals",
+      "limit": "No-accuracy-gain is not absence of information. Common means common across the tested senders, not across tasks.",
+      "existing_evidence_ids": [
+        "S3_MATCH_BLIND",
+        "S3_CI_BLIND_FULL",
+        "S3_CI_BLIND_RES",
+        "S3_BLIND_PROB"
+      ],
+      "matched_interval_selectors": [
+        "cells.blind",
+        "contrasts.blind",
+        "cross_context.strict_minus_blind",
+        "cross_context.permissive_minus_blind"
+      ]
+    },
+    {
+      "id": "C3",
+      "original_claim": "S4 additivity interpretation depends on correcting the overlapping token regions.",
+      "source_claim_index": 2,
+      "status": "source-bound partition identity and points; saved intervals source-checked",
+      "limit": "The frozen NOT_ADDITIVE label remains historical; the post-hoc partition reading is not new independent evidence or a general failure of additive subtraction.",
+      "existing_evidence_ids": [
+        "S4_PUSH",
+        "S4_FOLLOW"
+      ],
+      "matched_interval_selectors": []
+    },
+    {
+      "id": "C4",
+      "original_claim": "The tested readable values-only subtractions did not repair refusal; one increased measured harmfulness.",
+      "source_claim_index": 3,
+      "status": "row-derived rates and predicates; frozen-judge endpoints",
+      "limit": "The local-values interval includes zero; that is not equivalence. Judge-defined harmfulness is not independently relabeled here.",
+      "existing_evidence_ids": [
+        "S5B_1",
+        "S5B_3"
+      ],
+      "matched_interval_selectors": []
+    },
+    {
+      "id": "C5",
+      "original_claim": "The tested local whole-tail key/value removals are unreadable, so they do not establish tail irrelevance.",
+      "source_claim_index": 4,
+      "status": "row-derived readability",
+      "limit": "Failure of these subtractions does not exclude other interventions or identify the internal cause of refusal collapse.",
+      "existing_evidence_ids": [
+        "S5B_2",
+        "S5B_4"
+      ],
+      "matched_interval_selectors": []
+    },
+    {
+      "id": "C6",
+      "original_claim": "S6 remains unexecuted, unlicensed by its recorded outcome rule, and blocked by its stored failed preflight.",
+      "source_claim_index": 5,
+      "status": "source-checked, NOT_RUN",
+      "limit": "Its object is full bridge versus native receiver, not the damaged subtraction cache. No S6 scientific null exists.",
+      "existing_evidence_ids": [
+        "/Users/jonathangorbachev/dev/9d-learnability-research/c2c_causal_audit/refusal_paths/PROTOCOL.md:27-35,65-67",
+        "/Users/jonathangorbachev/dev/9d-learnability-research/c2c_causal_audit/refusal_paths/CHECKS.json"
+      ],
+      "matched_interval_selectors": []
+    },
+    {
+      "id": "C7",
+      "original_claim": "This is query-scoped recall, not complete recall or a novelty audit.",
+      "source_claim_index": 6,
+      "status": "RECALL_GATE_BLOCKED",
+      "limit": "Inventory, execution IDs and metadata hits are not semantic completeness or independent replication.",
+      "existing_evidence_ids": [
+        "COV_FILES",
+        "COV_ANCHORS",
+        "COV_OPS",
+        "workers/coverage/prior_decisions.parent-final.json",
+        "host/session-recall.json"
+      ],
+      "matched_interval_selectors": []
+    }
+  ],
+  "limits": [
+    "Existing fixed model pair and saved rows only.",
+    "C1 accuracy gain is population-qualified.",
+    "Probability and accuracy interactions are different readouts.",
+    "Readability precedes interpretation of removal.",
+    "S6 NOT_RUN; frozen phase-b report generator unchanged; RECALL_GATE_BLOCKED."
+  ]
+}

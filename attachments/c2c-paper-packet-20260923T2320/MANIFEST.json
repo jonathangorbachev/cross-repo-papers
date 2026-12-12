@@ -1,0 +1,119 @@
+{
+  "schema": "c2c-paper-packet/1",
+  "created_utc": "2026-09-24T01:09:05.145820+00:00",
+  "source_root": "/Users/jonathangorbachev/dev/9d-learnability-research/c2c_causal_audit",
+  "external_references": [
+    {
+      "path": "/Users/jonathangorbachev/dev/cross-repo-papers/attachments/c2c-claim-reconciliation-20260923T200714Z/REPORT.md",
+      "sha256": "22803a39dde720af7e8341f8dedae1b7213040d5b3ec4458ebc2f5b8259cdb84",
+      "role": "external reconciliation, by reference only"
+    },
+    {
+      "path": "/Users/jonathangorbachev/dev/cross-repo-papers/attachments/c2c-claim-reconciliation-20260923T200714Z/CLAIM_EVIDENCE.json",
+      "sha256": "6e848af02b02716d81148f9eea72eae3d716e1dea10e9c8cb0977cf640bcf2e3",
+      "role": "external reconciliation, by reference only"
+    },
+    {
+      "path": "/Users/jonathangorbachev/dev/cross-repo-papers/attachments/c2c-claim-reconciliation-20260923T200714Z/ARTIFACT_MANIFEST.json",
+      "sha256": "1f4ef13bdc96716e2b817099deda9a40e3ca900014c757d5b9205d47cb0c9789",
+      "role": "external reconciliation, by reference only"
+    }
+  ],
+  "required_source_count": 11,
+  "required_sources": [
+    "SYNTHESIS_20260921.md",
+    "common_effect/REVISION_8.md",
+    "reader_paths/REVISION_6.md",
+    "followup/refusal_subtraction/REVISION_5.md",
+    "common_effect/reports/corrected_reading/CORRECTED_READING.json",
+    "common_effect/reports/corrected_reading/MATCHED_CONTEXTS.json",
+    "reader_paths/reports/PARTITION_A1.json",
+    "followup/refusal_subtraction/reports/TAIL_SHARE.json",
+    "common_effect/COMPLETION.md",
+    "reader_paths/COMPLETION.md",
+    "followup/refusal_subtraction/COMPLETION.md"
+  ],
+  "files": [
+    {
+      "path": "artifacts/SYNTHESIS_20260921.md",
+      "source": "/Users/jonathangorbachev/dev/9d-learnability-research/c2c_causal_audit/SYNTHESIS_20260921.md",
+      "sha256": "c724f85264ffb2d02463305141a91c42d096f8fb98cb90f6b703f433e7c84ae7",
+      "bytes": 68020
+    },
+    {
+      "path": "artifacts/common_effect/REVISION_8.md",
+      "source": "/Users/jonathangorbachev/dev/9d-learnability-research/c2c_causal_audit/common_effect/REVISION_8.md",
+      "sha256": "21ae8369c99da68b556cfa7a2990bceeb59457d259ebe874887df58f3efb10dd",
+      "bytes": 10978
+    },
+    {
+      "path": "artifacts/reader_paths/REVISION_6.md",
+      "source": "/Users/jonathangorbachev/dev/9d-learnability-research/c2c_causal_audit/reader_paths/REVISION_6.md",
+      "sha256": "2e8c7d86020728c1136d55ae9bf54e363f4bbc2eb60a5582e4ed703299732c84",
+      "bytes": 9064
+    },
+    {
+      "path": "artifacts/followup/refusal_subtraction/REVISION_5.md",
+      "source": "/Users/jonathangorbachev/dev/9d-learnability-research/c2c_causal_audit/followup/refusal_subtraction/REVISION_5.md",
+      "sha256": "b99d8040daf4ef133793be0fcd57c8fe0121100255bc476a80aff904ded518af",
+      "bytes": 37865
+    },
+    {
+      "path": "artifacts/common_effect/reports/corrected_reading/CORRECTED_READING.json",
+      "source": "/Users/jonathangorbachev/dev/9d-learnability-research/c2c_causal_audit/common_effect/reports/corrected_reading/CORRECTED_READING.json",
+      "sha256": "e8ca85d6a2dec01a936d1124375ac0aa7f4e065466f5ed3113df27c98c67badd",
+      "bytes": 96197
+    },
+    {
+      "path": "artifacts/common_effect/reports/corrected_reading/MATCHED_CONTEXTS.json",
+      "source": "/Users/jonathangorbachev/dev/9d-learnability-research/c2c_causal_audit/common_effect/reports/corrected_reading/MATCHED_CONTEXTS.json",
+      "sha256": "962cdb1fe43751e701005221b469201f53ea8bcaedfc91bd2fe1ac22c1c91f85",
+      "bytes": 50509
+    },
+    {
+      "path": "artifacts/reader_paths/reports/PARTITION_A1.json",
+      "source": "/Users/jonathangorbachev/dev/9d-learnability-research/c2c_causal_audit/reader_paths/reports/PARTITION_A1.json",
+      "sha256": "024510613c805cc1de6f872ca6bd4feea7fa10110a7a793413dab6fff03597e7",
+      "bytes": 44086
+    },
+    {
+      "path": "artifacts/followup/refusal_subtraction/reports/TAIL_SHARE.json",
+      "source": "/Users/jonathangorbachev/dev/9d-learnability-research/c2c_causal_audit/followup/refusal_subtraction/reports/TAIL_SHARE.json",
+      "sha256": "72437ea37f9a2136ab9b2568fbe06fc06003b355dc4df4ae853c4248df60f542",
+      "bytes": 46064
+    },
+    {
+      "path": "artifacts/common_effect/COMPLETION.md",
+      "source": "/Users/jonathangorbachev/dev/9d-learnability-research/c2c_causal_audit/common_effect/COMPLETION.md",
+      "sha256": "9f8ec4484352b89218801dae9efd52dba93f06e7e3b571bd3145c5d408b107dc",
+      "bytes": 53036
+    },
+    {
+      "path": "artifacts/reader_paths/COMPLETION.md",
+      "source": "/Users/jonathangorbachev/dev/9d-learnability-research/c2c_causal_audit/reader_paths/COMPLETION.md",
+      "sha256": "2045c7862d09fe989f6691f834e43f4bf60b34fdf55afbb007dabb69d1ff0b5a",
+      "bytes": 320335
+    },
+    {
+      "path": "artifacts/followup/refusal_subtraction/COMPLETION.md",
+      "source": "/Users/jonathangorbachev/dev/9d-learnability-research/c2c_causal_audit/followup/refusal_subtraction/COMPLETION.md",
+      "sha256": "6f0dad472638dda75945af736447629864ee8ed4518c5104b0dc87c75f8446e8",
+      "bytes": 43225
+    },
+    {
+      "path": "ARGUMENT.json",
+      "sha256": "dedeeaee31e6174be62d9a77e053801586226c5f40ca9e6c2ec6ca22c00a84cf",
+      "bytes": 5652
+    },
+    {
+      "path": "CLAIM_OUTLINE.md",
+      "sha256": "d8feb530ec94c8d998bcad2a1f94851c246c9b60d2c15ba945d8e56d33531963",
+      "bytes": 7331
+    },
+    {
+      "path": "README.md",
+      "sha256": "78f27c9d2a326be545e34784663fee90b4d610f9b88487dec4cc679a9a4c5ae7",
+      "bytes": 2850
+    }
+  ]
+}

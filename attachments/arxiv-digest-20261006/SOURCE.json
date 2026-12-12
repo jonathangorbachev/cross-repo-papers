@@ -1,0 +1,18 @@
+{
+ "artifact": "digest.md",
+ "sha256": "0969b70ddcebb35a3b728993506f498074daf651ade313915d5fa51b6887cde2",
+ "bytes": 161735,
+ "characters": 161563,
+ "lines": 272,
+ "trailing_newline": false,
+ "source": "Hermes session store ~/.hermes/state.db opened read-only (sqlite mode=ro); table messages",
+ "message_id": 683830,
+ "session_id": "20261005_201647_1cd026",
+ "role": "user",
+ "message_timestamp_utc": "2026-10-07T01:27:59.155843+00:00",
+ "full_message_sha256": "7bce2a5b439f2b003bfb49e1c5bd2435df8863850e682c78f5b5f20cc8c724c8",
+ "extraction": "the stored user message from the only occurrence of the heading '# All-Topics arXiv Digest for 9D, October 6, 2026' (character offset 17434) to the end of the message; nothing appended, removed or normalized; the source has no trailing newline",
+ "text_before_heading": "the research-crossref skill invocation text, then: 'The user has provided the following instruction alongside the skill invocation: can you add all of these '",
+ "frozen_at_utc": "2026-10-07T02:06:26+00:00",
+ "frozen_by": "parent agent (Hermes, claude-opus-5-5); vault branch curate/arxiv-digest-20261006"
+}

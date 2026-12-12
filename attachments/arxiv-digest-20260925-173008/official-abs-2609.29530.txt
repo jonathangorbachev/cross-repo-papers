@@ -1,0 +1,19 @@
+extracted identity fields; full downloaded abstract deliberately not reproduced
+{
+ "citation_arxiv_id": "2609.29530",
+ "citation_authors": [
+  "Li, Jiayu"
+ ],
+ "citation_date": "2026/09/02",
+ "citation_title": "The Impossible Trinity of Time-Series Validation: A Conservation Law among Training Sufficiency, Test Coverage, and Temporal Causality",
+ "doi_displayed": null,
+ "latest_version": "v1",
+ "submitted": "2 Sep 2026",
+ "this_version": null,
+ "versions_on_page": [
+  "v1"
+ ],
+ "withdrawal_text": null,
+ "withdrawn": false,
+ "year": "2026"
+}

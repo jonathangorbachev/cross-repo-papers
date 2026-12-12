@@ -1,0 +1,21 @@
+extracted identity fields; full downloaded abstract deliberately not reproduced
+{
+ "citation_arxiv_id": "2603.27188",
+ "citation_authors": [
+  "Lou, Jianwei"
+ ],
+ "citation_date": "2026/03/28",
+ "citation_title": "Persistent Memory Through Triple-Loop Consolidation Under Stochastic Unit Turnover",
+ "doi_displayed": null,
+ "latest_version": "v3",
+ "submitted": "28 Mar 2026 ( v1 ), last revised 24 Sep 2026 (this version, v3)",
+ "this_version": "v3",
+ "versions_on_page": [
+  "v1",
+  "v2",
+  "v3"
+ ],
+ "withdrawal_text": null,
+ "withdrawn": false,
+ "year": "2026"
+}

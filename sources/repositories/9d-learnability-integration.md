@@ -3,9 +3,9 @@ type: source-repository
 source_id: 9d-learnability-integration
 family: learnability
 git_branch: "jonat-2"
-git_head: "0f66186fd29d264b6ae33803a4e13160ef2d4b43"
-tracked_dirty: false
-corpus_snapshot_id: corpus-7ca780b83ff718e813410163
+git_head: "aa470b93d884dbd53133a4ea0eb90c50cd5f2c85"
+tracked_dirty: true
+corpus_snapshot_id: corpus-92b04db81c08890e2d3e26df
 generated: true
 ---
 
@@ -13,28 +13,28 @@ generated: true
 
 Source root: [/Users/jonathangorbachev/dev/9d-learnability-integration](file:///Users/jonathangorbachev/dev/9d-learnability-integration)
 
-Git revision: `jonat-2@0f66186fd29d`; tracked working tree clean.
+Git revision: `jonat-2@aa470b93d884`; tracked working tree dirty.
 
 > This is a generated inventory card. It identifies candidates; it does not certify scientific claims.
-> Corpus snapshot: [[Corpus Snapshot Receipt|`corpus-7ca780b83ff718e813410163`]].
+> Corpus snapshot: [[Corpus Snapshot Receipt|`corpus-92b04db81c08890e2d3e26df`]].
 
 ## Coverage
 
-- Manifested selected files: 542
-- Retrieval representatives indexed: 32
-- evidence: 119
-- implementation: 267
-- knowledge: 146
-- structured-data: 10
+- Manifested selected files: 5294
+- Retrieval representatives indexed: 292
+- evidence: 233
+- implementation: 4461
+- knowledge: 298
+- structured-data: 302
 
 ## Candidate signals
 
-- empirical-evidence-candidate: 141
-- literature-candidate: 1
+- empirical-evidence-candidate: 318
+- literature-candidate: 4
 - paper-candidate: 213
-- protocol-or-plan: 11
-- smoke-only: 11
-- synthetic-or-fixture: 5
+- protocol-or-plan: 34
+- smoke-only: 17
+- synthetic-or-fixture: 11
 - theory-candidate: 88
 
 ## High-signal source-file preview (up to 40)
@@ -46,6 +46,8 @@ python3 scripts/corpus.py search '<FTS query>' --root-id 9d-learnability-integra
 ```
 
 - [foundations/lit.md](file:///Users/jonathangorbachev/dev/9d-learnability-integration/foundations/lit.md) — literature-candidate
+- [research/customer-facing-data-curriculum-cross-reference.md](file:///Users/jonathangorbachev/dev/9d-learnability-integration/research/customer-facing-data-curriculum-cross-reference.md) — literature-candidate
+- [SUMMARY.md](file:///Users/jonathangorbachev/dev/9d-learnability-integration/SUMMARY.md) — empirical-evidence-candidate
 - [benchmarks/held_out_loss_robomimic_real_v1/RESULT.json](file:///Users/jonathangorbachev/dev/9d-learnability-integration/benchmarks/held_out_loss_robomimic_real_v1/RESULT.json) — empirical-evidence-candidate
 - [benchmarks/maniskill_hab_group_truth_v1/EXECUTION_SOURCE_RECEIPT.json](file:///Users/jonathangorbachev/dev/9d-learnability-integration/benchmarks/maniskill_hab_group_truth_v1/EXECUTION_SOURCE_RECEIPT.json) — empirical-evidence-candidate
 - [benchmarks/maniskill_hab_group_truth_v1/RESULT.json](file:///Users/jonathangorbachev/dev/9d-learnability-integration/benchmarks/maniskill_hab_group_truth_v1/RESULT.json) — empirical-evidence-candidate
@@ -61,6 +63,10 @@ python3 scripts/corpus.py search '<FTS query>' --root-id 9d-learnability-integra
 - [benchmarks/pi05_robomind_split_robustness_wide_v1/RESULT.json](file:///Users/jonathangorbachev/dev/9d-learnability-integration/benchmarks/pi05_robomind_split_robustness_wide_v1/RESULT.json) — empirical-evidence-candidate
 - [benchmarks/pi05_robomind_value_model_wide_v1/RESULT.json](file:///Users/jonathangorbachev/dev/9d-learnability-integration/benchmarks/pi05_robomind_value_model_wide_v1/RESULT.json) — empirical-evidence-candidate
 - [benchmarks/robomimic_model_free_defect_bakeoff_v1/RESULT.json](file:///Users/jonathangorbachev/dev/9d-learnability-integration/benchmarks/robomimic_model_free_defect_bakeoff_v1/RESULT.json) — empirical-evidence-candidate
+- [bio_score_comparison/artifacts/RESULT.json](file:///Users/jonathangorbachev/dev/9d-learnability-integration/bio_score_comparison/artifacts/RESULT.json) — empirical-evidence-candidate
+- [bio_score_comparison/artifacts/RESULT_full.json](file:///Users/jonathangorbachev/dev/9d-learnability-integration/bio_score_comparison/artifacts/RESULT_full.json) — empirical-evidence-candidate
+- [bio_score_comparison/artifacts/RESULT_knn.json](file:///Users/jonathangorbachev/dev/9d-learnability-integration/bio_score_comparison/artifacts/RESULT_knn.json) — empirical-evidence-candidate
+- [bio_score_comparison/artifacts/RESULT_ksweep.json](file:///Users/jonathangorbachev/dev/9d-learnability-integration/bio_score_comparison/artifacts/RESULT_ksweep.json) — empirical-evidence-candidate
 - [previous/papers/backward_bottleneck/results/paper4_experiments.json](file:///Users/jonathangorbachev/dev/9d-learnability-integration/previous/papers/backward_bottleneck/results/paper4_experiments.json) — empirical-evidence-candidate, paper-candidate
 - [previous/papers/backward_bottleneck/results/paper4_modal_experiments.json](file:///Users/jonathangorbachev/dev/9d-learnability-integration/previous/papers/backward_bottleneck/results/paper4_modal_experiments.json) — empirical-evidence-candidate, paper-candidate
 - [previous/papers/backward_bottleneck/results/paper4_rigorous.json](file:///Users/jonathangorbachev/dev/9d-learnability-integration/previous/papers/backward_bottleneck/results/paper4_rigorous.json) — empirical-evidence-candidate, paper-candidate
@@ -79,12 +85,6 @@ python3 scripts/corpus.py search '<FTS query>' --root-id 9d-learnability-integra
 - [previous/papers/cross_modality_scaling/results/bio_validation_v1_v2.json](file:///Users/jonathangorbachev/dev/9d-learnability-integration/previous/papers/cross_modality_scaling/results/bio_validation_v1_v2.json) — empirical-evidence-candidate, paper-candidate
 - [previous/papers/cross_modality_scaling/results/bio_validation_v3.json](file:///Users/jonathangorbachev/dev/9d-learnability-integration/previous/papers/cross_modality_scaling/results/bio_validation_v3.json) — empirical-evidence-candidate, paper-candidate
 - [previous/papers/cross_modality_scaling/results/code_zipf_multilang.json](file:///Users/jonathangorbachev/dev/9d-learnability-integration/previous/papers/cross_modality_scaling/results/code_zipf_multilang.json) — empirical-evidence-candidate, paper-candidate
-- [previous/papers/cross_modality_scaling/results/confirming_experiments.json](file:///Users/jonathangorbachev/dev/9d-learnability-integration/previous/papers/cross_modality_scaling/results/confirming_experiments.json) — empirical-evidence-candidate, paper-candidate
-- [previous/papers/cross_modality_scaling/results/cross_modality_predictions.json](file:///Users/jonathangorbachev/dev/9d-learnability-integration/previous/papers/cross_modality_scaling/results/cross_modality_predictions.json) — empirical-evidence-candidate, paper-candidate
-- [previous/papers/cross_modality_scaling/results/cross_modality_validation.json](file:///Users/jonathangorbachev/dev/9d-learnability-integration/previous/papers/cross_modality_scaling/results/cross_modality_validation.json) — empirical-evidence-candidate, paper-candidate
-- [previous/papers/cross_modality_scaling/results/crossdomain_token_p.json](file:///Users/jonathangorbachev/dev/9d-learnability-integration/previous/papers/cross_modality_scaling/results/crossdomain_token_p.json) — empirical-evidence-candidate, paper-candidate
-- [previous/papers/cross_modality_scaling/results/dna_bpe_tokenization.json](file:///Users/jonathangorbachev/dev/9d-learnability-integration/previous/papers/cross_modality_scaling/results/dna_bpe_tokenization.json) — empirical-evidence-candidate, paper-candidate
-- [previous/papers/cross_modality_scaling/results/era5_multivar.json](file:///Users/jonathangorbachev/dev/9d-learnability-integration/previous/papers/cross_modality_scaling/results/era5_multivar.json) — empirical-evidence-candidate, paper-candidate
 
 ## Vault links
 

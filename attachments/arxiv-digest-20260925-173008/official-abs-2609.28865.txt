@@ -1,0 +1,23 @@
+extracted identity fields; full downloaded abstract deliberately not reproduced
+{
+ "citation_arxiv_id": "2609.28865",
+ "citation_authors": [
+  "Duan, Yufei",
+  "Yin, Hang",
+  "Longhini, Alberta",
+  "Tang, Chao",
+  "Kragic, Danica"
+ ],
+ "citation_date": "2026/09/24",
+ "citation_title": "Direction-Scale Decomposition in Action Representation: Rethinking What to Tokenize for Vision-Language-Action Models",
+ "doi_displayed": null,
+ "latest_version": "v1",
+ "submitted": "24 Sep 2026",
+ "this_version": null,
+ "versions_on_page": [
+  "v1"
+ ],
+ "withdrawal_text": null,
+ "withdrawn": false,
+ "year": "2026"
+}

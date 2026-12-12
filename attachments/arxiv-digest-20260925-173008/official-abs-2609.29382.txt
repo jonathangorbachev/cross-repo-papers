@@ -1,0 +1,24 @@
+extracted identity fields; full downloaded abstract deliberately not reproduced
+{
+ "citation_arxiv_id": "2609.29382",
+ "citation_authors": [
+  "Izzo, Riccardo Andrea",
+  "Rubavicius, Rimvydas",
+  "Bardaro, Gianluca",
+  "Ramamoorthy, Subramanian",
+  "Matteucci, Matteo",
+  "Suglia, Alessandro"
+ ],
+ "citation_date": "2026/09/24",
+ "citation_title": "Decoupled Early Exits for Task-Dependent Compute Allocation in Flow-Matching VLAs",
+ "doi_displayed": null,
+ "latest_version": "v1",
+ "submitted": "24 Sep 2026",
+ "this_version": null,
+ "versions_on_page": [
+  "v1"
+ ],
+ "withdrawal_text": null,
+ "withdrawn": false,
+ "year": "2026"
+}

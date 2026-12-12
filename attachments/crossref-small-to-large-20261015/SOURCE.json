@@ -1,0 +1,46 @@
+{
+ "operation_id": "crossref-small-to-large-20261015",
+ "frozen_at_utc": "2026-10-15T23:12:27.256474+00:00",
+ "source_dir": "/Users/jonathangorbachev/dev/9d-learnability-research/workspaces/gradient-selection/interp_direct/crossref_small_to_large_20261015",
+ "source_dir_note": "inside configured source root 9d-learnability-research; read only, never written",
+ "byte_exact_copies": {
+  "papers.json": {
+   "source_path": "/Users/jonathangorbachev/dev/9d-learnability-research/workspaces/gradient-selection/interp_direct/crossref_small_to_large_20261015/papers.json",
+   "sha256": "48c72709d693aba2dd1365e0c05475c58df84a86191ea8492cf1231163b63ea7",
+   "bytes": 201479
+  },
+  "BRIEF.md": {
+   "source_path": "/Users/jonathangorbachev/dev/9d-learnability-research/workspaces/gradient-selection/interp_direct/crossref_small_to_large_20261015/BRIEF.md",
+   "sha256": "7b55380fd924f50716b4468a4819558ddd8b512d6b0ed265df148e74830401d1",
+   "bytes": 4646
+  },
+  "COVERAGE.json": {
+   "source_path": "/Users/jonathangorbachev/dev/9d-learnability-research/workspaces/gradient-selection/interp_direct/crossref_small_to_large_20261015/COVERAGE.json",
+   "sha256": "3b1cd1ffc8582f3e8e7519721e42d9b7f8f0f21907fb06d9ddc970c697309065",
+   "bytes": 1665
+  },
+  "out_external.json": {
+   "source_path": "/Users/jonathangorbachev/dev/9d-learnability-research/workspaces/gradient-selection/interp_direct/crossref_small_to_large_20261015/out_external.json",
+   "sha256": "edd06df548b30b720b47e3465f47dbd621a0770aeda2c5e1b6671042dd42826b",
+   "bytes": 163775
+  },
+  "out_layers.json": {
+   "source_path": "/Users/jonathangorbachev/dev/9d-learnability-research/workspaces/gradient-selection/interp_direct/crossref_small_to_large_20261015/out_layers.json",
+   "sha256": "2796c38c6b73004e7fdd41758ff85cf45cfa30c5c883b542416744b7344aa1c4",
+   "bytes": 200841
+  }
+ },
+ "selected_subset": {
+  "file": "selected-not-in-vault.json",
+  "sha256": "cc0e7207f84b2d6e57dfb5faaa2eddf2f49813407e12bd8f4ef5b0aa513c945d",
+  "bytes": 111160,
+  "rule": "entries of papers.json with vault_status == 'not-in-vault', in file order, serialized as json.dumps(indent=1, ensure_ascii=False) + newline; each object is unmodified",
+  "entries": 202,
+  "with_arxiv": 201,
+  "url_items": [
+   "https://already-clean.goodfire.com/"
+  ]
+ },
+ "papers_json_entries": 377,
+ "triage_boundary": "categories C1-C8, disposition, transfer_result, finding, small_setting/large_target are first-party agent-reader triage, not paper evidence"
+}

@@ -1,0 +1,41 @@
+{
+  "receipt_type": "coverage-receipt-correction",
+  "correction_id": "all-topics-arxiv-digest-20261001-20261002-coverage-correction-1",
+  "operation_id": "arxiv-digest-20261001-20261002",
+  "created_at_utc": "2026-10-03T22:57:14Z",
+  "created_by": "Hermes agent, independent post-import verification pass (2026-10-03)",
+  "corrects": {
+    "path": "generated/all-topics-arxiv-digest-20261001-20261002-coverage.json",
+    "sha256": "91c72b0faaeb8cc681a4c8feaa4ff5666a3efc2b3b556b416bfa822ba782402f",
+    "size_bytes": 587429,
+    "policy": "Original receipt bytes are preserved unmodified; this successor artifact carries only the corrected values below. Prior receipts are never overwritten."
+  },
+  "corrections": [
+    {
+      "identity": "arxiv:2609.38389",
+      "note_path": "papers/digest-20261001-20261002/PPR-DOI-3DD9107F2232FDB6.md",
+      "note_sha256_current": "c75d283d1cbb1f679968e941c0c32e0c904c5ce8d884e56e76d00d876c678b0a",
+      "note_mtime_local": "2026-10-03 14:36:01",
+      "fields": [
+        {
+          "pointer": "/records/19/canonical_note_sha256",
+          "recorded_value": "1e363a6eb67e42ab8e183424ee85f3742d024191517e0c00903febf6d7df41b8",
+          "corrected_value": "c75d283d1cbb1f679968e941c0c32e0c904c5ce8d884e56e76d00d876c678b0a"
+        },
+        {
+          "pointer": "/notes_manifest/2609.38389",
+          "recorded_value": "1e363a6eb67e42ab8e183424ee85f3742d024191517e0c00903febf6d7df41b8",
+          "corrected_value": "c75d283d1cbb1f679968e941c0c32e0c904c5ce8d884e56e76d00d876c678b0a"
+        }
+      ],
+      "reason": "The note received a post-capture edit at 14:36:01 (the author-metadata defect it documents at line 57; already recorded in this receipt under \"author_metadata_quirk\"), and the receipt fields for this identity were captured before that edit and not refreshed when the receipt was finalized at 14:37:36. The note content is otherwise the imported record."
+    }
+  ],
+  "cross_checks_at_correction_time": [
+    "all 216 other identities: record == notes_manifest == disk (verified by full re-hash sweep)",
+    "all six referenced_note_hashes: recorded == disk (verified)",
+    "fresh full rehash of the curated Markdown layer reproduces snapshot curated-d6f0dc0cc687b1c8cf99099b (1067 files, including the current hash for this note); checked at 2026-10-03T22:57:14Z",
+    "this correction does not recompute aggregate counters; the field pair above is the only receipt-field-to-disk divergence found"
+  ],
+  "unchanged": "All other identity records, notes_manifest entries, counts, denominator, and verification counters of the corrected receipt remain as recorded. This correction changes no note content, no Markdown, and no curated snapshot output; it is additive."
+}

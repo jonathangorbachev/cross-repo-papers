@@ -1,0 +1,26 @@
+Withdrawal evidence — arXiv 2605.22902 (captured 2026-10-07 UTC)
+
+Withdrawal line (live abstract page):
+  "This paper has been withdrawn by Dimitrios Damianos"
+
+Official API comment field (export API, current version v3):
+  "Later experiments showed that the reported results are not correct."
+
+Version line (live abstract page):
+  "[Submitted on 21 May 2026 (v1), last revised 5 Oct 2026 (this version, v3)]"
+
+Submission history (live abstract page; both the v2 and v3 replacements carry the
+withdrawn marker):
+  Submission history From: Dimitrios Damianos [view email] [v1] Thu, 21 May 2026 17:34:39 UTC (20,602 KB) [v2] Sun, 13 Sep 2026 08:34:32 UTC (1 KB) (withdrawn) [v3] Mon, 5 Oct 2026 12:15:26 UTC (1 KB) (withdrawn)
+
+Status: withdrawn record; ineligible for positive evidence (positive_evidence_eligibility:
+ineligible-withdrawn). The comment records the authors' stated reason; this is the authors'
+stated status, not an independent reproduction.
+
+Source URLs:
+  - https://arxiv.org/abs/2605.22902
+  - https://export.arxiv.org/api/query?id_list=<batch request; see batch-00.xml>
+
+Full captures and SHA-256:
+  - abs page:  .cache/arxiv-digest-20261006/abs/2605.22902.html  9b567205f08b19f57e9d614f8c2efa3ead05985c62ea3be49a98f11247a001b0
+  - API batch: .cache/arxiv-digest-20261006/arxiv/batch-00.xml  c814975956236a541c2a0433f8ca0c8bc3df96902b57dcb41023fe15a726f8c2

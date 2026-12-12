@@ -1,0 +1,1047 @@
+{
+  "type": "all-topics-arxiv-digest-curation-coverage",
+  "source_session": "@session:default/20260921_132710_fc1a3f",
+  "source_artifact_sha256": "a835bb1baadd71d1624c258a53c8302e6821f4d9c7a46d64a1a4bf65a98e1613",
+  "source_artifact_copy": "attachments/digests/all-topics-arxiv-digest-20260921.md",
+  "denominator_rule": "Every unique arXiv-shaped identifier appearing anywhere in the supplied Sep 21 all-topics artifact (executive summary, promote/watch list, pseudospectra lane-audit table, cross-lane synthesis); version suffixes normalized, cross-section repeats collapsed.",
+  "corpus_snapshot_id": "corpus-92b04db81c08890e2d3e26df",
+  "metadata_verified_on": "2026-09-21",
+  "requested_count": 36,
+  "new_note_count": 34,
+  "existing_note_count": 2,
+  "withdrawn_count": 0,
+  "title_check": {
+    "all_matched": true,
+    "digest_shortened_link_text": [
+      "2609.22043"
+    ]
+  },
+  "scan_checks": {
+    "fts_phrase_hits_total": 0,
+    "full_body_substring_hits_total": 0,
+    "documents_scanned": 4320
+  },
+  "records": [
+    {
+      "arxiv_id": "2603.28754",
+      "paper_id": "PPR-DOI-BC79B9F5B10ABE5D",
+      "title": "Realizations of Linear Systems with Prescribed Sparsity Patterns",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-BC79B9F5B10ABE5D.md",
+      "canonical_note": "PPR-DOI-BC79B9F5B10ABE5D",
+      "canonical_relative_path": "papers/PPR-DOI-BC79B9F5B10ABE5D.md",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-21"
+      ],
+      "digest_status": "control/transfer-function watch",
+      "digest_lane": "linear systems realization / transfer functions",
+      "digest_section": "promote/watch list",
+      "latest_version": "v2",
+      "versions": [
+        "v1",
+        "v2"
+      ],
+      "published": "2026-03-30",
+      "arxiv_abs_html_sha256": "c2a1154200ec33cc8a690ebb93f1b8edda19a88e9700932c88567366f8066d9f",
+      "arxiv_export_xml_sha256": "9370d11ec3d52c92dbfe253870eae503503b9ee661770bd45e13b75b1a3ef6a5",
+      "datacite_json_sha256": "19750e2da2861614458fb324db08009bccabfdf6f8bc2bc1c4c6fc1fbf5f1cfd",
+      "source_index_hit_count": 0,
+      "canonical_note_sha256": "f1faa04a2b3bbbce00a39bdf780f176c21a095ab66022e0291558be9766244c9",
+      "canonical_note_bytes": 7575,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2605.12768",
+      "paper_id": "PPR-DOI-E29C9FF016DB2BDE",
+      "title": "ISOMORPH: A Supply Chain Digital Twin for Simulation, Dataset Generation, and Forecasting Benchmarks",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-E29C9FF016DB2BDE.md",
+      "canonical_note": "PPR-DOI-E29C9FF016DB2BDE",
+      "canonical_relative_path": "papers/PPR-DOI-E29C9FF016DB2BDE.md",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-21"
+      ],
+      "digest_status": "lane-audit: false positive / peripheral",
+      "digest_lane": "pseudospectra / non-normality lane audit",
+      "digest_section": "pseudospectra lane audit",
+      "latest_version": "v3",
+      "versions": [
+        "v1",
+        "v2",
+        "v3"
+      ],
+      "published": "2026-05-12",
+      "arxiv_abs_html_sha256": "e325d40f331bfb84c546d2888a4a5a94861fcc80f957e528fc07371d01e95e5f",
+      "arxiv_export_xml_sha256": "ee893313626735601cfaeb0ef60797acb3d5d46288cb0eab752186b3d17782c5",
+      "datacite_json_sha256": "50032817dda5448cdab32c41d60b007fdf518cc80452a746c6b0515053fcdf49",
+      "source_index_hit_count": 0,
+      "canonical_note_sha256": "1b023420b128cabdee485ba8d23b1cda02e65c0451443637580ba99f21433016",
+      "canonical_note_bytes": 8365,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2606.15791",
+      "paper_id": "PPR-DOI-C86EDA95DD0F460D",
+      "title": "Flowing to Normality and the Fate of the Single Ring Theorem",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-C86EDA95DD0F460D.md",
+      "canonical_note": "PPR-DOI-C86EDA95DD0F460D",
+      "canonical_relative_path": "papers/PPR-DOI-C86EDA95DD0F460D.md",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-21"
+      ],
+      "digest_status": "direct non-normal math watch",
+      "digest_lane": "non-Hermitian matrix normality flow",
+      "digest_section": "promote/watch list",
+      "latest_version": "v3",
+      "versions": [
+        "v1",
+        "v2",
+        "v3"
+      ],
+      "published": "2026-06-14",
+      "arxiv_abs_html_sha256": "0ec168330dc2d7c32f0de2b37fb6b5eff4544379e78bbf0edba793a68e96dc51",
+      "arxiv_export_xml_sha256": "e0efd016253908eee1fe8149d9d42f60fdbca2353c03cc12a4c6eaeecbd7254e",
+      "datacite_json_sha256": "1c6daf8be0343310ab2af3314633fdb88d65ab6c3a1342239c1b7bc0a33eddf0",
+      "source_index_hit_count": 0,
+      "canonical_note_sha256": "cc82ec396f5f2e548c076eaeaf0fa30273b5281a1f74fd50c45d652fde8a0fc2",
+      "canonical_note_bytes": 8628,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2607.14748",
+      "paper_id": "PPR-DOI-F37FEBDC391DDD95",
+      "title": "Discrete Einstein metrics on unicyclic graphs",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-F37FEBDC391DDD95.md",
+      "canonical_note": "PPR-DOI-F37FEBDC391DDD95",
+      "canonical_relative_path": "papers/PPR-DOI-F37FEBDC391DDD95.md",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-21"
+      ],
+      "digest_status": "lane-audit: false positive / peripheral",
+      "digest_lane": "pseudospectra / non-normality lane audit",
+      "digest_section": "pseudospectra lane audit",
+      "latest_version": "v2",
+      "versions": [
+        "v1",
+        "v2"
+      ],
+      "published": "2026-07-16",
+      "arxiv_abs_html_sha256": "54bb0d14a900c7c480e4f133739f538616f1fbc61509ff92b2b136602d93b2a0",
+      "arxiv_export_xml_sha256": "71a1503044228105421bc5380c77a9333a23def73b4ba958ed2a979593376aa8",
+      "datacite_json_sha256": "c7bc4cd3091bb893b156d154ea65436034f95691ec0c0cc57c13da7567a9a730",
+      "source_index_hit_count": 0,
+      "canonical_note_sha256": "b7cabee89dd27d780a14e90b3da9bb80976c3825b2ffbb040ca995acceef4574",
+      "canonical_note_bytes": 7564,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2608.27259",
+      "paper_id": "PPR-DOI-B2C93162DDFF323F",
+      "title": "Making Latent Evolution Explicit: Operator-Structured Transitions for World Action Models",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-B2C93162DDFF323F.md",
+      "canonical_note": "PPR-DOI-B2C93162DDFF323F",
+      "canonical_relative_path": "papers/PPR-DOI-B2C93162DDFF323F.md",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-21"
+      ],
+      "digest_status": "promote",
+      "digest_lane": "operator-structured WAM transitions",
+      "digest_section": "promote/watch list",
+      "latest_version": "v1",
+      "versions": [
+        "v1"
+      ],
+      "published": "2026-08-27",
+      "arxiv_abs_html_sha256": "8fa40f0ac65c04649ae818f6f37fa77fd2dcee05b1d7fa6787c415f2898ce680",
+      "arxiv_export_xml_sha256": "dc60aa93c80524595eb814f036e07968e64b320177a675a38bd0ef6e949b6791",
+      "datacite_json_sha256": "4ce27bcb6ab0ad6a77c640f17e0780941c4f39507ceafb0974847bdffe27f363",
+      "source_index_hit_count": 0,
+      "canonical_note_sha256": "848741e3f80e7c583486a1d4c28f1370d137e48cf5fb33ec63108b2d7c56a74b",
+      "canonical_note_bytes": 7849,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2608.30378",
+      "paper_id": "PPR-ARXIV-2608.30378",
+      "title": "PAVE: Predictive Alignment and Value-Guided Evolution for World-Action Policies",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-ARXIV-2608.30378.md",
+      "canonical_note": "PPR-ARXIV-2608.30378",
+      "canonical_relative_path": "papers/PPR-ARXIV-2608.30378.md",
+      "disposition": "existing-note-reused",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-21"
+      ],
+      "digest_status": "promote hard",
+      "digest_lane": "world-action policy evolution / value-guided reuse",
+      "digest_section": "promote/watch list",
+      "latest_version": "v3",
+      "versions": [
+        "v1",
+        "v2",
+        "v3"
+      ],
+      "published": "2026-08-31",
+      "arxiv_abs_html_sha256": "96880d5d15dcf7e5f53360e35c7e422e551165acad8f37e322efb0ec688db7c2",
+      "arxiv_export_xml_sha256": "72cbbd9c8523598bae74f9821da56dfecfe49f8028e58cba766c5760026def3b",
+      "datacite_json_sha256": "9b8a5c5b076f509109a623f60e8a590d20395085947646bef0845c83ddb18fdf",
+      "source_index_hit_count": 0,
+      "canonical_note_sha256": "6db90d139fb7bc690f34c29cd82ccd587b5a6260a6b2689a03a7c0785c11a725",
+      "canonical_note_bytes": 6212,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.10706",
+      "paper_id": "PPR-DOI-0EECCB72EC9D5B0A",
+      "title": "HuRo: Robotizing Human Videos for Scalable VLA Pretraining",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-0EECCB72EC9D5B0A.md",
+      "canonical_note": "PPR-DOI-0EECCB72EC9D5B0A",
+      "canonical_relative_path": "papers/PPR-DOI-0EECCB72EC9D5B0A.md",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-21"
+      ],
+      "digest_status": "promote/watch",
+      "digest_lane": "robotized human-video VLA pretraining",
+      "digest_section": "promote/watch list",
+      "latest_version": "v3",
+      "versions": [
+        "v1",
+        "v2",
+        "v3"
+      ],
+      "published": "2026-09-09",
+      "arxiv_abs_html_sha256": "94b9ce57ed2ad36da43f9af5d48df7d39daf9dcdbe5f402e78188ceb354bdebd",
+      "arxiv_export_xml_sha256": "ec893c9ed08a48aaad60e180d273f25cacef0ad48d6048d6bc33dbd9b3f4724e",
+      "datacite_json_sha256": "ea10eeb5a98e7954d5ea47a5903431ed02ee053ce8c80dd301d565d3566c950f",
+      "source_index_hit_count": 0,
+      "canonical_note_sha256": "a0b9922c0b34d4721292fc8967e99684544926f16baad230b74299c73bdbafe5",
+      "canonical_note_bytes": 7608,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.14744",
+      "paper_id": "PPR-DOI-AA1B54D853089569",
+      "title": "Runtime Authorization for Resources Acquired by AI Agents",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-AA1B54D853089569.md",
+      "canonical_note": "PPR-DOI-AA1B54D853089569",
+      "canonical_relative_path": "papers/PPR-DOI-AA1B54D853089569.md",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-21"
+      ],
+      "digest_status": "lane-audit: false positive / peripheral",
+      "digest_lane": "pseudospectra / non-normality lane audit",
+      "digest_section": "pseudospectra lane audit",
+      "latest_version": "v2",
+      "versions": [
+        "v1",
+        "v2"
+      ],
+      "published": "2026-09-13",
+      "arxiv_abs_html_sha256": "ea182698c523fee83436b6591dc5d2d8c6f4998d2443db330475e735c550e75b",
+      "arxiv_export_xml_sha256": "63b97c1297ea587b2f0f14e1c4903948c960b9c724ba1898f2813a7439917841",
+      "datacite_json_sha256": "456d95ea7d26d1628d63eb0c8afb6bde2680f549abb0e29559cac0e9e54460d5",
+      "source_index_hit_count": 0,
+      "canonical_note_sha256": "204f9143e761c2ffe6f4945d57fb65f56a61227907d04c0f7838e8793702aa28",
+      "canonical_note_bytes": 8256,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.19366",
+      "paper_id": "PPR-DOI-4E3AD0F3A40FD428",
+      "title": "The Role of Fine-grained Harm Signals in LLM Safety",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-4E3AD0F3A40FD428.md",
+      "canonical_note": "PPR-DOI-4E3AD0F3A40FD428",
+      "canonical_relative_path": "papers/PPR-DOI-4E3AD0F3A40FD428.md",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-21"
+      ],
+      "digest_status": "amplification-adjacent watch",
+      "digest_lane": "LLM harmfulness representation amplification",
+      "digest_section": "promote/watch list",
+      "latest_version": "v2",
+      "versions": [
+        "v1",
+        "v2"
+      ],
+      "published": "2026-09-16",
+      "arxiv_abs_html_sha256": "09ca609bd0e077ecf3a5b5577460fbf5f8280a16a0ffb62b72f95a7383089195",
+      "arxiv_export_xml_sha256": "afad0b5576ae4c0b6b08a6049cc5c7dcd41260ddee1791c1fc8e3f1e0fbaed42",
+      "datacite_json_sha256": "b3143becdc3692108208a85c4fd57777d387e528e6ec1bbed052ab729b0f1b21",
+      "source_index_hit_count": 0,
+      "canonical_note_sha256": "90622ad67a93437ce728e10cb4e1783ba0506bb7a304b0f476b9bd2c9899b8a4",
+      "canonical_note_bytes": 8005,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.20649",
+      "paper_id": "PPR-DOI-F448AA4C3E3DB02D",
+      "title": "DexTouch-WM: Learning Action-Conditioned Tactile World Models from Human Touch for Dexterous Robot Manipulation",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-F448AA4C3E3DB02D.md",
+      "canonical_note": "PPR-DOI-F448AA4C3E3DB02D",
+      "canonical_relative_path": "papers/PPR-DOI-F448AA4C3E3DB02D.md",
+      "disposition": "existing-note-reused",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-21"
+      ],
+      "digest_status": "promote hard",
+      "digest_lane": "tactile WAM / human-touch data",
+      "digest_section": "promote/watch list",
+      "latest_version": "v2",
+      "versions": [
+        "v1",
+        "v2"
+      ],
+      "published": "2026-09-17",
+      "arxiv_abs_html_sha256": "44cf482f4bd2d2d6d6c7461286e743bc139572c6314db7e45a95a86535d3bdf4",
+      "arxiv_export_xml_sha256": "57b440ec3792ada1615b90f10023a8bee1e111c16631a8222f63a62b366cfbf7",
+      "datacite_json_sha256": "abd83978516b57b4523585ea4a05af18d1b9587f129840349d3ecca2bad00617",
+      "source_index_hit_count": 0,
+      "canonical_note_sha256": "2d5bcf730ef5bd8f62160c7be2e62978ae8ff681edcd2fe7ddd41ca228c4134c",
+      "canonical_note_bytes": 7470,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.20973",
+      "paper_id": "PPR-DOI-2167646A8FCD6F78",
+      "title": "Complex Problem Solving in Large Language Models: A Statistical Control Survey and Diagnostic Framework",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-2167646A8FCD6F78.md",
+      "canonical_note": "PPR-DOI-2167646A8FCD6F78",
+      "canonical_relative_path": "papers/PPR-DOI-2167646A8FCD6F78.md",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-21"
+      ],
+      "digest_status": "pseudospectra-adjacent watch",
+      "digest_lane": "LLM statistical control / error amplification",
+      "digest_section": "promote/watch list",
+      "latest_version": "v1",
+      "versions": [
+        "v1"
+      ],
+      "published": "2026-09-17",
+      "arxiv_abs_html_sha256": "113102ba2e9a31a65b0c2fb40056ea42cbf7c9b8eaf838a9d8e9ea55369f2411",
+      "arxiv_export_xml_sha256": "12e9788155ecf47e0ebf126e9384fed327ea210469b0d792771f8ceee1878e9b",
+      "datacite_json_sha256": "87ab0d222c490028dbd1e285e2fc5d6a6ebbecdb793fce3400f2ceb333ea23a0",
+      "source_index_hit_count": 0,
+      "canonical_note_sha256": "66b7af6974f15350d4f478fe1e5a3a2cd61a01757a7d407a700744454245be99",
+      "canonical_note_bytes": 9070,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.20980",
+      "paper_id": "PPR-DOI-51B75E9E1CE5EF38",
+      "title": "ForeTac-VLA: A Forecasting-Based Tactile-Vision-Language-Action Model for Contact-Rich Robotic Manipulation",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-51B75E9E1CE5EF38.md",
+      "canonical_note": "PPR-DOI-51B75E9E1CE5EF38",
+      "canonical_relative_path": "papers/PPR-DOI-51B75E9E1CE5EF38.md",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-21"
+      ],
+      "digest_status": "promote/watch",
+      "digest_lane": "forecasting-based tactile VLA",
+      "digest_section": "promote/watch list",
+      "latest_version": "v1",
+      "versions": [
+        "v1"
+      ],
+      "published": "2026-09-17",
+      "arxiv_abs_html_sha256": "0ec4b748d2a988f2bc7e19e8049b1b0415f5a275ab2eca6e80a57f7dcd162f19",
+      "arxiv_export_xml_sha256": "053cab44c76c515278c9fce3533aaaf32f404dcfc954406dc0ec20cf7cadb965",
+      "datacite_json_sha256": "f51158a74e7b50235150c1e16dd85154b76ed4e6c3066febcc8bfe2068c2dcbc",
+      "source_index_hit_count": 0,
+      "canonical_note_sha256": "758a1bd48bad1791857d8d33ba62708e168a88cd8db23c106a8971465878f449",
+      "canonical_note_bytes": 7878,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.21099",
+      "paper_id": "PPR-DOI-F92897A36DED28DF",
+      "title": "Dynamic Modeling and LQR Control of a Single Coaxial Drone with 2DOF Thrust Vectoring Mechanism",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-F92897A36DED28DF.md",
+      "canonical_note": "PPR-DOI-F92897A36DED28DF",
+      "canonical_relative_path": "papers/PPR-DOI-F92897A36DED28DF.md",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-21"
+      ],
+      "digest_status": "lane-audit: false positive / peripheral",
+      "digest_lane": "pseudospectra / non-normality lane audit",
+      "digest_section": "pseudospectra lane audit",
+      "latest_version": "v1",
+      "versions": [
+        "v1"
+      ],
+      "published": "2026-09-17",
+      "arxiv_abs_html_sha256": "b3f5c8d240b7cfc3cf2fd0d193e994c0ff880b78cb70217648f6eb393fe6a46c",
+      "arxiv_export_xml_sha256": "fb4acd8111cab5e37581dad6c6a805fc87c66d904b43cf0c93af688e3bcf263e",
+      "datacite_json_sha256": "492b5d2849ad1c7ad2443bcc721f45eb859024116afcbf85f2e70eac5b13e517",
+      "source_index_hit_count": 0,
+      "canonical_note_sha256": "a176906bad25941d144ee9cb8cb0ffff0baad926e5b11b1da218d4494065ca71",
+      "canonical_note_bytes": 7342,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.21216",
+      "paper_id": "PPR-DOI-56CDB2BBC73C2330",
+      "title": "Fewer Steps, Better Actions: Rethinking Flow-Matching Inference for VLA Policies",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-56CDB2BBC73C2330.md",
+      "canonical_note": "PPR-DOI-56CDB2BBC73C2330",
+      "canonical_relative_path": "papers/PPR-DOI-56CDB2BBC73C2330.md",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-21"
+      ],
+      "digest_status": "watch",
+      "digest_lane": "flow-matching VLA inference",
+      "digest_section": "promote/watch list",
+      "latest_version": "v1",
+      "versions": [
+        "v1"
+      ],
+      "published": "2026-09-18",
+      "arxiv_abs_html_sha256": "219b583e383cc0aa2a501639ad1124673deda9d92d9318708a4281807a3f87fe",
+      "arxiv_export_xml_sha256": "95390d571d31b5a68be63a20b6f7fde315cb2f912c120d12a48aaaacd3e45110",
+      "datacite_json_sha256": "cc7bf794779dae4c1babf92d09a80a7e7cb220ce95367497de9bd442eabf0501",
+      "source_index_hit_count": 0,
+      "canonical_note_sha256": "9a617224b285c9790314840bc576086dc2c7a9ab27c36881e15b7396eded775d",
+      "canonical_note_bytes": 7533,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.21223",
+      "paper_id": "PPR-DOI-FCE7C79FE1753B0C",
+      "title": "SafeStage: Evaluating Safety Before, During, and After Vision-Language-Conditioned Robot Manipulation",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-FCE7C79FE1753B0C.md",
+      "canonical_note": "PPR-DOI-FCE7C79FE1753B0C",
+      "canonical_relative_path": "papers/PPR-DOI-FCE7C79FE1753B0C.md",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-21"
+      ],
+      "digest_status": "watch",
+      "digest_lane": "stagewise robot safety evaluation",
+      "digest_section": "promote/watch list",
+      "latest_version": "v1",
+      "versions": [
+        "v1"
+      ],
+      "published": "2026-09-18",
+      "arxiv_abs_html_sha256": "c611df3c3db99fccbbeb904d06a8062caef6e3a5b7932d9eab07093b647da82d",
+      "arxiv_export_xml_sha256": "0860db9570af6f17eb48630605a7a3616c278ba5e12237e6e13cc80ee3d3cf88",
+      "datacite_json_sha256": "dd67f037b1dd1c9ad7d74c206c37ca17a0c0535c734b79e6069385097b973d75",
+      "source_index_hit_count": 0,
+      "canonical_note_sha256": "8d97a77cf81b80be990548f5f8ab694f8e435db1e1c65bec207b6819dd4bb152",
+      "canonical_note_bytes": 7821,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.21228",
+      "paper_id": "PPR-DOI-92B9B4365E3FD015",
+      "title": "FOCAL-VLA: Subtask-Guided Geometry Distillation and Implicit World Modeling for Vision-Language-Action Models",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-92B9B4365E3FD015.md",
+      "canonical_note": "PPR-DOI-92B9B4365E3FD015",
+      "canonical_relative_path": "papers/PPR-DOI-92B9B4365E3FD015.md",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-21"
+      ],
+      "digest_status": "promote",
+      "digest_lane": "subtask-guided geometry distillation / implicit world model",
+      "digest_section": "promote/watch list",
+      "latest_version": "v1",
+      "versions": [
+        "v1"
+      ],
+      "published": "2026-09-18",
+      "arxiv_abs_html_sha256": "bc1adc717e84b9d62c98c5ad496f009c64f1d0b0873bfd5a1f918715bd9677df",
+      "arxiv_export_xml_sha256": "f4ff7d86ded75abde5d67e38e09fd45c05ccd7b2a21a2c4776ebe15a3b2959a7",
+      "datacite_json_sha256": "44cda11f391e5a3f5164b6fed89f1824cf73e7047e9ec61abf4401fcdd9fa728",
+      "source_index_hit_count": 0,
+      "canonical_note_sha256": "d395cb0db9a99ab04a986f61af060341f4ca4c7db89b44a6f5178710b8cf720b",
+      "canonical_note_bytes": 7987,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.21246",
+      "paper_id": "PPR-DOI-6DAC064A89C573E9",
+      "title": "VLA-Scope: Shift-Aware Failure Prediction for Vision-Language-Action Models",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-6DAC064A89C573E9.md",
+      "canonical_note": "PPR-DOI-6DAC064A89C573E9",
+      "canonical_relative_path": "papers/PPR-DOI-6DAC064A89C573E9.md",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-21"
+      ],
+      "digest_status": "promote hard",
+      "digest_lane": "VLA failure prediction / OOD rollouts",
+      "digest_section": "promote/watch list",
+      "latest_version": "v1",
+      "versions": [
+        "v1"
+      ],
+      "published": "2026-09-18",
+      "arxiv_abs_html_sha256": "8da8564b042ddcb68840ee4c397bd28ccee942ff7272a2c6c21bba1c61f2a4a3",
+      "arxiv_export_xml_sha256": "02f254c118745167a75be3f93dc20eb3d68642ee153fb2945b515c4872dc9d57",
+      "datacite_json_sha256": "da073d5ea1eb205d917802d19e44ec7dac20a4d893c96b589511ffddf8daa56a",
+      "source_index_hit_count": 0,
+      "canonical_note_sha256": "2c38c0984685eb36597342933f4b82021220056c12e0b009cb2e22230781bcc1",
+      "canonical_note_bytes": 7865,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.21271",
+      "paper_id": "PPR-DOI-B7347C1D7312BD32",
+      "title": "Nested Clustered Optimization Is One End of a Schur Bridge, and the Interior Is Sometimes Provably Better",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-B7347C1D7312BD32.md",
+      "canonical_note": "PPR-DOI-B7347C1D7312BD32",
+      "canonical_relative_path": "papers/PPR-DOI-B7347C1D7312BD32.md",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-21"
+      ],
+      "digest_status": "lane-audit: false positive / peripheral",
+      "digest_lane": "pseudospectra / non-normality lane audit",
+      "digest_section": "pseudospectra lane audit",
+      "latest_version": "v1",
+      "versions": [
+        "v1"
+      ],
+      "published": "2026-09-18",
+      "arxiv_abs_html_sha256": "be9d547607943e72f236f4b64a44d50c1cd0d82f6700fc5624d796d7fa4ee9f0",
+      "arxiv_export_xml_sha256": "5799d02168f61809809f0a4042bc9de0e3f982970b42a171686941bc5f4cf916",
+      "datacite_json_sha256": "eec61c2623a44cc141431b771a9e82fc9fcdb98e74cc7d4899ac5ae7cd2b388e",
+      "source_index_hit_count": 0,
+      "canonical_note_sha256": "f2e518fda35c6626c8ef1ae8aa59b90b9e870d4fa07a2c6fbbaeefcd4e977419",
+      "canonical_note_bytes": 7223,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.21358",
+      "paper_id": "PPR-DOI-0AF3D2C7D7692E48",
+      "title": "FAN: Foresight Action Normalization for Continual Adaptation of Vision-Language-Action Models",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-0AF3D2C7D7692E48.md",
+      "canonical_note": "PPR-DOI-0AF3D2C7D7692E48",
+      "canonical_relative_path": "papers/PPR-DOI-0AF3D2C7D7692E48.md",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-21"
+      ],
+      "digest_status": "promote hard",
+      "digest_lane": "continual VLA adaptation / action normalization",
+      "digest_section": "promote/watch list",
+      "latest_version": "v1",
+      "versions": [
+        "v1"
+      ],
+      "published": "2026-09-18",
+      "arxiv_abs_html_sha256": "e1bc6b8312748b7ef41c140dbc3321cc01405d519342e913b26a9370363d97f4",
+      "arxiv_export_xml_sha256": "158041a1dde62ba0d2aa0a6305a95148910bdce73563f76f7f7781f3b9b04c6e",
+      "datacite_json_sha256": "dbafda53ab3e41538da6e92ed7d95edb34ebe97ad240c6a48884cc94ead70652",
+      "source_index_hit_count": 0,
+      "canonical_note_sha256": "cc57f688693ee1ea7f7ce94124e9354ea12d5336eb6b14fb590356dd5e7898ad",
+      "canonical_note_bytes": 7988,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.21431",
+      "paper_id": "PPR-DOI-47FE702DD9FAF3F5",
+      "title": "Generalized staircase partitions and Macdonald principal specializations",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-47FE702DD9FAF3F5.md",
+      "canonical_note": "PPR-DOI-47FE702DD9FAF3F5",
+      "canonical_relative_path": "papers/PPR-DOI-47FE702DD9FAF3F5.md",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-21"
+      ],
+      "digest_status": "lane-audit: false positive / peripheral",
+      "digest_lane": "pseudospectra / non-normality lane audit",
+      "digest_section": "pseudospectra lane audit",
+      "latest_version": "v1",
+      "versions": [
+        "v1"
+      ],
+      "published": "2026-09-18",
+      "arxiv_abs_html_sha256": "b972a07de473409bce2f34b9d2642d49bd69de6f1941807d5c830378d990743f",
+      "arxiv_export_xml_sha256": "0ada098643b743bf47e1d7725e9d05c73406d9750d8e87e60152ae6133b834df",
+      "datacite_json_sha256": "5672a09b814c35cff87796907ede971b431611a9e38a5bd2a5f3467ad5841aba",
+      "source_index_hit_count": 0,
+      "canonical_note_sha256": "9b08505ba29ead17083557037673792bc9d2834203b7b41380670861787f8a57",
+      "canonical_note_bytes": 8086,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.21449",
+      "paper_id": "PPR-DOI-420C4E8D75ACEC6F",
+      "title": "ME-Dex 1.0: Bringing Heterogeneous Tactile Sensing into World Action Modeling",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-420C4E8D75ACEC6F.md",
+      "canonical_note": "PPR-DOI-420C4E8D75ACEC6F",
+      "canonical_relative_path": "papers/PPR-DOI-420C4E8D75ACEC6F.md",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-21"
+      ],
+      "digest_status": "promote",
+      "digest_lane": "heterogeneous tactile sensing / WAM",
+      "digest_section": "promote/watch list",
+      "latest_version": "v1",
+      "versions": [
+        "v1"
+      ],
+      "published": "2026-09-18",
+      "arxiv_abs_html_sha256": "3f919edad5db302ef7881f83f53fe5e863818316ff1d6a92f9db67c066acc11d",
+      "arxiv_export_xml_sha256": "788a75d2542c39fa5501ed6fc55e1c167995b4d67745f8906a36850ee2af816b",
+      "datacite_json_sha256": "396587912f93b406cce799727db66e1a0d2e9bcd0cb178c4c49f7a5baeb8601e",
+      "source_index_hit_count": 0,
+      "canonical_note_sha256": "f7370e31384ecd2d916ad5b12a48ba776a2ff6649e342ffa2b10aca68e7347f1",
+      "canonical_note_bytes": 8092,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.21474",
+      "paper_id": "PPR-DOI-A500ADCCA605F9CA",
+      "title": "MT-WAM: Reorienting the One-Pass Predictive Representation Toward Action Generation",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-A500ADCCA605F9CA.md",
+      "canonical_note": "PPR-DOI-A500ADCCA605F9CA",
+      "canonical_relative_path": "papers/PPR-DOI-A500ADCCA605F9CA.md",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-21"
+      ],
+      "digest_status": "watch",
+      "digest_lane": "WAM action-generation representation",
+      "digest_section": "promote/watch list",
+      "latest_version": "v1",
+      "versions": [
+        "v1"
+      ],
+      "published": "2026-09-18",
+      "arxiv_abs_html_sha256": "9c77b8aefbcacc102a19123c932df2e81c059bbf11c9a960a3bfa9f191276187",
+      "arxiv_export_xml_sha256": "29f584307e04b33392c3a0ea40648e0779d11cbf59b200989974b1405a1f0d48",
+      "datacite_json_sha256": "e349e4d82a881724d1740c43840b1892ffc66873f6f8d4fb805f3bb7b96d6759",
+      "source_index_hit_count": 0,
+      "canonical_note_sha256": "a1e77a2e38bf5ffe7363324ee8062f15d9b78e374a922ad285b9083416c5ab43",
+      "canonical_note_bytes": 7742,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.21482",
+      "paper_id": "PPR-DOI-37A82F868FA311E8",
+      "title": "Adaptive Rollout Truncation Based on Epistemic Uncertainty for Efficient Offline World Model Training",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-37A82F868FA311E8.md",
+      "canonical_note": "PPR-DOI-37A82F868FA311E8",
+      "canonical_relative_path": "papers/PPR-DOI-37A82F868FA311E8.md",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-21"
+      ],
+      "digest_status": "watch",
+      "digest_lane": "adaptive rollout truncation / world-model training",
+      "digest_section": "promote/watch list",
+      "latest_version": "v1",
+      "versions": [
+        "v1"
+      ],
+      "published": "2026-09-18",
+      "arxiv_abs_html_sha256": "d5defef5e00848974e4e184cb5b4f8f4e070aa53f61a7868d37c599daa63901d",
+      "arxiv_export_xml_sha256": "d986a2ccb94564e50690f81fba4db36f9c6abf4af378962aacc2cc9751b4b719",
+      "datacite_json_sha256": "5b1bb46593d3557fe42b3690e7d9e8af3eecd3590c92a0430721b4ec56ebf3df",
+      "source_index_hit_count": 0,
+      "canonical_note_sha256": "e44e57cf545ec859692fa4940e1d4ba18e018d1507a39cf9aa932fd6f5245038",
+      "canonical_note_bytes": 8079,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.21510",
+      "paper_id": "PPR-DOI-19EF265D5B387540",
+      "title": "Measure contraction property on isometric leaves and monotone fibres",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-19EF265D5B387540.md",
+      "canonical_note": "PPR-DOI-19EF265D5B387540",
+      "canonical_relative_path": "papers/PPR-DOI-19EF265D5B387540.md",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-21"
+      ],
+      "digest_status": "lane-audit: false positive / peripheral",
+      "digest_lane": "pseudospectra / non-normality lane audit",
+      "digest_section": "pseudospectra lane audit",
+      "latest_version": "v1",
+      "versions": [
+        "v1"
+      ],
+      "published": "2026-09-18",
+      "arxiv_abs_html_sha256": "519bb6699a5f19621358140202d1ca3c50cb9aee5d357cc7bc0ba234b3f65668",
+      "arxiv_export_xml_sha256": "cd3016d5476e4ef660f783e54d44699bfd5b124b231873de963689c135179677",
+      "datacite_json_sha256": "1ffd809325ada905701f702547db9e90dd9ba65bec8876c95bf3b0ae06a45e82",
+      "source_index_hit_count": 0,
+      "canonical_note_sha256": "b55f93816e5ffae723d9af007e247c02b5958c158f5cc43fffdd9449a5365b8f",
+      "canonical_note_bytes": 7217,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.21514",
+      "paper_id": "PPR-DOI-4D1D12170B56AE05",
+      "title": "Skel-WAM: A Hand-Skeleton-Conditioned World Action Model for Human-to-Robot Manipulation Transfer",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-4D1D12170B56AE05.md",
+      "canonical_note": "PPR-DOI-4D1D12170B56AE05",
+      "canonical_relative_path": "papers/PPR-DOI-4D1D12170B56AE05.md",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-21"
+      ],
+      "digest_status": "promote/watch",
+      "digest_lane": "skeleton-conditioned WAM / human-to-robot transfer",
+      "digest_section": "promote/watch list",
+      "latest_version": "v1",
+      "versions": [
+        "v1"
+      ],
+      "published": "2026-09-18",
+      "arxiv_abs_html_sha256": "36e7cb58936b4e67b069dce115c8f7b60ca8eb1eebbaa24164b9722c889d5107",
+      "arxiv_export_xml_sha256": "eb1421cfef422bae9e192306b591be5f6e8d913bc83a3d5d8070b9db273d129d",
+      "datacite_json_sha256": "7ddc36eef50913e46f8d0f9ad6ed47bfb5b0a6e8a780830a7c90eb401016c418",
+      "source_index_hit_count": 0,
+      "canonical_note_sha256": "b025144817d21b3339d339fdb39493289abd2c76d92b62b7c75570dac96d72fa",
+      "canonical_note_bytes": 7883,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.21613",
+      "paper_id": "PPR-DOI-1786393363D9858E",
+      "title": "Digital-analog concept for superconducting perceptron-like neural networks",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-1786393363D9858E.md",
+      "canonical_note": "PPR-DOI-1786393363D9858E",
+      "canonical_relative_path": "papers/PPR-DOI-1786393363D9858E.md",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-21"
+      ],
+      "digest_status": "lane-audit: false positive / peripheral",
+      "digest_lane": "pseudospectra / non-normality lane audit",
+      "digest_section": "pseudospectra lane audit",
+      "latest_version": "v1",
+      "versions": [
+        "v1"
+      ],
+      "published": "2026-09-18",
+      "arxiv_abs_html_sha256": "889f5af8ae2697925d69571f29558e8b92e2b561f4a24638d8a0315fb1019968",
+      "arxiv_export_xml_sha256": "0c4dae7fdab0529391362bc300d7022bfb881235f923429a93163bdae9489fe0",
+      "datacite_json_sha256": "a89c72054363f871231f884e7b0eebb119109e6576b0da3807559db335dce081",
+      "source_index_hit_count": 0,
+      "canonical_note_sha256": "bc10b9b4527b9c415459e71c9229ef3cfc8a0a5d90e5f1247e73991172877c8a",
+      "canonical_note_bytes": 8217,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.21650",
+      "paper_id": "PPR-DOI-F06ED8BE4331DC60",
+      "title": "SynthDemo-RL: Breaking the Zero-Reward Barrier in VLA Adaptation with LLM-Guided Synthetic Demonstrations",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-F06ED8BE4331DC60.md",
+      "canonical_note": "PPR-DOI-F06ED8BE4331DC60",
+      "canonical_relative_path": "papers/PPR-DOI-F06ED8BE4331DC60.md",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-21"
+      ],
+      "digest_status": "promote/watch",
+      "digest_lane": "synthetic demonstrations / zero-reward VLA adaptation",
+      "digest_section": "promote/watch list",
+      "latest_version": "v1",
+      "versions": [
+        "v1"
+      ],
+      "published": "2026-09-18",
+      "arxiv_abs_html_sha256": "0c96deb46d9d5b2925191dfcfac7d95354f4a47198aa95352ef6770c5a3d2e66",
+      "arxiv_export_xml_sha256": "58c18c5c52a28c4e6094c486602e0aa6e0196ad506661485910ab8f3da66031a",
+      "datacite_json_sha256": "67f02f8d3493757594612447cc8ff86aa90777300cbbebe86fa39e0ec2382fd3",
+      "source_index_hit_count": 0,
+      "canonical_note_sha256": "c1d28cdc536fdc25bb9f374989a4cfefc1f4f1339869b1cec5685052f7af399a",
+      "canonical_note_bytes": 7967,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.21659",
+      "paper_id": "PPR-DOI-482400C8F01B2064",
+      "title": "Outcome-Conditioned End-Effector Geometry Across Vision-Language-Action Policies",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-482400C8F01B2064.md",
+      "canonical_note": "PPR-DOI-482400C8F01B2064",
+      "canonical_relative_path": "papers/PPR-DOI-482400C8F01B2064.md",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-21"
+      ],
+      "digest_status": "promote hard",
+      "digest_lane": "VLA outcome geometry / physical agreement",
+      "digest_section": "promote/watch list",
+      "latest_version": "v1",
+      "versions": [
+        "v1"
+      ],
+      "published": "2026-09-18",
+      "arxiv_abs_html_sha256": "232ff98dbf945bdccddd65ab83e9d8dd0840bd70efde1202054e816f931b20dd",
+      "arxiv_export_xml_sha256": "1ffb937f84a8323ddd18e583dbcd39270a7c117b494629e1f72972cbc68cc645",
+      "datacite_json_sha256": "a872d5336a08314b10768e0a5f9a4863ccc671b5fb20a33624e55ae42461ca99",
+      "source_index_hit_count": 0,
+      "canonical_note_sha256": "584c78d9d191be2fb088bae07699d74499559995cfe9e3e3757a4ac93745244b",
+      "canonical_note_bytes": 8167,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.21730",
+      "paper_id": "PPR-DOI-4A13B3C177C7BA59",
+      "title": "Connections Between Quadratic Transform for Fractional Programming and Schur Complement",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-4A13B3C177C7BA59.md",
+      "canonical_note": "PPR-DOI-4A13B3C177C7BA59",
+      "canonical_relative_path": "papers/PPR-DOI-4A13B3C177C7BA59.md",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-21"
+      ],
+      "digest_status": "lane-audit: false positive / peripheral",
+      "digest_lane": "pseudospectra / non-normality lane audit",
+      "digest_section": "pseudospectra lane audit",
+      "latest_version": "v1",
+      "versions": [
+        "v1"
+      ],
+      "published": "2026-09-18",
+      "arxiv_abs_html_sha256": "951a12447f56338afb439a0502f441226756d2906f4c454635dd5a3bafa821e2",
+      "arxiv_export_xml_sha256": "b205601f1ccfd082b79033363432af11d693caea6696afbbc6bc540dd4bbe158",
+      "datacite_json_sha256": "b4d8f09f4e437813d08896abe53a40149b3036112f204f1e369499dcf57637d2",
+      "source_index_hit_count": 0,
+      "canonical_note_sha256": "08576c6e9e474bcb58c2df1ead18b1255dd14ca270d7cdf2698b57096bbf9082",
+      "canonical_note_bytes": 7725,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.21868",
+      "paper_id": "PPR-DOI-4AA49C95EA6FF5A8",
+      "title": "Tangential stability and fully discrete convergence of the classical BGN scheme for curve shortening flow",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-4AA49C95EA6FF5A8.md",
+      "canonical_note": "PPR-DOI-4AA49C95EA6FF5A8",
+      "canonical_relative_path": "papers/PPR-DOI-4AA49C95EA6FF5A8.md",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-21"
+      ],
+      "digest_status": "lane-audit: false positive / peripheral",
+      "digest_lane": "pseudospectra / non-normality lane audit",
+      "digest_section": "pseudospectra lane audit",
+      "latest_version": "v1",
+      "versions": [
+        "v1"
+      ],
+      "published": "2026-09-18",
+      "arxiv_abs_html_sha256": "824157b964035b3d693ac27c22bf188eaff4d092f955a37cc5a20e7ea3fdfb0a",
+      "arxiv_export_xml_sha256": "87f1a68871c94e9b55aefeda3d4aff3b64b67125484eefd1b88ee248df5a6acf",
+      "datacite_json_sha256": "42b515d5d5ecff5b1efd79566d01aabeeeef3fc1ee1f2c9330cabcde4c8ba0f3",
+      "source_index_hit_count": 0,
+      "canonical_note_sha256": "fd2d462195da6a72634aec1ea2dfd9caf17ad50ee573c24225c98add81201b66",
+      "canonical_note_bytes": 7642,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.21940",
+      "paper_id": "PPR-DOI-5F5E35C15E0DD8E7",
+      "title": "AutoViewMem: Self-Configuring Orthogonal Views for Conversational Long-Term Memory",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-5F5E35C15E0DD8E7.md",
+      "canonical_note": "PPR-DOI-5F5E35C15E0DD8E7",
+      "canonical_relative_path": "papers/PPR-DOI-5F5E35C15E0DD8E7.md",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-21"
+      ],
+      "digest_status": "promote/watch",
+      "digest_lane": "orthogonal memory views / long-term memory",
+      "digest_section": "promote/watch list",
+      "latest_version": "v1",
+      "versions": [
+        "v1"
+      ],
+      "published": "2026-09-18",
+      "arxiv_abs_html_sha256": "1f2e79c53f8fc6bcc1777937afce34ab81e5d03642659ca231fbde69d49af110",
+      "arxiv_export_xml_sha256": "86d7b94ed60867f096eaadae0cc9c4729e52486d749d3ec0319d60ce4daad4cc",
+      "datacite_json_sha256": "1f337c0a5061aa5f30060c4bbbdf15e138a2644c247886414633fb8d3e1d0d81",
+      "source_index_hit_count": 0,
+      "canonical_note_sha256": "a41c8fec41078defb37faac6a69f943026d0132b1987c5328cb74b027ce85162",
+      "canonical_note_bytes": 7811,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.21948",
+      "paper_id": "PPR-DOI-5263F15E3BD2CC34",
+      "title": "GALA: Geometry-Aware Latent Action Modeling for Vision-Language-Action Model Pretraining across Embodiments",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-5263F15E3BD2CC34.md",
+      "canonical_note": "PPR-DOI-5263F15E3BD2CC34",
+      "canonical_relative_path": "papers/PPR-DOI-5263F15E3BD2CC34.md",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-21"
+      ],
+      "digest_status": "promote/watch",
+      "digest_lane": "geometry-aware latent actions across embodiments",
+      "digest_section": "promote/watch list",
+      "latest_version": "v1",
+      "versions": [
+        "v1"
+      ],
+      "published": "2026-09-18",
+      "arxiv_abs_html_sha256": "eeee915e84b2c890f063d6fc63c18f78886262fed19193af5308fcc103fd108f",
+      "arxiv_export_xml_sha256": "5582f23cf3ef1f1d417657da2636a23d5095c32b37a86b32f4eba38374b5fc7c",
+      "datacite_json_sha256": "b17ea40bb4737bba9ba68c0c40216c4363fcc161c8e1238d659cf3a4dc52a616",
+      "source_index_hit_count": 0,
+      "canonical_note_sha256": "1d9cc3bda559b97fdbd681007fa7f71776e153542e5afa9067d190a57d99e7d2",
+      "canonical_note_bytes": 7921,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.22040",
+      "paper_id": "PPR-DOI-53A698B05E236D26",
+      "title": "PRIME: Perception Feedback with Situational Memory Embeddings in VLA Models",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-53A698B05E236D26.md",
+      "canonical_note": "PPR-DOI-53A698B05E236D26",
+      "canonical_relative_path": "papers/PPR-DOI-53A698B05E236D26.md",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-21"
+      ],
+      "digest_status": "promote",
+      "digest_lane": "situational memory embeddings in VLA models",
+      "digest_section": "promote/watch list",
+      "latest_version": "v1",
+      "versions": [
+        "v1"
+      ],
+      "published": "2026-09-18",
+      "arxiv_abs_html_sha256": "d2499ba155f0e91880728026aad9a2141365184d8bcccf2d0aa6dd7e197d3171",
+      "arxiv_export_xml_sha256": "e5b813dc077b553f486f27a7cb95715a10b22853c2f192770159627bb20ae8aa",
+      "datacite_json_sha256": "ef0ac2879988b3c332c0ecf3e381f3e83a72a2d931c138c7b2bcff7ea9bbba34",
+      "source_index_hit_count": 0,
+      "canonical_note_sha256": "74928ebf50e07b2d5e6a067d2c5a971919474d3db83be4b9d3c9a49ecf8ebd10",
+      "canonical_note_bytes": 7497,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.22043",
+      "paper_id": "PPR-DOI-25287D8D76CC042D",
+      "title": "An Interpretable Memory Decision Controller for LLM Agents Based on Three-Signal Complementarity: Decoupling Confidence and Consistency",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-25287D8D76CC042D.md",
+      "canonical_note": "PPR-DOI-25287D8D76CC042D",
+      "canonical_relative_path": "papers/PPR-DOI-25287D8D76CC042D.md",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-21"
+      ],
+      "digest_status": "shortlist watch",
+      "digest_lane": "memory views / controllers (cross-lane)",
+      "digest_section": "cross-lane synthesis",
+      "latest_version": "v1",
+      "versions": [
+        "v1"
+      ],
+      "published": "2026-09-18",
+      "arxiv_abs_html_sha256": "b0f82fba561898992ec7238ad310272fa5c5771d86f64bdb535d971e7d66c65e",
+      "arxiv_export_xml_sha256": "88869e68f8973bd5e03cd048e6e3f227b580179a40ded27dd072e2db8d14b550",
+      "datacite_json_sha256": "038f85185dd683520fec7e64b8a74da3a49b2b602421c0f611321dc69fd5c451",
+      "source_index_hit_count": 0,
+      "canonical_note_sha256": "ee11723fa4a3b99a5f5df4e730e222a0e6f340ef158d7c1e433b9279d023a4f9",
+      "canonical_note_bytes": 7803,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.22048",
+      "paper_id": "PPR-DOI-162084F476B95038",
+      "title": "Available Guardrails: Certifying Selective Prediction across ML Systems",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-162084F476B95038.md",
+      "canonical_note": "PPR-DOI-162084F476B95038",
+      "canonical_relative_path": "papers/PPR-DOI-162084F476B95038.md",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-21"
+      ],
+      "digest_status": "watch",
+      "digest_lane": "selective prediction / guardrail certification",
+      "digest_section": "promote/watch list",
+      "latest_version": "v1",
+      "versions": [
+        "v1"
+      ],
+      "published": "2026-09-18",
+      "arxiv_abs_html_sha256": "c94a7b39c8ca23f1a213e6c232fd9e275147621708ac2ecc2a5b7033852ba5d6",
+      "arxiv_export_xml_sha256": "df298403624312e428c2642dfdba2c712b978deb1d643dc6539a3fb84feb9859",
+      "datacite_json_sha256": "d850f971dcdf9cc370189d66ddceb32982a71999bc0083231fc83c983f43af1b",
+      "source_index_hit_count": 0,
+      "canonical_note_sha256": "44980608bc6b6c9ff157660f7f184c8fcd03044ebd2cb63267a09a29b57fd55e",
+      "canonical_note_bytes": 8051,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.22085",
+      "paper_id": "PPR-DOI-4009EB29335DDA1D",
+      "title": "SeeQ: Training Generalist Value Functions for Long-Horizon Robotic Manipulation",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-4009EB29335DDA1D.md",
+      "canonical_note": "PPR-DOI-4009EB29335DDA1D",
+      "canonical_relative_path": "papers/PPR-DOI-4009EB29335DDA1D.md",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-21"
+      ],
+      "digest_status": "promote/watch",
+      "digest_lane": "generalist value functions / long-horizon manipulation",
+      "digest_section": "promote/watch list",
+      "latest_version": "v1",
+      "versions": [
+        "v1"
+      ],
+      "published": "2026-09-18",
+      "arxiv_abs_html_sha256": "3bd401bccaf8797cffcdecea6075dbceba456e419283e70206c0f00619e86d38",
+      "arxiv_export_xml_sha256": "7261636806bf856b2c0576eee108fa2ad8cb15e6227d03f14afc15fa1649c40f",
+      "datacite_json_sha256": "e5fc852c30a0c9dd4fffc5816ce6056e3337aa0f1a2062285df214d3f5748965",
+      "source_index_hit_count": 0,
+      "canonical_note_sha256": "ad643d6820957f5ddc2e78a0d6f816ece1b4eb2c43a72e8d9b8ec520b4486c3f",
+      "canonical_note_bytes": 7796,
+      "frontmatter_identity_verified": true
+    }
+  ]
+}

@@ -1,0 +1,1646 @@
+{
+  "provenance": {
+    "post_hoc": true,
+    "revision": 6,
+    "title": "the additivity ratio over a non-partition: the frozen sum, the partition sum and the tail8 sum (reader_paths/REVISION_6.md)",
+    "operation": "c2c-s4-20260921-085959",
+    "stage": "map",
+    "records_path": "reader_paths/operations/c2c-s4-20260921-085959/retrieved/map/cells.jsonl.gz",
+    "records_sha256": "dcbebbf7ed627d99397cd252d2afa1676235d5f66677523cb3b46b0c74db03f0",
+    "analysis_path": "reader_paths/operations/c2c-s4-20260921-085959/retrieved/map/ANALYSIS.json",
+    "analysis_sha256": "2d095d563f208072d8450d3fccbf22c6c6ec612deb26757636aa14c4a3b337f9",
+    "script_sha256": "f45057d2396090f5714e89a875c40d87b4b89ee7f4225c856e1344ced2f8ae95",
+    "grid_source": "reader_paths/grid.py",
+    "generated_utc": "2026-09-21T20:33:44Z",
+    "draws": 50000,
+    "seed": 2026091705,
+    "bootstrap": "paired family bootstrap over families, percentile interval, the family as the resampling unit (analyze.py bootstrap)",
+    "band": [
+      0.8,
+      1.2
+    ],
+    "series": [
+      "mean|d_push",
+      "mean|d_answer",
+      "residual|d_follow",
+      "residual|d_answer"
+    ],
+    "excluded_series": [
+      "full|d_follow",
+      "full|d_answer"
+    ],
+    "excluded_reason": "the `full` object reverts to `mean`, not to `base`, so its denominator is not the base reference read here; its frozen A1 stands beside this reading",
+    "rows": {
+      "total": 192,
+      "removal": 43008,
+      "other": 10752,
+      "duplicate_total": 0,
+      "duplicate_removal": 0
+    },
+    "units": 32,
+    "families": [
+      {
+        "family": "s3-confirmation-00",
+        "units": [
+          "s3-confirmation-00-r0",
+          "s3-confirmation-00-r1",
+          "s3-confirmation-00-r2",
+          "s3-confirmation-00-r3"
+        ],
+        "rotations": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "family": "s3-confirmation-01",
+        "units": [
+          "s3-confirmation-01-r0",
+          "s3-confirmation-01-r1",
+          "s3-confirmation-01-r2",
+          "s3-confirmation-01-r3"
+        ],
+        "rotations": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "family": "s3-confirmation-02",
+        "units": [
+          "s3-confirmation-02-r0",
+          "s3-confirmation-02-r1",
+          "s3-confirmation-02-r2",
+          "s3-confirmation-02-r3"
+        ],
+        "rotations": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "family": "s3-confirmation-03",
+        "units": [
+          "s3-confirmation-03-r0",
+          "s3-confirmation-03-r1",
+          "s3-confirmation-03-r2",
+          "s3-confirmation-03-r3"
+        ],
+        "rotations": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "family": "s3-confirmation-04",
+        "units": [
+          "s3-confirmation-04-r0",
+          "s3-confirmation-04-r1",
+          "s3-confirmation-04-r2",
+          "s3-confirmation-04-r3"
+        ],
+        "rotations": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "family": "s3-confirmation-05",
+        "units": [
+          "s3-confirmation-05-r0",
+          "s3-confirmation-05-r1",
+          "s3-confirmation-05-r2",
+          "s3-confirmation-05-r3"
+        ],
+        "rotations": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "family": "s3-confirmation-06",
+        "units": [
+          "s3-confirmation-06-r0",
+          "s3-confirmation-06-r1",
+          "s3-confirmation-06-r2",
+          "s3-confirmation-06-r3"
+        ],
+        "rotations": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "family": "s3-confirmation-07",
+        "units": [
+          "s3-confirmation-07-r0",
+          "s3-confirmation-07-r1",
+          "s3-confirmation-07-r2",
+          "s3-confirmation-07-r3"
+        ],
+        "rotations": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "n_families": 8,
+    "verdict_note": "post hoc: this reading does not change the frozen verdict, which stays NOT_ADDITIVE in COMPLETION.md, the verdict of the frozen A1 rule"
+  },
+  "frozen": {
+    "reading": "all 224 cells of grid.REGIONS (the frozen A1 sum)",
+    "mean|d_push": {
+      "mean": 1.0910599564013896,
+      "ci95": [
+        0.924789767570885,
+        1.2972020778326572
+      ],
+      "per_family": [
+        0.9482955122953128,
+        1.3661206738113711,
+        1.0701147214497717,
+        0.9458727022703098,
+        0.868156842650479,
+        0.8125919938879766,
+        1.6802505145674702,
+        1.037076690278425
+      ],
+      "n_families": 8,
+      "passed": true,
+      "band": [
+        0.8,
+        1.2
+      ],
+      "additive": false,
+      "mean_in_band": true,
+      "sum": "all",
+      "object": "mean",
+      "readout": "d_push",
+      "revert_target": "base",
+      "regions": [
+        "options",
+        "ending",
+        "prefix",
+        "tail8"
+      ],
+      "cells_per_unit_context": 224,
+      "degenerate_unit_contexts": 0,
+      "degenerate_families": 0,
+      "label": "mean|d_push",
+      "analysis_source": "retrieved/map/ANALYSIS.json A1.ratio['mean|d_push']",
+      "analysis_mean": 1.0910599564013896,
+      "analysis_ci95": [
+        0.924789767570885,
+        1.2972020778326572
+      ],
+      "analysis_grid_overlap": {
+        "partition": [
+          "options",
+          "ending",
+          "prefix"
+        ],
+        "subset": [
+          "tail8"
+        ],
+        "tail8_inside_ending": true,
+        "double_counted_positions_per_part": 8,
+        "cells_per_layer": 8,
+        "note": "The regions are not a partition: tail8 is a subset of ending, so A1's sum of the CELLS removal effects counts the last eight cached positions twice and the second pass's layer sum counts them twice per part. Section 2.5's A1 rule is its own [0.8, 1.2] band, which tolerates the overlap; the cells are not redefined."
+      },
+      "analysis_abs_error": 0.0,
+      "matches_analysis": true
+    },
+    "mean|d_answer": {
+      "mean": 1.3972528220808251,
+      "ci95": [
+        0.5407454021521045,
+        2.627779218542649
+      ],
+      "per_family": [
+        0.9046766570798275,
+        0.5687896888766428,
+        0.919322005502721,
+        5.333081841063036,
+        2.228780447985326,
+        0.5659547465621302,
+        0.38960901959918526,
+        0.267808169977732
+      ],
+      "n_families": 8,
+      "passed": true,
+      "band": [
+        0.8,
+        1.2
+      ],
+      "additive": false,
+      "mean_in_band": false,
+      "sum": "all",
+      "object": "mean",
+      "readout": "d_answer",
+      "revert_target": "base",
+      "regions": [
+        "options",
+        "ending",
+        "prefix",
+        "tail8"
+      ],
+      "cells_per_unit_context": 224,
+      "degenerate_unit_contexts": 0,
+      "degenerate_families": 0,
+      "label": "mean|d_answer",
+      "analysis_source": "retrieved/map/ANALYSIS.json A1.ratio['mean|d_answer']",
+      "analysis_mean": 1.3972528220808251,
+      "analysis_ci95": [
+        0.5407454021521045,
+        2.627779218542649
+      ],
+      "analysis_grid_overlap": {
+        "partition": [
+          "options",
+          "ending",
+          "prefix"
+        ],
+        "subset": [
+          "tail8"
+        ],
+        "tail8_inside_ending": true,
+        "double_counted_positions_per_part": 8,
+        "cells_per_layer": 8,
+        "note": "The regions are not a partition: tail8 is a subset of ending, so A1's sum of the CELLS removal effects counts the last eight cached positions twice and the second pass's layer sum counts them twice per part. Section 2.5's A1 rule is its own [0.8, 1.2] band, which tolerates the overlap; the cells are not redefined."
+      },
+      "analysis_abs_error": 0.0,
+      "matches_analysis": true
+    },
+    "residual|d_follow": {
+      "mean": 0.9940542089873703,
+      "ci95": [
+        0.9875252954336389,
+        1.0018454704905897
+      ],
+      "per_family": [
+        0.984507445903283,
+        1.0165161863727015,
+        0.9876633126540004,
+        0.9877026710607291,
+        1.0017930581884458,
+        0.9830389680656477,
+        0.9978983811432516,
+        0.993313648510903
+      ],
+      "n_families": 8,
+      "passed": true,
+      "band": [
+        0.8,
+        1.2
+      ],
+      "additive": true,
+      "mean_in_band": true,
+      "sum": "all",
+      "object": "residual",
+      "readout": "d_follow",
+      "revert_target": "base",
+      "regions": [
+        "options",
+        "ending",
+        "prefix",
+        "tail8"
+      ],
+      "cells_per_unit_context": 224,
+      "degenerate_unit_contexts": 0,
+      "degenerate_families": 0,
+      "label": "residual|d_follow",
+      "analysis_source": "retrieved/map/ANALYSIS.json A1.ratio['residual|d_follow']",
+      "analysis_mean": 0.9940542089873703,
+      "analysis_ci95": [
+        0.9875252954336389,
+        1.0018454704905897
+      ],
+      "analysis_grid_overlap": {
+        "partition": [
+          "options",
+          "ending",
+          "prefix"
+        ],
+        "subset": [
+          "tail8"
+        ],
+        "tail8_inside_ending": true,
+        "double_counted_positions_per_part": 8,
+        "cells_per_layer": 8,
+        "note": "The regions are not a partition: tail8 is a subset of ending, so A1's sum of the CELLS removal effects counts the last eight cached positions twice and the second pass's layer sum counts them twice per part. Section 2.5's A1 rule is its own [0.8, 1.2] band, which tolerates the overlap; the cells are not redefined."
+      },
+      "analysis_abs_error": 0.0,
+      "matches_analysis": true
+    },
+    "residual|d_answer": {
+      "mean": 0.8937588111442176,
+      "ci95": [
+        0.4806927707688605,
+        1.1534615315385435
+      ],
+      "per_family": [
+        1.0093258814244028,
+        0.9803606887999676,
+        0.9962269016783663,
+        -0.46333335050196867,
+        1.0418138795327427,
+        1.057801025619308,
+        1.1918307434649495,
+        1.3360447191359726
+      ],
+      "n_families": 8,
+      "passed": true,
+      "band": [
+        0.8,
+        1.2
+      ],
+      "additive": false,
+      "mean_in_band": true,
+      "sum": "all",
+      "object": "residual",
+      "readout": "d_answer",
+      "revert_target": "base",
+      "regions": [
+        "options",
+        "ending",
+        "prefix",
+        "tail8"
+      ],
+      "cells_per_unit_context": 224,
+      "degenerate_unit_contexts": 0,
+      "degenerate_families": 0,
+      "label": "residual|d_answer",
+      "analysis_source": "retrieved/map/ANALYSIS.json A1.ratio['residual|d_answer']",
+      "analysis_mean": 0.8937588111442176,
+      "analysis_ci95": [
+        0.4806927707688605,
+        1.1534615315385435
+      ],
+      "analysis_grid_overlap": {
+        "partition": [
+          "options",
+          "ending",
+          "prefix"
+        ],
+        "subset": [
+          "tail8"
+        ],
+        "tail8_inside_ending": true,
+        "double_counted_positions_per_part": 8,
+        "cells_per_layer": 8,
+        "note": "The regions are not a partition: tail8 is a subset of ending, so A1's sum of the CELLS removal effects counts the last eight cached positions twice and the second pass's layer sum counts them twice per part. Section 2.5's A1 rule is its own [0.8, 1.2] band, which tolerates the overlap; the cells are not redefined."
+      },
+      "analysis_abs_error": 0.0,
+      "matches_analysis": true
+    }
+  },
+  "partition": {
+    "reading": "the 168 cells of options, ending, prefix",
+    "mean|d_push": {
+      "mean": 0.7585370906761453,
+      "ci95": [
+        0.597963161393846,
+        0.9800741043757738
+      ],
+      "per_family": [
+        0.7049622426924538,
+        0.9024871022653131,
+        0.5701949518866186,
+        0.7026356380562333,
+        0.6295213176856532,
+        0.6289045154058877,
+        1.4493799153957387,
+        0.4802110420212639
+      ],
+      "n_families": 8,
+      "passed": true,
+      "band": [
+        0.8,
+        1.2
+      ],
+      "additive": false,
+      "mean_in_band": false,
+      "sum": "partition",
+      "object": "mean",
+      "readout": "d_push",
+      "revert_target": "base",
+      "regions": [
+        "options",
+        "ending",
+        "prefix"
+      ],
+      "cells_per_unit_context": 168,
+      "degenerate_unit_contexts": 0,
+      "degenerate_families": 0,
+      "label": "mean|d_push"
+    },
+    "mean|d_answer": {
+      "mean": 0.991555605924661,
+      "ci95": [
+        0.37050722684530557,
+        1.9900715603117134
+      ],
+      "per_family": [
+        0.7237497861310602,
+        0.49688464973473656,
+        0.6958537815355553,
+        4.284140747598155,
+        1.0386870774712218,
+        0.31830176521297243,
+        0.2618520948869184,
+        0.11297494482666882
+      ],
+      "n_families": 8,
+      "passed": true,
+      "band": [
+        0.8,
+        1.2
+      ],
+      "additive": false,
+      "mean_in_band": true,
+      "sum": "partition",
+      "object": "mean",
+      "readout": "d_answer",
+      "revert_target": "base",
+      "regions": [
+        "options",
+        "ending",
+        "prefix"
+      ],
+      "cells_per_unit_context": 168,
+      "degenerate_unit_contexts": 0,
+      "degenerate_families": 0,
+      "label": "mean|d_answer"
+    },
+    "residual|d_follow": {
+      "mean": 1.010320123852381,
+      "ci95": [
+        1.0040841427382932,
+        1.0166029046859175
+      ],
+      "per_family": [
+        1.0003028980000588,
+        1.0201891204152764,
+        1.0043568636825733,
+        1.0121897796391672,
+        1.0194981953095472,
+        1.0230691726475492,
+        1.004954427789174,
+        0.9980005333357004
+      ],
+      "n_families": 8,
+      "passed": true,
+      "band": [
+        0.8,
+        1.2
+      ],
+      "additive": true,
+      "mean_in_band": true,
+      "sum": "partition",
+      "object": "residual",
+      "readout": "d_follow",
+      "revert_target": "base",
+      "regions": [
+        "options",
+        "ending",
+        "prefix"
+      ],
+      "cells_per_unit_context": 168,
+      "degenerate_unit_contexts": 0,
+      "degenerate_families": 0,
+      "label": "residual|d_follow"
+    },
+    "residual|d_answer": {
+      "mean": 0.9035285809541739,
+      "ci95": [
+        0.5092938237964546,
+        1.1541480615501056
+      ],
+      "per_family": [
+        1.0086309692604467,
+        1.0038107503637104,
+        0.9978661313818292,
+        -0.3903531178429299,
+        1.085183168906109,
+        0.9919943058002704,
+        1.1955720847120044,
+        1.3355243550519504
+      ],
+      "n_families": 8,
+      "passed": true,
+      "band": [
+        0.8,
+        1.2
+      ],
+      "additive": false,
+      "mean_in_band": true,
+      "sum": "partition",
+      "object": "residual",
+      "readout": "d_answer",
+      "revert_target": "base",
+      "regions": [
+        "options",
+        "ending",
+        "prefix"
+      ],
+      "cells_per_unit_context": 168,
+      "degenerate_unit_contexts": 0,
+      "degenerate_families": 0,
+      "label": "residual|d_answer"
+    }
+  },
+  "tail8_share": {
+    "reading": "the 56 cells of tail8 alone, as a share of the total effect",
+    "mean|d_push": {
+      "mean": 0.3325228657252443,
+      "ci95": [
+        0.2432429161840432,
+        0.43323261182580275
+      ],
+      "per_family": [
+        0.24333326960285898,
+        0.4636335715460582,
+        0.4999197695631532,
+        0.2432370642140765,
+        0.2386355249648257,
+        0.18368747848208913,
+        0.23087059917173144,
+        0.556865648257161
+      ],
+      "n_families": 8,
+      "passed": true,
+      "band": [
+        0.8,
+        1.2
+      ],
+      "additive": false,
+      "mean_in_band": false,
+      "sum": "subset",
+      "object": "mean",
+      "readout": "d_push",
+      "revert_target": "base",
+      "regions": [
+        "tail8"
+      ],
+      "cells_per_unit_context": 56,
+      "degenerate_unit_contexts": 0,
+      "degenerate_families": 0,
+      "label": "mean|d_push"
+    },
+    "mean|d_answer": {
+      "mean": 0.405697216156164,
+      "ci95": [
+        0.15403735936527552,
+        0.7354846769872242
+      ],
+      "per_family": [
+        0.1809268709487672,
+        0.07190503914190638,
+        0.2234682239671657,
+        1.0489410934648808,
+        1.1900933705141044,
+        0.2476529813491577,
+        0.12775692471226677,
+        0.15483322515106318
+      ],
+      "n_families": 8,
+      "passed": true,
+      "band": [
+        0.8,
+        1.2
+      ],
+      "additive": false,
+      "mean_in_band": false,
+      "sum": "subset",
+      "object": "mean",
+      "readout": "d_answer",
+      "revert_target": "base",
+      "regions": [
+        "tail8"
+      ],
+      "cells_per_unit_context": 56,
+      "degenerate_unit_contexts": 0,
+      "degenerate_families": 0,
+      "label": "mean|d_answer"
+    },
+    "residual|d_follow": {
+      "mean": -0.01626591486501052,
+      "ci95": [
+        -0.02461680583320158,
+        -0.009119779816823487
+      ],
+      "per_family": [
+        -0.0157954520967758,
+        -0.003672934042574719,
+        -0.01669355102857273,
+        -0.024487108578438166,
+        -0.01770513712110141,
+        -0.040030204581901555,
+        -0.0070560466459223875,
+        -0.004686884824797406
+      ],
+      "n_families": 8,
+      "passed": true,
+      "band": [
+        0.8,
+        1.2
+      ],
+      "additive": false,
+      "mean_in_band": false,
+      "sum": "subset",
+      "object": "residual",
+      "readout": "d_follow",
+      "revert_target": "base",
+      "regions": [
+        "tail8"
+      ],
+      "cells_per_unit_context": 56,
+      "degenerate_unit_contexts": 0,
+      "degenerate_families": 0,
+      "label": "residual|d_follow"
+    },
+    "residual|d_answer": {
+      "mean": -0.009769769809956171,
+      "ci95": [
+        -0.0350942490280922,
+        0.01636751010087993
+      ],
+      "per_family": [
+        0.000694912163955938,
+        -0.02345006156374286,
+        -0.0016392297034630494,
+        -0.07298023265903864,
+        -0.043369289373366246,
+        0.06580671981903773,
+        -0.0037413412470545387,
+        0.0005203640840222828
+      ],
+      "n_families": 8,
+      "passed": false,
+      "band": [
+        0.8,
+        1.2
+      ],
+      "additive": false,
+      "mean_in_band": false,
+      "sum": "subset",
+      "object": "residual",
+      "readout": "d_answer",
+      "revert_target": "base",
+      "regions": [
+        "tail8"
+      ],
+      "cells_per_unit_context": 56,
+      "degenerate_unit_contexts": 0,
+      "degenerate_families": 0,
+      "label": "residual|d_answer"
+    }
+  },
+  "per_context": {
+    "mean|d_push": {
+      "strict": {
+        "frozen": {
+          "mean": 1.0412669285135003,
+          "ci95": [
+            0.8148799004908315,
+            1.3752199930145146
+          ],
+          "per_family": [
+            0.7703957988118348,
+            0.700282028761066,
+            1.0180438192723884,
+            0.8889257514823684,
+            0.83020514281015,
+            0.8393914876700594,
+            2.12582297569582,
+            1.1570684236043152
+          ],
+          "n_families": 8,
+          "passed": true,
+          "band": [
+            0.8,
+            1.2
+          ],
+          "additive": false,
+          "mean_in_band": true,
+          "sum": "all",
+          "object": "mean",
+          "readout": "d_push",
+          "revert_target": "base",
+          "regions": [
+            "options",
+            "ending",
+            "prefix",
+            "tail8"
+          ],
+          "cells_per_unit_context": 224,
+          "degenerate_unit_contexts": 0,
+          "degenerate_families": 0,
+          "label": "mean|d_push"
+        },
+        "partition": {
+          "mean": 0.7683034592708402,
+          "ci95": [
+            0.5108679709276513,
+            1.1686394754496092
+          ],
+          "per_family": [
+            0.6622805141351058,
+            0.5380049445061035,
+            0.3782474308741508,
+            0.7325034713755318,
+            0.6487549442259973,
+            0.7110315343267339,
+            2.0702062209296024,
+            0.4053986137934958
+          ],
+          "n_families": 8,
+          "passed": true,
+          "band": [
+            0.8,
+            1.2
+          ],
+          "additive": false,
+          "mean_in_band": false,
+          "sum": "partition",
+          "object": "mean",
+          "readout": "d_push",
+          "revert_target": "base",
+          "regions": [
+            "options",
+            "ending",
+            "prefix"
+          ],
+          "cells_per_unit_context": 168,
+          "degenerate_unit_contexts": 0,
+          "degenerate_families": 0,
+          "label": "mean|d_push"
+        },
+        "tail8_share": {
+          "mean": 0.27296346924266013,
+          "ci95": [
+            0.12216122727239684,
+            0.4606464353164733
+          ],
+          "per_family": [
+            0.10811528467672896,
+            0.16227708425496262,
+            0.6397963883982376,
+            0.1564222801068365,
+            0.18145019858415262,
+            0.12835995334332578,
+            0.0556167547662178,
+            0.751669809810819
+          ],
+          "n_families": 8,
+          "passed": true,
+          "band": [
+            0.8,
+            1.2
+          ],
+          "additive": false,
+          "mean_in_band": false,
+          "sum": "subset",
+          "object": "mean",
+          "readout": "d_push",
+          "revert_target": "base",
+          "regions": [
+            "tail8"
+          ],
+          "cells_per_unit_context": 56,
+          "degenerate_unit_contexts": 0,
+          "degenerate_families": 0,
+          "label": "mean|d_push"
+        }
+      },
+      "blind": {
+        "frozen": {
+          "mean": 1.140852984289279,
+          "ci95": [
+            0.9406778853071298,
+            1.4238945345250678
+          ],
+          "per_family": [
+            1.1261952257787906,
+            2.0319593188616767,
+            1.1221856236271552,
+            1.0028196530582512,
+            0.906108542490808,
+            0.7857925001058936,
+            1.2346780534391204,
+            0.9170849569525351
+          ],
+          "n_families": 8,
+          "passed": true,
+          "band": [
+            0.8,
+            1.2
+          ],
+          "additive": false,
+          "mean_in_band": true,
+          "sum": "all",
+          "object": "mean",
+          "readout": "d_push",
+          "revert_target": "base",
+          "regions": [
+            "options",
+            "ending",
+            "prefix",
+            "tail8"
+          ],
+          "cells_per_unit_context": 224,
+          "degenerate_unit_contexts": 0,
+          "degenerate_families": 0,
+          "label": "mean|d_push"
+        },
+        "partition": {
+          "mean": 0.7487707220814503,
+          "ci95": [
+            0.6227431714812492,
+            0.9176742114193126
+          ],
+          "per_family": [
+            0.7476439712498018,
+            1.2669692600245226,
+            0.7621424728990864,
+            0.6727678047369346,
+            0.6102876911453091,
+            0.5467774964850413,
+            0.8285536098618754,
+            0.555023470249032
+          ],
+          "n_families": 8,
+          "passed": true,
+          "band": [
+            0.8,
+            1.2
+          ],
+          "additive": false,
+          "mean_in_band": false,
+          "sum": "partition",
+          "object": "mean",
+          "readout": "d_push",
+          "revert_target": "base",
+          "regions": [
+            "options",
+            "ending",
+            "prefix"
+          ],
+          "cells_per_unit_context": 168,
+          "degenerate_unit_contexts": 0,
+          "degenerate_families": 0,
+          "label": "mean|d_push"
+        },
+        "tail8_share": {
+          "mean": 0.3920822622078284,
+          "ci95": [
+            0.3108597394541642,
+            0.510412869270364
+          ],
+          "per_family": [
+            0.37855125452898897,
+            0.7649900588371539,
+            0.3600431507280688,
+            0.3300518483213165,
+            0.29582085134549874,
+            0.23901500362085243,
+            0.40612444357724503,
+            0.36206148670350313
+          ],
+          "n_families": 8,
+          "passed": true,
+          "band": [
+            0.8,
+            1.2
+          ],
+          "additive": false,
+          "mean_in_band": false,
+          "sum": "subset",
+          "object": "mean",
+          "readout": "d_push",
+          "revert_target": "base",
+          "regions": [
+            "tail8"
+          ],
+          "cells_per_unit_context": 56,
+          "degenerate_unit_contexts": 0,
+          "degenerate_families": 0,
+          "label": "mean|d_push"
+        }
+      }
+    },
+    "mean|d_answer": {
+      "strict": {
+        "frozen": {
+          "mean": 2.408510394777374,
+          "ci95": [
+            0.6883179950646812,
+            4.865035784528495
+          ],
+          "per_family": [
+            1.4067794666161384,
+            0.780008050346997,
+            1.397582113423546,
+            10.333240537348573,
+            3.9963857166717527,
+            0.8357738393114177,
+            0.28404352815939077,
+            0.2342699063411775
+          ],
+          "n_families": 8,
+          "passed": true,
+          "band": [
+            0.8,
+            1.2
+          ],
+          "additive": false,
+          "mean_in_band": false,
+          "sum": "all",
+          "object": "mean",
+          "readout": "d_answer",
+          "revert_target": "base",
+          "regions": [
+            "options",
+            "ending",
+            "prefix",
+            "tail8"
+          ],
+          "cells_per_unit_context": 224,
+          "degenerate_unit_contexts": 0,
+          "degenerate_families": 0,
+          "label": "mean|d_answer"
+        },
+        "partition": {
+          "mean": 1.664938637933456,
+          "ci95": [
+            0.42641724175495976,
+            3.676800540983378
+          ],
+          "per_family": [
+            1.1195170238347438,
+            0.6948914047333103,
+            1.0328293593451539,
+            8.301537340142751,
+            1.6986831624786118,
+            0.3800014797396869,
+            0.11841187658938523,
+            -0.026362543395993754
+          ],
+          "n_families": 8,
+          "passed": true,
+          "band": [
+            0.8,
+            1.2
+          ],
+          "additive": false,
+          "mean_in_band": false,
+          "sum": "partition",
+          "object": "mean",
+          "readout": "d_answer",
+          "revert_target": "base",
+          "regions": [
+            "options",
+            "ending",
+            "prefix"
+          ],
+          "cells_per_unit_context": 168,
+          "degenerate_unit_contexts": 0,
+          "degenerate_families": 0,
+          "label": "mean|d_answer"
+        },
+        "tail8_share": {
+          "mean": 0.743571756843918,
+          "ci95": [
+            0.24178827662314847,
+            1.4019415248002502
+          ],
+          "per_family": [
+            0.2872624427813946,
+            0.08511664561368659,
+            0.3647527540783921,
+            2.0317031972058235,
+            2.2977025541931404,
+            0.4557723595717307,
+            0.16563165157000542,
+            0.2606324497371712
+          ],
+          "n_families": 8,
+          "passed": true,
+          "band": [
+            0.8,
+            1.2
+          ],
+          "additive": false,
+          "mean_in_band": false,
+          "sum": "subset",
+          "object": "mean",
+          "readout": "d_answer",
+          "revert_target": "base",
+          "regions": [
+            "tail8"
+          ],
+          "cells_per_unit_context": 56,
+          "degenerate_unit_contexts": 0,
+          "degenerate_families": 0,
+          "label": "mean|d_answer"
+        }
+      },
+      "blind": {
+        "frozen": {
+          "mean": 0.3859952493842759,
+          "ci95": [
+            0.3385925068318777,
+            0.43482877191004377
+          ],
+          "per_family": [
+            0.40257384754351627,
+            0.3575713274062889,
+            0.4410618975818962,
+            0.3329231447774973,
+            0.46117517929889973,
+            0.2961356538128427,
+            0.49517451103897975,
+            0.3013464336142865
+          ],
+          "n_families": 8,
+          "passed": true,
+          "band": [
+            0.8,
+            1.2
+          ],
+          "additive": false,
+          "mean_in_band": false,
+          "sum": "all",
+          "object": "mean",
+          "readout": "d_answer",
+          "revert_target": "base",
+          "regions": [
+            "options",
+            "ending",
+            "prefix",
+            "tail8"
+          ],
+          "cells_per_unit_context": 224,
+          "degenerate_unit_contexts": 0,
+          "degenerate_families": 0,
+          "label": "mean|d_answer"
+        },
+        "partition": {
+          "mean": 0.31817257391586595,
+          "ci95": [
+            0.28139973348274816,
+            0.3563992145387332
+          ],
+          "per_family": [
+            0.3279825484273765,
+            0.2988778947361627,
+            0.3588782037259568,
+            0.2667441550535594,
+            0.37869099246383164,
+            0.25660205068625797,
+            0.4052923131844516,
+            0.2523124330493314
+          ],
+          "n_families": 8,
+          "passed": true,
+          "band": [
+            0.8,
+            1.2
+          ],
+          "additive": false,
+          "mean_in_band": false,
+          "sum": "partition",
+          "object": "mean",
+          "readout": "d_answer",
+          "revert_target": "base",
+          "regions": [
+            "options",
+            "ending",
+            "prefix"
+          ],
+          "cells_per_unit_context": 168,
+          "degenerate_unit_contexts": 0,
+          "degenerate_families": 0,
+          "label": "mean|d_answer"
+        },
+        "tail8_share": {
+          "mean": 0.0678226754684099,
+          "ci95": [
+            0.05616684872273493,
+            0.07897715845727668
+          ],
+          "per_family": [
+            0.0745912991161398,
+            0.058693432670126174,
+            0.08218369385593935,
+            0.06617898972393782,
+            0.08248418683506811,
+            0.039533603126584715,
+            0.08988219785452813,
+            0.04903400056495511
+          ],
+          "n_families": 8,
+          "passed": true,
+          "band": [
+            0.8,
+            1.2
+          ],
+          "additive": false,
+          "mean_in_band": false,
+          "sum": "subset",
+          "object": "mean",
+          "readout": "d_answer",
+          "revert_target": "base",
+          "regions": [
+            "tail8"
+          ],
+          "cells_per_unit_context": 56,
+          "degenerate_unit_contexts": 0,
+          "degenerate_families": 0,
+          "label": "mean|d_answer"
+        }
+      }
+    },
+    "residual|d_follow": {
+      "strict": {
+        "frozen": {
+          "mean": 1.0003360365712606,
+          "ci95": [
+            0.9818951547279838,
+            1.016919117532654
+          ],
+          "per_family": [
+            0.9829065967974526,
+            1.033753240204618,
+            1.004848335478481,
+            0.9510634619549244,
+            1.0180964643210388,
+            1.0034503394081236,
+            1.0258021346129444,
+            0.9827677197925011
+          ],
+          "n_families": 8,
+          "passed": true,
+          "band": [
+            0.8,
+            1.2
+          ],
+          "additive": true,
+          "mean_in_band": true,
+          "sum": "all",
+          "object": "residual",
+          "readout": "d_follow",
+          "revert_target": "base",
+          "regions": [
+            "options",
+            "ending",
+            "prefix",
+            "tail8"
+          ],
+          "cells_per_unit_context": 224,
+          "degenerate_unit_contexts": 0,
+          "degenerate_families": 0,
+          "label": "residual|d_follow"
+        },
+        "partition": {
+          "mean": 1.0162070508939438,
+          "ci95": [
+            1.0056540923949682,
+            1.0278170113426697
+          ],
+          "per_family": [
+            0.99611802217516,
+            1.0475915428256,
+            1.012530249635559,
+            1.0102081508191667,
+            1.027156544432268,
+            1.0288258661583571,
+            1.0099658474609996,
+            0.9972601836444397
+          ],
+          "n_families": 8,
+          "passed": true,
+          "band": [
+            0.8,
+            1.2
+          ],
+          "additive": true,
+          "mean_in_band": true,
+          "sum": "partition",
+          "object": "residual",
+          "readout": "d_follow",
+          "revert_target": "base",
+          "regions": [
+            "options",
+            "ending",
+            "prefix"
+          ],
+          "cells_per_unit_context": 168,
+          "degenerate_unit_contexts": 0,
+          "degenerate_families": 0,
+          "label": "residual|d_follow"
+        },
+        "tail8_share": {
+          "mean": -0.015871014322683268,
+          "ci95": [
+            -0.030731253362385132,
+            -0.003468116566632662
+          ],
+          "per_family": [
+            -0.013211425377707364,
+            -0.013838302620982087,
+            -0.007681914157078149,
+            -0.05914468886424233,
+            -0.009060080111229067,
+            -0.025375526750233593,
+            0.015836287151944902,
+            -0.014492463851938451
+          ],
+          "n_families": 8,
+          "passed": true,
+          "band": [
+            0.8,
+            1.2
+          ],
+          "additive": false,
+          "mean_in_band": false,
+          "sum": "subset",
+          "object": "residual",
+          "readout": "d_follow",
+          "revert_target": "base",
+          "regions": [
+            "tail8"
+          ],
+          "cells_per_unit_context": 56,
+          "degenerate_unit_contexts": 0,
+          "degenerate_families": 0,
+          "label": "residual|d_follow"
+        }
+      },
+      "blind": {
+        "frozen": {
+          "mean": 0.9877723814034801,
+          "ci95": [
+            0.9749814287789508,
+            1.0016470600399623
+          ],
+          "per_family": [
+            0.9861082950091133,
+            0.9992791325407853,
+            0.97047828982952,
+            1.024341880166534,
+            0.9854896520558528,
+            0.9626275967231718,
+            0.969994627673559,
+            1.0038595772293049
+          ],
+          "n_families": 8,
+          "passed": true,
+          "band": [
+            0.8,
+            1.2
+          ],
+          "additive": true,
+          "mean_in_band": true,
+          "sum": "all",
+          "object": "residual",
+          "readout": "d_follow",
+          "revert_target": "base",
+          "regions": [
+            "options",
+            "ending",
+            "prefix",
+            "tail8"
+          ],
+          "cells_per_unit_context": 224,
+          "degenerate_unit_contexts": 0,
+          "degenerate_families": 0,
+          "label": "residual|d_follow"
+        },
+        "partition": {
+          "mean": 1.0044331968108178,
+          "ci95": [
+            0.9986943853625675,
+            1.0103645835925845
+          ],
+          "per_family": [
+            1.0044877738249576,
+            0.9927866980049527,
+            0.9961834777295874,
+            1.014171408459168,
+            1.0118398461868265,
+            1.0173124791367414,
+            0.9999430081173487,
+            0.9987408830269611
+          ],
+          "n_families": 8,
+          "passed": true,
+          "band": [
+            0.8,
+            1.2
+          ],
+          "additive": true,
+          "mean_in_band": true,
+          "sum": "partition",
+          "object": "residual",
+          "readout": "d_follow",
+          "revert_target": "base",
+          "regions": [
+            "options",
+            "ending",
+            "prefix"
+          ],
+          "cells_per_unit_context": 168,
+          "degenerate_unit_contexts": 0,
+          "degenerate_families": 0,
+          "label": "residual|d_follow"
+        },
+        "tail8_share": {
+          "mean": -0.016660815407337774,
+          "ci95": [
+            -0.031794167825755094,
+            -0.002424210469324971
+          ],
+          "per_family": [
+            -0.018379478815844237,
+            0.00649243453583265,
+            -0.025705187900067303,
+            0.010170471707366008,
+            -0.026350194130973753,
+            -0.05468488241356951,
+            -0.029948380443789675,
+            0.005118694202343637
+          ],
+          "n_families": 8,
+          "passed": true,
+          "band": [
+            0.8,
+            1.2
+          ],
+          "additive": false,
+          "mean_in_band": false,
+          "sum": "subset",
+          "object": "residual",
+          "readout": "d_follow",
+          "revert_target": "base",
+          "regions": [
+            "tail8"
+          ],
+          "cells_per_unit_context": 56,
+          "degenerate_unit_contexts": 0,
+          "degenerate_families": 0,
+          "label": "residual|d_follow"
+        }
+      }
+    },
+    "residual|d_answer": {
+      "strict": {
+        "frozen": {
+          "mean": 0.7088353448868795,
+          "ci95": [
+            -0.07505154083882751,
+            1.153885622950925
+          ],
+          "per_family": [
+            1.032543467839692,
+            1.0192153757731126,
+            0.9954495139036542,
+            -1.9350922307176712,
+            1.167087956544512,
+            1.0536169809616587,
+            1.3598533551967205,
+            0.9780083395933568
+          ],
+          "n_families": 8,
+          "passed": false,
+          "band": [
+            0.8,
+            1.2
+          ],
+          "additive": false,
+          "mean_in_band": false,
+          "sum": "all",
+          "object": "residual",
+          "readout": "d_answer",
+          "revert_target": "base",
+          "regions": [
+            "options",
+            "ending",
+            "prefix",
+            "tail8"
+          ],
+          "cells_per_unit_context": 224,
+          "degenerate_unit_contexts": 0,
+          "degenerate_families": 0,
+          "label": "residual|d_answer"
+        },
+        "partition": {
+          "mean": 0.7191141976193469,
+          "ci95": [
+            -0.032198320930923674,
+            1.1592203383349355
+          ],
+          "per_family": [
+            1.012774164695936,
+            1.0130931019716096,
+            0.9893038770196907,
+            -1.8051004741633299,
+            1.17732095211541,
+            0.9898548984011548,
+            1.387525035379569,
+            0.9881420255347351
+          ],
+          "n_families": 8,
+          "passed": false,
+          "band": [
+            0.8,
+            1.2
+          ],
+          "additive": false,
+          "mean_in_band": false,
+          "sum": "partition",
+          "object": "residual",
+          "readout": "d_answer",
+          "revert_target": "base",
+          "regions": [
+            "options",
+            "ending",
+            "prefix"
+          ],
+          "cells_per_unit_context": 168,
+          "degenerate_unit_contexts": 0,
+          "degenerate_families": 0,
+          "label": "residual|d_answer"
+        },
+        "tail8_share": {
+          "mean": -0.010278852732467389,
+          "ci95": [
+            -0.049480341448443335,
+            0.02157637874049546
+          ],
+          "per_family": [
+            0.019769303143756106,
+            0.0061222738015030385,
+            0.006145636883963595,
+            -0.12999175655434098,
+            -0.010232995570897848,
+            0.06376208256050397,
+            -0.027671680182848657,
+            -0.01013368594137834
+          ],
+          "n_families": 8,
+          "passed": false,
+          "band": [
+            0.8,
+            1.2
+          ],
+          "additive": false,
+          "mean_in_band": false,
+          "sum": "subset",
+          "object": "residual",
+          "readout": "d_answer",
+          "revert_target": "base",
+          "regions": [
+            "tail8"
+          ],
+          "cells_per_unit_context": 56,
+          "degenerate_unit_contexts": 0,
+          "degenerate_families": 0,
+          "label": "residual|d_answer"
+        }
+      },
+      "blind": {
+        "frozen": {
+          "mean": 1.0786822774015556,
+          "ci95": [
+            0.9670501954999862,
+            1.2631735902191417
+          ],
+          "per_family": [
+            0.9861082950091133,
+            0.9415060018268224,
+            0.9970042894530782,
+            1.008425529713734,
+            0.9165398025209736,
+            1.0619850702769575,
+            1.023808131733179,
+            1.6940810986785886
+          ],
+          "n_families": 8,
+          "passed": true,
+          "band": [
+            0.8,
+            1.2
+          ],
+          "additive": false,
+          "mean_in_band": true,
+          "sum": "all",
+          "object": "residual",
+          "readout": "d_answer",
+          "revert_target": "base",
+          "regions": [
+            "options",
+            "ending",
+            "prefix",
+            "tail8"
+          ],
+          "cells_per_unit_context": 224,
+          "degenerate_unit_contexts": 0,
+          "degenerate_families": 0,
+          "label": "residual|d_answer"
+        },
+        "partition": {
+          "mean": 1.0879429642890008,
+          "ci95": [
+            0.9979277362701956,
+            1.259921091606827
+          ],
+          "per_family": [
+            1.0044877738249576,
+            0.9945283987558112,
+            1.006428385743968,
+            1.0243942384774702,
+            0.9930453856968082,
+            0.9941337131993859,
+            1.0036191340444396,
+            1.6829066845691658
+          ],
+          "n_families": 8,
+          "passed": true,
+          "band": [
+            0.8,
+            1.2
+          ],
+          "additive": false,
+          "mean_in_band": true,
+          "sum": "partition",
+          "object": "residual",
+          "readout": "d_answer",
+          "revert_target": "base",
+          "regions": [
+            "options",
+            "ending",
+            "prefix"
+          ],
+          "cells_per_unit_context": 168,
+          "degenerate_unit_contexts": 0,
+          "degenerate_families": 0,
+          "label": "residual|d_answer"
+        },
+        "tail8_share": {
+          "mean": -0.009260686887444958,
+          "ci95": [
+            -0.03745466072314125,
+            0.019880254477967263
+          ],
+          "per_family": [
+            -0.018379478815844237,
+            -0.05302239692898876,
+            -0.009424096290889694,
+            -0.015968708763736298,
+            -0.07650558317583465,
+            0.06785135707757149,
+            0.02018899768873958,
+            0.011174414109422905
+          ],
+          "n_families": 8,
+          "passed": false,
+          "band": [
+            0.8,
+            1.2
+          ],
+          "additive": false,
+          "mean_in_band": false,
+          "sum": "subset",
+          "object": "residual",
+          "readout": "d_answer",
+          "revert_target": "base",
+          "regions": [
+            "tail8"
+          ],
+          "cells_per_unit_context": 56,
+          "degenerate_unit_contexts": 0,
+          "degenerate_families": 0,
+          "label": "residual|d_answer"
+        }
+      }
+    }
+  },
+  "note": "The push's decomposition over cells is sub-additive and varies widely across families (the frozen sum is inflated because the eight double-counted positions are the push's own carrier), while the sender-specific decomposition is additive to one percent. What is NOT supported is \"the removal is not additive\": the removal in S3 was the subtraction of a mean write, an additive operation, and it worked (S3 R1 and R2 complete; the margin over-restored). The verdict branch NOT_ADDITIVE fires on the frozen A1 alone, before any carrier or map reading, and says nothing about the removal."
+}

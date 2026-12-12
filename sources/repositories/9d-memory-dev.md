@@ -5,7 +5,7 @@ family: memory
 git_branch: "main"
 git_head: "770e08927389d0225d8bd0c6e8e813ad1b9ebca1"
 tracked_dirty: true
-corpus_snapshot_id: corpus-7ca780b83ff718e813410163
+corpus_snapshot_id: corpus-92b04db81c08890e2d3e26df
 generated: true
 ---
 
@@ -16,23 +16,23 @@ Source root: [/Users/jonathangorbachev/dev/9d-memory](file:///Users/jonathangorb
 Git revision: `main@770e08927389`; tracked working tree dirty.
 
 > This is a generated inventory card. It identifies candidates; it does not certify scientific claims.
-> Corpus snapshot: [[Corpus Snapshot Receipt|`corpus-7ca780b83ff718e813410163`]].
+> Corpus snapshot: [[Corpus Snapshot Receipt|`corpus-92b04db81c08890e2d3e26df`]].
 
 ## Coverage
 
-- Manifested selected files: 3242
-- Retrieval representatives indexed: 361
-- evidence: 227
-- implementation: 1844
-- knowledge: 239
-- structured-data: 932
+- Manifested selected files: 3697
+- Retrieval representatives indexed: 467
+- evidence: 291
+- implementation: 1903
+- knowledge: 293
+- structured-data: 1210
 
 ## Candidate signals
 
-- empirical-evidence-candidate: 326
+- empirical-evidence-candidate: 405
 - literature-candidate: 14
-- protocol-or-plan: 71
-- smoke-only: 34
+- protocol-or-plan: 89
+- smoke-only: 39
 - synthetic-or-fixture: 13
 - theory-candidate: 14
 

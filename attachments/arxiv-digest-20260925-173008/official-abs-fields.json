@@ -1,0 +1,1647 @@
+{
+ "2603.27188": {
+  "citation_arxiv_id": "2603.27188",
+  "citation_authors": [
+   "Lou, Jianwei"
+  ],
+  "citation_date": "2026/03/28",
+  "citation_title": "Persistent Memory Through Triple-Loop Consolidation Under Stochastic Unit Turnover",
+  "doi_displayed": null,
+  "latest_version": "v3",
+  "source_sha256": "b53871a35ffd72afa71ff4edb5b0fb2f14d0abd40e35552e21d1eaff1b392688",
+  "submitted": "28 Mar 2026 ( v1 ), last revised 24 Sep 2026 (this version, v3)",
+  "this_version": "v3",
+  "versions_on_page": [
+   "v1",
+   "v2",
+   "v3"
+  ],
+  "withdrawal_admin": null,
+  "withdrawal_text": null,
+  "withdrawn": false,
+  "year": "2026"
+ },
+ "2606.13877": {
+  "citation_arxiv_id": "2606.13877",
+  "citation_authors": [
+   "Zhang, Zhiyuan",
+   "Zhou, Pokuang",
+   "Zhang, Kaidi",
+   "Desai, Adeesh",
+   "Amosa, Temitope",
+   "Soleymanzadeh, Davood",
+   "Lei, Jiuzhou",
+   "Zhou, Yuhao",
+   "Zheng, Minghui",
+   "She, Yu"
+  ],
+  "citation_date": "2026/06/11",
+  "citation_title": "ContactWorld: What Representations Matter for Vision-Tactile Latent World Models in Contact-Rich Manipulation",
+  "doi_displayed": null,
+  "latest_version": "v3",
+  "source_sha256": "f43bd0bd30f9dc1dc197f4cd3875fbd440080329761ab8bee6480d7135912209",
+  "submitted": "11 Jun 2026 ( v1 ), last revised 24 Sep 2026 (this version, v3)",
+  "this_version": "v3",
+  "versions_on_page": [
+   "v1",
+   "v2",
+   "v3"
+  ],
+  "withdrawal_admin": null,
+  "withdrawal_text": null,
+  "withdrawn": false,
+  "year": "2026"
+ },
+ "2608.06825": {
+  "citation_arxiv_id": "2608.06825",
+  "citation_authors": [
+   "Dewasurendra, Pahan"
+  ],
+  "citation_date": "2026/08/07",
+  "citation_title": "Multiscale Reward Hedging from Correct Demonstrations",
+  "doi_displayed": null,
+  "latest_version": "v2",
+  "source_sha256": "f681935ef9846de42c803b04a6b93f1c091a07314b376eae2096fcd0af2f064b",
+  "submitted": "7 Aug 2026 ( v1 ), last revised 24 Sep 2026 (this version, v2)",
+  "this_version": "v2",
+  "versions_on_page": [
+   "v1",
+   "v2"
+  ],
+  "withdrawal_admin": null,
+  "withdrawal_text": "This paper has been withdrawn by arXiv Admin",
+  "withdrawn": true,
+  "year": "2026"
+ },
+ "2608.24098": {
+  "citation_arxiv_id": "2608.24098",
+  "citation_authors": [
+   "Dewasurendra, Pahan"
+  ],
+  "citation_date": "2026/08/25",
+  "citation_title": "The Sharp Tail of Uniform Stability",
+  "doi_displayed": null,
+  "latest_version": "v2",
+  "source_sha256": "f2450d82f252274fbef6477bf8a9efc98844004883bbbc41ddd825c27d470c2c",
+  "submitted": "25 Aug 2026 ( v1 ), last revised 24 Sep 2026 (this version, v2)",
+  "this_version": "v2",
+  "versions_on_page": [
+   "v1",
+   "v2"
+  ],
+  "withdrawal_admin": null,
+  "withdrawal_text": "This paper has been withdrawn by arXiv Admin",
+  "withdrawn": true,
+  "year": "2026"
+ },
+ "2608.25326": {
+  "citation_arxiv_id": "2608.25326",
+  "citation_authors": [
+   "Dewasurendra, Pahan"
+  ],
+  "citation_date": "2026/08/26",
+  "citation_title": "Two Dimensions Govern Agnostic Multiclass Transductive Learning",
+  "doi_displayed": null,
+  "latest_version": "v2",
+  "source_sha256": "9845e09488e305d6de1db252a028d3d7c036588088afa177c1d5df112dda175e",
+  "submitted": "26 Aug 2026 ( v1 ), last revised 24 Sep 2026 (this version, v2)",
+  "this_version": "v2",
+  "versions_on_page": [
+   "v1",
+   "v2"
+  ],
+  "withdrawal_admin": null,
+  "withdrawal_text": "This paper has been withdrawn by arXiv Admin",
+  "withdrawn": true,
+  "year": "2026"
+ },
+ "2609.21102": {
+  "citation_arxiv_id": "2609.21102",
+  "citation_authors": [
+   "Sun, Haoran",
+   "Kang, Shucheng",
+   "Yang, Heng"
+  ],
+  "citation_date": "2026/09/17",
+  "citation_title": "Spectral Deflation for Factorization-Free Matrix Filtering in Muon and Semidefinite Programming",
+  "doi_displayed": null,
+  "latest_version": "v2",
+  "source_sha256": "83b6e887d5c1aeb0967d74a8c6a8406c63da966736f813533302291d25e862a9",
+  "submitted": "17 Sep 2026 ( v1 ), last revised 23 Sep 2026 (this version, v2)",
+  "this_version": "v2",
+  "versions_on_page": [
+   "v1",
+   "v2"
+  ],
+  "withdrawal_admin": null,
+  "withdrawal_text": null,
+  "withdrawn": false,
+  "year": "2026"
+ },
+ "2609.27735": {
+  "citation_arxiv_id": "2609.27735",
+  "citation_authors": [
+   "Jiang, Xiaohe",
+   "Zhang, Guoqiang",
+   "Huang, Tianjin",
+   "Mu, Ronghui"
+  ],
+  "citation_date": "2026/09/23",
+  "citation_title": "NS-ATTENTION: Newton-Schulz Transformations of Attention Outputs in Vision Transformers",
+  "doi_displayed": null,
+  "latest_version": "v2",
+  "source_sha256": "25eb345947c36d77275c001d2e8e37783fa937cc830460ec53a51996aabb8b64",
+  "submitted": "23 Sep 2026 ( v1 ), last revised 24 Sep 2026 (this version, v2)",
+  "this_version": "v2",
+  "versions_on_page": [
+   "v1",
+   "v2"
+  ],
+  "withdrawal_admin": null,
+  "withdrawal_text": null,
+  "withdrawn": false,
+  "year": "2026"
+ },
+ "2609.28561": {
+  "citation_arxiv_id": "2609.28561",
+  "citation_authors": [
+   "Guo, Fengjia",
+   "Yang, Zhuoyi",
+   "Tang, Jie"
+  ],
+  "citation_date": "2026/09/23",
+  "citation_title": "CARE: Condition-Aware Representation Regularization for Diffusion Models",
+  "doi_displayed": null,
+  "latest_version": "v1",
+  "source_sha256": "44aec474d66d61ca9ca3223806e3c352fecb69f47d5a9c37832784910a451939",
+  "submitted": "23 Sep 2026",
+  "this_version": null,
+  "versions_on_page": [
+   "v1"
+  ],
+  "withdrawal_admin": null,
+  "withdrawal_text": null,
+  "withdrawn": false,
+  "year": "2026"
+ },
+ "2609.28575": {
+  "citation_arxiv_id": "2609.28575",
+  "citation_authors": [
+   "Panda, Subrat"
+  ],
+  "citation_date": "2026/09/23",
+  "citation_title": "TWIST: A Proposed Benchmark for Intervention Quality in Conversational Memory, with a Human-Validated Draft-Alignment",
+  "doi_displayed": null,
+  "latest_version": "v1",
+  "source_sha256": "8aee2d505f86dcd9361b6720d59b471de93c71c2cc50da9256c7e9d96b23b2c0",
+  "submitted": "23 Sep 2026",
+  "this_version": null,
+  "versions_on_page": [
+   "v1"
+  ],
+  "withdrawal_admin": null,
+  "withdrawal_text": null,
+  "withdrawn": false,
+  "year": "2026"
+ },
+ "2609.28609": {
+  "citation_arxiv_id": "2609.28609",
+  "citation_authors": [
+   "Zhang, Zheng",
+   "Liu, Liu",
+   "Chai, Qi",
+   "Ye, Deheng",
+   "Zhao, Peilin",
+   "Zheng, Mao",
+   "Wang, Hao"
+  ],
+  "citation_date": "2026/09/23",
+  "citation_title": "Adversarial Closed-Loop Curriculum for Evolving Role-Playing Agents",
+  "doi_displayed": null,
+  "latest_version": "v1",
+  "source_sha256": "abd5b5dfa79530fc0dffaac94bd42f345cbdb4ed46ef62b892614ddc640ef122",
+  "submitted": "23 Sep 2026",
+  "this_version": null,
+  "versions_on_page": [
+   "v1"
+  ],
+  "withdrawal_admin": null,
+  "withdrawal_text": null,
+  "withdrawn": false,
+  "year": "2026"
+ },
+ "2609.28611": {
+  "citation_arxiv_id": "2609.28611",
+  "citation_authors": [
+   "Wang, Yingli",
+   "Zhang, Kelvin Shuangjian",
+   "Zhu, Lingjiong"
+  ],
+  "citation_date": "2026/09/23",
+  "citation_title": "Global Convergence of Third-Order Langevin Dynamics for Non-Convex Optimization via Simulated Annealing",
+  "doi_displayed": null,
+  "latest_version": "v1",
+  "source_sha256": "481bea87c10ceed451b4195ae979a739b74effd0192b01ceff9dbe75c5b589b7",
+  "submitted": "23 Sep 2026",
+  "this_version": null,
+  "versions_on_page": [
+   "v1"
+  ],
+  "withdrawal_admin": null,
+  "withdrawal_text": null,
+  "withdrawn": false,
+  "year": "2026"
+ },
+ "2609.28625": {
+  "citation_arxiv_id": "2609.28625",
+  "citation_authors": [
+   "Rubin, Noa",
+   "Ringel, Zohar"
+  ],
+  "citation_date": "2026/09/23",
+  "citation_title": "RLVR landscapes for iterated multiplications can be benign: Insights from spin-glass theory",
+  "doi_displayed": null,
+  "latest_version": "v1",
+  "source_sha256": "2bc9e5fac01eb77d6cec1ad75ebd4921d438e61b8e2b76dace32a08db3bd5fde",
+  "submitted": "23 Sep 2026",
+  "this_version": null,
+  "versions_on_page": [
+   "v1"
+  ],
+  "withdrawal_admin": null,
+  "withdrawal_text": null,
+  "withdrawn": false,
+  "year": "2026"
+ },
+ "2609.28682": {
+  "citation_arxiv_id": "2609.28682",
+  "citation_authors": [
+   "Liu, Zehao",
+   "Honavar, Vasant G."
+  ],
+  "citation_date": "2026/09/23",
+  "citation_title": "Thinking Leakage: A Causal Audit of NoThink Post-Training in Hybrid Reasoning Models",
+  "doi_displayed": null,
+  "latest_version": "v1",
+  "source_sha256": "674668c9e052f5e731b97ffb3b9a17f181f9e1cc323745080f4b396f840d7ddb",
+  "submitted": "23 Sep 2026",
+  "this_version": null,
+  "versions_on_page": [
+   "v1"
+  ],
+  "withdrawal_admin": null,
+  "withdrawal_text": null,
+  "withdrawn": false,
+  "year": "2026"
+ },
+ "2609.28726": {
+  "citation_arxiv_id": "2609.28726",
+  "citation_authors": [
+   "Hu, Qiyuan",
+   "Agarwal, Kartiek",
+   "Martin, Ivar"
+  ],
+  "citation_date": "2026/09/23",
+  "citation_title": "Associative Memory for Quantum Entangled States",
+  "doi_displayed": null,
+  "latest_version": "v1",
+  "source_sha256": "58007d278029de97887e5c7d588cd77ec2f225c09ee084e3d0dac11b1b70d9ba",
+  "submitted": "23 Sep 2026",
+  "this_version": null,
+  "versions_on_page": [
+   "v1"
+  ],
+  "withdrawal_admin": null,
+  "withdrawal_text": null,
+  "withdrawn": false,
+  "year": "2026"
+ },
+ "2609.28782": {
+  "citation_arxiv_id": "2609.28782",
+  "citation_authors": [
+   "Gameel, Kareem M.",
+   "Neporozhnii, Ihor",
+   "Hoogland, Sjoerd",
+   "Voznyy, Oleksandr"
+  ],
+  "citation_date": "2026/09/23",
+  "citation_title": "The Mechanics of Delta Learning: Target Design for Generalizable Scientific Machine Learning",
+  "doi_displayed": null,
+  "latest_version": "v1",
+  "source_sha256": "e11829cf26be88e34f1dfa1bed2383cbffd45e2e21beb58b012f3b3b6bc48b05",
+  "submitted": "23 Sep 2026",
+  "this_version": null,
+  "versions_on_page": [
+   "v1"
+  ],
+  "withdrawal_admin": null,
+  "withdrawal_text": null,
+  "withdrawn": false,
+  "year": "2026"
+ },
+ "2609.28798": {
+  "citation_arxiv_id": "2609.28798",
+  "citation_authors": [
+   "Jedlicki, Jack B.",
+   "Dieudonné, Tanguy",
+   "Yang, Heng"
+  ],
+  "citation_date": "2026/09/23",
+  "citation_title": "OCC4M: Object-Centric 4D Memory for Spatiotemporal Reasoning in Long-Horizon Manipulation",
+  "doi_displayed": null,
+  "latest_version": "v1",
+  "source_sha256": "fc392a1e5f02ced268f1041f66359e2cf3d301cd9e6bfa15384c9ec9925bbbaf",
+  "submitted": "23 Sep 2026",
+  "this_version": null,
+  "versions_on_page": [
+   "v1"
+  ],
+  "withdrawal_admin": null,
+  "withdrawal_text": null,
+  "withdrawn": false,
+  "year": "2026"
+ },
+ "2609.28807": {
+  "citation_arxiv_id": "2609.28807",
+  "citation_authors": [
+   "Vitchutripop, Teeratham",
+   "Quarles, Alyssa",
+   "Zhang, Wenhe",
+   "Xue, Richard",
+   "Rakita, Daniel"
+  ],
+  "citation_date": "2026/09/23",
+  "citation_title": "An Analysis of Streaming Deep Reinforcement Learning for Adaptive Continual Learning in Robotics",
+  "doi_displayed": null,
+  "latest_version": "v1",
+  "source_sha256": "ec7babb37279c36c515e7c0f4e46b64d1106cd90450224140d3ce40947179343",
+  "submitted": "23 Sep 2026",
+  "this_version": null,
+  "versions_on_page": [
+   "v1"
+  ],
+  "withdrawal_admin": null,
+  "withdrawal_text": null,
+  "withdrawn": false,
+  "year": "2026"
+ },
+ "2609.28811": {
+  "citation_arxiv_id": "2609.28811",
+  "citation_authors": [
+   "Yan, Han",
+   "Xiang, Zishang",
+   "Jiang, Haokai",
+   "Zhang, Zeyu",
+   "Wang, Qilin",
+   "Guo, Weiyu",
+   "Guo, Yandong",
+   "Shi, Boxin",
+   "Tang, Hao"
+  ],
+  "citation_date": "2026/09/23",
+  "citation_title": "DeltaWAM: Delta World Action Models for Bimanual Manipulation",
+  "doi_displayed": null,
+  "latest_version": "v1",
+  "source_sha256": "17b71b70694f91a19016a5c74b9b5d2a48c5e4b63b1efe9e6444cec0ae0cc845",
+  "submitted": "23 Sep 2026",
+  "this_version": null,
+  "versions_on_page": [
+   "v1"
+  ],
+  "withdrawal_admin": null,
+  "withdrawal_text": null,
+  "withdrawn": false,
+  "year": "2026"
+ },
+ "2609.28823": {
+  "citation_arxiv_id": "2609.28823",
+  "citation_authors": [
+   "Bogo, Lauren",
+   "Liao-McPherson, Dominic"
+  ],
+  "citation_date": "2026/09/23",
+  "citation_title": "Network Design against the Bullwhip Effect in Complex Supply Chains",
+  "doi_displayed": null,
+  "latest_version": "v1",
+  "source_sha256": "ac0eb4ae88b4c84ab965c1d570b2045d67dc734b38672982c79993f5fb4f84ef",
+  "submitted": "23 Sep 2026",
+  "this_version": null,
+  "versions_on_page": [
+   "v1"
+  ],
+  "withdrawal_admin": null,
+  "withdrawal_text": null,
+  "withdrawn": false,
+  "year": "2026"
+ },
+ "2609.28865": {
+  "citation_arxiv_id": "2609.28865",
+  "citation_authors": [
+   "Duan, Yufei",
+   "Yin, Hang",
+   "Longhini, Alberta",
+   "Tang, Chao",
+   "Kragic, Danica"
+  ],
+  "citation_date": "2026/09/24",
+  "citation_title": "Direction-Scale Decomposition in Action Representation: Rethinking What to Tokenize for Vision-Language-Action Models",
+  "doi_displayed": null,
+  "latest_version": "v1",
+  "source_sha256": "dfa484e0b97a49a27145d6820de0ecdbf699cf90deb74065f80cbced26d32710",
+  "submitted": "24 Sep 2026",
+  "this_version": null,
+  "versions_on_page": [
+   "v1"
+  ],
+  "withdrawal_admin": null,
+  "withdrawal_text": null,
+  "withdrawn": false,
+  "year": "2026"
+ },
+ "2609.28885": {
+  "citation_arxiv_id": "2609.28885",
+  "citation_authors": [
+   "Antón-Álvarez, Adrián",
+   "Lozano-Durán, Adrián"
+  ],
+  "citation_date": "2026/09/24",
+  "citation_title": "Global modal/non-modal analysis of high-enthalpy Martian entry vehicles",
+  "doi_displayed": null,
+  "latest_version": "v1",
+  "source_sha256": "4a83a175149dbb8d30cc8290206413384a8a13625f05c7cad620c2bfca3e2fd8",
+  "submitted": "24 Sep 2026",
+  "this_version": null,
+  "versions_on_page": [
+   "v1"
+  ],
+  "withdrawal_admin": null,
+  "withdrawal_text": null,
+  "withdrawn": false,
+  "year": "2026"
+ },
+ "2609.28920": {
+  "citation_arxiv_id": "2609.28920",
+  "citation_authors": [
+   "Pak, Bohyeong",
+   "Lee, Kangmin",
+   "Kim, Sanghyun"
+  ],
+  "citation_date": "2026/09/24",
+  "citation_title": "Koopman-Accelerated Model-Based Diffusion for Real-Time Robot Control",
+  "doi_displayed": null,
+  "latest_version": "v1",
+  "source_sha256": "fe7ebe6dfb563b26eff3a07673a2f1a3befedaddc165464ab6b85b8a9ec5615c",
+  "submitted": "24 Sep 2026",
+  "this_version": null,
+  "versions_on_page": [
+   "v1"
+  ],
+  "withdrawal_admin": null,
+  "withdrawal_text": null,
+  "withdrawn": false,
+  "year": "2026"
+ },
+ "2609.28979": {
+  "citation_arxiv_id": "2609.28979",
+  "citation_authors": [
+   "Wu, Shuang"
+  ],
+  "citation_date": "2026/09/24",
+  "citation_title": "Spectral Graph Neural Networks with Hermite Polynomials: A Comprehensive Study",
+  "doi_displayed": null,
+  "latest_version": "v1",
+  "source_sha256": "e56045034c5116955bbe95d0720cbb896e66b96961aa6995d2d2f6832ea3b0d2",
+  "submitted": "24 Sep 2026",
+  "this_version": null,
+  "versions_on_page": [
+   "v1"
+  ],
+  "withdrawal_admin": null,
+  "withdrawal_text": null,
+  "withdrawn": false,
+  "year": "2026"
+ },
+ "2609.28999": {
+  "citation_arxiv_id": "2609.28999",
+  "citation_authors": [
+   "Fredon, Thibault",
+   "Ram, Abhay K.",
+   "Debbasch, Fabrice",
+   "Zylberman, Julien",
+   "Loureiro, Nuno F."
+  ],
+  "citation_date": "2026/09/24",
+  "citation_title": "On the numerical limitations of dual Koopman von Neumann embeddings for solving conservative nonlinear ordinary differential equations on quantum computers",
+  "doi_displayed": null,
+  "latest_version": "v1",
+  "source_sha256": "bf31f7c3019df5f49fcad8f532fd943651ea502ef0bab5c4340451c38eaee57c",
+  "submitted": "24 Sep 2026",
+  "this_version": null,
+  "versions_on_page": [
+   "v1"
+  ],
+  "withdrawal_admin": null,
+  "withdrawal_text": null,
+  "withdrawn": false,
+  "year": "2026"
+ },
+ "2609.29000": {
+  "citation_arxiv_id": "2609.29000",
+  "citation_authors": [
+   "Ren, Yangang",
+   "Yan, Yujie",
+   "Li, Zirui",
+   "Guo, Jiaming",
+   "Zeng, Di",
+   "Tao, Ji",
+   "Yu, Lan",
+   "Tian, Xuesong",
+   "Lv, Chen"
+  ],
+  "citation_date": "2026/09/24",
+  "citation_title": "Learning from Mixed-Quality Deployment Experience for Robot Manipulation",
+  "doi_displayed": null,
+  "latest_version": "v1",
+  "source_sha256": "0817a723bddfbad7090de86548fa0638c9f56ef029512ae06a6a091119361467",
+  "submitted": "24 Sep 2026",
+  "this_version": null,
+  "versions_on_page": [
+   "v1"
+  ],
+  "withdrawal_admin": null,
+  "withdrawal_text": null,
+  "withdrawn": false,
+  "year": "2026"
+ },
+ "2609.29045": {
+  "citation_arxiv_id": "2609.29045",
+  "citation_authors": [
+   "Baser, Manit",
+   "Nawal, Aditya",
+   "Divakaran, Dinil Mon",
+   "Gurusamy, Mohan"
+  ],
+  "citation_date": "2026/09/24",
+  "citation_title": "The Tokens Remember: When Tokenization Bypasses Knowledge Editing and Unlearning",
+  "doi_displayed": null,
+  "latest_version": "v1",
+  "source_sha256": "775fdbbd438e3a452862e172d70be68f7864c32877c10540d4511c54859a55de",
+  "submitted": "24 Sep 2026",
+  "this_version": null,
+  "versions_on_page": [
+   "v1"
+  ],
+  "withdrawal_admin": null,
+  "withdrawal_text": null,
+  "withdrawn": false,
+  "year": "2026"
+ },
+ "2609.29060": {
+  "citation_arxiv_id": "2609.29060",
+  "citation_authors": [
+   "Shi, Zhongjie",
+   "Lai, Rongjie",
+   "Cloninger, Alexander",
+   "Liao, Wenjing"
+  ],
+  "citation_date": "2026/09/24",
+  "citation_title": "Transformers as Cross-Task Learners: Shared Structure Drives Sample Efficiency in In-Context Learning",
+  "doi_displayed": null,
+  "latest_version": "v1",
+  "source_sha256": "43f593694f6975fee8ef8fc472797b346f6fa8900c7cdcb3f5b028064e4c461c",
+  "submitted": "24 Sep 2026",
+  "this_version": null,
+  "versions_on_page": [
+   "v1"
+  ],
+  "withdrawal_admin": null,
+  "withdrawal_text": null,
+  "withdrawn": false,
+  "year": "2026"
+ },
+ "2609.29109": {
+  "citation_arxiv_id": "2609.29109",
+  "citation_authors": [
+   "Jiao, Ruochen",
+   "Fetahu, Besnik",
+   "Shi, Zhenyu",
+   "Nigam, Priyanka"
+  ],
+  "citation_date": "2026/09/24",
+  "citation_title": "CounterRoute: Self-Routed Reasoning via Hierarchical Counterfactual Credit Assignment",
+  "doi_displayed": null,
+  "latest_version": "v1",
+  "source_sha256": "5878a80904e7bdb3251b288869e71b900493e6fd5e98782cce62cadb4b48c128",
+  "submitted": "24 Sep 2026",
+  "this_version": null,
+  "versions_on_page": [
+   "v1"
+  ],
+  "withdrawal_admin": null,
+  "withdrawal_text": null,
+  "withdrawn": false,
+  "year": "2026"
+ },
+ "2609.29137": {
+  "citation_arxiv_id": "2609.29137",
+  "citation_authors": [
+   "Yavartanoo, H.",
+   "Jafari, R.",
+   "Akbari, Alireza"
+  ],
+  "citation_date": "2026/09/24",
+  "citation_title": "Amplified Memory and Finite-Time Regularity in Driven Non-Hermitian Systems",
+  "doi_displayed": null,
+  "latest_version": "v1",
+  "source_sha256": "e6ae63a430c18cc26b6a294613b0b310c754977f62d0062e2de8cf6f24d1cb1e",
+  "submitted": "24 Sep 2026",
+  "this_version": null,
+  "versions_on_page": [
+   "v1"
+  ],
+  "withdrawal_admin": null,
+  "withdrawal_text": null,
+  "withdrawn": false,
+  "year": "2026"
+ },
+ "2609.29144": {
+  "citation_arxiv_id": "2609.29144",
+  "citation_authors": [
+   "Cheng, Yezhou",
+   "Du, Runjia",
+   "Liu, Zeming",
+   "Chen, Qibai",
+   "Lyu, Hang",
+   "Zeng, Yankai",
+   "Wei, Yilan",
+   "Lin, Bojun"
+  ],
+  "citation_date": "2026/09/24",
+  "citation_title": "Scope Before You Persist: Preventing Cross-Family Interference in Agent Memory",
+  "doi_displayed": null,
+  "latest_version": "v1",
+  "source_sha256": "ab3e7ec13b406b7f50b842d1f4a8abadd3e349bde75bd5fe302dc14a928842a2",
+  "submitted": "24 Sep 2026",
+  "this_version": null,
+  "versions_on_page": [
+   "v1"
+  ],
+  "withdrawal_admin": null,
+  "withdrawal_text": null,
+  "withdrawn": false,
+  "year": "2026"
+ },
+ "2609.29166": {
+  "citation_arxiv_id": "2609.29166",
+  "citation_authors": [
+   "Wang, Xin",
+   "Wu, Wenhao",
+   "Zhang, Menghao",
+   "Wang, Zhi",
+   "Shao, Kun",
+   "Luan, Jian",
+   "Li, Yang",
+   "Li, Qing",
+   "Gu, Shangding",
+   "Zhou, Huichi",
+   "Shi, Shuqing",
+   "Ni, Fei",
+   "Lu, Shuo",
+   "Meng, Weicheng",
+   "Li, Kang",
+   "Wu, Jin",
+   "Zhao, Kang",
+   "Guo, Shangmin",
+   "Li, Gen",
+   "Tang, Yongqiang",
+   "Zhang, Zhizhong",
+   "Xie, Yuan",
+   "Qu, Heng"
+  ],
+  "citation_date": "2026/09/24",
+  "citation_title": "HarnessPAI: An Evolving Harness for Physical AI",
+  "doi_displayed": null,
+  "latest_version": "v1",
+  "source_sha256": "bf443d775fad95c982a4545cd8489b6b14768c0243fc1c9935eb83c8664dba2a",
+  "submitted": "24 Sep 2026",
+  "this_version": null,
+  "versions_on_page": [
+   "v1"
+  ],
+  "withdrawal_admin": null,
+  "withdrawal_text": null,
+  "withdrawn": false,
+  "year": "2026"
+ },
+ "2609.29171": {
+  "citation_arxiv_id": "2609.29171",
+  "citation_authors": [
+   "Yuan, Yijun",
+   "Zheng, Weicheng",
+   "Wang, Weibang",
+   "Qin, Minghui",
+   "Sun, Chang",
+   "Huang, Junhao",
+   "Li, Kenan",
+   "Liu, Anmin",
+   "Yao, Yicheng",
+   "Zhao, Hang"
+  ],
+  "citation_date": "2026/09/24",
+  "citation_title": "Representation World Model: Learning States, Transition and Executable Plans in Representation",
+  "doi_displayed": null,
+  "latest_version": "v1",
+  "source_sha256": "00e23ccac43bb7ccd527b49308e1ef63ad3b945f30290bb5a1c4046ebc9a11e6",
+  "submitted": "24 Sep 2026",
+  "this_version": null,
+  "versions_on_page": [
+   "v1"
+  ],
+  "withdrawal_admin": null,
+  "withdrawal_text": null,
+  "withdrawn": false,
+  "year": "2026"
+ },
+ "2609.29204": {
+  "citation_arxiv_id": "2609.29204",
+  "citation_authors": [
+   "Tang, Junyi",
+   "Peng, Jie",
+   "Ding, Zezhen",
+   "Shen, Yuan",
+   "Chen, Tianlong"
+  ],
+  "citation_date": "2026/09/24",
+  "citation_title": "AdaHVLA: Adaptive Harnesses for Long-Horizon Vision-Language-Action Execution",
+  "doi_displayed": null,
+  "latest_version": "v1",
+  "source_sha256": "3cb4a2b0a21e03df7615a0749442d6cb611f0eb38f49de0a234b02742ad3a871",
+  "submitted": "24 Sep 2026",
+  "this_version": null,
+  "versions_on_page": [
+   "v1"
+  ],
+  "withdrawal_admin": null,
+  "withdrawal_text": null,
+  "withdrawn": false,
+  "year": "2026"
+ },
+ "2609.29252": {
+  "citation_arxiv_id": "2609.29252",
+  "citation_authors": [
+   "Huang, Jiaxi",
+   "Hu, Yueqi",
+   "Zhu, Xin",
+   "Zhang, Xiaopeng",
+   "Qiao, Huiting",
+   "Zhang, Yanglin",
+   "Ji, Zefeng",
+   "Li, Rongxue",
+   "Xu, Yifei",
+   "Yu, Huiying",
+   "Liu, Wei",
+   "Zheng, Jiayin",
+   "Xu, Yinggan",
+   "Chen, Peipeng",
+   "Zhang, Yin",
+   "Yao, Jian"
+  ],
+  "citation_date": "2026/09/24",
+  "citation_title": "IronViT: Toward Efficient Generalist Visual Representation Learning",
+  "doi_displayed": null,
+  "latest_version": "v1",
+  "source_sha256": "50a03888a385e68326d97fc408435fb60522592faec682cc89bed4006ec6eeaa",
+  "submitted": "24 Sep 2026",
+  "this_version": null,
+  "versions_on_page": [
+   "v1"
+  ],
+  "withdrawal_admin": null,
+  "withdrawal_text": null,
+  "withdrawn": false,
+  "year": "2026"
+ },
+ "2609.29268": {
+  "citation_arxiv_id": "2609.29268",
+  "citation_authors": [
+   "Li, Zeyan",
+   "Chen, Libing",
+   "Zhuo, Shengda",
+   "Tang, Yin",
+   "Xu, Jianfeng"
+  ],
+  "citation_date": "2026/09/24",
+  "citation_title": "BridgeMem: Causal Dyadic Transition Residuals for Temporal Knowledge Graph Forecasting",
+  "doi_displayed": null,
+  "latest_version": "v1",
+  "source_sha256": "4066785f30b7f7c697cc8416075e399f8e27a47b0366c38ab4f71b75d3916e54",
+  "submitted": "24 Sep 2026",
+  "this_version": null,
+  "versions_on_page": [
+   "v1"
+  ],
+  "withdrawal_admin": null,
+  "withdrawal_text": null,
+  "withdrawn": false,
+  "year": "2026"
+ },
+ "2609.29278": {
+  "citation_arxiv_id": "2609.29278",
+  "citation_authors": [
+   "Li, Zeyan",
+   "Qiu, Siyuan",
+   "Xu, Jianfeng"
+  ],
+  "citation_date": "2026/09/24",
+  "citation_title": "Reasoning Instructions Can Break Answer Decoding in Vision--Language Models",
+  "doi_displayed": null,
+  "latest_version": "v1",
+  "source_sha256": "be1216a1d8db539780b23b8535d90c7f5fb799a478bde06963378428592fa452",
+  "submitted": "24 Sep 2026",
+  "this_version": null,
+  "versions_on_page": [
+   "v1"
+  ],
+  "withdrawal_admin": null,
+  "withdrawal_text": null,
+  "withdrawn": false,
+  "year": "2026"
+ },
+ "2609.29350": {
+  "citation_arxiv_id": "2609.29350",
+  "citation_authors": [
+   "Jiao, Yuling",
+   "Ma, Wensen",
+   "Qi, Houduo",
+   "Sun, Defeng"
+  ],
+  "citation_date": "2026/09/24",
+  "citation_title": "Learning a Flow to Self-Supervised Representations",
+  "doi_displayed": null,
+  "latest_version": "v1",
+  "source_sha256": "a015b789347130d3314e6261e12e8cb9facbfc308620dca5c1494cc9d469a7cd",
+  "submitted": "24 Sep 2026",
+  "this_version": null,
+  "versions_on_page": [
+   "v1"
+  ],
+  "withdrawal_admin": null,
+  "withdrawal_text": null,
+  "withdrawn": false,
+  "year": "2026"
+ },
+ "2609.29382": {
+  "citation_arxiv_id": "2609.29382",
+  "citation_authors": [
+   "Izzo, Riccardo Andrea",
+   "Rubavicius, Rimvydas",
+   "Bardaro, Gianluca",
+   "Ramamoorthy, Subramanian",
+   "Matteucci, Matteo",
+   "Suglia, Alessandro"
+  ],
+  "citation_date": "2026/09/24",
+  "citation_title": "Decoupled Early Exits for Task-Dependent Compute Allocation in Flow-Matching VLAs",
+  "doi_displayed": null,
+  "latest_version": "v1",
+  "source_sha256": "2e85e90611f3cec194c128984430cef047d25c7c0ac17421341f38f9c373b94a",
+  "submitted": "24 Sep 2026",
+  "this_version": null,
+  "versions_on_page": [
+   "v1"
+  ],
+  "withdrawal_admin": null,
+  "withdrawal_text": null,
+  "withdrawn": false,
+  "year": "2026"
+ },
+ "2609.29394": {
+  "citation_arxiv_id": "2609.29394",
+  "citation_authors": [
+   "Li, Zexi",
+   "Zhang, Yehang",
+   "Huang, Haojian",
+   "Zhou, Bohan",
+   "Li, Wenqian",
+   "Wang, Chenxu",
+   "Chang, Yifan",
+   "Wei, Yangkai",
+   "Zhang, Tianyi",
+   "Chen, Ying-Cong",
+   "Zhou, Kaiwen",
+   "Li, Yinchuan",
+   "Cheng, James"
+  ],
+  "citation_date": "2026/09/24",
+  "citation_title": "RACaP: Agentic Reasoning, Acting, and Coding as Policies for Evolvable Robot Learning",
+  "doi_displayed": null,
+  "latest_version": "v1",
+  "source_sha256": "2f69a51c3c1c1f123f77704373b7ed85e7fbfa716398c0fc8e64f71ab79777a1",
+  "submitted": "24 Sep 2026",
+  "this_version": null,
+  "versions_on_page": [
+   "v1"
+  ],
+  "withdrawal_admin": null,
+  "withdrawal_text": null,
+  "withdrawn": false,
+  "year": "2026"
+ },
+ "2609.29409": {
+  "citation_arxiv_id": "2609.29409",
+  "citation_authors": [
+   "Bermudez, Yaiza",
+   "Perlaza, Samir M.",
+   "Esnaola, Iñaki"
+  ],
+  "citation_date": "2026/09/24",
+  "citation_title": "Machine Unlearning for Gibbs Supervised Learning Algorithms",
+  "doi_displayed": null,
+  "latest_version": "v1",
+  "source_sha256": "523013e6a6cac0f1c2ff199e12f39c1ab01dfd7c4cb0ee517179e6473d42fe0e",
+  "submitted": "24 Sep 2026",
+  "this_version": null,
+  "versions_on_page": [
+   "v1"
+  ],
+  "withdrawal_admin": null,
+  "withdrawal_text": null,
+  "withdrawn": false,
+  "year": "2026"
+ },
+ "2609.29437": {
+  "citation_arxiv_id": "2609.29437",
+  "citation_authors": [
+   "Zhu, Aiqing",
+   "Jin, Pengzhan"
+  ],
+  "citation_date": "2026/09/24",
+  "citation_title": "Learning Operators of Geometry with an Interface Autoencoder",
+  "doi_displayed": null,
+  "latest_version": "v1",
+  "source_sha256": "a22e096f98bb98cca2a0ece5a67fd18a38dd7e71e047a4934b4c4dfe067763ad",
+  "submitted": "24 Sep 2026",
+  "this_version": null,
+  "versions_on_page": [
+   "v1"
+  ],
+  "withdrawal_admin": null,
+  "withdrawal_text": null,
+  "withdrawn": false,
+  "year": "2026"
+ },
+ "2609.29496": {
+  "citation_arxiv_id": "2609.29496",
+  "citation_authors": [
+   "Liang, Siting",
+   "Rippe, Luca",
+   "Adjali, Omar",
+   "Sonntag, Daniel"
+  ],
+  "citation_date": "2026/08/26",
+  "citation_title": "Evaluating Explanation-Driven Vision-Language Reasoning via Generation Order Interventions",
+  "doi_displayed": null,
+  "latest_version": "v1",
+  "source_sha256": "31d6b508f3e4312515bee2d1f1ebf49c2a2a748bf659198f76c049bc7832d8c4",
+  "submitted": "26 Aug 2026",
+  "this_version": null,
+  "versions_on_page": [
+   "v1"
+  ],
+  "withdrawal_admin": null,
+  "withdrawal_text": null,
+  "withdrawn": false,
+  "year": "2026"
+ },
+ "2609.29499": {
+  "citation_arxiv_id": "2609.29499",
+  "citation_authors": [
+   "Shihab, Ibne Farabi",
+   "Afrin, Fariya",
+   "Akter, Sanjeda",
+   "Sharma, Anuj"
+  ],
+  "citation_date": "2026/08/24",
+  "citation_title": "Task-Aware Spectral Pruning: A Mixture-of-Masks Framework for Efficient LLM Inference",
+  "doi_displayed": null,
+  "latest_version": "v1",
+  "source_sha256": "54b62c0da5cabc05f0fcb030992a6cfb5d8c6ccac97e6b9abda6de78531db9d3",
+  "submitted": "24 Aug 2026",
+  "this_version": null,
+  "versions_on_page": [
+   "v1"
+  ],
+  "withdrawal_admin": null,
+  "withdrawal_text": null,
+  "withdrawn": false,
+  "year": "2026"
+ },
+ "2609.29505": {
+  "citation_arxiv_id": "2609.29505",
+  "citation_authors": [
+   "Shihab, Ibne Farabi",
+   "Ahsan, Abu Sa-Adat Mohamed Moon-Im Al",
+   "Sharma, Anuj"
+  ],
+  "citation_date": "2026/08/24",
+  "citation_title": "Spectral-Guided Diffusion: Accelerating Inference via Static Spectral Layer Scheduling",
+  "doi_displayed": null,
+  "latest_version": "v1",
+  "source_sha256": "7b00d5789c72551b83810af76e3dadca2456d2abb59d29ccf29fa73ded8c1cd2",
+  "submitted": "24 Aug 2026",
+  "this_version": null,
+  "versions_on_page": [
+   "v1"
+  ],
+  "withdrawal_admin": null,
+  "withdrawal_text": null,
+  "withdrawn": false,
+  "year": "2026"
+ },
+ "2609.29530": {
+  "citation_arxiv_id": "2609.29530",
+  "citation_authors": [
+   "Li, Jiayu"
+  ],
+  "citation_date": "2026/09/02",
+  "citation_title": "The Impossible Trinity of Time-Series Validation: A Conservation Law among Training Sufficiency, Test Coverage, and Temporal Causality",
+  "doi_displayed": null,
+  "latest_version": "v1",
+  "source_sha256": "da2ea858a1e6ffda3c48c5629c49845ef34ab192da08c79d29497e0093edca52",
+  "submitted": "2 Sep 2026",
+  "this_version": null,
+  "versions_on_page": [
+   "v1"
+  ],
+  "withdrawal_admin": null,
+  "withdrawal_text": null,
+  "withdrawn": false,
+  "year": "2026"
+ },
+ "2609.29532": {
+  "citation_arxiv_id": "2609.29532",
+  "citation_authors": [
+   "Ahmed, Humayun",
+   "Garcia, Inês S.",
+   "Mota, Filipa C.",
+   "Asim, Muhammad",
+   "Mahook, Ghaith",
+   "Celik, Suleyman",
+   "Selcuk, Yunus",
+   "Alves, Filipe S.",
+   "Demir, Alper",
+   "Hanay, M. Selim"
+  ],
+  "citation_date": "2026/09/24",
+  "citation_title": "Dynamical Diversity for Reservoir Computing in Reconfigurable Nanomechanics",
+  "doi_displayed": null,
+  "latest_version": "v1",
+  "source_sha256": "a99113203f56013c0961edcade357b4a974995ca2e1eb55e40bf51de61b653b2",
+  "submitted": "24 Sep 2026",
+  "this_version": null,
+  "versions_on_page": [
+   "v1"
+  ],
+  "withdrawal_admin": null,
+  "withdrawal_text": null,
+  "withdrawn": false,
+  "year": "2026"
+ },
+ "2609.29545": {
+  "citation_arxiv_id": "2609.29545",
+  "citation_authors": [
+   "Wu, Beining",
+   "Ding, Zihao",
+   "Huang, Jun"
+  ],
+  "citation_date": "2026/09/02",
+  "citation_title": "ERRAND: Budgeted Maintenance of Agent Memory",
+  "doi_displayed": null,
+  "latest_version": "v1",
+  "source_sha256": "85d2c9b0c29ba3d9ac5dd97b18840b730d5f3338505839d4c8e7d0e20250fbe6",
+  "submitted": "2 Sep 2026",
+  "this_version": null,
+  "versions_on_page": [
+   "v1"
+  ],
+  "withdrawal_admin": null,
+  "withdrawal_text": null,
+  "withdrawn": false,
+  "year": "2026"
+ },
+ "2609.29546": {
+  "citation_arxiv_id": "2609.29546",
+  "citation_authors": [
+   "da Costa, Kleyton",
+   "Modenesi, Bernardo",
+   "Menezes, Ivan F. M.",
+   "Lopes, Helio"
+  ],
+  "citation_date": "2026/08/25",
+  "citation_title": "Generalized Graph Variational Autoencoders: Bounded Divergences Control Posterior Collapse",
+  "doi_displayed": null,
+  "latest_version": "v1",
+  "source_sha256": "8756b53cfc4fe0e2dfcc207540b35471b75759d419a606eb7095d780644211e5",
+  "submitted": "25 Aug 2026",
+  "this_version": null,
+  "versions_on_page": [
+   "v1"
+  ],
+  "withdrawal_admin": null,
+  "withdrawal_text": null,
+  "withdrawn": false,
+  "year": "2026"
+ },
+ "2609.29551": {
+  "citation_arxiv_id": "2609.29551",
+  "citation_authors": [
+   "Zhang, Jinyuan",
+   "He, Peng",
+   "Yuan, Yin",
+   "Hu, He",
+   "Jiao, ShengShuo"
+  ],
+  "citation_date": "2026/08/26",
+  "citation_title": "HiPACE: Hierarchical Phase-Boundary Analysis and Controlled Evaluation of Feature Absorption in Sparse Autoencoders",
+  "doi_displayed": null,
+  "latest_version": "v1",
+  "source_sha256": "0675cf2bb29496da6232d41e739844809e9b2a717d67f336d9b4200707f9d0e4",
+  "submitted": "26 Aug 2026",
+  "this_version": null,
+  "versions_on_page": [
+   "v1"
+  ],
+  "withdrawal_admin": null,
+  "withdrawal_text": null,
+  "withdrawn": false,
+  "year": "2026"
+ },
+ "2609.29555": {
+  "citation_arxiv_id": "2609.29555",
+  "citation_authors": [
+   "Guo, Guangfu",
+   "Lu, Xiaoqian",
+   "Liu, Rui",
+   "Chen, Yutong",
+   "Liu, Kunpeng",
+   "Cheng, Long"
+  ],
+  "citation_date": "2026/08/26",
+  "citation_title": "Visual Representation and History Modeling for Navigation World Models",
+  "doi_displayed": null,
+  "latest_version": "v1",
+  "source_sha256": "d9b720117d5a1c29582f22edfa2e56ee9f803760614bf01c37e40a71ec43425b",
+  "submitted": "26 Aug 2026",
+  "this_version": null,
+  "versions_on_page": [
+   "v1"
+  ],
+  "withdrawal_admin": null,
+  "withdrawal_text": null,
+  "withdrawn": false,
+  "year": "2026"
+ },
+ "2609.29664": {
+  "citation_arxiv_id": "2609.29664",
+  "citation_authors": [
+   "He, Zhengdong",
+   "Zhou, Yunfan",
+   "Yao, Jianguo",
+   "Guan, Haibing",
+   "Li, Xijun"
+  ],
+  "citation_date": "2026/08/30",
+  "citation_title": "To Think or Not to Think: Allocating Reasoning Where It Helps",
+  "doi_displayed": null,
+  "latest_version": "v1",
+  "source_sha256": "198c6312b0d98ed25603d4a758660c956e424946cfd31bd5b5de125811192387",
+  "submitted": "30 Aug 2026",
+  "this_version": null,
+  "versions_on_page": [
+   "v1"
+  ],
+  "withdrawal_admin": null,
+  "withdrawal_text": null,
+  "withdrawn": false,
+  "year": "2026"
+ },
+ "2609.29669": {
+  "citation_arxiv_id": "2609.29669",
+  "citation_authors": [
+   "Jena, Gaytri",
+   "Wanaskar, Kapil",
+   "Jain, Vinija",
+   "Chadha, Aman",
+   "Sharma, Vasu",
+   "Das, Amitava"
+  ],
+  "citation_date": "2026/08/30",
+  "citation_title": "Do World Models Make Better Robots? A Survey of Evaluation Benchmarks for Predictive Embodied Intelligence",
+  "doi_displayed": null,
+  "latest_version": "v1",
+  "source_sha256": "9ffc85d1cfd469105562eb8bc7042d4cd68617186d1a525868fb77455901e328",
+  "submitted": "30 Aug 2026",
+  "this_version": null,
+  "versions_on_page": [
+   "v1"
+  ],
+  "withdrawal_admin": null,
+  "withdrawal_text": null,
+  "withdrawn": false,
+  "year": "2026"
+ },
+ "2609.29735": {
+  "citation_arxiv_id": "2609.29735",
+  "citation_authors": [
+   "Chen, Xueshu",
+   "Wang, Yan",
+   "Xue, Zihao",
+   "Li, Jiefu",
+   "Liu, Zhenfang",
+   "Chen, Jayden",
+   "Bi, Zhen",
+   "Lou, Jungang"
+  ],
+  "citation_date": "2026/09/24",
+  "citation_title": "C3M: Cross-Session Multimodal Memory Maintenance for Long-Horizon Tasks",
+  "doi_displayed": null,
+  "latest_version": "v1",
+  "source_sha256": "9cbad906832d3e0acb8949abd610b9fb299d627bb7c22d138cbab8ba9b2653d5",
+  "submitted": "24 Sep 2026",
+  "this_version": null,
+  "versions_on_page": [
+   "v1"
+  ],
+  "withdrawal_admin": null,
+  "withdrawal_text": null,
+  "withdrawn": false,
+  "year": "2026"
+ },
+ "2609.29756": {
+  "citation_arxiv_id": "2609.29756",
+  "citation_authors": [
+   "Xie, Xinyuan"
+  ],
+  "citation_date": "2026/09/24",
+  "citation_title": "Boolean threshold functions, neuron capacity, and memory retrieval",
+  "doi_displayed": null,
+  "latest_version": "v1",
+  "source_sha256": "e13fcfc390b9f2c059e57887e821422c9e9e26e1610109218bc3dce31f1abfc2",
+  "submitted": "24 Sep 2026",
+  "this_version": null,
+  "versions_on_page": [
+   "v1"
+  ],
+  "withdrawal_admin": null,
+  "withdrawal_text": null,
+  "withdrawn": false,
+  "year": "2026"
+ },
+ "2609.29812": {
+  "citation_arxiv_id": "2609.29812",
+  "citation_authors": [
+   "Yang, Wanqi",
+   "Liu, Shiwei"
+  ],
+  "citation_date": "2026/09/24",
+  "citation_title": "FlashLoop: Fast and Memory-Efficient Looped Transformers via Lazy Updates",
+  "doi_displayed": null,
+  "latest_version": "v1",
+  "source_sha256": "6949bc7807edd8eac227902039f15473d3ceff967a79c59dfe4a38a3e8fff365",
+  "submitted": "24 Sep 2026",
+  "this_version": null,
+  "versions_on_page": [
+   "v1"
+  ],
+  "withdrawal_admin": null,
+  "withdrawal_text": null,
+  "withdrawn": false,
+  "year": "2026"
+ },
+ "2609.29822": {
+  "citation_arxiv_id": "2609.29822",
+  "citation_authors": [
+   "Motoda, Tomohiro",
+   "Murooka, Masaki",
+   "Shirai, Keisuke",
+   "Oh, Hanbit",
+   "Nakajo, Ryoichi",
+   "Miwa, Shotaro",
+   "Mykhailyshyn, Roman",
+   "Duarte, Hugo",
+   "Domae, Yukiyasu"
+  ],
+  "citation_date": "2026/09/24",
+  "citation_title": "Self-Supervised Anchoring of Fingertip Sensing to Proprioception and Proactive Actions for Robot Imitation Learning",
+  "doi_displayed": null,
+  "latest_version": "v1",
+  "source_sha256": "45bd248c8d40212c2831a634230960f9a5d12790e4e8b4c57421219585c2de50",
+  "submitted": "24 Sep 2026",
+  "this_version": null,
+  "versions_on_page": [
+   "v1"
+  ],
+  "withdrawal_admin": null,
+  "withdrawal_text": null,
+  "withdrawn": false,
+  "year": "2026"
+ },
+ "2609.29863": {
+  "citation_arxiv_id": "2609.29863",
+  "citation_authors": [
+   "Kruger, Nimrod",
+   "Cohen, Gregory"
+  ],
+  "citation_date": "2026/09/24",
+  "citation_title": "Modelling dynamic systems transfer functions from events in computational neuromorphic imaging",
+  "doi_displayed": null,
+  "latest_version": "v1",
+  "source_sha256": "9d3607c17c3787328c3e5f114c3b82532f9740ee48979252f0423b4afb94bbf5",
+  "submitted": "24 Sep 2026",
+  "this_version": null,
+  "versions_on_page": [
+   "v1"
+  ],
+  "withdrawal_admin": null,
+  "withdrawal_text": null,
+  "withdrawn": false,
+  "year": "2026"
+ },
+ "2609.29875": {
+  "citation_arxiv_id": "2609.29875",
+  "citation_authors": [
+   "Wang, Mingxuan",
+   "Luo, Fei",
+   "Wang, Bo",
+   "Yao, Guorun",
+   "Guo, Yinglong",
+   "Ning, Chao",
+   "Chen, Hongyue",
+   "Ma, Yanbiao",
+   "Han, Jungong"
+  ],
+  "citation_date": "2026/09/24",
+  "citation_title": "When Can Agents Forget Their Reasoning? ICLR for Long-Horizon Agent Context Compression",
+  "doi_displayed": null,
+  "latest_version": "v1",
+  "source_sha256": "2813b1917f1fbb0a868267720247da7c1ce1ac9e82f20c63f59b76bdab55bd50",
+  "submitted": "24 Sep 2026",
+  "this_version": null,
+  "versions_on_page": [
+   "v1"
+  ],
+  "withdrawal_admin": null,
+  "withdrawal_text": null,
+  "withdrawn": false,
+  "year": "2026"
+ },
+ "2609.29951": {
+  "citation_arxiv_id": "2609.29951",
+  "citation_authors": [
+   "Zhang, Zhiyu",
+   "Li, Yupeng"
+  ],
+  "citation_date": "2026/09/24",
+  "citation_title": "Tracking States or Tracking Cosets? An Algebraic Account of Learned State Tracking",
+  "doi_displayed": null,
+  "latest_version": "v1",
+  "source_sha256": "65eccc8a2adbf786312d44f19ea5a5b88b6a461d8beb1634d5cb85627ef5c7f8",
+  "submitted": "24 Sep 2026",
+  "this_version": null,
+  "versions_on_page": [
+   "v1"
+  ],
+  "withdrawal_admin": null,
+  "withdrawal_text": null,
+  "withdrawn": false,
+  "year": "2026"
+ },
+ "2609.29988": {
+  "citation_arxiv_id": "2609.29988",
+  "citation_authors": [
+   "Wu, Yanran",
+   "Lakdawala, Sana",
+   "Miller, Renzo Tassara",
+   "Bai, Chongyang",
+   "Ciddu, Sharath",
+   "Singh, Shivendra Pratap",
+   "Li, Kungang",
+   "Pandey, Sandeep",
+   "Liu, Chunwei"
+  ],
+  "citation_date": "2026/09/24",
+  "citation_title": "Let Training Guide Selection: Online Synthetic Data Filtering via Real-Anchored Utility",
+  "doi_displayed": null,
+  "latest_version": "v1",
+  "source_sha256": "3ff0f8b49b81696e525d70b545a13f7134587a10adc8733f15646d2fbff4a3e3",
+  "submitted": "24 Sep 2026",
+  "this_version": null,
+  "versions_on_page": [
+   "v1"
+  ],
+  "withdrawal_admin": null,
+  "withdrawal_text": null,
+  "withdrawn": false,
+  "year": "2026"
+ },
+ "2609.30023": {
+  "citation_arxiv_id": "2609.30023",
+  "citation_authors": [
+   "Iavorskaia, Mariia",
+   "Dietz, Christian",
+   "Albrecht, Sebastian",
+   "Khadiv, Majid"
+  ],
+  "citation_date": "2026/09/24",
+  "citation_title": "Res-HIL: Human-Guided Residual Reinforcement Learning for Sample-Efficient Dexterous Manipulation",
+  "doi_displayed": null,
+  "latest_version": "v1",
+  "source_sha256": "75b07ea11a42669ddaac3c8ed7fcfcb8d22459d21fb575c03ec5294ce9b811f0",
+  "submitted": "24 Sep 2026",
+  "this_version": null,
+  "versions_on_page": [
+   "v1"
+  ],
+  "withdrawal_admin": null,
+  "withdrawal_text": null,
+  "withdrawn": false,
+  "year": "2026"
+ },
+ "2609.30063": {
+  "citation_arxiv_id": "2609.30063",
+  "citation_authors": [
+   "Cowsik, Aditya",
+   "Dolev, Kfir",
+   "Li, Michael Y.",
+   "De Luca, G. Bruno",
+   "Cohen, Nourya",
+   "Goodman, Noah D.",
+   "Levine, Yoav"
+  ],
+  "citation_date": "2026/09/24",
+  "citation_title": "Self-Play Pretraining with Zero Data",
+  "doi_displayed": null,
+  "latest_version": "v1",
+  "source_sha256": "4d1f1e689f872dc4cbc341f55462cd75ead511cb3113c9c1a2b87b84475c4234",
+  "submitted": "24 Sep 2026",
+  "this_version": null,
+  "versions_on_page": [
+   "v1"
+  ],
+  "withdrawal_admin": null,
+  "withdrawal_text": null,
+  "withdrawn": false,
+  "year": "2026"
+ },
+ "2609.30185": {
+  "citation_arxiv_id": "2609.30185",
+  "citation_authors": [
+   "Wang, Qinyou"
+  ],
+  "citation_date": "2026/09/24",
+  "citation_title": "Intrinsic-Extrinsic Coupling in Learning Dynamics",
+  "doi_displayed": null,
+  "latest_version": "v1",
+  "source_sha256": "56446a3575d51a6eb68fd79e9970d2941b56dae5fd2bcd506a922bde667dec4b",
+  "submitted": "24 Sep 2026",
+  "this_version": null,
+  "versions_on_page": [
+   "v1"
+  ],
+  "withdrawal_admin": null,
+  "withdrawal_text": null,
+  "withdrawn": false,
+  "year": "2026"
+ },
+ "2609.30192": {
+  "citation_arxiv_id": "2609.30192",
+  "citation_authors": [
+   "Zeng, Xinyue",
+   "Zhang, Jiawei",
+   "Yan, Yujun",
+   "Zhou, Dawei"
+  ],
+  "citation_date": "2026/09/24",
+  "citation_title": "SAGE: Mitigating Long-Horizon Reasoning Biases via Topological Guidance",
+  "doi_displayed": null,
+  "latest_version": "v1",
+  "source_sha256": "bbc6b2834e837d106de855d3bcb8c02e95e05b1dd83e572c7042de5017b5060b",
+  "submitted": "24 Sep 2026",
+  "this_version": null,
+  "versions_on_page": [
+   "v1"
+  ],
+  "withdrawal_admin": null,
+  "withdrawal_text": null,
+  "withdrawn": false,
+  "year": "2026"
+ },
+ "2609.30198": {
+  "citation_arxiv_id": "2609.30198",
+  "citation_authors": [
+   "Robertson, Andreas E.",
+   "Lenau, Ashley T.",
+   "Shimanek, John D.",
+   "Jasperson, Benjamin A.",
+   "Oommen, Vivek",
+   "Damm, David L.",
+   "Garikipati, Krishna",
+   "Dingreville, Remi"
+  ],
+  "citation_date": "2026/09/24",
+  "citation_title": "Beyond Compression: Training Latent Representations for Stable Long-Horizon Rollout in Neural Surrogate Solvers",
+  "doi_displayed": null,
+  "latest_version": "v1",
+  "source_sha256": "7bbfeb352d35da35baa1d1e9f7ec97573ade55b4597b5b4634fb4092b66b5acf",
+  "submitted": "24 Sep 2026",
+  "this_version": null,
+  "versions_on_page": [
+   "v1"
+  ],
+  "withdrawal_admin": null,
+  "withdrawal_text": null,
+  "withdrawn": false,
+  "year": "2026"
+ },
+ "2609.30214": {
+  "citation_arxiv_id": "2609.30214",
+  "citation_authors": [
+   "Yang, Yuncong",
+   "Li, Jinlong",
+   "Xue, Yulong",
+   "Wu, Feng",
+   "Zhang, Chunwen",
+   "Qiao, Lei",
+   "Wang, Xuyang"
+  ],
+  "citation_date": "2026/09/24",
+  "citation_title": "Underwater C3-JEPA: An Object-Centric Cross-View World Model for ROV Salvage",
+  "doi_displayed": null,
+  "latest_version": "v1",
+  "source_sha256": "0267be7169bd1496392499a0453462645c46e6808becf7f047e1dc4f54539669",
+  "submitted": "24 Sep 2026",
+  "this_version": null,
+  "versions_on_page": [
+   "v1"
+  ],
+  "withdrawal_admin": null,
+  "withdrawal_text": null,
+  "withdrawn": false,
+  "year": "2026"
+ },
+ "2609.30247": {
+  "citation_arxiv_id": "2609.30247",
+  "citation_authors": [
+   "Zhou, Yinghua",
+   "Ye, Junjie",
+   "Zhao, Yiqi",
+   "Dong, Hao",
+   "Wang, Celina Shiyu",
+   "Ge, Ruohai",
+   "Yang, Tingyi",
+   "Van Hoorick, Basile",
+   "Sukhatme, Gaurav",
+   "Guizilini, Vitor",
+   "Wang, Yue"
+  ],
+  "citation_date": "2026/09/24",
+  "citation_title": "Rolling-WAM: World Action Models with Rolling Imagination",
+  "doi_displayed": null,
+  "latest_version": "v1",
+  "source_sha256": "b2fa7a488e711ad1f313aac5d5f1d213e403e5f4793c8a2b479bd30dbb6b6f0e",
+  "submitted": "24 Sep 2026",
+  "this_version": null,
+  "versions_on_page": [
+   "v1"
+  ],
+  "withdrawal_admin": null,
+  "withdrawal_text": null,
+  "withdrawn": false,
+  "year": "2026"
+ },
+ "2609.30264": {
+  "citation_arxiv_id": "2609.30264",
+  "citation_authors": [
+   "Qiu, Jiabin",
+   "Chen, Zixuan",
+   "Cao, Hongye",
+   "Shi, Jieqi",
+   "Huo, Jing",
+   "Gao, Yang"
+  ],
+  "citation_date": "2026/09/24",
+  "citation_title": "AD-WM: Action-Discriminative World Models for Counterfactual Model Predictive Control",
+  "doi_displayed": null,
+  "latest_version": "v1",
+  "source_sha256": "20208b5b64afda7d8eb244c26c3e8ada0d69827b5c7f28fc91cedf6d9ddc54e0",
+  "submitted": "24 Sep 2026",
+  "this_version": null,
+  "versions_on_page": [
+   "v1"
+  ],
+  "withdrawal_admin": null,
+  "withdrawal_text": null,
+  "withdrawn": false,
+  "year": "2026"
+ }
+}

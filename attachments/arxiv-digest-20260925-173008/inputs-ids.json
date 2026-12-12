@@ -1,0 +1,4376 @@
+{
+  "stage": "enumerate",
+  "generated_at_utc": "2026-09-26T00:53:35.085763+00:00",
+  "digest_path": "/Users/jonathangorbachev/dev/cross-repo-papers/.cache/arxiv-digest-20260925-173008/prep/digest.md",
+  "digest_sha256": "9d33408f85d3495777f619c71ec5109b15bcc19b356e78724b9e1aa36f72c9bc",
+  "denominator_note": "Only identities supplied by this digest are the denominator; this is not a claim about completeness of any arXiv listing or of the digest's own screen.",
+  "declared_by_digest": {
+    "selected_rows_declared": 65,
+    "withdrawn_rows_declared": 3,
+    "screened_records_declared": 1347,
+    "abstract_pages_declared": 65,
+    "full_text_checks_declared": 10
+  },
+  "computed": {
+    "total_link_occurrences": 121,
+    "link_occurrences_by_kind": {
+      "abs": 72,
+      "html": 49
+    },
+    "invalid_tokens": 0,
+    "unique_valid_ids": 68,
+    "ledger_rows_parsed": 65,
+    "withdrawn_rows_parsed": 3,
+    "ledger_ids_unique": 65,
+    "withdrawn_ids_unique": 3,
+    "ids_in_ledger_only": [
+      "2603.27188",
+      "2606.13877",
+      "2609.21102",
+      "2609.27735",
+      "2609.28561",
+      "2609.28575",
+      "2609.28609",
+      "2609.28611",
+      "2609.28625",
+      "2609.28682",
+      "2609.28726",
+      "2609.28782",
+      "2609.28798",
+      "2609.28807",
+      "2609.28811",
+      "2609.28823",
+      "2609.28865",
+      "2609.28885",
+      "2609.28920",
+      "2609.28979",
+      "2609.28999",
+      "2609.29000",
+      "2609.29045",
+      "2609.29060",
+      "2609.29109",
+      "2609.29137",
+      "2609.29144",
+      "2609.29166",
+      "2609.29171",
+      "2609.29204",
+      "2609.29252",
+      "2609.29268",
+      "2609.29278",
+      "2609.29350",
+      "2609.29382",
+      "2609.29394",
+      "2609.29409",
+      "2609.29437",
+      "2609.29496",
+      "2609.29499",
+      "2609.29505",
+      "2609.29530",
+      "2609.29532",
+      "2609.29545",
+      "2609.29546",
+      "2609.29551",
+      "2609.29555",
+      "2609.29664",
+      "2609.29669",
+      "2609.29735",
+      "2609.29756",
+      "2609.29812",
+      "2609.29822",
+      "2609.29863",
+      "2609.29875",
+      "2609.29951",
+      "2609.29988",
+      "2609.30023",
+      "2609.30063",
+      "2609.30185",
+      "2609.30192",
+      "2609.30198",
+      "2609.30214",
+      "2609.30247",
+      "2609.30264"
+    ],
+    "ids_in_exclusions_only": [
+      "2608.06825",
+      "2608.24098",
+      "2608.25326"
+    ],
+    "ids_in_both_ledger_and_exclusions": [],
+    "ids_outside_ledger_tables": []
+  },
+  "declared_vs_parsed": {
+    "selected_rows": {
+      "declared": 65,
+      "parsed": 65,
+      "agrees": true
+    },
+    "withdrawn_rows": {
+      "declared": 3,
+      "parsed": 3,
+      "agrees": true
+    }
+  },
+  "ids_in_order_of_first_appearance": [
+    {
+      "arxiv_id": "2609.29988",
+      "first_line": 3,
+      "original_tokens": [
+        "2609.29988v1",
+        "2609.29988v1",
+        "2609.29988v1",
+        "2609.29988v1",
+        "2609.29988v1",
+        "2609.29988v1",
+        "2609.29988",
+        "2609.29988v1",
+        "2609.29988v1"
+      ],
+      "kinds": [
+        "html",
+        "abs"
+      ],
+      "versions_seen": [
+        "v1"
+      ],
+      "occurrences": [
+        {
+          "kind": "html",
+          "original_token": "2609.29988v1",
+          "version": "v1",
+          "line": 3,
+          "char_start": 340,
+          "char_end": 375
+        },
+        {
+          "kind": "html",
+          "original_token": "2609.29988v1",
+          "version": "v1",
+          "line": 25,
+          "char_start": 3711,
+          "char_end": 3746
+        },
+        {
+          "kind": "html",
+          "original_token": "2609.29988v1",
+          "version": "v1",
+          "line": 25,
+          "char_start": 3902,
+          "char_end": 3937
+        },
+        {
+          "kind": "html",
+          "original_token": "2609.29988v1",
+          "version": "v1",
+          "line": 27,
+          "char_start": 4236,
+          "char_end": 4271
+        },
+        {
+          "kind": "html",
+          "original_token": "2609.29988v1",
+          "version": "v1",
+          "line": 27,
+          "char_start": 4592,
+          "char_end": 4627
+        },
+        {
+          "kind": "html",
+          "original_token": "2609.29988v1",
+          "version": "v1",
+          "line": 75,
+          "char_start": 10313,
+          "char_end": 10348
+        },
+        {
+          "kind": "abs",
+          "original_token": "2609.29988",
+          "version": null,
+          "line": 99,
+          "char_start": 14014,
+          "char_end": 14046
+        },
+        {
+          "kind": "html",
+          "original_token": "2609.29988v1",
+          "version": "v1",
+          "line": 112,
+          "char_start": 15607,
+          "char_end": 15642
+        },
+        {
+          "kind": "html",
+          "original_token": "2609.29988v1",
+          "version": "v1",
+          "line": 232,
+          "char_start": 50333,
+          "char_end": 50368
+        }
+      ]
+    },
+    {
+      "arxiv_id": "2609.30185",
+      "first_line": 3,
+      "original_tokens": [
+        "2609.30185v1",
+        "2609.30185v1",
+        "2609.30185v1",
+        "2609.30185v1",
+        "2609.30185v1",
+        "2609.30185v1",
+        "2609.30185v1",
+        "2609.30185v1",
+        "2609.30185v1",
+        "2609.30185v1"
+      ],
+      "kinds": [
+        "html"
+      ],
+      "versions_seen": [
+        "v1"
+      ],
+      "occurrences": [
+        {
+          "kind": "html",
+          "original_token": "2609.30185v1",
+          "version": "v1",
+          "line": 3,
+          "char_start": 409,
+          "char_end": 444
+        },
+        {
+          "kind": "html",
+          "original_token": "2609.30185v1",
+          "version": "v1",
+          "line": 3,
+          "char_start": 731,
+          "char_end": 766
+        },
+        {
+          "kind": "html",
+          "original_token": "2609.30185v1",
+          "version": "v1",
+          "line": 31,
+          "char_start": 4911,
+          "char_end": 4946
+        },
+        {
+          "kind": "html",
+          "original_token": "2609.30185v1",
+          "version": "v1",
+          "line": 35,
+          "char_start": 5261,
+          "char_end": 5296
+        },
+        {
+          "kind": "html",
+          "original_token": "2609.30185v1",
+          "version": "v1",
+          "line": 37,
+          "char_start": 5534,
+          "char_end": 5569
+        },
+        {
+          "kind": "html",
+          "original_token": "2609.30185v1",
+          "version": "v1",
+          "line": 37,
+          "char_start": 5893,
+          "char_end": 5928
+        },
+        {
+          "kind": "html",
+          "original_token": "2609.30185v1",
+          "version": "v1",
+          "line": 76,
+          "char_start": 10578,
+          "char_end": 10613
+        },
+        {
+          "kind": "html",
+          "original_token": "2609.30185v1",
+          "version": "v1",
+          "line": 90,
+          "char_start": 13560,
+          "char_end": 13595
+        },
+        {
+          "kind": "html",
+          "original_token": "2609.30185v1",
+          "version": "v1",
+          "line": 113,
+          "char_start": 16109,
+          "char_end": 16144
+        },
+        {
+          "kind": "html",
+          "original_token": "2609.30185v1",
+          "version": "v1",
+          "line": 233,
+          "char_start": 50605,
+          "char_end": 50640
+        }
+      ]
+    },
+    {
+      "arxiv_id": "2609.30264",
+      "first_line": 3,
+      "original_tokens": [
+        "2609.30264v1",
+        "2609.30264v1",
+        "2609.30264v1",
+        "2609.30264v1",
+        "2609.30264v1"
+      ],
+      "kinds": [
+        "html"
+      ],
+      "versions_seen": [
+        "v1"
+      ],
+      "occurrences": [
+        {
+          "kind": "html",
+          "original_token": "2609.30264v1",
+          "version": "v1",
+          "line": 3,
+          "char_start": 455,
+          "char_end": 490
+        },
+        {
+          "kind": "html",
+          "original_token": "2609.30264v1",
+          "version": "v1",
+          "line": 65,
+          "char_start": 9453,
+          "char_end": 9488
+        },
+        {
+          "kind": "html",
+          "original_token": "2609.30264v1",
+          "version": "v1",
+          "line": 65,
+          "char_start": 9731,
+          "char_end": 9766
+        },
+        {
+          "kind": "html",
+          "original_token": "2609.30264v1",
+          "version": "v1",
+          "line": 90,
+          "char_start": 13466,
+          "char_end": 13501
+        },
+        {
+          "kind": "html",
+          "original_token": "2609.30264v1",
+          "version": "v1",
+          "line": 183,
+          "char_start": 38279,
+          "char_end": 38314
+        }
+      ]
+    },
+    {
+      "arxiv_id": "2609.29546",
+      "first_line": 3,
+      "original_tokens": [
+        "2609.29546",
+        "2609.29546",
+        "2609.29546"
+      ],
+      "kinds": [
+        "abs"
+      ],
+      "versions_seen": [],
+      "occurrences": [
+        {
+          "kind": "abs",
+          "original_token": "2609.29546",
+          "version": null,
+          "line": 3,
+          "char_start": 776,
+          "char_end": 808
+        },
+        {
+          "kind": "abs",
+          "original_token": "2609.29546",
+          "version": null,
+          "line": 137,
+          "char_start": 25346,
+          "char_end": 25378
+        },
+        {
+          "kind": "abs",
+          "original_token": "2609.29546",
+          "version": null,
+          "line": 236,
+          "char_start": 51337,
+          "char_end": 51369
+        }
+      ]
+    },
+    {
+      "arxiv_id": "2609.29499",
+      "first_line": 3,
+      "original_tokens": [
+        "2609.29499v1",
+        "2609.29499v1",
+        "2609.29499v1",
+        "2609.29499v1",
+        "2609.29499v1",
+        "2609.29499v1",
+        "2609.29499v1",
+        "2609.29499v1"
+      ],
+      "kinds": [
+        "html"
+      ],
+      "versions_seen": [
+        "v1"
+      ],
+      "occurrences": [
+        {
+          "kind": "html",
+          "original_token": "2609.29499v1",
+          "version": "v1",
+          "line": 3,
+          "char_start": 841,
+          "char_end": 876
+        },
+        {
+          "kind": "html",
+          "original_token": "2609.29499v1",
+          "version": "v1",
+          "line": 49,
+          "char_start": 7740,
+          "char_end": 7775
+        },
+        {
+          "kind": "html",
+          "original_token": "2609.29499v1",
+          "version": "v1",
+          "line": 49,
+          "char_start": 7938,
+          "char_end": 7973
+        },
+        {
+          "kind": "html",
+          "original_token": "2609.29499v1",
+          "version": "v1",
+          "line": 79,
+          "char_start": 11390,
+          "char_end": 11425
+        },
+        {
+          "kind": "html",
+          "original_token": "2609.29499v1",
+          "version": "v1",
+          "line": 90,
+          "char_start": 13511,
+          "char_end": 13546
+        },
+        {
+          "kind": "html",
+          "original_token": "2609.29499v1",
+          "version": "v1",
+          "line": 134,
+          "char_start": 23860,
+          "char_end": 23895
+        },
+        {
+          "kind": "html",
+          "original_token": "2609.29499v1",
+          "version": "v1",
+          "line": 214,
+          "char_start": 48217,
+          "char_end": 48252
+        },
+        {
+          "kind": "html",
+          "original_token": "2609.29499v1",
+          "version": "v1",
+          "line": 235,
+          "char_start": 51073,
+          "char_end": 51108
+        }
+      ]
+    },
+    {
+      "arxiv_id": "2609.28782",
+      "first_line": 43,
+      "original_tokens": [
+        "2609.28782v1",
+        "2609.28782v1",
+        "2609.28782v1",
+        "2609.28782v1",
+        "2609.28782v1",
+        "2609.28782v1"
+      ],
+      "kinds": [
+        "html"
+      ],
+      "versions_seen": [
+        "v1"
+      ],
+      "occurrences": [
+        {
+          "kind": "html",
+          "original_token": "2609.28782v1",
+          "version": "v1",
+          "line": 43,
+          "char_start": 6611,
+          "char_end": 6646
+        },
+        {
+          "kind": "html",
+          "original_token": "2609.28782v1",
+          "version": "v1",
+          "line": 43,
+          "char_start": 6866,
+          "char_end": 6901
+        },
+        {
+          "kind": "html",
+          "original_token": "2609.28782v1",
+          "version": "v1",
+          "line": 45,
+          "char_start": 7140,
+          "char_end": 7175
+        },
+        {
+          "kind": "html",
+          "original_token": "2609.28782v1",
+          "version": "v1",
+          "line": 77,
+          "char_start": 10865,
+          "char_end": 10900
+        },
+        {
+          "kind": "html",
+          "original_token": "2609.28782v1",
+          "version": "v1",
+          "line": 114,
+          "char_start": 16631,
+          "char_end": 16666
+        },
+        {
+          "kind": "html",
+          "original_token": "2609.28782v1",
+          "version": "v1",
+          "line": 234,
+          "char_start": 50863,
+          "char_end": 50898
+        }
+      ]
+    },
+    {
+      "arxiv_id": "2609.29551",
+      "first_line": 59,
+      "original_tokens": [
+        "2609.29551v1",
+        "2609.29551v1",
+        "2609.29551v1",
+        "2609.29551v1"
+      ],
+      "kinds": [
+        "html"
+      ],
+      "versions_seen": [
+        "v1"
+      ],
+      "occurrences": [
+        {
+          "kind": "html",
+          "original_token": "2609.29551v1",
+          "version": "v1",
+          "line": 59,
+          "char_start": 8640,
+          "char_end": 8675
+        },
+        {
+          "kind": "html",
+          "original_token": "2609.29551v1",
+          "version": "v1",
+          "line": 59,
+          "char_start": 8870,
+          "char_end": 8905
+        },
+        {
+          "kind": "html",
+          "original_token": "2609.29551v1",
+          "version": "v1",
+          "line": 78,
+          "char_start": 11136,
+          "char_end": 11171
+        },
+        {
+          "kind": "html",
+          "original_token": "2609.29551v1",
+          "version": "v1",
+          "line": 127,
+          "char_start": 20590,
+          "char_end": 20625
+        }
+      ]
+    },
+    {
+      "arxiv_id": "2609.29144",
+      "first_line": 80,
+      "original_tokens": [
+        "2609.29144v1",
+        "2609.29144v1"
+      ],
+      "kinds": [
+        "html"
+      ],
+      "versions_seen": [
+        "v1"
+      ],
+      "occurrences": [
+        {
+          "kind": "html",
+          "original_token": "2609.29144v1",
+          "version": "v1",
+          "line": 80,
+          "char_start": 11639,
+          "char_end": 11674
+        },
+        {
+          "kind": "html",
+          "original_token": "2609.29144v1",
+          "version": "v1",
+          "line": 146,
+          "char_start": 27395,
+          "char_end": 27430
+        }
+      ]
+    },
+    {
+      "arxiv_id": "2609.29545",
+      "first_line": 81,
+      "original_tokens": [
+        "2609.29545v1",
+        "2609.29545",
+        "2609.29545v1"
+      ],
+      "kinds": [
+        "html",
+        "abs"
+      ],
+      "versions_seen": [
+        "v1"
+      ],
+      "occurrences": [
+        {
+          "kind": "html",
+          "original_token": "2609.29545v1",
+          "version": "v1",
+          "line": 81,
+          "char_start": 11874,
+          "char_end": 11909
+        },
+        {
+          "kind": "abs",
+          "original_token": "2609.29545",
+          "version": null,
+          "line": 99,
+          "char_start": 14212,
+          "char_end": 14244
+        },
+        {
+          "kind": "html",
+          "original_token": "2609.29545v1",
+          "version": "v1",
+          "line": 147,
+          "char_start": 27841,
+          "char_end": 27876
+        }
+      ]
+    },
+    {
+      "arxiv_id": "2609.29278",
+      "first_line": 82,
+      "original_tokens": [
+        "2609.29278",
+        "2609.29278"
+      ],
+      "kinds": [
+        "abs"
+      ],
+      "versions_seen": [],
+      "occurrences": [
+        {
+          "kind": "abs",
+          "original_token": "2609.29278",
+          "version": null,
+          "line": 82,
+          "char_start": 12146,
+          "char_end": 12178
+        },
+        {
+          "kind": "abs",
+          "original_token": "2609.29278",
+          "version": null,
+          "line": 203,
+          "char_start": 45244,
+          "char_end": 45276
+        }
+      ]
+    },
+    {
+      "arxiv_id": "2609.28609",
+      "first_line": 99,
+      "original_tokens": [
+        "2609.28609",
+        "2609.28609"
+      ],
+      "kinds": [
+        "abs"
+      ],
+      "versions_seen": [],
+      "occurrences": [
+        {
+          "kind": "abs",
+          "original_token": "2609.28609",
+          "version": null,
+          "line": 99,
+          "char_start": 14059,
+          "char_end": 14091
+        },
+        {
+          "kind": "abs",
+          "original_token": "2609.28609",
+          "version": null,
+          "line": 117,
+          "char_start": 18048,
+          "char_end": 18080
+        }
+      ]
+    },
+    {
+      "arxiv_id": "2609.30063",
+      "first_line": 99,
+      "original_tokens": [
+        "2609.30063",
+        "2609.30063"
+      ],
+      "kinds": [
+        "abs"
+      ],
+      "versions_seen": [],
+      "occurrences": [
+        {
+          "kind": "abs",
+          "original_token": "2609.30063",
+          "version": null,
+          "line": 99,
+          "char_start": 14118,
+          "char_end": 14150
+        },
+        {
+          "kind": "abs",
+          "original_token": "2609.30063",
+          "version": null,
+          "line": 119,
+          "char_start": 18919,
+          "char_end": 18951
+        }
+      ]
+    },
+    {
+      "arxiv_id": "2609.29109",
+      "first_line": 99,
+      "original_tokens": [
+        "2609.29109",
+        "2609.29109"
+      ],
+      "kinds": [
+        "abs"
+      ],
+      "versions_seen": [],
+      "occurrences": [
+        {
+          "kind": "abs",
+          "original_token": "2609.29109",
+          "version": null,
+          "line": 99,
+          "char_start": 14168,
+          "char_end": 14200
+        },
+        {
+          "kind": "abs",
+          "original_token": "2609.29109",
+          "version": null,
+          "line": 118,
+          "char_start": 18480,
+          "char_end": 18512
+        }
+      ]
+    },
+    {
+      "arxiv_id": "2609.29166",
+      "first_line": 99,
+      "original_tokens": [
+        "2609.29166",
+        "2609.29166"
+      ],
+      "kinds": [
+        "abs"
+      ],
+      "versions_seen": [],
+      "occurrences": [
+        {
+          "kind": "abs",
+          "original_token": "2609.29166",
+          "version": null,
+          "line": 99,
+          "char_start": 14379,
+          "char_end": 14411
+        },
+        {
+          "kind": "abs",
+          "original_token": "2609.29166",
+          "version": null,
+          "line": 190,
+          "char_start": 41343,
+          "char_end": 41375
+        }
+      ]
+    },
+    {
+      "arxiv_id": "2609.29000",
+      "first_line": 115,
+      "original_tokens": [
+        "2609.29000"
+      ],
+      "kinds": [
+        "abs"
+      ],
+      "versions_seen": [],
+      "occurrences": [
+        {
+          "kind": "abs",
+          "original_token": "2609.29000",
+          "version": null,
+          "line": 115,
+          "char_start": 17133,
+          "char_end": 17165
+        }
+      ]
+    },
+    {
+      "arxiv_id": "2609.28807",
+      "first_line": 116,
+      "original_tokens": [
+        "2609.28807"
+      ],
+      "kinds": [
+        "abs"
+      ],
+      "versions_seen": [],
+      "occurrences": [
+        {
+          "kind": "abs",
+          "original_token": "2609.28807",
+          "version": null,
+          "line": 116,
+          "char_start": 17640,
+          "char_end": 17672
+        }
+      ]
+    },
+    {
+      "arxiv_id": "2609.29060",
+      "first_line": 120,
+      "original_tokens": [
+        "2609.29060"
+      ],
+      "kinds": [
+        "abs"
+      ],
+      "versions_seen": [],
+      "occurrences": [
+        {
+          "kind": "abs",
+          "original_token": "2609.29060",
+          "version": null,
+          "line": 120,
+          "char_start": 19471,
+          "char_end": 19503
+        }
+      ]
+    },
+    {
+      "arxiv_id": "2609.29409",
+      "first_line": 121,
+      "original_tokens": [
+        "2609.29409"
+      ],
+      "kinds": [
+        "abs"
+      ],
+      "versions_seen": [],
+      "occurrences": [
+        {
+          "kind": "abs",
+          "original_token": "2609.29409",
+          "version": null,
+          "line": 121,
+          "char_start": 19922,
+          "char_end": 19954
+        }
+      ]
+    },
+    {
+      "arxiv_id": "2609.29951",
+      "first_line": 128,
+      "original_tokens": [
+        "2609.29951",
+        "2609.29951"
+      ],
+      "kinds": [
+        "abs"
+      ],
+      "versions_seen": [],
+      "occurrences": [
+        {
+          "kind": "abs",
+          "original_token": "2609.29951",
+          "version": null,
+          "line": 128,
+          "char_start": 21045,
+          "char_end": 21077
+        },
+        {
+          "kind": "abs",
+          "original_token": "2609.29951",
+          "version": null,
+          "line": 214,
+          "char_start": 48175,
+          "char_end": 48207
+        }
+      ]
+    },
+    {
+      "arxiv_id": "2609.30198",
+      "first_line": 129,
+      "original_tokens": [
+        "2609.30198",
+        "2609.30198"
+      ],
+      "kinds": [
+        "abs"
+      ],
+      "versions_seen": [],
+      "occurrences": [
+        {
+          "kind": "abs",
+          "original_token": "2609.30198",
+          "version": null,
+          "line": 129,
+          "char_start": 21569,
+          "char_end": 21601
+        },
+        {
+          "kind": "abs",
+          "original_token": "2609.30198",
+          "version": null,
+          "line": 236,
+          "char_start": 51393,
+          "char_end": 51425
+        }
+      ]
+    },
+    {
+      "arxiv_id": "2609.29350",
+      "first_line": 130,
+      "original_tokens": [
+        "2609.29350"
+      ],
+      "kinds": [
+        "abs"
+      ],
+      "versions_seen": [],
+      "occurrences": [
+        {
+          "kind": "abs",
+          "original_token": "2609.29350",
+          "version": null,
+          "line": 130,
+          "char_start": 22032,
+          "char_end": 22064
+        }
+      ]
+    },
+    {
+      "arxiv_id": "2609.29252",
+      "first_line": 131,
+      "original_tokens": [
+        "2609.29252"
+      ],
+      "kinds": [
+        "abs"
+      ],
+      "versions_seen": [],
+      "occurrences": [
+        {
+          "kind": "abs",
+          "original_token": "2609.29252",
+          "version": null,
+          "line": 131,
+          "char_start": 22498,
+          "char_end": 22530
+        }
+      ]
+    },
+    {
+      "arxiv_id": "2609.29555",
+      "first_line": 132,
+      "original_tokens": [
+        "2609.29555"
+      ],
+      "kinds": [
+        "abs"
+      ],
+      "versions_seen": [],
+      "occurrences": [
+        {
+          "kind": "abs",
+          "original_token": "2609.29555",
+          "version": null,
+          "line": 132,
+          "char_start": 22959,
+          "char_end": 22991
+        }
+      ]
+    },
+    {
+      "arxiv_id": "2609.28865",
+      "first_line": 133,
+      "original_tokens": [
+        "2609.28865"
+      ],
+      "kinds": [
+        "abs"
+      ],
+      "versions_seen": [],
+      "occurrences": [
+        {
+          "kind": "abs",
+          "original_token": "2609.28865",
+          "version": null,
+          "line": 133,
+          "char_start": 23406,
+          "char_end": 23438
+        }
+      ]
+    },
+    {
+      "arxiv_id": "2609.29505",
+      "first_line": 135,
+      "original_tokens": [
+        "2609.29505",
+        "2609.29505",
+        "2609.29505"
+      ],
+      "kinds": [
+        "abs"
+      ],
+      "versions_seen": [],
+      "occurrences": [
+        {
+          "kind": "abs",
+          "original_token": "2609.29505",
+          "version": null,
+          "line": 135,
+          "char_start": 24370,
+          "char_end": 24402
+        },
+        {
+          "kind": "abs",
+          "original_token": "2609.29505",
+          "version": null,
+          "line": 214,
+          "char_start": 48277,
+          "char_end": 48309
+        },
+        {
+          "kind": "abs",
+          "original_token": "2609.29505",
+          "version": null,
+          "line": 237,
+          "char_start": 51661,
+          "char_end": 51693
+        }
+      ]
+    },
+    {
+      "arxiv_id": "2609.28561",
+      "first_line": 136,
+      "original_tokens": [
+        "2609.28561"
+      ],
+      "kinds": [
+        "abs"
+      ],
+      "versions_seen": [],
+      "occurrences": [
+        {
+          "kind": "abs",
+          "original_token": "2609.28561",
+          "version": null,
+          "line": 136,
+          "char_start": 24814,
+          "char_end": 24846
+        }
+      ]
+    },
+    {
+      "arxiv_id": "2609.29437",
+      "first_line": 138,
+      "original_tokens": [
+        "2609.29437"
+      ],
+      "kinds": [
+        "abs"
+      ],
+      "versions_seen": [],
+      "occurrences": [
+        {
+          "kind": "abs",
+          "original_token": "2609.29437",
+          "version": null,
+          "line": 138,
+          "char_start": 25800,
+          "char_end": 25832
+        }
+      ]
+    },
+    {
+      "arxiv_id": "2609.27735",
+      "first_line": 139,
+      "original_tokens": [
+        "2609.27735"
+      ],
+      "kinds": [
+        "abs"
+      ],
+      "versions_seen": [],
+      "occurrences": [
+        {
+          "kind": "abs",
+          "original_token": "2609.27735",
+          "version": null,
+          "line": 139,
+          "char_start": 26247,
+          "char_end": 26279
+        }
+      ]
+    },
+    {
+      "arxiv_id": "2609.21102",
+      "first_line": 140,
+      "original_tokens": [
+        "2609.21102"
+      ],
+      "kinds": [
+        "abs"
+      ],
+      "versions_seen": [],
+      "occurrences": [
+        {
+          "kind": "abs",
+          "original_token": "2609.21102",
+          "version": null,
+          "line": 140,
+          "char_start": 26763,
+          "char_end": 26795
+        }
+      ]
+    },
+    {
+      "arxiv_id": "2609.29735",
+      "first_line": 148,
+      "original_tokens": [
+        "2609.29735"
+      ],
+      "kinds": [
+        "abs"
+      ],
+      "versions_seen": [],
+      "occurrences": [
+        {
+          "kind": "abs",
+          "original_token": "2609.29735",
+          "version": null,
+          "line": 148,
+          "char_start": 28342,
+          "char_end": 28374
+        }
+      ]
+    },
+    {
+      "arxiv_id": "2609.28798",
+      "first_line": 149,
+      "original_tokens": [
+        "2609.28798"
+      ],
+      "kinds": [
+        "abs"
+      ],
+      "versions_seen": [],
+      "occurrences": [
+        {
+          "kind": "abs",
+          "original_token": "2609.28798",
+          "version": null,
+          "line": 149,
+          "char_start": 28812,
+          "char_end": 28844
+        }
+      ]
+    },
+    {
+      "arxiv_id": "2609.29875",
+      "first_line": 150,
+      "original_tokens": [
+        "2609.29875",
+        "2609.29875"
+      ],
+      "kinds": [
+        "abs"
+      ],
+      "versions_seen": [],
+      "occurrences": [
+        {
+          "kind": "abs",
+          "original_token": "2609.29875",
+          "version": null,
+          "line": 150,
+          "char_start": 29283,
+          "char_end": 29315
+        },
+        {
+          "kind": "abs",
+          "original_token": "2609.29875",
+          "version": null,
+          "line": 214,
+          "char_start": 48334,
+          "char_end": 48366
+        }
+      ]
+    },
+    {
+      "arxiv_id": "2609.29045",
+      "first_line": 151,
+      "original_tokens": [
+        "2609.29045"
+      ],
+      "kinds": [
+        "abs"
+      ],
+      "versions_seen": [],
+      "occurrences": [
+        {
+          "kind": "abs",
+          "original_token": "2609.29045",
+          "version": null,
+          "line": 151,
+          "char_start": 29739,
+          "char_end": 29771
+        }
+      ]
+    },
+    {
+      "arxiv_id": "2603.27188",
+      "first_line": 152,
+      "original_tokens": [
+        "2603.27188"
+      ],
+      "kinds": [
+        "abs"
+      ],
+      "versions_seen": [],
+      "occurrences": [
+        {
+          "kind": "abs",
+          "original_token": "2603.27188",
+          "version": null,
+          "line": 152,
+          "char_start": 30182,
+          "char_end": 30214
+        }
+      ]
+    },
+    {
+      "arxiv_id": "2609.28575",
+      "first_line": 153,
+      "original_tokens": [
+        "2609.28575"
+      ],
+      "kinds": [
+        "abs"
+      ],
+      "versions_seen": [],
+      "occurrences": [
+        {
+          "kind": "abs",
+          "original_token": "2609.28575",
+          "version": null,
+          "line": 153,
+          "char_start": 30681,
+          "char_end": 30713
+        }
+      ]
+    },
+    {
+      "arxiv_id": "2609.29268",
+      "first_line": 154,
+      "original_tokens": [
+        "2609.29268"
+      ],
+      "kinds": [
+        "abs"
+      ],
+      "versions_seen": [],
+      "occurrences": [
+        {
+          "kind": "abs",
+          "original_token": "2609.29268",
+          "version": null,
+          "line": 154,
+          "char_start": 31128,
+          "char_end": 31160
+        }
+      ]
+    },
+    {
+      "arxiv_id": "2609.29812",
+      "first_line": 155,
+      "original_tokens": [
+        "2609.29812"
+      ],
+      "kinds": [
+        "abs"
+      ],
+      "versions_seen": [],
+      "occurrences": [
+        {
+          "kind": "abs",
+          "original_token": "2609.29812",
+          "version": null,
+          "line": 155,
+          "char_start": 31579,
+          "char_end": 31611
+        }
+      ]
+    },
+    {
+      "arxiv_id": "2609.29137",
+      "first_line": 161,
+      "original_tokens": [
+        "2609.29137v1",
+        "2609.29137v1"
+      ],
+      "kinds": [
+        "html"
+      ],
+      "versions_seen": [
+        "v1"
+      ],
+      "occurrences": [
+        {
+          "kind": "html",
+          "original_token": "2609.29137v1",
+          "version": "v1",
+          "line": 161,
+          "char_start": 32230,
+          "char_end": 32265
+        },
+        {
+          "kind": "html",
+          "original_token": "2609.29137v1",
+          "version": "v1",
+          "line": 212,
+          "char_start": 47493,
+          "char_end": 47528
+        }
+      ]
+    },
+    {
+      "arxiv_id": "2609.28726",
+      "first_line": 162,
+      "original_tokens": [
+        "2609.28726"
+      ],
+      "kinds": [
+        "abs"
+      ],
+      "versions_seen": [],
+      "occurrences": [
+        {
+          "kind": "abs",
+          "original_token": "2609.28726",
+          "version": null,
+          "line": 162,
+          "char_start": 32641,
+          "char_end": 32673
+        }
+      ]
+    },
+    {
+      "arxiv_id": "2609.29756",
+      "first_line": 163,
+      "original_tokens": [
+        "2609.29756"
+      ],
+      "kinds": [
+        "abs"
+      ],
+      "versions_seen": [],
+      "occurrences": [
+        {
+          "kind": "abs",
+          "original_token": "2609.29756",
+          "version": null,
+          "line": 163,
+          "char_start": 33047,
+          "char_end": 33079
+        }
+      ]
+    },
+    {
+      "arxiv_id": "2609.29532",
+      "first_line": 164,
+      "original_tokens": [
+        "2609.29532"
+      ],
+      "kinds": [
+        "abs"
+      ],
+      "versions_seen": [],
+      "occurrences": [
+        {
+          "kind": "abs",
+          "original_token": "2609.29532",
+          "version": null,
+          "line": 164,
+          "char_start": 33520,
+          "char_end": 33552
+        }
+      ]
+    },
+    {
+      "arxiv_id": "2609.28611",
+      "first_line": 165,
+      "original_tokens": [
+        "2609.28611"
+      ],
+      "kinds": [
+        "abs"
+      ],
+      "versions_seen": [],
+      "occurrences": [
+        {
+          "kind": "abs",
+          "original_token": "2609.28611",
+          "version": null,
+          "line": 165,
+          "char_start": 34037,
+          "char_end": 34069
+        }
+      ]
+    },
+    {
+      "arxiv_id": "2609.28625",
+      "first_line": 166,
+      "original_tokens": [
+        "2609.28625"
+      ],
+      "kinds": [
+        "abs"
+      ],
+      "versions_seen": [],
+      "occurrences": [
+        {
+          "kind": "abs",
+          "original_token": "2609.28625",
+          "version": null,
+          "line": 166,
+          "char_start": 34510,
+          "char_end": 34542
+        }
+      ]
+    },
+    {
+      "arxiv_id": "2609.28979",
+      "first_line": 167,
+      "original_tokens": [
+        "2609.28979"
+      ],
+      "kinds": [
+        "abs"
+      ],
+      "versions_seen": [],
+      "occurrences": [
+        {
+          "kind": "abs",
+          "original_token": "2609.28979",
+          "version": null,
+          "line": 167,
+          "char_start": 35006,
+          "char_end": 35038
+        }
+      ]
+    },
+    {
+      "arxiv_id": "2609.28999",
+      "first_line": 168,
+      "original_tokens": [
+        "2609.28999"
+      ],
+      "kinds": [
+        "abs"
+      ],
+      "versions_seen": [],
+      "occurrences": [
+        {
+          "kind": "abs",
+          "original_token": "2609.28999",
+          "version": null,
+          "line": 168,
+          "char_start": 35552,
+          "char_end": 35584
+        }
+      ]
+    },
+    {
+      "arxiv_id": "2609.28885",
+      "first_line": 174,
+      "original_tokens": [
+        "2609.28885v1",
+        "2609.28885v1"
+      ],
+      "kinds": [
+        "html"
+      ],
+      "versions_seen": [
+        "v1"
+      ],
+      "occurrences": [
+        {
+          "kind": "html",
+          "original_token": "2609.28885v1",
+          "version": "v1",
+          "line": 174,
+          "char_start": 36216,
+          "char_end": 36251
+        },
+        {
+          "kind": "html",
+          "original_token": "2609.28885v1",
+          "version": "v1",
+          "line": 210,
+          "char_start": 47262,
+          "char_end": 47297
+        }
+      ]
+    },
+    {
+      "arxiv_id": "2609.28823",
+      "first_line": 175,
+      "original_tokens": [
+        "2609.28823"
+      ],
+      "kinds": [
+        "abs"
+      ],
+      "versions_seen": [],
+      "occurrences": [
+        {
+          "kind": "abs",
+          "original_token": "2609.28823",
+          "version": null,
+          "line": 175,
+          "char_start": 36673,
+          "char_end": 36705
+        }
+      ]
+    },
+    {
+      "arxiv_id": "2609.29863",
+      "first_line": 176,
+      "original_tokens": [
+        "2609.29863"
+      ],
+      "kinds": [
+        "abs"
+      ],
+      "versions_seen": [],
+      "occurrences": [
+        {
+          "kind": "abs",
+          "original_token": "2609.29863",
+          "version": null,
+          "line": 176,
+          "char_start": 37156,
+          "char_end": 37188
+        }
+      ]
+    },
+    {
+      "arxiv_id": "2609.29171",
+      "first_line": 182,
+      "original_tokens": [
+        "2609.29171"
+      ],
+      "kinds": [
+        "abs"
+      ],
+      "versions_seen": [],
+      "occurrences": [
+        {
+          "kind": "abs",
+          "original_token": "2609.29171",
+          "version": null,
+          "line": 182,
+          "char_start": 37778,
+          "char_end": 37810
+        }
+      ]
+    },
+    {
+      "arxiv_id": "2609.30247",
+      "first_line": 184,
+      "original_tokens": [
+        "2609.30247"
+      ],
+      "kinds": [
+        "abs"
+      ],
+      "versions_seen": [],
+      "occurrences": [
+        {
+          "kind": "abs",
+          "original_token": "2609.30247",
+          "version": null,
+          "line": 184,
+          "char_start": 38725,
+          "char_end": 38757
+        }
+      ]
+    },
+    {
+      "arxiv_id": "2609.28811",
+      "first_line": 185,
+      "original_tokens": [
+        "2609.28811"
+      ],
+      "kinds": [
+        "abs"
+      ],
+      "versions_seen": [],
+      "occurrences": [
+        {
+          "kind": "abs",
+          "original_token": "2609.28811",
+          "version": null,
+          "line": 185,
+          "char_start": 39161,
+          "char_end": 39193
+        }
+      ]
+    },
+    {
+      "arxiv_id": "2609.30214",
+      "first_line": 186,
+      "original_tokens": [
+        "2609.30214"
+      ],
+      "kinds": [
+        "abs"
+      ],
+      "versions_seen": [],
+      "occurrences": [
+        {
+          "kind": "abs",
+          "original_token": "2609.30214",
+          "version": null,
+          "line": 186,
+          "char_start": 39618,
+          "char_end": 39650
+        }
+      ]
+    },
+    {
+      "arxiv_id": "2609.28920",
+      "first_line": 187,
+      "original_tokens": [
+        "2609.28920"
+      ],
+      "kinds": [
+        "abs"
+      ],
+      "versions_seen": [],
+      "occurrences": [
+        {
+          "kind": "abs",
+          "original_token": "2609.28920",
+          "version": null,
+          "line": 187,
+          "char_start": 40045,
+          "char_end": 40077
+        }
+      ]
+    },
+    {
+      "arxiv_id": "2609.29669",
+      "first_line": 188,
+      "original_tokens": [
+        "2609.29669"
+      ],
+      "kinds": [
+        "abs"
+      ],
+      "versions_seen": [],
+      "occurrences": [
+        {
+          "kind": "abs",
+          "original_token": "2609.29669",
+          "version": null,
+          "line": 188,
+          "char_start": 40477,
+          "char_end": 40509
+        }
+      ]
+    },
+    {
+      "arxiv_id": "2609.29204",
+      "first_line": 189,
+      "original_tokens": [
+        "2609.29204"
+      ],
+      "kinds": [
+        "abs"
+      ],
+      "versions_seen": [],
+      "occurrences": [
+        {
+          "kind": "abs",
+          "original_token": "2609.29204",
+          "version": null,
+          "line": 189,
+          "char_start": 40907,
+          "char_end": 40939
+        }
+      ]
+    },
+    {
+      "arxiv_id": "2609.29394",
+      "first_line": 191,
+      "original_tokens": [
+        "2609.29394"
+      ],
+      "kinds": [
+        "abs"
+      ],
+      "versions_seen": [],
+      "occurrences": [
+        {
+          "kind": "abs",
+          "original_token": "2609.29394",
+          "version": null,
+          "line": 191,
+          "char_start": 41774,
+          "char_end": 41806
+        }
+      ]
+    },
+    {
+      "arxiv_id": "2609.29382",
+      "first_line": 192,
+      "original_tokens": [
+        "2609.29382"
+      ],
+      "kinds": [
+        "abs"
+      ],
+      "versions_seen": [],
+      "occurrences": [
+        {
+          "kind": "abs",
+          "original_token": "2609.29382",
+          "version": null,
+          "line": 192,
+          "char_start": 42205,
+          "char_end": 42237
+        }
+      ]
+    },
+    {
+      "arxiv_id": "2609.30023",
+      "first_line": 193,
+      "original_tokens": [
+        "2609.30023"
+      ],
+      "kinds": [
+        "abs"
+      ],
+      "versions_seen": [],
+      "occurrences": [
+        {
+          "kind": "abs",
+          "original_token": "2609.30023",
+          "version": null,
+          "line": 193,
+          "char_start": 42664,
+          "char_end": 42696
+        }
+      ]
+    },
+    {
+      "arxiv_id": "2609.29822",
+      "first_line": 194,
+      "original_tokens": [
+        "2609.29822"
+      ],
+      "kinds": [
+        "abs"
+      ],
+      "versions_seen": [],
+      "occurrences": [
+        {
+          "kind": "abs",
+          "original_token": "2609.29822",
+          "version": null,
+          "line": 194,
+          "char_start": 43188,
+          "char_end": 43220
+        }
+      ]
+    },
+    {
+      "arxiv_id": "2606.13877",
+      "first_line": 195,
+      "original_tokens": [
+        "2606.13877"
+      ],
+      "kinds": [
+        "abs"
+      ],
+      "versions_seen": [],
+      "occurrences": [
+        {
+          "kind": "abs",
+          "original_token": "2606.13877",
+          "version": null,
+          "line": 195,
+          "char_start": 43663,
+          "char_end": 43695
+        }
+      ]
+    },
+    {
+      "arxiv_id": "2609.30192",
+      "first_line": 201,
+      "original_tokens": [
+        "2609.30192"
+      ],
+      "kinds": [
+        "abs"
+      ],
+      "versions_seen": [],
+      "occurrences": [
+        {
+          "kind": "abs",
+          "original_token": "2609.30192",
+          "version": null,
+          "line": 201,
+          "char_start": 44263,
+          "char_end": 44295
+        }
+      ]
+    },
+    {
+      "arxiv_id": "2609.28682",
+      "first_line": 202,
+      "original_tokens": [
+        "2609.28682"
+      ],
+      "kinds": [
+        "abs"
+      ],
+      "versions_seen": [],
+      "occurrences": [
+        {
+          "kind": "abs",
+          "original_token": "2609.28682",
+          "version": null,
+          "line": 202,
+          "char_start": 44769,
+          "char_end": 44801
+        }
+      ]
+    },
+    {
+      "arxiv_id": "2609.29530",
+      "first_line": 204,
+      "original_tokens": [
+        "2609.29530"
+      ],
+      "kinds": [
+        "abs"
+      ],
+      "versions_seen": [],
+      "occurrences": [
+        {
+          "kind": "abs",
+          "original_token": "2609.29530",
+          "version": null,
+          "line": 204,
+          "char_start": 45751,
+          "char_end": 45783
+        }
+      ]
+    },
+    {
+      "arxiv_id": "2609.29664",
+      "first_line": 205,
+      "original_tokens": [
+        "2609.29664"
+      ],
+      "kinds": [
+        "abs"
+      ],
+      "versions_seen": [],
+      "occurrences": [
+        {
+          "kind": "abs",
+          "original_token": "2609.29664",
+          "version": null,
+          "line": 205,
+          "char_start": 46167,
+          "char_end": 46199
+        }
+      ]
+    },
+    {
+      "arxiv_id": "2609.29496",
+      "first_line": 206,
+      "original_tokens": [
+        "2609.29496"
+      ],
+      "kinds": [
+        "abs"
+      ],
+      "versions_seen": [],
+      "occurrences": [
+        {
+          "kind": "abs",
+          "original_token": "2609.29496",
+          "version": null,
+          "line": 206,
+          "char_start": 46608,
+          "char_end": 46640
+        }
+      ]
+    },
+    {
+      "arxiv_id": "2608.06825",
+      "first_line": 224,
+      "original_tokens": [
+        "2608.06825"
+      ],
+      "kinds": [
+        "abs"
+      ],
+      "versions_seen": [],
+      "occurrences": [
+        {
+          "kind": "abs",
+          "original_token": "2608.06825",
+          "version": null,
+          "line": 224,
+          "char_start": 49170,
+          "char_end": 49202
+        }
+      ]
+    },
+    {
+      "arxiv_id": "2608.24098",
+      "first_line": 225,
+      "original_tokens": [
+        "2608.24098"
+      ],
+      "kinds": [
+        "abs"
+      ],
+      "versions_seen": [],
+      "occurrences": [
+        {
+          "kind": "abs",
+          "original_token": "2608.24098",
+          "version": null,
+          "line": 225,
+          "char_start": 49480,
+          "char_end": 49512
+        }
+      ]
+    },
+    {
+      "arxiv_id": "2608.25326",
+      "first_line": 226,
+      "original_tokens": [
+        "2608.25326"
+      ],
+      "kinds": [
+        "abs"
+      ],
+      "versions_seen": [],
+      "occurrences": [
+        {
+          "kind": "abs",
+          "original_token": "2608.25326",
+          "version": null,
+          "line": 226,
+          "char_start": 49750,
+          "char_end": 49782
+        }
+      ]
+    }
+  ],
+  "occurrences": [
+    {
+      "base_id": "2609.29988",
+      "original_token": "2609.29988v1",
+      "kind": "html",
+      "valid": true,
+      "invalid_reason": null,
+      "version": "v1",
+      "line": 3,
+      "char_start": 340,
+      "char_end": 375,
+      "url": "https://arxiv.org/html/2609.29988v1"
+    },
+    {
+      "base_id": "2609.30185",
+      "original_token": "2609.30185v1",
+      "kind": "html",
+      "valid": true,
+      "invalid_reason": null,
+      "version": "v1",
+      "line": 3,
+      "char_start": 409,
+      "char_end": 444,
+      "url": "https://arxiv.org/html/2609.30185v1"
+    },
+    {
+      "base_id": "2609.30264",
+      "original_token": "2609.30264v1",
+      "kind": "html",
+      "valid": true,
+      "invalid_reason": null,
+      "version": "v1",
+      "line": 3,
+      "char_start": 455,
+      "char_end": 490,
+      "url": "https://arxiv.org/html/2609.30264v1"
+    },
+    {
+      "base_id": "2609.30185",
+      "original_token": "2609.30185v1",
+      "kind": "html",
+      "valid": true,
+      "invalid_reason": null,
+      "version": "v1",
+      "line": 3,
+      "char_start": 731,
+      "char_end": 766,
+      "url": "https://arxiv.org/html/2609.30185v1"
+    },
+    {
+      "base_id": "2609.29546",
+      "original_token": "2609.29546",
+      "kind": "abs",
+      "valid": true,
+      "invalid_reason": null,
+      "version": null,
+      "line": 3,
+      "char_start": 776,
+      "char_end": 808,
+      "url": "https://arxiv.org/abs/2609.29546"
+    },
+    {
+      "base_id": "2609.29499",
+      "original_token": "2609.29499v1",
+      "kind": "html",
+      "valid": true,
+      "invalid_reason": null,
+      "version": "v1",
+      "line": 3,
+      "char_start": 841,
+      "char_end": 876,
+      "url": "https://arxiv.org/html/2609.29499v1"
+    },
+    {
+      "base_id": "2609.29988",
+      "original_token": "2609.29988v1",
+      "kind": "html",
+      "valid": true,
+      "invalid_reason": null,
+      "version": "v1",
+      "line": 25,
+      "char_start": 3711,
+      "char_end": 3746,
+      "url": "https://arxiv.org/html/2609.29988v1"
+    },
+    {
+      "base_id": "2609.29988",
+      "original_token": "2609.29988v1",
+      "kind": "html",
+      "valid": true,
+      "invalid_reason": null,
+      "version": "v1",
+      "line": 25,
+      "char_start": 3902,
+      "char_end": 3937,
+      "url": "https://arxiv.org/html/2609.29988v1"
+    },
+    {
+      "base_id": "2609.29988",
+      "original_token": "2609.29988v1",
+      "kind": "html",
+      "valid": true,
+      "invalid_reason": null,
+      "version": "v1",
+      "line": 27,
+      "char_start": 4236,
+      "char_end": 4271,
+      "url": "https://arxiv.org/html/2609.29988v1"
+    },
+    {
+      "base_id": "2609.29988",
+      "original_token": "2609.29988v1",
+      "kind": "html",
+      "valid": true,
+      "invalid_reason": null,
+      "version": "v1",
+      "line": 27,
+      "char_start": 4592,
+      "char_end": 4627,
+      "url": "https://arxiv.org/html/2609.29988v1"
+    },
+    {
+      "base_id": "2609.30185",
+      "original_token": "2609.30185v1",
+      "kind": "html",
+      "valid": true,
+      "invalid_reason": null,
+      "version": "v1",
+      "line": 31,
+      "char_start": 4911,
+      "char_end": 4946,
+      "url": "https://arxiv.org/html/2609.30185v1"
+    },
+    {
+      "base_id": "2609.30185",
+      "original_token": "2609.30185v1",
+      "kind": "html",
+      "valid": true,
+      "invalid_reason": null,
+      "version": "v1",
+      "line": 35,
+      "char_start": 5261,
+      "char_end": 5296,
+      "url": "https://arxiv.org/html/2609.30185v1"
+    },
+    {
+      "base_id": "2609.30185",
+      "original_token": "2609.30185v1",
+      "kind": "html",
+      "valid": true,
+      "invalid_reason": null,
+      "version": "v1",
+      "line": 37,
+      "char_start": 5534,
+      "char_end": 5569,
+      "url": "https://arxiv.org/html/2609.30185v1"
+    },
+    {
+      "base_id": "2609.30185",
+      "original_token": "2609.30185v1",
+      "kind": "html",
+      "valid": true,
+      "invalid_reason": null,
+      "version": "v1",
+      "line": 37,
+      "char_start": 5893,
+      "char_end": 5928,
+      "url": "https://arxiv.org/html/2609.30185v1"
+    },
+    {
+      "base_id": "2609.28782",
+      "original_token": "2609.28782v1",
+      "kind": "html",
+      "valid": true,
+      "invalid_reason": null,
+      "version": "v1",
+      "line": 43,
+      "char_start": 6611,
+      "char_end": 6646,
+      "url": "https://arxiv.org/html/2609.28782v1"
+    },
+    {
+      "base_id": "2609.28782",
+      "original_token": "2609.28782v1",
+      "kind": "html",
+      "valid": true,
+      "invalid_reason": null,
+      "version": "v1",
+      "line": 43,
+      "char_start": 6866,
+      "char_end": 6901,
+      "url": "https://arxiv.org/html/2609.28782v1"
+    },
+    {
+      "base_id": "2609.28782",
+      "original_token": "2609.28782v1",
+      "kind": "html",
+      "valid": true,
+      "invalid_reason": null,
+      "version": "v1",
+      "line": 45,
+      "char_start": 7140,
+      "char_end": 7175,
+      "url": "https://arxiv.org/html/2609.28782v1"
+    },
+    {
+      "base_id": "2609.29499",
+      "original_token": "2609.29499v1",
+      "kind": "html",
+      "valid": true,
+      "invalid_reason": null,
+      "version": "v1",
+      "line": 49,
+      "char_start": 7740,
+      "char_end": 7775,
+      "url": "https://arxiv.org/html/2609.29499v1"
+    },
+    {
+      "base_id": "2609.29499",
+      "original_token": "2609.29499v1",
+      "kind": "html",
+      "valid": true,
+      "invalid_reason": null,
+      "version": "v1",
+      "line": 49,
+      "char_start": 7938,
+      "char_end": 7973,
+      "url": "https://arxiv.org/html/2609.29499v1"
+    },
+    {
+      "base_id": "2609.29551",
+      "original_token": "2609.29551v1",
+      "kind": "html",
+      "valid": true,
+      "invalid_reason": null,
+      "version": "v1",
+      "line": 59,
+      "char_start": 8640,
+      "char_end": 8675,
+      "url": "https://arxiv.org/html/2609.29551v1"
+    },
+    {
+      "base_id": "2609.29551",
+      "original_token": "2609.29551v1",
+      "kind": "html",
+      "valid": true,
+      "invalid_reason": null,
+      "version": "v1",
+      "line": 59,
+      "char_start": 8870,
+      "char_end": 8905,
+      "url": "https://arxiv.org/html/2609.29551v1"
+    },
+    {
+      "base_id": "2609.30264",
+      "original_token": "2609.30264v1",
+      "kind": "html",
+      "valid": true,
+      "invalid_reason": null,
+      "version": "v1",
+      "line": 65,
+      "char_start": 9453,
+      "char_end": 9488,
+      "url": "https://arxiv.org/html/2609.30264v1"
+    },
+    {
+      "base_id": "2609.30264",
+      "original_token": "2609.30264v1",
+      "kind": "html",
+      "valid": true,
+      "invalid_reason": null,
+      "version": "v1",
+      "line": 65,
+      "char_start": 9731,
+      "char_end": 9766,
+      "url": "https://arxiv.org/html/2609.30264v1"
+    },
+    {
+      "base_id": "2609.29988",
+      "original_token": "2609.29988v1",
+      "kind": "html",
+      "valid": true,
+      "invalid_reason": null,
+      "version": "v1",
+      "line": 75,
+      "char_start": 10313,
+      "char_end": 10348,
+      "url": "https://arxiv.org/html/2609.29988v1"
+    },
+    {
+      "base_id": "2609.30185",
+      "original_token": "2609.30185v1",
+      "kind": "html",
+      "valid": true,
+      "invalid_reason": null,
+      "version": "v1",
+      "line": 76,
+      "char_start": 10578,
+      "char_end": 10613,
+      "url": "https://arxiv.org/html/2609.30185v1"
+    },
+    {
+      "base_id": "2609.28782",
+      "original_token": "2609.28782v1",
+      "kind": "html",
+      "valid": true,
+      "invalid_reason": null,
+      "version": "v1",
+      "line": 77,
+      "char_start": 10865,
+      "char_end": 10900,
+      "url": "https://arxiv.org/html/2609.28782v1"
+    },
+    {
+      "base_id": "2609.29551",
+      "original_token": "2609.29551v1",
+      "kind": "html",
+      "valid": true,
+      "invalid_reason": null,
+      "version": "v1",
+      "line": 78,
+      "char_start": 11136,
+      "char_end": 11171,
+      "url": "https://arxiv.org/html/2609.29551v1"
+    },
+    {
+      "base_id": "2609.29499",
+      "original_token": "2609.29499v1",
+      "kind": "html",
+      "valid": true,
+      "invalid_reason": null,
+      "version": "v1",
+      "line": 79,
+      "char_start": 11390,
+      "char_end": 11425,
+      "url": "https://arxiv.org/html/2609.29499v1"
+    },
+    {
+      "base_id": "2609.29144",
+      "original_token": "2609.29144v1",
+      "kind": "html",
+      "valid": true,
+      "invalid_reason": null,
+      "version": "v1",
+      "line": 80,
+      "char_start": 11639,
+      "char_end": 11674,
+      "url": "https://arxiv.org/html/2609.29144v1"
+    },
+    {
+      "base_id": "2609.29545",
+      "original_token": "2609.29545v1",
+      "kind": "html",
+      "valid": true,
+      "invalid_reason": null,
+      "version": "v1",
+      "line": 81,
+      "char_start": 11874,
+      "char_end": 11909,
+      "url": "https://arxiv.org/html/2609.29545v1"
+    },
+    {
+      "base_id": "2609.29278",
+      "original_token": "2609.29278",
+      "kind": "abs",
+      "valid": true,
+      "invalid_reason": null,
+      "version": null,
+      "line": 82,
+      "char_start": 12146,
+      "char_end": 12178,
+      "url": "https://arxiv.org/abs/2609.29278"
+    },
+    {
+      "base_id": "2609.30264",
+      "original_token": "2609.30264v1",
+      "kind": "html",
+      "valid": true,
+      "invalid_reason": null,
+      "version": "v1",
+      "line": 90,
+      "char_start": 13466,
+      "char_end": 13501,
+      "url": "https://arxiv.org/html/2609.30264v1"
+    },
+    {
+      "base_id": "2609.29499",
+      "original_token": "2609.29499v1",
+      "kind": "html",
+      "valid": true,
+      "invalid_reason": null,
+      "version": "v1",
+      "line": 90,
+      "char_start": 13511,
+      "char_end": 13546,
+      "url": "https://arxiv.org/html/2609.29499v1"
+    },
+    {
+      "base_id": "2609.30185",
+      "original_token": "2609.30185v1",
+      "kind": "html",
+      "valid": true,
+      "invalid_reason": null,
+      "version": "v1",
+      "line": 90,
+      "char_start": 13560,
+      "char_end": 13595,
+      "url": "https://arxiv.org/html/2609.30185v1"
+    },
+    {
+      "base_id": "2609.29988",
+      "original_token": "2609.29988",
+      "kind": "abs",
+      "valid": true,
+      "invalid_reason": null,
+      "version": null,
+      "line": 99,
+      "char_start": 14014,
+      "char_end": 14046,
+      "url": "https://arxiv.org/abs/2609.29988"
+    },
+    {
+      "base_id": "2609.28609",
+      "original_token": "2609.28609",
+      "kind": "abs",
+      "valid": true,
+      "invalid_reason": null,
+      "version": null,
+      "line": 99,
+      "char_start": 14059,
+      "char_end": 14091,
+      "url": "https://arxiv.org/abs/2609.28609"
+    },
+    {
+      "base_id": "2609.30063",
+      "original_token": "2609.30063",
+      "kind": "abs",
+      "valid": true,
+      "invalid_reason": null,
+      "version": null,
+      "line": 99,
+      "char_start": 14118,
+      "char_end": 14150,
+      "url": "https://arxiv.org/abs/2609.30063"
+    },
+    {
+      "base_id": "2609.29109",
+      "original_token": "2609.29109",
+      "kind": "abs",
+      "valid": true,
+      "invalid_reason": null,
+      "version": null,
+      "line": 99,
+      "char_start": 14168,
+      "char_end": 14200,
+      "url": "https://arxiv.org/abs/2609.29109"
+    },
+    {
+      "base_id": "2609.29545",
+      "original_token": "2609.29545",
+      "kind": "abs",
+      "valid": true,
+      "invalid_reason": null,
+      "version": null,
+      "line": 99,
+      "char_start": 14212,
+      "char_end": 14244,
+      "url": "https://arxiv.org/abs/2609.29545"
+    },
+    {
+      "base_id": "2609.29166",
+      "original_token": "2609.29166",
+      "kind": "abs",
+      "valid": true,
+      "invalid_reason": null,
+      "version": null,
+      "line": 99,
+      "char_start": 14379,
+      "char_end": 14411,
+      "url": "https://arxiv.org/abs/2609.29166"
+    },
+    {
+      "base_id": "2609.29988",
+      "original_token": "2609.29988v1",
+      "kind": "html",
+      "valid": true,
+      "invalid_reason": null,
+      "version": "v1",
+      "line": 112,
+      "char_start": 15607,
+      "char_end": 15642,
+      "url": "https://arxiv.org/html/2609.29988v1"
+    },
+    {
+      "base_id": "2609.30185",
+      "original_token": "2609.30185v1",
+      "kind": "html",
+      "valid": true,
+      "invalid_reason": null,
+      "version": "v1",
+      "line": 113,
+      "char_start": 16109,
+      "char_end": 16144,
+      "url": "https://arxiv.org/html/2609.30185v1"
+    },
+    {
+      "base_id": "2609.28782",
+      "original_token": "2609.28782v1",
+      "kind": "html",
+      "valid": true,
+      "invalid_reason": null,
+      "version": "v1",
+      "line": 114,
+      "char_start": 16631,
+      "char_end": 16666,
+      "url": "https://arxiv.org/html/2609.28782v1"
+    },
+    {
+      "base_id": "2609.29000",
+      "original_token": "2609.29000",
+      "kind": "abs",
+      "valid": true,
+      "invalid_reason": null,
+      "version": null,
+      "line": 115,
+      "char_start": 17133,
+      "char_end": 17165,
+      "url": "https://arxiv.org/abs/2609.29000"
+    },
+    {
+      "base_id": "2609.28807",
+      "original_token": "2609.28807",
+      "kind": "abs",
+      "valid": true,
+      "invalid_reason": null,
+      "version": null,
+      "line": 116,
+      "char_start": 17640,
+      "char_end": 17672,
+      "url": "https://arxiv.org/abs/2609.28807"
+    },
+    {
+      "base_id": "2609.28609",
+      "original_token": "2609.28609",
+      "kind": "abs",
+      "valid": true,
+      "invalid_reason": null,
+      "version": null,
+      "line": 117,
+      "char_start": 18048,
+      "char_end": 18080,
+      "url": "https://arxiv.org/abs/2609.28609"
+    },
+    {
+      "base_id": "2609.29109",
+      "original_token": "2609.29109",
+      "kind": "abs",
+      "valid": true,
+      "invalid_reason": null,
+      "version": null,
+      "line": 118,
+      "char_start": 18480,
+      "char_end": 18512,
+      "url": "https://arxiv.org/abs/2609.29109"
+    },
+    {
+      "base_id": "2609.30063",
+      "original_token": "2609.30063",
+      "kind": "abs",
+      "valid": true,
+      "invalid_reason": null,
+      "version": null,
+      "line": 119,
+      "char_start": 18919,
+      "char_end": 18951,
+      "url": "https://arxiv.org/abs/2609.30063"
+    },
+    {
+      "base_id": "2609.29060",
+      "original_token": "2609.29060",
+      "kind": "abs",
+      "valid": true,
+      "invalid_reason": null,
+      "version": null,
+      "line": 120,
+      "char_start": 19471,
+      "char_end": 19503,
+      "url": "https://arxiv.org/abs/2609.29060"
+    },
+    {
+      "base_id": "2609.29409",
+      "original_token": "2609.29409",
+      "kind": "abs",
+      "valid": true,
+      "invalid_reason": null,
+      "version": null,
+      "line": 121,
+      "char_start": 19922,
+      "char_end": 19954,
+      "url": "https://arxiv.org/abs/2609.29409"
+    },
+    {
+      "base_id": "2609.29551",
+      "original_token": "2609.29551v1",
+      "kind": "html",
+      "valid": true,
+      "invalid_reason": null,
+      "version": "v1",
+      "line": 127,
+      "char_start": 20590,
+      "char_end": 20625,
+      "url": "https://arxiv.org/html/2609.29551v1"
+    },
+    {
+      "base_id": "2609.29951",
+      "original_token": "2609.29951",
+      "kind": "abs",
+      "valid": true,
+      "invalid_reason": null,
+      "version": null,
+      "line": 128,
+      "char_start": 21045,
+      "char_end": 21077,
+      "url": "https://arxiv.org/abs/2609.29951"
+    },
+    {
+      "base_id": "2609.30198",
+      "original_token": "2609.30198",
+      "kind": "abs",
+      "valid": true,
+      "invalid_reason": null,
+      "version": null,
+      "line": 129,
+      "char_start": 21569,
+      "char_end": 21601,
+      "url": "https://arxiv.org/abs/2609.30198"
+    },
+    {
+      "base_id": "2609.29350",
+      "original_token": "2609.29350",
+      "kind": "abs",
+      "valid": true,
+      "invalid_reason": null,
+      "version": null,
+      "line": 130,
+      "char_start": 22032,
+      "char_end": 22064,
+      "url": "https://arxiv.org/abs/2609.29350"
+    },
+    {
+      "base_id": "2609.29252",
+      "original_token": "2609.29252",
+      "kind": "abs",
+      "valid": true,
+      "invalid_reason": null,
+      "version": null,
+      "line": 131,
+      "char_start": 22498,
+      "char_end": 22530,
+      "url": "https://arxiv.org/abs/2609.29252"
+    },
+    {
+      "base_id": "2609.29555",
+      "original_token": "2609.29555",
+      "kind": "abs",
+      "valid": true,
+      "invalid_reason": null,
+      "version": null,
+      "line": 132,
+      "char_start": 22959,
+      "char_end": 22991,
+      "url": "https://arxiv.org/abs/2609.29555"
+    },
+    {
+      "base_id": "2609.28865",
+      "original_token": "2609.28865",
+      "kind": "abs",
+      "valid": true,
+      "invalid_reason": null,
+      "version": null,
+      "line": 133,
+      "char_start": 23406,
+      "char_end": 23438,
+      "url": "https://arxiv.org/abs/2609.28865"
+    },
+    {
+      "base_id": "2609.29499",
+      "original_token": "2609.29499v1",
+      "kind": "html",
+      "valid": true,
+      "invalid_reason": null,
+      "version": "v1",
+      "line": 134,
+      "char_start": 23860,
+      "char_end": 23895,
+      "url": "https://arxiv.org/html/2609.29499v1"
+    },
+    {
+      "base_id": "2609.29505",
+      "original_token": "2609.29505",
+      "kind": "abs",
+      "valid": true,
+      "invalid_reason": null,
+      "version": null,
+      "line": 135,
+      "char_start": 24370,
+      "char_end": 24402,
+      "url": "https://arxiv.org/abs/2609.29505"
+    },
+    {
+      "base_id": "2609.28561",
+      "original_token": "2609.28561",
+      "kind": "abs",
+      "valid": true,
+      "invalid_reason": null,
+      "version": null,
+      "line": 136,
+      "char_start": 24814,
+      "char_end": 24846,
+      "url": "https://arxiv.org/abs/2609.28561"
+    },
+    {
+      "base_id": "2609.29546",
+      "original_token": "2609.29546",
+      "kind": "abs",
+      "valid": true,
+      "invalid_reason": null,
+      "version": null,
+      "line": 137,
+      "char_start": 25346,
+      "char_end": 25378,
+      "url": "https://arxiv.org/abs/2609.29546"
+    },
+    {
+      "base_id": "2609.29437",
+      "original_token": "2609.29437",
+      "kind": "abs",
+      "valid": true,
+      "invalid_reason": null,
+      "version": null,
+      "line": 138,
+      "char_start": 25800,
+      "char_end": 25832,
+      "url": "https://arxiv.org/abs/2609.29437"
+    },
+    {
+      "base_id": "2609.27735",
+      "original_token": "2609.27735",
+      "kind": "abs",
+      "valid": true,
+      "invalid_reason": null,
+      "version": null,
+      "line": 139,
+      "char_start": 26247,
+      "char_end": 26279,
+      "url": "https://arxiv.org/abs/2609.27735"
+    },
+    {
+      "base_id": "2609.21102",
+      "original_token": "2609.21102",
+      "kind": "abs",
+      "valid": true,
+      "invalid_reason": null,
+      "version": null,
+      "line": 140,
+      "char_start": 26763,
+      "char_end": 26795,
+      "url": "https://arxiv.org/abs/2609.21102"
+    },
+    {
+      "base_id": "2609.29144",
+      "original_token": "2609.29144v1",
+      "kind": "html",
+      "valid": true,
+      "invalid_reason": null,
+      "version": "v1",
+      "line": 146,
+      "char_start": 27395,
+      "char_end": 27430,
+      "url": "https://arxiv.org/html/2609.29144v1"
+    },
+    {
+      "base_id": "2609.29545",
+      "original_token": "2609.29545v1",
+      "kind": "html",
+      "valid": true,
+      "invalid_reason": null,
+      "version": "v1",
+      "line": 147,
+      "char_start": 27841,
+      "char_end": 27876,
+      "url": "https://arxiv.org/html/2609.29545v1"
+    },
+    {
+      "base_id": "2609.29735",
+      "original_token": "2609.29735",
+      "kind": "abs",
+      "valid": true,
+      "invalid_reason": null,
+      "version": null,
+      "line": 148,
+      "char_start": 28342,
+      "char_end": 28374,
+      "url": "https://arxiv.org/abs/2609.29735"
+    },
+    {
+      "base_id": "2609.28798",
+      "original_token": "2609.28798",
+      "kind": "abs",
+      "valid": true,
+      "invalid_reason": null,
+      "version": null,
+      "line": 149,
+      "char_start": 28812,
+      "char_end": 28844,
+      "url": "https://arxiv.org/abs/2609.28798"
+    },
+    {
+      "base_id": "2609.29875",
+      "original_token": "2609.29875",
+      "kind": "abs",
+      "valid": true,
+      "invalid_reason": null,
+      "version": null,
+      "line": 150,
+      "char_start": 29283,
+      "char_end": 29315,
+      "url": "https://arxiv.org/abs/2609.29875"
+    },
+    {
+      "base_id": "2609.29045",
+      "original_token": "2609.29045",
+      "kind": "abs",
+      "valid": true,
+      "invalid_reason": null,
+      "version": null,
+      "line": 151,
+      "char_start": 29739,
+      "char_end": 29771,
+      "url": "https://arxiv.org/abs/2609.29045"
+    },
+    {
+      "base_id": "2603.27188",
+      "original_token": "2603.27188",
+      "kind": "abs",
+      "valid": true,
+      "invalid_reason": null,
+      "version": null,
+      "line": 152,
+      "char_start": 30182,
+      "char_end": 30214,
+      "url": "https://arxiv.org/abs/2603.27188"
+    },
+    {
+      "base_id": "2609.28575",
+      "original_token": "2609.28575",
+      "kind": "abs",
+      "valid": true,
+      "invalid_reason": null,
+      "version": null,
+      "line": 153,
+      "char_start": 30681,
+      "char_end": 30713,
+      "url": "https://arxiv.org/abs/2609.28575"
+    },
+    {
+      "base_id": "2609.29268",
+      "original_token": "2609.29268",
+      "kind": "abs",
+      "valid": true,
+      "invalid_reason": null,
+      "version": null,
+      "line": 154,
+      "char_start": 31128,
+      "char_end": 31160,
+      "url": "https://arxiv.org/abs/2609.29268"
+    },
+    {
+      "base_id": "2609.29812",
+      "original_token": "2609.29812",
+      "kind": "abs",
+      "valid": true,
+      "invalid_reason": null,
+      "version": null,
+      "line": 155,
+      "char_start": 31579,
+      "char_end": 31611,
+      "url": "https://arxiv.org/abs/2609.29812"
+    },
+    {
+      "base_id": "2609.29137",
+      "original_token": "2609.29137v1",
+      "kind": "html",
+      "valid": true,
+      "invalid_reason": null,
+      "version": "v1",
+      "line": 161,
+      "char_start": 32230,
+      "char_end": 32265,
+      "url": "https://arxiv.org/html/2609.29137v1"
+    },
+    {
+      "base_id": "2609.28726",
+      "original_token": "2609.28726",
+      "kind": "abs",
+      "valid": true,
+      "invalid_reason": null,
+      "version": null,
+      "line": 162,
+      "char_start": 32641,
+      "char_end": 32673,
+      "url": "https://arxiv.org/abs/2609.28726"
+    },
+    {
+      "base_id": "2609.29756",
+      "original_token": "2609.29756",
+      "kind": "abs",
+      "valid": true,
+      "invalid_reason": null,
+      "version": null,
+      "line": 163,
+      "char_start": 33047,
+      "char_end": 33079,
+      "url": "https://arxiv.org/abs/2609.29756"
+    },
+    {
+      "base_id": "2609.29532",
+      "original_token": "2609.29532",
+      "kind": "abs",
+      "valid": true,
+      "invalid_reason": null,
+      "version": null,
+      "line": 164,
+      "char_start": 33520,
+      "char_end": 33552,
+      "url": "https://arxiv.org/abs/2609.29532"
+    },
+    {
+      "base_id": "2609.28611",
+      "original_token": "2609.28611",
+      "kind": "abs",
+      "valid": true,
+      "invalid_reason": null,
+      "version": null,
+      "line": 165,
+      "char_start": 34037,
+      "char_end": 34069,
+      "url": "https://arxiv.org/abs/2609.28611"
+    },
+    {
+      "base_id": "2609.28625",
+      "original_token": "2609.28625",
+      "kind": "abs",
+      "valid": true,
+      "invalid_reason": null,
+      "version": null,
+      "line": 166,
+      "char_start": 34510,
+      "char_end": 34542,
+      "url": "https://arxiv.org/abs/2609.28625"
+    },
+    {
+      "base_id": "2609.28979",
+      "original_token": "2609.28979",
+      "kind": "abs",
+      "valid": true,
+      "invalid_reason": null,
+      "version": null,
+      "line": 167,
+      "char_start": 35006,
+      "char_end": 35038,
+      "url": "https://arxiv.org/abs/2609.28979"
+    },
+    {
+      "base_id": "2609.28999",
+      "original_token": "2609.28999",
+      "kind": "abs",
+      "valid": true,
+      "invalid_reason": null,
+      "version": null,
+      "line": 168,
+      "char_start": 35552,
+      "char_end": 35584,
+      "url": "https://arxiv.org/abs/2609.28999"
+    },
+    {
+      "base_id": "2609.28885",
+      "original_token": "2609.28885v1",
+      "kind": "html",
+      "valid": true,
+      "invalid_reason": null,
+      "version": "v1",
+      "line": 174,
+      "char_start": 36216,
+      "char_end": 36251,
+      "url": "https://arxiv.org/html/2609.28885v1"
+    },
+    {
+      "base_id": "2609.28823",
+      "original_token": "2609.28823",
+      "kind": "abs",
+      "valid": true,
+      "invalid_reason": null,
+      "version": null,
+      "line": 175,
+      "char_start": 36673,
+      "char_end": 36705,
+      "url": "https://arxiv.org/abs/2609.28823"
+    },
+    {
+      "base_id": "2609.29863",
+      "original_token": "2609.29863",
+      "kind": "abs",
+      "valid": true,
+      "invalid_reason": null,
+      "version": null,
+      "line": 176,
+      "char_start": 37156,
+      "char_end": 37188,
+      "url": "https://arxiv.org/abs/2609.29863"
+    },
+    {
+      "base_id": "2609.29171",
+      "original_token": "2609.29171",
+      "kind": "abs",
+      "valid": true,
+      "invalid_reason": null,
+      "version": null,
+      "line": 182,
+      "char_start": 37778,
+      "char_end": 37810,
+      "url": "https://arxiv.org/abs/2609.29171"
+    },
+    {
+      "base_id": "2609.30264",
+      "original_token": "2609.30264v1",
+      "kind": "html",
+      "valid": true,
+      "invalid_reason": null,
+      "version": "v1",
+      "line": 183,
+      "char_start": 38279,
+      "char_end": 38314,
+      "url": "https://arxiv.org/html/2609.30264v1"
+    },
+    {
+      "base_id": "2609.30247",
+      "original_token": "2609.30247",
+      "kind": "abs",
+      "valid": true,
+      "invalid_reason": null,
+      "version": null,
+      "line": 184,
+      "char_start": 38725,
+      "char_end": 38757,
+      "url": "https://arxiv.org/abs/2609.30247"
+    },
+    {
+      "base_id": "2609.28811",
+      "original_token": "2609.28811",
+      "kind": "abs",
+      "valid": true,
+      "invalid_reason": null,
+      "version": null,
+      "line": 185,
+      "char_start": 39161,
+      "char_end": 39193,
+      "url": "https://arxiv.org/abs/2609.28811"
+    },
+    {
+      "base_id": "2609.30214",
+      "original_token": "2609.30214",
+      "kind": "abs",
+      "valid": true,
+      "invalid_reason": null,
+      "version": null,
+      "line": 186,
+      "char_start": 39618,
+      "char_end": 39650,
+      "url": "https://arxiv.org/abs/2609.30214"
+    },
+    {
+      "base_id": "2609.28920",
+      "original_token": "2609.28920",
+      "kind": "abs",
+      "valid": true,
+      "invalid_reason": null,
+      "version": null,
+      "line": 187,
+      "char_start": 40045,
+      "char_end": 40077,
+      "url": "https://arxiv.org/abs/2609.28920"
+    },
+    {
+      "base_id": "2609.29669",
+      "original_token": "2609.29669",
+      "kind": "abs",
+      "valid": true,
+      "invalid_reason": null,
+      "version": null,
+      "line": 188,
+      "char_start": 40477,
+      "char_end": 40509,
+      "url": "https://arxiv.org/abs/2609.29669"
+    },
+    {
+      "base_id": "2609.29204",
+      "original_token": "2609.29204",
+      "kind": "abs",
+      "valid": true,
+      "invalid_reason": null,
+      "version": null,
+      "line": 189,
+      "char_start": 40907,
+      "char_end": 40939,
+      "url": "https://arxiv.org/abs/2609.29204"
+    },
+    {
+      "base_id": "2609.29166",
+      "original_token": "2609.29166",
+      "kind": "abs",
+      "valid": true,
+      "invalid_reason": null,
+      "version": null,
+      "line": 190,
+      "char_start": 41343,
+      "char_end": 41375,
+      "url": "https://arxiv.org/abs/2609.29166"
+    },
+    {
+      "base_id": "2609.29394",
+      "original_token": "2609.29394",
+      "kind": "abs",
+      "valid": true,
+      "invalid_reason": null,
+      "version": null,
+      "line": 191,
+      "char_start": 41774,
+      "char_end": 41806,
+      "url": "https://arxiv.org/abs/2609.29394"
+    },
+    {
+      "base_id": "2609.29382",
+      "original_token": "2609.29382",
+      "kind": "abs",
+      "valid": true,
+      "invalid_reason": null,
+      "version": null,
+      "line": 192,
+      "char_start": 42205,
+      "char_end": 42237,
+      "url": "https://arxiv.org/abs/2609.29382"
+    },
+    {
+      "base_id": "2609.30023",
+      "original_token": "2609.30023",
+      "kind": "abs",
+      "valid": true,
+      "invalid_reason": null,
+      "version": null,
+      "line": 193,
+      "char_start": 42664,
+      "char_end": 42696,
+      "url": "https://arxiv.org/abs/2609.30023"
+    },
+    {
+      "base_id": "2609.29822",
+      "original_token": "2609.29822",
+      "kind": "abs",
+      "valid": true,
+      "invalid_reason": null,
+      "version": null,
+      "line": 194,
+      "char_start": 43188,
+      "char_end": 43220,
+      "url": "https://arxiv.org/abs/2609.29822"
+    },
+    {
+      "base_id": "2606.13877",
+      "original_token": "2606.13877",
+      "kind": "abs",
+      "valid": true,
+      "invalid_reason": null,
+      "version": null,
+      "line": 195,
+      "char_start": 43663,
+      "char_end": 43695,
+      "url": "https://arxiv.org/abs/2606.13877"
+    },
+    {
+      "base_id": "2609.30192",
+      "original_token": "2609.30192",
+      "kind": "abs",
+      "valid": true,
+      "invalid_reason": null,
+      "version": null,
+      "line": 201,
+      "char_start": 44263,
+      "char_end": 44295,
+      "url": "https://arxiv.org/abs/2609.30192"
+    },
+    {
+      "base_id": "2609.28682",
+      "original_token": "2609.28682",
+      "kind": "abs",
+      "valid": true,
+      "invalid_reason": null,
+      "version": null,
+      "line": 202,
+      "char_start": 44769,
+      "char_end": 44801,
+      "url": "https://arxiv.org/abs/2609.28682"
+    },
+    {
+      "base_id": "2609.29278",
+      "original_token": "2609.29278",
+      "kind": "abs",
+      "valid": true,
+      "invalid_reason": null,
+      "version": null,
+      "line": 203,
+      "char_start": 45244,
+      "char_end": 45276,
+      "url": "https://arxiv.org/abs/2609.29278"
+    },
+    {
+      "base_id": "2609.29530",
+      "original_token": "2609.29530",
+      "kind": "abs",
+      "valid": true,
+      "invalid_reason": null,
+      "version": null,
+      "line": 204,
+      "char_start": 45751,
+      "char_end": 45783,
+      "url": "https://arxiv.org/abs/2609.29530"
+    },
+    {
+      "base_id": "2609.29664",
+      "original_token": "2609.29664",
+      "kind": "abs",
+      "valid": true,
+      "invalid_reason": null,
+      "version": null,
+      "line": 205,
+      "char_start": 46167,
+      "char_end": 46199,
+      "url": "https://arxiv.org/abs/2609.29664"
+    },
+    {
+      "base_id": "2609.29496",
+      "original_token": "2609.29496",
+      "kind": "abs",
+      "valid": true,
+      "invalid_reason": null,
+      "version": null,
+      "line": 206,
+      "char_start": 46608,
+      "char_end": 46640,
+      "url": "https://arxiv.org/abs/2609.29496"
+    },
+    {
+      "base_id": "2609.28885",
+      "original_token": "2609.28885v1",
+      "kind": "html",
+      "valid": true,
+      "invalid_reason": null,
+      "version": "v1",
+      "line": 210,
+      "char_start": 47262,
+      "char_end": 47297,
+      "url": "https://arxiv.org/html/2609.28885v1"
+    },
+    {
+      "base_id": "2609.29137",
+      "original_token": "2609.29137v1",
+      "kind": "html",
+      "valid": true,
+      "invalid_reason": null,
+      "version": "v1",
+      "line": 212,
+      "char_start": 47493,
+      "char_end": 47528,
+      "url": "https://arxiv.org/html/2609.29137v1"
+    },
+    {
+      "base_id": "2609.29951",
+      "original_token": "2609.29951",
+      "kind": "abs",
+      "valid": true,
+      "invalid_reason": null,
+      "version": null,
+      "line": 214,
+      "char_start": 48175,
+      "char_end": 48207,
+      "url": "https://arxiv.org/abs/2609.29951"
+    },
+    {
+      "base_id": "2609.29499",
+      "original_token": "2609.29499v1",
+      "kind": "html",
+      "valid": true,
+      "invalid_reason": null,
+      "version": "v1",
+      "line": 214,
+      "char_start": 48217,
+      "char_end": 48252,
+      "url": "https://arxiv.org/html/2609.29499v1"
+    },
+    {
+      "base_id": "2609.29505",
+      "original_token": "2609.29505",
+      "kind": "abs",
+      "valid": true,
+      "invalid_reason": null,
+      "version": null,
+      "line": 214,
+      "char_start": 48277,
+      "char_end": 48309,
+      "url": "https://arxiv.org/abs/2609.29505"
+    },
+    {
+      "base_id": "2609.29875",
+      "original_token": "2609.29875",
+      "kind": "abs",
+      "valid": true,
+      "invalid_reason": null,
+      "version": null,
+      "line": 214,
+      "char_start": 48334,
+      "char_end": 48366,
+      "url": "https://arxiv.org/abs/2609.29875"
+    },
+    {
+      "base_id": "2608.06825",
+      "original_token": "2608.06825",
+      "kind": "abs",
+      "valid": true,
+      "invalid_reason": null,
+      "version": null,
+      "line": 224,
+      "char_start": 49170,
+      "char_end": 49202,
+      "url": "https://arxiv.org/abs/2608.06825"
+    },
+    {
+      "base_id": "2608.24098",
+      "original_token": "2608.24098",
+      "kind": "abs",
+      "valid": true,
+      "invalid_reason": null,
+      "version": null,
+      "line": 225,
+      "char_start": 49480,
+      "char_end": 49512,
+      "url": "https://arxiv.org/abs/2608.24098"
+    },
+    {
+      "base_id": "2608.25326",
+      "original_token": "2608.25326",
+      "kind": "abs",
+      "valid": true,
+      "invalid_reason": null,
+      "version": null,
+      "line": 226,
+      "char_start": 49750,
+      "char_end": 49782,
+      "url": "https://arxiv.org/abs/2608.25326"
+    },
+    {
+      "base_id": "2609.29988",
+      "original_token": "2609.29988v1",
+      "kind": "html",
+      "valid": true,
+      "invalid_reason": null,
+      "version": "v1",
+      "line": 232,
+      "char_start": 50333,
+      "char_end": 50368,
+      "url": "https://arxiv.org/html/2609.29988v1"
+    },
+    {
+      "base_id": "2609.30185",
+      "original_token": "2609.30185v1",
+      "kind": "html",
+      "valid": true,
+      "invalid_reason": null,
+      "version": "v1",
+      "line": 233,
+      "char_start": 50605,
+      "char_end": 50640,
+      "url": "https://arxiv.org/html/2609.30185v1"
+    },
+    {
+      "base_id": "2609.28782",
+      "original_token": "2609.28782v1",
+      "kind": "html",
+      "valid": true,
+      "invalid_reason": null,
+      "version": "v1",
+      "line": 234,
+      "char_start": 50863,
+      "char_end": 50898,
+      "url": "https://arxiv.org/html/2609.28782v1"
+    },
+    {
+      "base_id": "2609.29499",
+      "original_token": "2609.29499v1",
+      "kind": "html",
+      "valid": true,
+      "invalid_reason": null,
+      "version": "v1",
+      "line": 235,
+      "char_start": 51073,
+      "char_end": 51108,
+      "url": "https://arxiv.org/html/2609.29499v1"
+    },
+    {
+      "base_id": "2609.29546",
+      "original_token": "2609.29546",
+      "kind": "abs",
+      "valid": true,
+      "invalid_reason": null,
+      "version": null,
+      "line": 236,
+      "char_start": 51337,
+      "char_end": 51369,
+      "url": "https://arxiv.org/abs/2609.29546"
+    },
+    {
+      "base_id": "2609.30198",
+      "original_token": "2609.30198",
+      "kind": "abs",
+      "valid": true,
+      "invalid_reason": null,
+      "version": null,
+      "line": 236,
+      "char_start": 51393,
+      "char_end": 51425,
+      "url": "https://arxiv.org/abs/2609.30198"
+    },
+    {
+      "base_id": "2609.29505",
+      "original_token": "2609.29505",
+      "kind": "abs",
+      "valid": true,
+      "invalid_reason": null,
+      "version": null,
+      "line": 237,
+      "char_start": 51661,
+      "char_end": 51693,
+      "url": "https://arxiv.org/abs/2609.29505"
+    }
+  ],
+  "invalid_tokens": [],
+  "ledger_rows": [
+    {
+      "row_index": 1,
+      "line": 112,
+      "topic": "Data valuation, learnability, curriculum, and intervention effects",
+      "title": "Let Training Guide Selection: Online Synthetic Data Filtering via Real-Anchored Utility",
+      "priority": "Read first",
+      "digest_status": "New; v1; targeted full text",
+      "digest_finding": "FROST scores synthetic examples by alignment with a bias-corrected EMA of real training gradients, using batch-history calibration before selective filtering; no held-out validation set is used. ([arXiv](https://arxiv.org/html/2609.29988v1))",
+      "analyst_boundary": "Closest new online selection baseline. Local first-order real-loss utility is not exact retraining value, and public gains lack reported confidence intervals.",
+      "arxiv_ids": [
+        "2609.29988"
+      ]
+    },
+    {
+      "row_index": 2,
+      "line": 113,
+      "topic": "Data valuation, learnability, curriculum, and intervention effects",
+      "title": "Intrinsic-Extrinsic Coupling in Learning Dynamics",
+      "priority": "Read first",
+      "digest_status": "New; v1; targeted full text",
+      "digest_finding": "Defines continuation-conditioned state-intervention value and measures four-cell non-additivity; one write adds five correct predictions without replay and zero with replay after 32 updates. ([arXiv](https://arxiv.org/html/2609.30185v1))",
+      "analyst_boundary": "Very close to the theoretical target. Identified coupling is not a successful controller: fresh-root correct-count gains are mixed, and content controls are competitive.",
+      "arxiv_ids": [
+        "2609.30185"
+      ]
+    },
+    {
+      "row_index": 3,
+      "line": 114,
+      "topic": "Data valuation, learnability, curriculum, and intervention effects",
+      "title": "The Mechanics of Delta Learning: Target Design for Generalizable Scientific Machine Learning",
+      "priority": "Read first",
+      "digest_status": "New; v1; targeted full text",
+      "digest_finding": "Scale-normalized graph Dirichlet roughness diagnoses residual learnability; smaller molecular-energy residuals can be rougher and harder for a GNN to learn. ([arXiv](https://arxiv.org/html/2609.28782v1))",
+      "analyst_boundary": "Add target roughness and baseline complementarity, not residual scale alone. Reported correlations are retrospective and share IQR normalization with the target metric.",
+      "arxiv_ids": [
+        "2609.28782"
+      ]
+    },
+    {
+      "row_index": 4,
+      "line": 115,
+      "topic": "Data valuation, learnability, curriculum, and intervention effects",
+      "title": "Learning from Mixed-Quality Deployment Experience for Robot Manipulation",
+      "priority": "Promote",
+      "digest_status": "New; v1; abstract",
+      "digest_finding": "PACL learns a predictive action-chunk critic from mixed-quality deployment rollouts, turns Q-values into quality conditions, and selects generated chunks with the critic. ([arXiv](https://arxiv.org/abs/2609.29000))",
+      "analyst_boundary": "A useful quality-conditional baseline for failure data. Critic-estimated chunk value is not the counterfactual effect of retraining on that chunk.",
+      "arxiv_ids": [
+        "2609.29000"
+      ]
+    },
+    {
+      "row_index": 5,
+      "line": 116,
+      "topic": "Data valuation, learnability, curriculum, and intervention effects",
+      "title": "An Analysis of Streaming Deep Reinforcement Learning for Adaptive Continual Learning in Robotics",
+      "priority": "Promote",
+      "digest_status": "New; v1; abstract",
+      "digest_finding": "Streaming deep RL adapts pretrained robot policies using only latest experience; optimizer and plasticity mitigation matter, with stronger locomotion than manipulation results. ([arXiv](https://arxiv.org/abs/2609.28807))",
+      "analyst_boundary": "Makes update rule and plasticity state first-class conditioning variables; manipulation stability remains a limitation.",
+      "arxiv_ids": [
+        "2609.28807"
+      ]
+    },
+    {
+      "row_index": 6,
+      "line": 117,
+      "topic": "Data valuation, learnability, curriculum, and intervention effects",
+      "title": "Adversarial Closed-Loop Curriculum for Evolving Role-Playing Agents",
+      "priority": "Promote",
+      "digest_status": "New; v1; abstract",
+      "digest_finding": "AdvRole alternates an actor with a rewriter rewarded for actor-specific hard contexts, producing an evolving role-playing curriculum. ([arXiv](https://arxiv.org/abs/2609.28609))",
+      "analyst_boundary": "A genuine learner-conditioned data-generation loop, but not the entire subset/weight/order/action/stop operator.",
+      "arxiv_ids": [
+        "2609.28609"
+      ]
+    },
+    {
+      "row_index": 7,
+      "line": 118,
+      "topic": "Data valuation, learnability, curriculum, and intervention effects",
+      "title": "CounterRoute: Self-Routed Reasoning via Hierarchical Counterfactual Credit Assignment",
+      "priority": "Promote",
+      "digest_status": "New; v1; abstract",
+      "digest_finding": "CounterRoute assigns paired cross-mode credit to routing tokens and within-mode GRPO credit to responses, with a paired-to-self-routed curriculum. ([arXiv](https://arxiv.org/abs/2609.29109))",
+      "analyst_boundary": "A close counterfactual credit/control design. The intervention is reasoning mode, not a robot training datum.",
+      "arxiv_ids": [
+        "2609.29109"
+      ]
+    },
+    {
+      "row_index": 8,
+      "line": 119,
+      "topic": "Data valuation, learnability, curriculum, and intervention effects",
+      "title": "Self-Play Pretraining with Zero Data",
+      "priority": "Read first",
+      "digest_status": "New; v1; abstract",
+      "digest_finding": "Self-Play Pretraining starts generator and learner from random initialization; generated programs produce byte streams near the learner's frontier, with natural-data zero-shot loss scaling with compute. ([arXiv](https://arxiv.org/abs/2609.30063))",
+      "analyst_boundary": "A direct challenge to overly broad absence claims about adaptive self-generated curricula. It remains a proof-of-concept, not general task-conditioned optimal data acquisition.",
+      "arxiv_ids": [
+        "2609.30063"
+      ]
+    },
+    {
+      "row_index": 9,
+      "line": 120,
+      "topic": "Data valuation, learnability, curriculum, and intervention effects",
+      "title": "Transformers as Cross-Task Learners: Shared Structure Drives Sample Efficiency in In-Context Learning",
+      "priority": "Watch theory",
+      "digest_status": "New; v1; abstract",
+      "digest_finding": "Constructs Transformers exploiting low-dimensional cross-task structure and derives separate effects of pretraining-task count and prompt length through task-space covering numbers. ([arXiv](https://arxiv.org/abs/2609.29060))",
+      "analyst_boundary": "Useful task-prior and history-compression theory; constructed architectures and assumed task metrics are not a general empirical controller guarantee.",
+      "arxiv_ids": [
+        "2609.29060"
+      ]
+    },
+    {
+      "row_index": 10,
+      "line": 121,
+      "topic": "Data valuation, learnability, curriculum, and intervention effects",
+      "title": "Machine Unlearning for Gibbs Supervised Learning Algorithms",
+      "priority": "Promote theory",
+      "digest_status": "New; v1; abstract",
+      "digest_finding": "Exact unlearning and reweighting are formulated for Gibbs supervised-learning distributions, matching retraining in distribution on retained data. ([arXiv](https://arxiv.org/abs/2609.29409))",
+      "analyst_boundary": "The learner is explicitly Gibbs-distributed. Do not transfer the exactness claim to finite SGD/Adam trajectories.",
+      "arxiv_ids": [
+        "2609.29409"
+      ]
+    },
+    {
+      "row_index": 11,
+      "line": 127,
+      "topic": "Representation geometry, SAEs, spectral features, and optimizer mechanics",
+      "title": "HiPACE: Hierarchical Phase-Boundary Analysis and Controlled Evaluation of Feature Absorption in Sparse Autoencoders",
+      "priority": "Read first",
+      "digest_status": "New; v1; targeted full text",
+      "digest_finding": "HiPACE derives a parent/child SAE absorption crossover, tests held-out WordNet families, and uses signed residual-stream interventions for family-subspace sufficiency. ([arXiv](https://arxiv.org/html/2609.29551v1))",
+      "analyst_boundary": "A valuable structured feature hypothesis. Full text reports a failed instance-level proxy and an L0-theory versus TopK-SAE mismatch.",
+      "arxiv_ids": [
+        "2609.29551"
+      ]
+    },
+    {
+      "row_index": 12,
+      "line": 128,
+      "topic": "Representation geometry, SAEs, spectral features, and optimizer mechanics",
+      "title": "Tracking States or Tracking Cosets? An Algebraic Account of Learned State Tracking",
+      "priority": "Read first",
+      "digest_status": "New; v1; abstract",
+      "digest_finding": "Group-product tasks reveal learned quotient/coset states; recurrent-state subspace swaps transfer donor coset information through a shared suffix. ([arXiv](https://arxiv.org/abs/2609.29951))",
+      "analyst_boundary": "Connects training stage, algebraic state and causal use. Non-normal subgroups here have nothing to do with non-normal matrix amplification.",
+      "arxiv_ids": [
+        "2609.29951"
+      ]
+    },
+    {
+      "row_index": 13,
+      "line": 129,
+      "topic": "Representation geometry, SAEs, spectral features, and optimizer mechanics",
+      "title": "Beyond Compression: Training Latent Representations for Stable Long-Horizon Rollout in Neural Surrogate Solvers",
+      "priority": "Promote",
+      "digest_status": "New; v1; abstract",
+      "digest_finding": "Latent-surrogate rollout stability improves through representation/dynamics interventions even when reconstruction and one-step error worsen; reports about 40% lower long-rollout error. ([arXiv](https://arxiv.org/abs/2609.30198))",
+      "analyst_boundary": "Durable dynamics and reconstruction are distinct targets. Physics-surrogate results do not establish learner-state forecasts.",
+      "arxiv_ids": [
+        "2609.30198"
+      ]
+    },
+    {
+      "row_index": 14,
+      "line": 130,
+      "topic": "Representation geometry, SAEs, spectral features, and optimizer mechanics",
+      "title": "Learning a Flow to Self-Supervised Representations",
+      "priority": "Watch",
+      "digest_status": "New; v1; abstract",
+      "digest_finding": "FBDM learns self-supervised reference-directed geometry through spherical conditional velocity regression, achieving performance near adversarial distribution matching with lower matched training cost. ([arXiv](https://arxiv.org/abs/2609.29350))",
+      "analyst_boundary": "Useful flow-based alternative for organizing features. The downstream bound has stated assumptions and is not a causal training-value theorem.",
+      "arxiv_ids": [
+        "2609.29350"
+      ]
+    },
+    {
+      "row_index": 15,
+      "line": 131,
+      "topic": "Representation geometry, SAEs, spectral features, and optimizer mechanics",
+      "title": "IronViT: Toward Efficient Generalist Visual Representation Learning",
+      "priority": "Promote",
+      "digest_status": "New; v1; abstract",
+      "digest_finding": "IronViT first consolidates specialist capabilities in a softmax bridge, then converts to hybrid attention; direct simultaneous distillation/conversion degrades quality. ([arXiv](https://arxiv.org/abs/2609.29252))",
+      "analyst_boundary": "Stage order can matter independently of dataset identity; compare matched compute and teacher access.",
+      "arxiv_ids": [
+        "2609.29252"
+      ]
+    },
+    {
+      "row_index": 16,
+      "line": 132,
+      "topic": "Representation geometry, SAEs, spectral features, and optimizer mechanics",
+      "title": "Visual Representation and History Modeling for Navigation World Models",
+      "priority": "Promote",
+      "digest_status": "New; v1; abstract",
+      "digest_finding": "A matched navigation-world-model study finds different representation winners for reconstruction, direct prediction, and long-horizon rollout; cached and recurrent history designs reduce repeated work. ([arXiv](https://arxiv.org/abs/2609.29555))",
+      "analyst_boundary": "Do not choose one encoder metric for every observable. History reuse is a separate architecture axis.",
+      "arxiv_ids": [
+        "2609.29555"
+      ]
+    },
+    {
+      "row_index": 17,
+      "line": 133,
+      "topic": "Representation geometry, SAEs, spectral features, and optimizer mechanics",
+      "title": "Direction-Scale Decomposition in Action Representation: Rethinking What to Tokenize for Vision-Language-Action Models",
+      "priority": "Promote",
+      "digest_status": "New; v1; abstract",
+      "digest_finding": "Direction-Scale Decomposition separates action direction from magnitude before tokenization and improves mixed-dataset robot-policy results. ([arXiv](https://arxiv.org/abs/2609.28865))",
+      "analyst_boundary": "Action-coordinate conventions and execution speed can confound apparent dataset value.",
+      "arxiv_ids": [
+        "2609.28865"
+      ]
+    },
+    {
+      "row_index": 18,
+      "line": 134,
+      "topic": "Representation geometry, SAEs, spectral features, and optimizer mechanics",
+      "title": "Task-Aware Spectral Pruning: A Mixture-of-Masks Framework for Efficient LLM Inference",
+      "priority": "Read first",
+      "digest_status": "New; v1; targeted full text",
+      "digest_finding": "TASP predicts task-specific ablation sensitivity with ridge models using spectral and other features; its applicability pilot accepts two Llama checkpoints and rejects Qwen2.5-1.5B. ([arXiv](https://arxiv.org/html/2609.29499v1))",
+      "analyst_boundary": "Strong spectral-feature-to-intervention precedent, but ablation is not training; calibration costs 136 GPU-hours and the gate is retrospective.",
+      "arxiv_ids": [
+        "2609.29499"
+      ]
+    },
+    {
+      "row_index": 19,
+      "line": 135,
+      "topic": "Representation geometry, SAEs, spectral features, and optimizer mechanics",
+      "title": "Spectral-Guided Diffusion: Accelerating Inference via Static Spectral Layer Scheduling",
+      "priority": "Promote with caveat",
+      "digest_status": "New; v1; abstract",
+      "digest_finding": "SCR plus Frobenius magnitude schedules cached residual branches and beats several matched layer-step schedules; most headline wall-clock acceleration comes from graph execution. ([arXiv](https://arxiv.org/abs/2609.29505))",
+      "analyst_boundary": "Separate the spectral scheduling contribution from the runtime optimization. Static weight spectra are not pseudospectra.",
+      "arxiv_ids": [
+        "2609.29505"
+      ]
+    },
+    {
+      "row_index": 20,
+      "line": 136,
+      "topic": "Representation geometry, SAEs, spectral features, and optimizer mechanics",
+      "title": "CARE: Condition-Aware Representation Regularization for Diffusion Models",
+      "priority": "Watch",
+      "digest_status": "New; v1; abstract",
+      "digest_finding": "Condition-aware representation regularization modulates diffusion features using built-in label/text similarity and reports better fidelity and training efficiency. ([arXiv](https://arxiv.org/abs/2609.28561))",
+      "analyst_boundary": "Relevant to context-conditional feature learning; clustering geometry alone does not establish conditional transition or utility prediction.",
+      "arxiv_ids": [
+        "2609.28561"
+      ]
+    },
+    {
+      "row_index": 21,
+      "line": 137,
+      "topic": "Representation geometry, SAEs, spectral features, and optimizer mechanics",
+      "title": "Generalized Graph Variational Autoencoders: Bounded Divergences Control Posterior Collapse",
+      "priority": "Promote negative result",
+      "digest_status": "New; v1; abstract",
+      "digest_finding": "GGVA isolates bounded Tsallis regularization from same-order Renyi controls; retained information and node-class probes improve, but held-out link prediction does not on the six larger real graphs. ([arXiv](https://arxiv.org/abs/2609.29546))",
+      "analyst_boundary": "An especially useful representation-versus-target-utility counterexample; boundedness delays rather than eliminates collapse.",
+      "arxiv_ids": [
+        "2609.29546"
+      ]
+    },
+    {
+      "row_index": 22,
+      "line": 138,
+      "topic": "Representation geometry, SAEs, spectral features, and optimizer mechanics",
+      "title": "Learning Operators of Geometry with an Interface Autoencoder",
+      "priority": "Watch theory",
+      "digest_status": "New; v1; abstract",
+      "digest_finding": "Interface Autoencoder represents geometric interfaces and attached functions in fixed codes, with reconstruction/topology guarantees under its assumptions and PDE experiments. ([arXiv](https://arxiv.org/abs/2609.29437))",
+      "analyst_boundary": "A bridge to structured state geometry, not evidence about semantic or optimizer-state representations.",
+      "arxiv_ids": [
+        "2609.29437"
+      ]
+    },
+    {
+      "row_index": 23,
+      "line": 139,
+      "topic": "Representation geometry, SAEs, spectral features, and optimizer mechanics",
+      "title": "NS-ATTENTION: Newton-Schulz Transformations of Attention Outputs in Vision Transformers",
+      "priority": "Revisit / implementable",
+      "digest_status": "Revision; v2; abstract",
+      "digest_finding": "NS-ATTENTION reshapes attention-head singular spectra without adding parameters and improves ViT/Swin CIFAR accuracy in 12 matched-seed comparisons. ([arXiv](https://arxiv.org/abs/2609.27735))",
+      "analyst_boundary": "A direct small-ViT intervention for the user's representation study; one iteration beats two in ablations and latency increases.",
+      "arxiv_ids": [
+        "2609.27735"
+      ]
+    },
+    {
+      "row_index": 24,
+      "line": 140,
+      "topic": "Representation geometry, SAEs, spectral features, and optimizer mechanics",
+      "title": "Spectral Deflation for Factorization-Free Matrix Filtering in Muon and Semidefinite Programming",
+      "priority": "Revisit theory / systems",
+      "digest_status": "Revision; v2; abstract",
+      "digest_finding": "Spectral deflation removes dominant components before a fixed-depth normalized polynomial filter, then restores them, reducing Newton-Schulz error and improving tested Muon training. ([arXiv](https://arxiv.org/abs/2609.21102))",
+      "analyst_boundary": "Spectral tails and numerical filtering can affect update dynamics; distinguish optimizer changes from data changes.",
+      "arxiv_ids": [
+        "2609.21102"
+      ]
+    },
+    {
+      "row_index": 25,
+      "line": 146,
+      "topic": "Memory systems, persistence, retrieval scope, and retention",
+      "title": "Scope Before You Persist: Preventing Cross-Family Interference in Agent Memory",
+      "priority": "Read first",
+      "digest_status": "New; v1; targeted full text",
+      "digest_finding": "Scoped-ORC restricts accepted memory edits to their certified task family; 27 paired streams show a 0.063 trajectory-utility gain over global retrieval with interval [0.037,0.094]. ([arXiv](https://arxiv.org/html/2609.29144v1))",
+      "analyst_boundary": "Evidence of local benefit does not authorize global use. One frozen code model and procedural families limit generality.",
+      "arxiv_ids": [
+        "2609.29144"
+      ]
+    },
+    {
+      "row_index": 26,
+      "line": 147,
+      "topic": "Memory systems, persistence, retrieval scope, and retention",
+      "title": "ERRAND: Budgeted Maintenance of Agent Memory",
+      "priority": "Read first",
+      "digest_status": "New; v1; targeted full text",
+      "digest_finding": "ERRAND prices memory revalidation against task actions and versions repairs; at its base budget it outperforms eager checking by 10 points, while uncapped it self-limits checks. ([arXiv](https://arxiv.org/html/2609.29545v1))",
+      "analyst_boundary": "An actual budgeted memory-maintenance controller with stopping behavior. Assumes exogenous briefing, drift model and task structure; not self-consolidated experience.",
+      "arxiv_ids": [
+        "2609.29545"
+      ]
+    },
+    {
+      "row_index": 27,
+      "line": 148,
+      "topic": "Memory systems, persistence, retrieval scope, and retention",
+      "title": "C3M: Cross-Session Multimodal Memory Maintenance for Long-Horizon Tasks",
+      "priority": "Promote",
+      "digest_status": "New; v1; abstract",
+      "digest_finding": "C3M maintains a bounded multimodal index over persistent source evidence, preserving complementary and incompatible records and routing query-time expansion under a budget. ([arXiv](https://arxiv.org/abs/2609.29735))",
+      "analyst_boundary": "Separates index size, source persistence and reader budget; the abstract provides no numerical benchmark effect.",
+      "arxiv_ids": [
+        "2609.29735"
+      ]
+    },
+    {
+      "row_index": 28,
+      "line": 149,
+      "topic": "Memory systems, persistence, retrieval scope, and retention",
+      "title": "OCC4M: Object-Centric 4D Memory for Spatiotemporal Reasoning in Long-Horizon Manipulation",
+      "priority": "Promote",
+      "digest_status": "New; v1; abstract",
+      "digest_finding": "OCC4M tracks objects and temporal/containment relations in world coordinates; reports higher memory and end-to-end success than a full-history VLM baseline using the same executor. ([arXiv](https://arxiv.org/abs/2609.28798))",
+      "analyst_boundary": "Good structure-versus-raw-history comparator. Physical task completion remains much lower than memory accuracy.",
+      "arxiv_ids": [
+        "2609.28798"
+      ]
+    },
+    {
+      "row_index": 29,
+      "line": 150,
+      "topic": "Memory systems, persistence, retrieval scope, and retention",
+      "title": "When Can Agents Forget Their Reasoning? ICLR for Long-Horizon Agent Context Compression",
+      "priority": "Promote",
+      "digest_status": "New; v1; abstract",
+      "digest_finding": "Interaction-Aware Compression ranks reasoning blocks with a frozen proxy while retaining actions and observations; tests suggest externalized state makes earlier reasoning replaceable. ([arXiv](https://arxiv.org/abs/2609.29875))",
+      "analyst_boundary": "Evaluate future trajectories after compression, not just local text similarity. ICLR is the method acronym here, not a venue claim.",
+      "arxiv_ids": [
+        "2609.29875"
+      ]
+    },
+    {
+      "row_index": 30,
+      "line": 151,
+      "topic": "Memory systems, persistence, retrieval scope, and retention",
+      "title": "The Tokens Remember: When Tokenization Bypasses Knowledge Editing and Unlearning",
+      "priority": "Promote negative result",
+      "digest_status": "Cross-list; v1; abstract",
+      "digest_finding": "Toketive uses alternative valid tokenizations of the same text to bypass localized editing/unlearning, using only the released model. ([arXiv](https://arxiv.org/abs/2609.29045))",
+      "analyst_boundary": "Tokenization and the released inference stack belong in any durable forgetting guarantee.",
+      "arxiv_ids": [
+        "2609.29045"
+      ]
+    },
+    {
+      "row_index": 31,
+      "line": 152,
+      "topic": "Memory systems, persistence, retrieval scope, and retention",
+      "title": "Persistent Memory Through Triple-Loop Consolidation Under Stochastic Unit Turnover",
+      "priority": "Revisit",
+      "digest_status": "Revision; v3; abstract",
+      "digest_finding": "Triple-loop consolidation records context centroids, seeds replacement units, and stabilizes through re-entry; matched turnover experiments and a drift bound delimit persistence. ([arXiv](https://arxiv.org/abs/2603.27188))",
+      "analyst_boundary": "Backpropagation-free is not equivalent to non-gradient: the paper explicitly corrects its earlier EMA-related terminology.",
+      "arxiv_ids": [
+        "2603.27188"
+      ]
+    },
+    {
+      "row_index": 32,
+      "line": 153,
+      "topic": "Memory systems, persistence, retrieval scope, and retention",
+      "title": "TWIST: A Proposed Benchmark for Intervention Quality in Conversational Memory, with a Human-Validated Draft-Alignment",
+      "priority": "Promote benchmark",
+      "digest_status": "New; v1; abstract",
+      "digest_finding": "TWIST proposes four intervention-quality tracks; the human-validated draft-vetting track exposes recall versus false-intervention trade-offs with hard negatives. ([arXiv](https://arxiv.org/abs/2609.28575))",
+      "analyst_boundary": "Do not describe all four tracks as equally validated. Benchmark status is proposed, with a specific validated track.",
+      "arxiv_ids": [
+        "2609.28575"
+      ]
+    },
+    {
+      "row_index": 33,
+      "line": 154,
+      "topic": "Memory systems, persistence, retrieval scope, and retention",
+      "title": "BridgeMem: Causal Dyadic Transition Residuals for Temporal Knowledge Graph Forecasting",
+      "priority": "Watch",
+      "digest_status": "New; v1; abstract",
+      "digest_finding": "BridgeMem adds pair-specific temporal likelihood-ratio corrections to a frozen graph forecaster, backing off under sparse support and gating with uncertainty. ([arXiv](https://arxiv.org/abs/2609.29268))",
+      "analyst_boundary": "Useful residual-memory design; temporal ordering labeled causal does not alone establish intervention-based causal identification.",
+      "arxiv_ids": [
+        "2609.29268"
+      ]
+    },
+    {
+      "row_index": 34,
+      "line": 155,
+      "topic": "Memory systems, persistence, retrieval scope, and retention",
+      "title": "FlashLoop: Fast and Memory-Efficient Looped Transformers via Lazy Updates",
+      "priority": "Watch systems",
+      "digest_status": "New; v1; abstract",
+      "digest_finding": "FlashLoop exploits sparse cross-loop state changes, sparse attention differences, and quantizable KV residuals for looped-Transformer speed/memory gains. ([arXiv](https://arxiv.org/abs/2609.29812))",
+      "analyst_boundary": "An observable of recurrence redundancy, not proof the skipped updates are unimportant for every task.",
+      "arxiv_ids": [
+        "2609.29812"
+      ]
+    },
+    {
+      "row_index": 35,
+      "line": 161,
+      "topic": "Energy models, statistical mechanics, stochastic dynamics, and spectral graphs",
+      "title": "Amplified Memory and Finite-Time Regularity in Driven Non-Hermitian Systems",
+      "priority": "Read / adjacent physics",
+      "digest_status": "New; v1; targeted full text",
+      "digest_finding": "Driven non-Hermitian Kitaev-chain dynamics amplify preparation memory that persists after returning to a real spectrum; finite-time observables stay regular near exceptional endpoints. ([arXiv](https://arxiv.org/html/2609.29137v1))",
+      "analyst_boundary": "A genuine dynamical-memory result, but not a neural-model study and not a computation of pseudospectra.",
+      "arxiv_ids": [
+        "2609.29137"
+      ]
+    },
+    {
+      "row_index": 36,
+      "line": 162,
+      "topic": "Energy models, statistical mechanics, stochastic dynamics, and spectral graphs",
+      "title": "Associative Memory for Quantum Entangled States",
+      "priority": "Watch theory",
+      "digest_status": "Cross-list; v1; abstract",
+      "digest_finding": "Generalizes Hopfield storage to entangled quantum states with truncated projector-sum Hamiltonians and studies stability/capacity for dimer-singlet memories. ([arXiv](https://arxiv.org/abs/2609.28726))",
+      "analyst_boundary": "Possible quantum advantage is an author interpretation, not a demonstrated advantage for classical ML memory.",
+      "arxiv_ids": [
+        "2609.28726"
+      ]
+    },
+    {
+      "row_index": 37,
+      "line": 163,
+      "topic": "Energy models, statistical mechanics, stochastic dynamics, and spectral graphs",
+      "title": "Boolean threshold functions, neuron capacity, and memory retrieval",
+      "priority": "Watch foundational",
+      "digest_status": "New; v1; abstract",
+      "digest_finding": "Reports sharpened Boolean-threshold-function counting and a ground-state retrieval threshold for a Kanter-Sompolinsky construction. ([arXiv](https://arxiv.org/abs/2609.29756))",
+      "analyst_boundary": "A significant claimed combinatorial result; proofs were not audited, and capacity is not learned-policy utility.",
+      "arxiv_ids": [
+        "2609.29756"
+      ]
+    },
+    {
+      "row_index": 38,
+      "line": 164,
+      "topic": "Energy models, statistical mechanics, stochastic dynamics, and spectral graphs",
+      "title": "Dynamical Diversity for Reservoir Computing in Reconfigurable Nanomechanics",
+      "priority": "Promote adjacent experiment",
+      "digest_status": "Cross-list; v1; abstract",
+      "digest_finding": "Two-mode nanomechanical reservoir settings expand readout features; gains diminish as memory demand exceeds short accessible recall, with electrical feedthrough controls. ([arXiv](https://arxiv.org/abs/2609.29532))",
+      "analyst_boundary": "A useful model for capacity-versus-timescale testing. Replaying inputs at multiple settings has a resource cost.",
+      "arxiv_ids": [
+        "2609.29532"
+      ]
+    },
+    {
+      "row_index": 39,
+      "line": 165,
+      "topic": "Energy models, statistical mechanics, stochastic dynamics, and spectral graphs",
+      "title": "Global Convergence of Third-Order Langevin Dynamics for Non-Convex Optimization via Simulated Annealing",
+      "priority": "Watch sampling theory",
+      "digest_status": "New; v1; abstract",
+      "digest_finding": "Third-order Langevin simulated annealing has barrier-controlled convergence under dissipativity, regularity and functional-inequality assumptions, with discretization and gradient-budget comparisons. ([arXiv](https://arxiv.org/abs/2609.28611))",
+      "analyst_boundary": "Asymptotic objective convergence is not finite-budget multimodal sampling fidelity or calibrated conditional data value.",
+      "arxiv_ids": [
+        "2609.28611"
+      ]
+    },
+    {
+      "row_index": 40,
+      "line": 166,
+      "topic": "Energy models, statistical mechanics, stochastic dynamics, and spectral graphs",
+      "title": "RLVR landscapes for iterated multiplications can be benign: Insights from spin-glass theory",
+      "priority": "Promote theory",
+      "digest_status": "New; v1; abstract",
+      "digest_finding": "Maps entropy-regularized tabular RLVR on group tasks to a spin-glass model; benign landscapes can still be difficult because of diffusive barriers and gradient noise. ([arXiv](https://arxiv.org/abs/2609.28625))",
+      "analyst_boundary": "Do not diagnose failed energy optimization as ruggedness from performance alone; the tabular assumptions delimit the theorem.",
+      "arxiv_ids": [
+        "2609.28625"
+      ]
+    },
+    {
+      "row_index": 41,
+      "line": 167,
+      "topic": "Energy models, statistical mechanics, stochastic dynamics, and spectral graphs",
+      "title": "Spectral Graph Neural Networks with Hermite Polynomials: A Comprehensive Study",
+      "priority": "Promote controls",
+      "digest_status": "New; v1; abstract",
+      "digest_finding": "Hermite polynomial GNNs share degree-bounded expressivity with other complete bases; advantages depend on optimization budget and disappear with longer training, with real-data deficits reported. ([arXiv](https://arxiv.org/abs/2609.28979))",
+      "analyst_boundary": "Strong precedent for compute-matched spectral-basis comparisons; parameterization advantage is not extra representational capacity.",
+      "arxiv_ids": [
+        "2609.28979"
+      ]
+    },
+    {
+      "row_index": 42,
+      "line": 168,
+      "topic": "Energy models, statistical mechanics, stochastic dynamics, and spectral graphs",
+      "title": "On the numerical limitations of dual Koopman von Neumann embeddings for solving conservative nonlinear ordinary differential equations on quantum computers",
+      "priority": "Watch negative theory",
+      "digest_status": "Cross-list; v1; abstract",
+      "digest_finding": "Dual Koopman-von Neumann embeddings face trajectory-reconstruction errors linked to covariance, stretching, nonlinear curvature and measurement error. ([arXiv](https://arxiv.org/abs/2609.28999))",
+      "analyst_boundary": "A warning about lifting/decoding errors, not evidence that every Koopman representation is invalid.",
+      "arxiv_ids": [
+        "2609.28999"
+      ]
+    },
+    {
+      "row_index": 43,
+      "line": 174,
+      "topic": "Non-modal amplification, input-output operators, and pseudospectral boundaries",
+      "title": "Global modal/non-modal analysis of high-enthalpy Martian entry vehicles",
+      "priority": "Promote direct non-modal physics",
+      "digest_status": "New; v1; targeted full text",
+      "digest_finding": "Martian-entry flow analysis finds stable axisymmetric global modes yet nearly 100-fold optimal energy amplification at a tested Reynolds number, with explicit Chu norm and perturbation operator. ([arXiv](https://arxiv.org/html/2609.28885v1))",
+      "analyst_boundary": "Real stable-spectrum/transient-growth evidence. It is fluid dynamics, not neural inspection, and no pseudospectra are computed.",
+      "arxiv_ids": [
+        "2609.28885"
+      ]
+    },
+    {
+      "row_index": 44,
+      "line": 175,
+      "topic": "Non-modal amplification, input-output operators, and pseudospectral boundaries",
+      "title": "Network Design against the Bullwhip Effect in Complex Supply Chains",
+      "priority": "Watch input-output control",
+      "digest_status": "New; v1; abstract",
+      "digest_finding": "Supply-chain routing and delay shape worst-case demand-to-order amplification; optimized network designs reduce gain versus budget-matched alternatives. ([arXiv](https://arxiv.org/abs/2609.28823))",
+      "analyst_boundary": "A useful observable-specific gain analogue; routing changes, not neural weight/data interventions.",
+      "arxiv_ids": [
+        "2609.28823"
+      ]
+    },
+    {
+      "row_index": 45,
+      "line": 176,
+      "topic": "Non-modal amplification, input-output operators, and pseudospectral boundaries",
+      "title": "Modelling dynamic systems transfer functions from events in computational neuromorphic imaging",
+      "priority": "Watch measurement theory",
+      "digest_status": "New; v1; abstract",
+      "digest_finding": "Event-camera transfer measurement depends jointly on temporal excitation and the inverse statistic; step, linear-ramp and exponential-ramp probes have different noise/mismatch behavior. ([arXiv](https://arxiv.org/abs/2609.29863))",
+      "analyst_boundary": "Useful reminder that the probe and readout define the measured sensitivity; not a pseudospectrum method.",
+      "arxiv_ids": [
+        "2609.29863"
+      ]
+    },
+    {
+      "row_index": 46,
+      "line": 182,
+      "topic": "Robotics foundation models, world models, planning, and embodied adaptation",
+      "title": "Representation World Model: Learning States, Transition and Executable Plans in Representation",
+      "priority": "Promote",
+      "digest_status": "New; v1; abstract",
+      "digest_finding": "Representation World Model trains latent paths with inverse-dynamics supervision and recovers executable actions without recursive rollout or action-space search. ([arXiv](https://arxiv.org/abs/2609.29171))",
+      "analyst_boundary": "Closest geometric planning formulation today; it plans environment actions rather than points in training-data space.",
+      "arxiv_ids": [
+        "2609.29171"
+      ]
+    },
+    {
+      "row_index": 47,
+      "line": 183,
+      "topic": "Robotics foundation models, world models, planning, and embodied adaptation",
+      "title": "AD-WM: Action-Discriminative World Models for Counterfactual Model Predictive Control",
+      "priority": "Read first",
+      "digest_status": "New; v1; targeted full text",
+      "digest_finding": "AD-WM adds action-recovery objectives to a latent predictor; matched hard-start success rises from 3.7% to 52.0%, while elite regret tracks outcomes better than factual error or whole-bank ranking. ([arXiv](https://arxiv.org/html/2609.30264v1))",
+      "analyst_boundary": "Decision-local evaluation matters. PushT falls, one aggregate gain is unresolved, and robot trials are single-site and non-randomized.",
+      "arxiv_ids": [
+        "2609.30264"
+      ]
+    },
+    {
+      "row_index": 48,
+      "line": 184,
+      "topic": "Robotics foundation models, world models, planning, and embodied adaptation",
+      "title": "Rolling-WAM: World Action Models with Rolling Imagination",
+      "priority": "Promote",
+      "digest_status": "New; v1; abstract",
+      "digest_finding": "Rolling-WAM spreads joint denoising across replanning cycles, retaining future chunks at staggered noise levels and reporting 4.5x steady-state replanning speedup. ([arXiv](https://arxiv.org/abs/2609.30247))",
+      "analyst_boundary": "Carries a partially refined future as state; evaluate stale-context and intervention responsiveness as well as throughput.",
+      "arxiv_ids": [
+        "2609.30247"
+      ]
+    },
+    {
+      "row_index": 49,
+      "line": 185,
+      "topic": "Robotics foundation models, world models, planning, and embodied adaptation",
+      "title": "DeltaWAM: Delta World Action Models for Bimanual Manipulation",
+      "priority": "Promote",
+      "digest_status": "New; v1; abstract",
+      "digest_finding": "DeltaWAM predicts deltas alongside dense anchors and actions, updating cached context with observed deltas; reports improved RoboTwin success and lower computation. ([arXiv](https://arxiv.org/abs/2609.28811))",
+      "analyst_boundary": "Distinguish observed-state deltas from predicted learner-representation changes; both require alignment and refresh rules.",
+      "arxiv_ids": [
+        "2609.28811"
+      ]
+    },
+    {
+      "row_index": 50,
+      "line": 186,
+      "topic": "Robotics foundation models, world models, planning, and embodied adaptation",
+      "title": "Underwater C3-JEPA: An Object-Centric Cross-View World Model for ROV Salvage",
+      "priority": "Watch",
+      "digest_status": "New; v1; abstract",
+      "digest_finding": "Underwater C3-JEPA combines cross-view object tokens and control-conditioned latent prediction without contact sensors, with simulation and real-video withheld-view checks. ([arXiv](https://arxiv.org/abs/2609.30214))",
+      "analyst_boundary": "Probe transfer and real-video prediction are not the same as real-robot closed-loop control validation.",
+      "arxiv_ids": [
+        "2609.30214"
+      ]
+    },
+    {
+      "row_index": 51,
+      "line": 187,
+      "topic": "Robotics foundation models, world models, planning, and embodied adaptation",
+      "title": "Koopman-Accelerated Model-Based Diffusion for Real-Time Robot Control",
+      "priority": "Promote",
+      "digest_status": "New; v1; abstract",
+      "digest_finding": "Bilinear Koopman diffusion planning lifts once per control step, meets tested real-time deadlines, and shows annealing helps more under surrogate than exact dynamics. ([arXiv](https://arxiv.org/abs/2609.28920))",
+      "analyst_boundary": "A useful sampler-versus-model-error control. Benefits are not proof of superior uncertainty calibration.",
+      "arxiv_ids": [
+        "2609.28920"
+      ]
+    },
+    {
+      "row_index": 52,
+      "line": 188,
+      "topic": "Robotics foundation models, world models, planning, and embodied adaptation",
+      "title": "Do World Models Make Better Robots? A Survey of Evaluation Benchmarks for Predictive Embodied Intelligence",
+      "priority": "Promote survey",
+      "digest_status": "New; v1; abstract",
+      "digest_finding": "Surveys 160 benchmarks and argues most fail to isolate the closed-loop value of prediction against direct-policy alternatives. ([arXiv](https://arxiv.org/abs/2609.29669))",
+      "analyst_boundary": "The survey's counts are author-reported and not independently re-audited here; use its contrasts, not a universal gap claim.",
+      "arxiv_ids": [
+        "2609.29669"
+      ]
+    },
+    {
+      "row_index": 53,
+      "line": 189,
+      "topic": "Robotics foundation models, world models, planning, and embodied adaptation",
+      "title": "AdaHVLA: Adaptive Harnesses for Long-Horizon Vision-Language-Action Execution",
+      "priority": "Promote",
+      "digest_status": "New; v1; abstract",
+      "digest_finding": "AdaHVLA adapts code harnesses through evidence, hypotheses, revision graphs and rollout assessment, improving tested long-horizon execution. ([arXiv](https://arxiv.org/abs/2609.29204))",
+      "analyst_boundary": "History of tested revisions is part of controller state. Improvement is mainly harness adaptation, not base-policy retraining.",
+      "arxiv_ids": [
+        "2609.29204"
+      ]
+    },
+    {
+      "row_index": 54,
+      "line": 190,
+      "topic": "Robotics foundation models, world models, planning, and embodied adaptation",
+      "title": "HarnessPAI: An Evolving Harness for Physical AI",
+      "priority": "Promote",
+      "digest_status": "New; v1; abstract",
+      "digest_finding": "HarnessPAI evolves executable programs between rollouts, reuses fixed code within rollouts, and uses converged programs to collect data that improve later policy fine-tuning. ([arXiv](https://arxiv.org/abs/2609.29166))",
+      "analyst_boundary": "A concrete bridge from execution feedback to data acquisition. Keep harness-only and weight-update effects separate.",
+      "arxiv_ids": [
+        "2609.29166"
+      ]
+    },
+    {
+      "row_index": 55,
+      "line": 191,
+      "topic": "Robotics foundation models, world models, planning, and embodied adaptation",
+      "title": "RACaP: Agentic Reasoning, Acting, and Coding as Policies for Evolvable Robot Learning",
+      "priority": "Promote",
+      "digest_status": "New; v1; abstract",
+      "digest_finding": "RACaP evolves typed policy APIs, a ReAct harness and experience memory, then deploys frozen APIs and distills decisions for faster execution. ([arXiv](https://arxiv.org/abs/2609.29394))",
+      "analyst_boundary": "A broad adaptive architecture; not evidence that all curriculum outputs are optimized jointly under one budget.",
+      "arxiv_ids": [
+        "2609.29394"
+      ]
+    },
+    {
+      "row_index": 56,
+      "line": 192,
+      "topic": "Robotics foundation models, world models, planning, and embodied adaptation",
+      "title": "Decoupled Early Exits for Task-Dependent Compute Allocation in Flow-Matching VLAs",
+      "priority": "Promote",
+      "digest_status": "New; v1; abstract",
+      "digest_finding": "Decoupled VLA exits expose backbone depth, action-expert depth and denoising steps as separately configurable axes, with task-dependent best settings. ([arXiv](https://arxiv.org/abs/2609.29382))",
+      "analyst_boundary": "Resource budgets are multidimensional; equal FLOPs need not mean equal latency or control quality.",
+      "arxiv_ids": [
+        "2609.29382"
+      ]
+    },
+    {
+      "row_index": 57,
+      "line": 193,
+      "topic": "Robotics foundation models, world models, planning, and embodied adaptation",
+      "title": "Res-HIL: Human-Guided Residual Reinforcement Learning for Sample-Efficient Dexterous Manipulation",
+      "priority": "Promote",
+      "digest_status": "New; v1; abstract",
+      "digest_finding": "Res-HIL uses human interventions for residual supervision and reward shaping on top of a frozen imitation policy; tested tasks improve after ten minutes from 20 initial demos. ([arXiv](https://arxiv.org/abs/2609.30023))",
+      "analyst_boundary": "Compare the value/cost of corrections versus additional full demonstrations; attribution is to the full procedure, not each intervention.",
+      "arxiv_ids": [
+        "2609.30023"
+      ]
+    },
+    {
+      "row_index": 58,
+      "line": 194,
+      "topic": "Robotics foundation models, world models, planning, and embodied adaptation",
+      "title": "Self-Supervised Anchoring of Fingertip Sensing to Proprioception and Proactive Actions for Robot Imitation Learning",
+      "priority": "Promote",
+      "digest_status": "New; v1; abstract",
+      "digest_finding": "PROPRA anchors proximity/tactile histories to proprioception and action; merely adding sensors can underperform vision-only policies, while anchored pretraining improves tested tasks. ([arXiv](https://arxiv.org/abs/2609.29822))",
+      "analyst_boundary": "Sensor usefulness is phase-conditional and representation-dependent, not guaranteed by information availability.",
+      "arxiv_ids": [
+        "2609.29822"
+      ]
+    },
+    {
+      "row_index": 59,
+      "line": 195,
+      "topic": "Robotics foundation models, world models, planning, and embodied adaptation",
+      "title": "ContactWorld: What Representations Matter for Vision-Tactile Latent World Models in Contact-Rich Manipulation",
+      "priority": "Revisit benchmark",
+      "digest_status": "Revision; v3; abstract",
+      "digest_finding": "ContactWorld holds world-model/planner training fixed across visual/tactile representations and evaluates 12 simulated tasks plus 900 physical trials. ([arXiv](https://arxiv.org/abs/2606.13877))",
+      "analyst_boundary": "Tactile prediction stability does not uniformly improve task success; a valuable counterexample to proxy-only representation ranking.",
+      "arxiv_ids": [
+        "2606.13877"
+      ]
+    },
+    {
+      "row_index": 60,
+      "line": 201,
+      "topic": "Reasoning, causal audits, validation, and selective compute",
+      "title": "SAGE: Mitigating Long-Horizon Reasoning Biases via Topological Guidance",
+      "priority": "Watch",
+      "digest_status": "New; v1; abstract",
+      "digest_finding": "SAGE uses algebraic sparsification and hyperbolic guidance for long-horizon reasoning, reporting benefits across 12 benchmarks and seven model families. ([arXiv](https://arxiv.org/abs/2609.30192))",
+      "analyst_boundary": "Structural priors merit testing; the broad empirical gains do not establish the same mechanism across all informal tasks.",
+      "arxiv_ids": [
+        "2609.30192"
+      ]
+    },
+    {
+      "row_index": 61,
+      "line": 202,
+      "topic": "Reasoning, causal audits, validation, and selective compute",
+      "title": "Thinking Leakage: A Causal Audit of NoThink Post-Training in Hybrid Reasoning Models",
+      "priority": "Promote causal audit",
+      "digest_status": "New; v1; abstract",
+      "digest_finding": "Thinking Leakage uses bidirectional activation interventions to test whether NoThink post-training re-invokes existing Think behavior; reports 42–79% leakage ratios on nine positive-gain checkpoints. ([arXiv](https://arxiv.org/abs/2609.28682))",
+      "analyst_boundary": "Distinguish new capability from changed access to existing computation; ratios depend on the direction and mediation assumptions.",
+      "arxiv_ids": [
+        "2609.28682"
+      ]
+    },
+    {
+      "row_index": 62,
+      "line": 203,
+      "topic": "Reasoning, causal audits, validation, and selective compute",
+      "title": "Reasoning Instructions Can Break Answer Decoding in Vision--Language Models",
+      "priority": "Read first evaluation control",
+      "digest_status": "New; v1; abstract",
+      "digest_finding": "A reasoning-prefix scorer cuts ScienceQA accuracy while probes recover information from the same hidden states and free generation restores much of performance. ([arXiv](https://arxiv.org/abs/2609.29278))",
+      "analyst_boundary": "A concrete representation/readout mismatch. Poor decoded utility need not imply missing information in features.",
+      "arxiv_ids": [
+        "2609.29278"
+      ]
+    },
+    {
+      "row_index": 63,
+      "line": 204,
+      "topic": "Reasoning, causal audits, validation, and selective compute",
+      "title": "The Impossible Trinity of Time-Series Validation: A Conservation Law among Training Sufficiency, Test Coverage, and Temporal Causality",
+      "priority": "Watch theory / audit",
+      "digest_status": "New; v1; abstract",
+      "digest_finding": "Formalizes trade-offs between training fraction, test coverage and temporal causality, with leakage effects tied to temporal distance under mixing assumptions. ([arXiv](https://arxiv.org/abs/2609.29530))",
+      "analyst_boundary": "Useful split-design warning; the theorem is not proof-audited and does not replace task-specific temporal validation.",
+      "arxiv_ids": [
+        "2609.29530"
+      ]
+    },
+    {
+      "row_index": 64,
+      "line": 205,
+      "topic": "Reasoning, causal audits, validation, and selective compute",
+      "title": "To Think or Not to Think: Allocating Reasoning Where It Helps",
+      "priority": "Promote",
+      "digest_status": "New; v1; abstract",
+      "digest_finding": "Contrastive Accuracy Reward Estimation allocates reasoning based on observed benefit rather than assuming harder questions always need longer chains. ([arXiv](https://arxiv.org/abs/2609.29664))",
+      "analyst_boundary": "An outcome-conditioned compute controller; this CARE acronym is unrelated to the diffusion-regularization CARE paper above.",
+      "arxiv_ids": [
+        "2609.29664"
+      ]
+    },
+    {
+      "row_index": 65,
+      "line": 206,
+      "topic": "Reasoning, causal audits, validation, and selective compute",
+      "title": "Evaluating Explanation-Driven Vision-Language Reasoning via Generation Order Interventions",
+      "priority": "Watch",
+      "digest_status": "New; v1; abstract",
+      "digest_finding": "Controlled answer-first versus rationale-first generation studies show interactions among ordering, model scale, task and format reliability. ([arXiv](https://arxiv.org/abs/2609.29496))",
+      "analyst_boundary": "Readout format and generation order belong in the observable definition; explanations are not automatically causal mechanisms.",
+      "arxiv_ids": [
+        "2609.29496"
+      ]
+    }
+  ],
+  "withdrawn_rows": [
+    {
+      "row_index": 1,
+      "line": 224,
+      "title": "Multiscale Reward Hedging from Correct Demonstrations",
+      "digest_status_text": "arXiv states: “This paper has been withdrawn by arXiv due to unverifiable authorship and affiliation”; v2 dated September 24 ([record](https://arxiv.org/abs/2608.06825)).",
+      "digest_treatment": "Do not rely on the earlier theoretical claim as active supporting evidence without resolving status and independent validity.",
+      "arxiv_ids": [
+        "2608.06825"
+      ]
+    },
+    {
+      "row_index": 2,
+      "line": 225,
+      "title": "The Sharp Tail of Uniform Stability",
+      "digest_status_text": "The same administrative withdrawal notice appears on the current v2 record dated September 24 ([record](https://arxiv.org/abs/2608.24098)).",
+      "digest_treatment": "Excluded from the learnability/stability recommendations.",
+      "arxiv_ids": [
+        "2608.24098"
+      ]
+    },
+    {
+      "row_index": 3,
+      "line": 226,
+      "title": "Two Dimensions Govern Agnostic Multiclass Transductive Learning",
+      "digest_status_text": "The same administrative withdrawal notice appears on the current v2 record dated September 24 ([record](https://arxiv.org/abs/2608.25326)).",
+      "digest_treatment": "Excluded from sample-complexity recommendations.",
+      "arxiv_ids": [
+        "2608.25326"
+      ]
+    }
+  ]
+}

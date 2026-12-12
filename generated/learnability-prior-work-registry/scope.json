@@ -1,0 +1,52 @@
+{
+  "allowed_dispositions": [
+    "active",
+    "blocked",
+    "duplicate",
+    "excluded",
+    "included",
+    "invalid",
+    "superseded"
+  ],
+  "candidate_rule": {
+    "modal": "all provider volume names considered; all entries recursively listed for every source-referenced volume; evidence path classes payload-hashed",
+    "panes": "all retained lines considered; candidate lines require learnability and artifact-role fingerprints; full captures retained",
+    "repositories": "all regular files under all configured roots and curated vault; candidates selected by artifact path/content rules; untracked files included",
+    "sessions": "all messages at or below cut; candidate when artifact-role fingerprint and either scoped cwd/git root or learnability fingerprint"
+  },
+  "integration_inputs": {
+    "authorization": "/tmp/learnability-registry/robotwin-cloud/custody/modal/nined-rmbench-pi05-memory/curation/pca20_confirmation/AUTHORIZATION.json",
+    "chronology": "/tmp/learnability-registry/duplication-chronology-input.json",
+    "config": "config/sources.json",
+    "confirmation_status": "/tmp/learnability-registry/pca20-confirmation-status-cut2/manifest.json",
+    "modal_hashes": "/tmp/learnability-registry/modal-volume-hashes-cut227448",
+    "modal_listings": "/tmp/learnability-registry/modal-volume-parts-cut227448",
+    "modal_scope": "/tmp/learnability-registry/modal-volume-scope.json",
+    "panes": {
+      "cl-early": "/tmp/learnability-registry/parent/cl_0_0.scrollback.txt",
+      "cl-final": "/tmp/learnability-registry/parent/cl.final.scrollback.txt",
+      "learn-early": "/tmp/learnability-registry/parent/learn_0_0.scrollback.cut2.txt",
+      "learn-final": "/tmp/learnability-registry/parent/learn.final.scrollback.txt"
+    },
+    "parts_root": "/tmp/learnability-registry/file-parts-cut227448",
+    "session_root": "/tmp/learnability-registry/session-part-cut227448-v2"
+  },
+  "proposal_classifications": [
+    "already answered",
+    "partially answered",
+    "unanswered",
+    "invalidated",
+    "active"
+  ],
+  "schema_version": "learnability_prior_work_registry_scope_v1",
+  "session_cutoff_message_id": 227448,
+  "status_precedence": [
+    "active",
+    "invalid",
+    "blocked",
+    "superseded",
+    "duplicate",
+    "included",
+    "excluded"
+  ]
+}

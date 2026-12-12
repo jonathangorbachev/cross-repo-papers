@@ -7,6 +7,18 @@ tags: [program, memory, mneme, alpha-2, vla]
 
 # Memory Program
 
+## Failure timing, grounding, and recovery literature
+
+[[PPR-DOI-A12D7FBD768C2DF9|FolDeX]] adds a real-robot recovery-data and transfer benchmark. Its positive recovery-augmentation result trains a policy on additional intervention experience; it does not validate durable external-memory reads with a frozen actor. Keep the public data lead separate from proof of target-domain action compatibility, and preserve its paper-versus-public scoring discrepancies before interpreting FoldScore.
+
+The current companion is [[SYN-ROBOT-MEMORY-FIVE-PAPER-GUIDE-20260909|Five-paper guide for the frozen-π0.5 full-memory experiment]]. It adds [[PPR-DOI-C98F39CF73868FD2|MEMOBench]] for storage/update/compression-dependent behavior and [[PPR-DOI-5186AF2D0A26749C|Thermodynamic Learning Part II, v3]] for finite-budget, target-specific accessibility. It preserves the existing frozen-actor contract and distinguishes literature-guided interpretation from an experiment change.
+
+[[SYN-VLA-FAILURE-GROUNDING-RECOVERY-MEMORY-20260907|Verdict for the current π0.5 full-memory loop]] distinguishes failed intervals from terminal labels, task-relevant geometry from invariance, and saved-state recovery from durable cross-attempt learning. It curates [[PPR-DOI-276FDE459BEBE39C|FailureSpot]], [[PPR-DOI-374B3B97ACD4E46B|What Matters, When?]], and [[PPR-DOI-CFEDB286429FF8CF|LIBERO-Recover]] without changing the canonical-memory assignment or authorizing a new run. Its source cut and precise post-index addenda are recorded separately from the older counts below.
+
+## Demonstration-conditioned action learning
+
+[[PPR-DOI-A7A51EAFEBD87557|RoboReel]] supplies a useful contrast to our memory-to-action interfaces: its video-prefix π0.5 trains both VLM and action experts jointly with a demonstration encoder. That is not the same as a frozen actor consuming a prefix-reconstruction adapter, nor learned-v2's consequence-scored candidate selection. Keep its keyframe and precision findings as bounded interpretation tools, not a validated memory repair or permission to change the active experiment. Code and data are labelled Soon on the official project page.
+
 ## Decision
 
 Use three layers rather than choosing one directory as “the memory repo”:
@@ -79,6 +91,10 @@ For FACT/failure-memory work, preserve the actual architecture: frozen FACT plus
 - neuroscience/computational literature under [foundational research](file:///Users/jonathangorbachev/Documents/9d-foundational-research/research)
 
 These sources seed paper notes; first-party cross-reference reports remain synthesis notes.
+
+## Curated geometry cross-reference
+
+[[SYN-NONERGODIC-BELIEF-AND-LEARNING-GEOMETRIES-20260909|Nonergodic belief geometry, irreversible learning transport, and history-dependent reachability]] separates three external objects that are easy to conflate: an inference-time predictive belief, a training-time distribution over parameters, and a current extended learner state with target-conditioned future-input reachability. None is automatically an Engram state, `K_M`, Alpha-2 memory, FACT retry memory, or evidence of behavioral benefit.
 
 ## Limits
 

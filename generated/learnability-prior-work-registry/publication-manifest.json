@@ -1,0 +1,99 @@
+{
+  "destination_directory": "/Users/jonathangorbachev/dev/cross-repo-papers/generated/learnability-prior-work-registry",
+  "entries": [
+    {
+      "published_bytes": 2001303,
+      "published_name": "file-universe.jsonl.zst",
+      "published_sha256": "d75cc088a7e6e6f709453f73d19fb9744e944b4801695d10ec9625bffab40c2a",
+      "raw_bytes": 47056425,
+      "raw_lines": 62944,
+      "raw_name": "file-universe.jsonl",
+      "raw_sha256": "dfbb854f5e0aaf82173601f5de248fa19aa9e7d4a44641f20cc8a1475464f8b6",
+      "roundtrip_verified": true
+    },
+    {
+      "published_bytes": 2910554,
+      "published_name": "session-universe.jsonl.zst",
+      "published_sha256": "09e28372e466b24d4965cbb416a0b5d59226d6f114433aa28c7342a83a3b0e59",
+      "raw_bytes": 71191402,
+      "raw_lines": 227448,
+      "raw_name": "session-universe.jsonl",
+      "raw_sha256": "a145e92423b23ec3d5053f0644b1bb4bf00c67d56c4392dc7307e98115433b90",
+      "roundtrip_verified": true
+    },
+    {
+      "published_bytes": 34125,
+      "published_name": "pane-universe.jsonl.zst",
+      "published_sha256": "4475f41bd551ed82dd133a52980e4437c285f8143a5546f093c4502782fe10fc",
+      "raw_bytes": 1601526,
+      "raw_lines": 6121,
+      "raw_name": "pane-universe.jsonl",
+      "raw_sha256": "76faeaa5acb0d43e1f59181619a06ab61e2a28474084c8598cb0875c3fad634a",
+      "roundtrip_verified": true
+    },
+    {
+      "published_bytes": 15671173,
+      "published_name": "modal-universe.jsonl.zst",
+      "published_sha256": "beed38a65ea4b204b701c8584b0d41a422241a78d1224c27c92d458dc0ad884c",
+      "raw_bytes": 333047161,
+      "raw_lines": 778420,
+      "raw_name": "modal-universe.jsonl",
+      "raw_sha256": "fde5c459dd670181ce80043a1cd3c99c8438c0794dc6048893bfb30663690d55",
+      "roundtrip_verified": true
+    },
+    {
+      "published_bytes": 8988220,
+      "published_name": "candidate-registry.jsonl.zst",
+      "published_sha256": "7204ef27715cce6324bcde5524b213f2d0effd9e4ea1e5d21d08b20dd6af1f5d",
+      "raw_bytes": 123473016,
+      "raw_lines": 93684,
+      "raw_name": "candidate-registry.jsonl",
+      "raw_sha256": "413e991990a6cc9ff64bfb3694f04919bd12c45f2dfd59cceea773c1c214e9bc",
+      "roundtrip_verified": true
+    },
+    {
+      "published_bytes": 11269,
+      "published_name": "coverage-receipt.json",
+      "published_sha256": "82cc48930826c32bfa19163dca7c521718fd1317b47484c52982d8650286267c",
+      "raw_bytes": 11269,
+      "raw_lines": 298,
+      "raw_name": "coverage-receipt.json",
+      "raw_sha256": "82cc48930826c32bfa19163dca7c521718fd1317b47484c52982d8650286267c",
+      "roundtrip_verified": true
+    },
+    {
+      "published_bytes": 2296,
+      "published_name": "scope.json",
+      "published_sha256": "3b3a29af9186dfa872565e9961ce97655478bec12fe9eb8c58e8c34ba2dda1ce",
+      "raw_bytes": 2296,
+      "raw_lines": 52,
+      "raw_name": "scope.json",
+      "raw_sha256": "3b3a29af9186dfa872565e9961ce97655478bec12fe9eb8c58e8c34ba2dda1ce",
+      "roundtrip_verified": true
+    },
+    {
+      "published_bytes": 21775,
+      "published_name": "duplication-chronology.json",
+      "published_sha256": "b150e3948d28187b3258984f1197b3120e2a3522daef182ac375f5831646d7df",
+      "raw_bytes": 21775,
+      "raw_lines": 281,
+      "raw_name": "duplication-chronology.json",
+      "raw_sha256": "b150e3948d28187b3258984f1197b3120e2a3522daef182ac375f5831646d7df",
+      "roundtrip_verified": true
+    },
+    {
+      "published_bytes": 1049116,
+      "published_name": "proposed-active-map.jsonl",
+      "published_sha256": "68c5fef54df9b61f7332b294d4fb7a8b6f0b0b02f16b31f8c618e47f4807ba24",
+      "raw_bytes": 1049116,
+      "raw_lines": 1729,
+      "raw_name": "proposed-active-map.jsonl",
+      "raw_sha256": "68c5fef54df9b61f7332b294d4fb7a8b6f0b0b02f16b31f8c618e47f4807ba24",
+      "roundtrip_verified": true
+    }
+  ],
+  "gate_status": "RECALL_GATE_PASS_ACTIVE_WORK_REGISTERED",
+  "generated_at_utc": "2026-09-03T22:06:56.678109+00:00",
+  "schema_version": "learnability_prior_work_registry_publication_v1",
+  "source_directory": "/tmp/learnability-registry/final-raw"
+}

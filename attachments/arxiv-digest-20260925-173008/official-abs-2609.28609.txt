@@ -1,0 +1,25 @@
+extracted identity fields; full downloaded abstract deliberately not reproduced
+{
+ "citation_arxiv_id": "2609.28609",
+ "citation_authors": [
+  "Zhang, Zheng",
+  "Liu, Liu",
+  "Chai, Qi",
+  "Ye, Deheng",
+  "Zhao, Peilin",
+  "Zheng, Mao",
+  "Wang, Hao"
+ ],
+ "citation_date": "2026/09/23",
+ "citation_title": "Adversarial Closed-Loop Curriculum for Evolving Role-Playing Agents",
+ "doi_displayed": null,
+ "latest_version": "v1",
+ "submitted": "23 Sep 2026",
+ "this_version": null,
+ "versions_on_page": [
+  "v1"
+ ],
+ "withdrawal_text": null,
+ "withdrawn": false,
+ "year": "2026"
+}

@@ -1,0 +1,29 @@
+extracted identity fields; full downloaded abstract deliberately not reproduced
+{
+ "citation_arxiv_id": "2609.30247",
+ "citation_authors": [
+  "Zhou, Yinghua",
+  "Ye, Junjie",
+  "Zhao, Yiqi",
+  "Dong, Hao",
+  "Wang, Celina Shiyu",
+  "Ge, Ruohai",
+  "Yang, Tingyi",
+  "Van Hoorick, Basile",
+  "Sukhatme, Gaurav",
+  "Guizilini, Vitor",
+  "Wang, Yue"
+ ],
+ "citation_date": "2026/09/24",
+ "citation_title": "Rolling-WAM: World Action Models with Rolling Imagination",
+ "doi_displayed": null,
+ "latest_version": "v1",
+ "submitted": "24 Sep 2026",
+ "this_version": null,
+ "versions_on_page": [
+  "v1"
+ ],
+ "withdrawal_text": null,
+ "withdrawn": false,
+ "year": "2026"
+}

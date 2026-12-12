@@ -5,7 +5,7 @@ family: spectral
 git_branch: "main"
 git_head: "2b8b38700a5c775adf29c08c798d8e1dea550370"
 tracked_dirty: true
-corpus_snapshot_id: corpus-7ca780b83ff718e813410163
+corpus_snapshot_id: corpus-92b04db81c08890e2d3e26df
 generated: true
 ---
 
@@ -16,7 +16,7 @@ Source root: [/Users/jonathangorbachev/dev/9d-spectral-research](file:///Users/j
 Git revision: `main@2b8b38700a5c`; tracked working tree dirty.
 
 > This is a generated inventory card. It identifies candidates; it does not certify scientific claims.
-> Corpus snapshot: [[Corpus Snapshot Receipt|`corpus-7ca780b83ff718e813410163`]].
+> Corpus snapshot: [[Corpus Snapshot Receipt|`corpus-92b04db81c08890e2d3e26df`]].
 
 ## Coverage
 

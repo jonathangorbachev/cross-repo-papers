@@ -1,0 +1,24 @@
+extracted identity fields; full downloaded abstract deliberately not reproduced
+{
+ "citation_arxiv_id": "2609.29555",
+ "citation_authors": [
+  "Guo, Guangfu",
+  "Lu, Xiaoqian",
+  "Liu, Rui",
+  "Chen, Yutong",
+  "Liu, Kunpeng",
+  "Cheng, Long"
+ ],
+ "citation_date": "2026/08/26",
+ "citation_title": "Visual Representation and History Modeling for Navigation World Models",
+ "doi_displayed": null,
+ "latest_version": "v1",
+ "submitted": "26 Aug 2026",
+ "this_version": null,
+ "versions_on_page": [
+  "v1"
+ ],
+ "withdrawal_text": null,
+ "withdrawn": false,
+ "year": "2026"
+}

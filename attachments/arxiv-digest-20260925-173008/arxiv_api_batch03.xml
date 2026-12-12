@@ -1,0 +1,619 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/8QIWnmzVbqQJ+PGuxP88opo8eKE</id>
+  <title>arXiv Query: search_query=&amp;id_list=2609.29532,2609.28611,2609.28625,2609.28979,2609.28999,2609.28885,2609.28823,2609.29863,2609.29171,2609.30247,2609.28811,2609.30214,2609.28920,2609.29669,2609.29204,2609.29394,2609.29382,2609.30023,2609.29822,2606.13877&amp;start=0&amp;max_results=20</title>
+  <updated>2026-09-26T00:59:12Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=&amp;start=0&amp;max_results=20&amp;id_list=2609.29532,2609.28611,2609.28625,2609.28979,2609.28999,2609.28885,2609.28823,2609.29863,2609.29171,2609.30247,2609.28811,2609.30214,2609.28920,2609.29669,2609.29204,2609.29394,2609.29382,2609.30023,2609.29822,2606.13877" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>20</opensearch:itemsPerPage>
+  <opensearch:totalResults>20</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2609.28999v1</id>
+    <title>On the numerical limitations of dual Koopman von Neumann embeddings for solving conservative nonlinear ordinary differential equations on quantum computers</title>
+    <updated>2026-09-24T04:08:53Z</updated>
+    <link href="https://arxiv.org/abs/2609.28999v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.28999v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The simulation of nonlinear ordinary differential equations on quantum computers is inherently challenging, as quantum gates are linear operators on qubit states. In this paper, we put forth a Koopman-von Neumann (KvN) operator based algorithm for solving nonlinear ordinary differential equations on a quantum computer which overcomes the innate limitations of quantum operations. In this approach, a Liouville probability density is embedded into a wavefunction, the evolution of which is governed by an operator dual to the Koopman operator. The trajectories corresponding to the nonlinear differential equations are reconstructed from the average value of Koopman observables evaluated through quantum measurements. We specifically evaluate the computational limitations of solving nonlinear equations within this Liouville embedding framework. An Ehrenfest-type estimate is derived that relates the reconstruction error to the covariance of the transported density, highlighting the competition between linear stretching and Hessian-induced folding.This leads to a key stability criterion, which depends on the local Ehrenfest-Reynolds number. We discuss the effects of measurement-induced errors including those due to Hadamard-test sampling, amplitude estimation, and bias due to covariance in probabilistic Grover-type inference on the evaluation of trajectories. The limiting bounds on the accuracy of quantum computations are numerically verified for the Lotka-Volterra system and for the quartic oscillator. We observe a rapid growth in computational errors when the Ehrenfest-Reynolds number approaches the predicted threshold. The bounds resulting from our analysis provide key guidelines for selecting the width of the initial Gaussian probability distribution associated with a system of nonlinear ordinary differential equations.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-24T04:08:53Z</published>
+    <arxiv:comment>10 pages, 5 figures, 7 pages of supplemental materials</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Thibault Fredon</name>
+    </author>
+    <author>
+      <name>Abhay K. Ram</name>
+    </author>
+    <author>
+      <name>Fabrice Debbasch</name>
+    </author>
+    <author>
+      <name>Julien Zylberman</name>
+    </author>
+    <author>
+      <name>Nuno F. Loureiro</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.29863v1</id>
+    <title>Modelling dynamic systems transfer functions from events in computational neuromorphic imaging</title>
+    <updated>2026-09-24T14:22:47Z</updated>
+    <link href="https://arxiv.org/abs/2609.29863v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.29863v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Event Vision Sensing (EVS) report threshold crossings of log-irradiance, so a static optical system imaging a static scene produces no output at all. The classical procedure for measuring a Point Spread Function (PSF), illuminating the system with a constant point source, therefore has no event-based equivalent: the probe must carry a temporal profile, and that profile becomes part of the measurement. A growing body of Computational Neuromorphic Imaging (CNI) work already exploits this, pairing engineered or modulated optics with event sensing, but each system adopts a particular excitation together with a particular reading of the event stream without the correspondence between the two being stated. We examine that correspondence directly within a analytical framework of an Linear Shift-Invariant (LSI) optical system with a specified Modulation Transfer Function (MTF), a first-order filter EVS pixel model, and three different temporal probes: a step function, a linear ramp and an exponential ramp. By analysing the inverse of the entire chain for different event-statistic, and comparing the results to the specified MTF, we identify the context where each probe is most relevant. We consider how photon-noise and cross-array threshold mismatch effects the analytical accuracy of the probe-inverse. Results show that the widely used step probe is highly susceptible to mismatch while resilient to photon shot-noise, while a linear rise probe and exponential rise probe retain their ability to infer signal levels even with high mismatch. We discuss the potential of dynamic-PSFs as components of a full forward operator from scene to events. In this, we use this analytical description to define dynamic-PSFs around EVS, and discuss the gaps toward a unified pixel model and a scene-composition framework required for CNI.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-24T14:22:47Z</published>
+    <arxiv:comment>Conference paper - SPIE Sensors + Imaging 2026</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Nimrod Kruger</name>
+    </author>
+    <author>
+      <name>Gregory Cohen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.28611v1</id>
+    <title>Global Convergence of Third-Order Langevin Dynamics for Non-Convex Optimization via Simulated Annealing</title>
+    <updated>2026-09-23T17:20:14Z</updated>
+    <link href="https://arxiv.org/abs/2609.28611v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.28611v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study global convergence guarantees of third-order Langevin dynamics for non-convex optimization via simulated annealing with fixed friction and decreasing noise. An explicit three-block distorted entropy transfers dissipation from the noisy auxiliary variable to the full state. Under dissipativity, regularity, and low-temperature functional-inequality assumptions, logarithmic cooling drives the objective values to the global minimum in probability at the barrier-controlled kinetic rate. For the exact-force-integral and midpoint three-stage discretizations, polynomially decreasing steps preserve this rate on the physical time scale. The cubic local endpoint estimate gives a less restrictive sufficient step-size condition than the available frozen-force kinetic result. A comparison with the one-gradient UBU integrator shows how its centered stochastic local error leads, under the same strong-coupling analysis, to a smaller sufficient iteration exponent. Numerical experiments are conducted to illustrate our theory. For a double well objective, third-order Langevin terminal-success point estimates are higher than UBU at both a common horizon and an equal gradient budget. For a high-dimensional nonconvex neural-network objective using synthetic data, independently tuned UBU and third-order Langevin schemes both outperform overdamped Langevin dynamics; the third-order Langevin point estimate is higher. For the same neural-network objective on real data, we show the same point-estimate ordering for best-basin probability and post-quench test accuracy. Numerical code and associated experiment results are publicly available at https://github.com/gagawjbytw/simulated-annealing-third-order-langevin.</summary>
+    <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-23T17:20:14Z</published>
+    <arxiv:primary_category term="math.NA"/>
+    <author>
+      <name>Yingli Wang</name>
+    </author>
+    <author>
+      <name>Kelvin Shuangjian Zhang</name>
+    </author>
+    <author>
+      <name>Lingjiong Zhu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.29382v1</id>
+    <title>Decoupled Early Exits for Task-Dependent Compute Allocation in Flow-Matching VLAs</title>
+    <updated>2026-09-24T11:10:00Z</updated>
+    <link href="https://arxiv.org/abs/2609.29382v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.29382v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Flow-matching Vision-Language-Action (VLA) models have emerged as a potential solution for generalist robot control, designed by combining a pretrained Vision-Language Model (VLM) backbone with an action expert that generates continuous robot actions. While these models exhibit impressive capabilities, due to their very high number of parameters, their computational requirements are often prohibitive for robotics control. To mitigate these inefficiencies, existing methods predominantly skip VLM backbone layers with early exits or reduce denoising steps, while leaving action expert depth untouched. We propose a framework that exposes backbone depth $V$, action expert depth $A$, and denoising steps $D$ as three jointly configurable compute axes in a VLA. Starting from a pretrained VLA, we attach lightweight Exit Transformers (ET) at intermediate depths in both the backbone and the action expert, trained to distil the last layer of the policy into each exit. Furthermore, we introduce a KV Cache synthesis mechanism that manages the missing keys and values of the skipped backbone layers, allowing the action expert to exit deeper than the backbone. Finally, we show that the optimal compute budget is task-dependent, with different tasks benefiting from different axes and depths. Notably, our method does not require training the original policy from scratch, and for each exit, it increases the number of parameters by only $2.1\%$ for SmolVLA and $4.1\%$ for $π_{0.5}$. We validate our approach across two flow-matching VLAs (SmolVLA, $π_{0.5}$) and two benchmarks (LIBERO, Meta-World), revealing complementary effects: $V$ and $A$ respectively reduce FLOPs and latency, while $D$ improves both. Our joint configurations $(V,A,D)$ reduce latency by $79.2\%$ and computation (FLOPs) by $31.8\%$, while improving mean success rate by $5.6\%$.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-24T11:10:00Z</published>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Riccardo Andrea Izzo</name>
+    </author>
+    <author>
+      <name>Rimvydas Rubavicius</name>
+    </author>
+    <author>
+      <name>Gianluca Bardaro</name>
+    </author>
+    <author>
+      <name>Subramanian Ramamoorthy</name>
+    </author>
+    <author>
+      <name>Matteo Matteucci</name>
+    </author>
+    <author>
+      <name>Alessandro Suglia</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2606.13877v3</id>
+    <title>ContactWorld: What Representations Matter for Vision-Tactile Latent World Models in Contact-Rich Manipulation</title>
+    <updated>2026-09-24T17:42:32Z</updated>
+    <link href="https://arxiv.org/abs/2606.13877v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.13877v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Contact-rich manipulation poses a fundamental challenge for world models: visual and tactile observations capture different aspects of physical interaction, and their utility depends critically on how this information is represented. We introduce ContactWorld, a controlled benchmark and empirical study of vision-tactile representations across 12 contact-rich manipulation tasks. Using a fixed world-model architecture, training procedure, and planning framework, we examine representation effects through three complementary properties: spatial fidelity, motion coherence, and predictive stability. Point clouds preserve task-relevant geometry and track physical motion more reliably than image observations, helping explain their higher average planning success of 32.1%, compared with 20.7% and 22.0% for wrist- and front-view RGB, respectively. Tactile observations generally reduce long-horizon prediction-error accumulation, but these gains do not translate uniformly into task success. Structured tactile force fields provide the most consistent downstream improvements, with PointCloud+TacFF achieving the highest overall simulated success rate of 36.1%. We further validate these trends through 900 physical trials spanning six tasks, two robot platforms, and three tactile sensing systems. Together, ContactWorld identifies sensory representation as a central design factor in vision--tactile world models and provides empirical guidance for predictive planning in contact-rich manipulation.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-06-11T20:01:49Z</published>
+    <arxiv:comment>Project website: https://contact-world.github.io</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Zhiyuan Zhang</name>
+    </author>
+    <author>
+      <name>Pokuang Zhou</name>
+    </author>
+    <author>
+      <name>Kaidi Zhang</name>
+    </author>
+    <author>
+      <name>Adeesh Desai</name>
+    </author>
+    <author>
+      <name>Temitope Amosa</name>
+    </author>
+    <author>
+      <name>Davood Soleymanzadeh</name>
+    </author>
+    <author>
+      <name>Jiuzhou Lei</name>
+    </author>
+    <author>
+      <name>Yuhao Zhou</name>
+    </author>
+    <author>
+      <name>Minghui Zheng</name>
+    </author>
+    <author>
+      <name>Yu She</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.28625v1</id>
+    <title>RLVR landscapes for iterated multiplications can be benign: Insights from spin-glass theory</title>
+    <updated>2026-09-23T18:00:02Z</updated>
+    <link href="https://arxiv.org/abs/2609.28625v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.28625v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Despite the importance of reinforcement learning with verifiable rewards (RLVR), the extent to which it can learn new reasoning capabilities remains debated. Here we study the optimization landscape of RLVR on algorithmic tasks, such as iterated group and quasigroup multiplication. To this end, we map entropy-regularized RLVR over myopic tabular policies onto an energy-based (spin-glass) model over deterministic policies. This mapping upper-bounds what RLVR can achieve, and lets us rigorously characterize the landscape in this tabular setting. We show, both theoretically and experimentally, that for a wide class of models and tasks with uncorrelated inputs, this landscape is benign, containing no local minima that could trap RLVR training. Rather, the practical difficulty of these tasks appears to stem, at least in part, from issues such as diffusive barriers and gradient-estimation error in traversing the landscape. These are genuine obstacles that can prevent a solution from being found, but they are distinct from the landscape itself being rugged. We show that these obstacles can often be mitigated through the choice of entropy regulator. Consistent with this theory, we find that a transformer trained from scratch, using only last-token rewards, successfully learns an algorithmic chain of thought for iterated non-Abelian group multiplications.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cond-mat.dis-nn" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-23T18:00:02Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Noa Rubin</name>
+    </author>
+    <author>
+      <name>Zohar Ringel</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.28885v1</id>
+    <title>Global modal/non-modal analysis of high-enthalpy Martian entry vehicles</title>
+    <updated>2026-09-24T01:01:48Z</updated>
+    <link href="https://arxiv.org/abs/2609.28885v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.28885v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We analyze laminar-to-turbulent transition over a blunt capsule representative of Martian entry at Mach 26 using global modal and transient-growth analyses about a thermochemical base flow characteristic of high-altitude entry conditions. Across the Reynolds-number range considered ($Re_\infty = 10^4$--$10^6$), the axisymmetric global eigenspectrum remains stable, ruling out temporally unstable axisymmetric global modes as a viable route to transition. The flow nevertheless supports strong transient growth concentrated in the shear--entropy layer generated by bow-shock curvature. Energy-budget analysis reveals a two-stage process: Reynolds-stress production in the mean shear first amplifies kinetic disturbances, which then generate entropy fluctuations as they traverse the strong base-flow entropy gradient. The optimal gain scales linearly with the Reynolds number based on the capsule nose radius, whereas boundary-layer-localized disturbances become competitive at the highest Reynolds numbers examined. These results identify shear--entropy-layer transient growth as a plausible linear pathway for seeding transition in high-enthalpy blunt-entry vehicles.</summary>
+    <category term="physics.flu-dyn" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-24T01:01:48Z</published>
+    <arxiv:comment>19 pages, 12 figures</arxiv:comment>
+    <arxiv:primary_category term="physics.flu-dyn"/>
+    <author>
+      <name>Adrián Antón-Álvarez</name>
+    </author>
+    <author>
+      <name>Adrián Lozano-Durán</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.28811v1</id>
+    <title>DeltaWAM: Delta World Action Models for Bimanual Manipulation</title>
+    <updated>2026-09-23T21:45:16Z</updated>
+    <link href="https://arxiv.org/abs/2609.28811v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.28811v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>World-action models (WAMs) transfer visual and motion priors from pretrained video generators to robot control by jointly modeling visual dynamics and actions. Existing WAMs, however, predict dense future frames during training, repeatedly modeling largely unchanged content and coupling action-conditioned dynamics to nuisance appearance variations. At inference, processing each complete observation with the heavy video expert bottlenecks few-step action generation. Accordingly, we propose DeltaWAM, which jointly predicts visual deltas and actions using dense-anchor, sparse-delta, and action streams, with three architectures that differ in representation and computation sharing. We further develop Streaming Delta Memory (SDM), which updates cached anchor context with compact observed deltas, reducing heavy video-expert processing. On RoboTwin, DeltaWAM with SDM improves average success over Fast-WAM from 81.3% to 85.4% in the clean setting and from 75.8% to 83.9% under visual randomization. The three architectures reduce training FLOPs by 17.78-23.77%, while SDM reduces one-step inference latency and FLOPs by 36.57% and 31.55%, respectively; real-world evaluations further show the highest overall success rate and normalized progress among the evaluated policies. Code: https://github.com/AIGeeksGroup/DeltaWAM. Website: https://aigeeksgroup.github.io/DeltaWAM.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-23T21:45:16Z</published>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Han Yan</name>
+    </author>
+    <author>
+      <name>Zishang Xiang</name>
+    </author>
+    <author>
+      <name>Haokai Jiang</name>
+    </author>
+    <author>
+      <name>Zeyu Zhang</name>
+    </author>
+    <author>
+      <name>Qilin Wang</name>
+    </author>
+    <author>
+      <name>Weiyu Guo</name>
+    </author>
+    <author>
+      <name>Yandong Guo</name>
+    </author>
+    <author>
+      <name>Boxin Shi</name>
+    </author>
+    <author>
+      <name>Hao Tang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.29669v1</id>
+    <title>Do World Models Make Better Robots? A Survey of Evaluation Benchmarks for Predictive Embodied Intelligence</title>
+    <updated>2026-08-30T11:36:32Z</updated>
+    <link href="https://arxiv.org/abs/2609.29669v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.29669v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Robot learning now advances along two tracks that rarely meet. On one side, direct Vision-Language-Action (VLA) policies map observations to actions and are scored by closed-loop task success. On the other, predictive and generative world models forecast future observations and are scored by open-loop prediction or generation quality. A natural question sits between them: does world modelling earn a measurable, closed-loop advantage over a direct policy, and for which robotic capabilities? We argue that the field cannot yet answer this question, and that the reason is a gap in how it is measured, not in the models themselves. World-model benchmarks score prediction without ever executing it, while task-success suites host a single policy and never build a world-model versus VLA contrast.
+  This survey maps the evaluation landscape around that gap. We catalogue 160 web-verified benchmarks spanning 2017 to 2026 and organise them by evaluation mode, robotic capability, and model family into four lanes: policy suites, embodied agents, world model evaluation, and prediction-to-action bridges. Across the corpus, 138 of 160 benchmarks are model-agnostic and only 11 (7%) build an explicit VLA-versus-world-model contrast; counterfactual capability is almost entirely unmeasured, and only four benchmarks turn prediction into executed action. We contribute an operational taxonomy, a coverage comparison against the eight closest surveys (ours is the only one to cross capability with model family), an evaluation loop that isolates the advantage of prediction, and an actionable protocol of four advantage-aware metrics anchored on named testbeds. The organising claim is not that world models help or do not help, but that answering the question requires benchmarks built to ask it.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-08-30T11:36:32Z</published>
+    <arxiv:comment>34 pages, 11 figures, 13 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Gaytri Jena</name>
+    </author>
+    <author>
+      <name>Kapil Wanaskar</name>
+    </author>
+    <author>
+      <name>Vinija Jain</name>
+    </author>
+    <author>
+      <name>Aman Chadha</name>
+    </author>
+    <author>
+      <name>Vasu Sharma</name>
+    </author>
+    <author>
+      <name>Amitava Das</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.30247v1</id>
+    <title>Rolling-WAM: World Action Models with Rolling Imagination</title>
+    <updated>2026-09-24T17:58:03Z</updated>
+    <link href="https://arxiv.org/abs/2609.30247v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.30247v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>World Action Models (WAMs) couple action generation with future visual prediction for robotic manipulation. However, completing the joint video-action denoising process at each replanning cycle incurs substantial latency, delaying action updates and limiting closed-loop responsiveness. We present Rolling-WAM, a formulation that distributes joint denoising across successive replanning cycles. Our method maintains a sliding window of video-action chunks at staggered noise levels. At each step, a rolling noise schedule fully denoises the imminent action chunk for execution, while partially refining farther-future chunks. As the window advances with new camera observations, the retained future chunks continue their denoising process. This distributes the computational cost over time while carrying an evolving visual-action context across chunk boundaries. Evaluations on LIBERO, RoboTwin, and a real-world Unitree G1 humanoid show that Rolling-WAM achieves competitive manipulation performance. By removing the need to denoise the entire prediction horizon from scratch, it delivers a 4.5x steady-state replanning speedup over standard joint WAMs.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-24T17:58:03Z</published>
+    <arxiv:comment>10 pages, 7 figures, 5 tables. Under review. Project page: https://rolling-wam.github.io/</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Yinghua Zhou</name>
+    </author>
+    <author>
+      <name>Junjie Ye</name>
+    </author>
+    <author>
+      <name>Yiqi Zhao</name>
+    </author>
+    <author>
+      <name>Hao Dong</name>
+    </author>
+    <author>
+      <name>Celina Shiyu Wang</name>
+    </author>
+    <author>
+      <name>Ruohai Ge</name>
+    </author>
+    <author>
+      <name>Tingyi Yang</name>
+    </author>
+    <author>
+      <name>Basile Van Hoorick</name>
+    </author>
+    <author>
+      <name>Gaurav Sukhatme</name>
+    </author>
+    <author>
+      <name>Vitor Guizilini</name>
+    </author>
+    <author>
+      <name>Yue Wang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.29532v1</id>
+    <title>Dynamical Diversity for Reservoir Computing in Reconfigurable Nanomechanics</title>
+    <updated>2026-09-24T12:34:33Z</updated>
+    <link href="https://arxiv.org/abs/2609.29532v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.29532v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Physical reservoir computing uses nonlinear dynamics and a trained linear readout to process information. Nanoelectromechanical (NEMS) resonators combine geometric Duffing nonlinearity with fading memory, but most electromechanical implementations use a single resonance mode. Here, we demonstrate reservoir computing with two interacting modes of a single NEMS resonator measured through one readout port. We introduce dynamical diversity through complementary modal drive settings: the same input sequence is replayed under different allocations of drive amplitude between the modes, and the responses are concatenated into a single feature matrix. This multiplexing expands the representation available to the readout without additional devices or training of internal parameters. On NARMA-2, it reduces variance-normalized test error more than 28-fold relative to single-mode operation and more than threefold relative to the best individual two-mode setting. Linear memory-capacity measurements show that accessible recall spans only a few symbols at the tested symbol duration. Its rapid decline with delay, consistent with mechanical dissipation, accompanies rising NARMA error and the eventual loss of multiplexing gains at higher orders. We also use electrical feedthrough as an internal reference for assessing the computational contribution of the NEMS response. Separate linear readouts are trained on feedthrough features and features derived from the measured NEMS response, using the same recordings and matched drive settings and processing. On challenging nonlinear mapping tasks, the multiplexed NEMS features yield substantially lower errors than the feedthrough features. These results demonstrate how dynamical diversity through variations in modal drive amplitudes expands the computational capability of a single multimode NEMS resonator.</summary>
+    <category term="physics.app-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.ET" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.NE" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-24T12:34:33Z</published>
+    <arxiv:comment>50 pages including the Supplementary Information</arxiv:comment>
+    <arxiv:primary_category term="physics.app-ph"/>
+    <author>
+      <name>Humayun Ahmed</name>
+    </author>
+    <author>
+      <name>Inês S. Garcia</name>
+    </author>
+    <author>
+      <name>Filipa C. Mota</name>
+    </author>
+    <author>
+      <name>Muhammad Asim</name>
+    </author>
+    <author>
+      <name>Ghaith Mahook</name>
+    </author>
+    <author>
+      <name>Suleyman Celik</name>
+    </author>
+    <author>
+      <name>Yunus Selcuk</name>
+    </author>
+    <author>
+      <name>Filipe S. Alves</name>
+    </author>
+    <author>
+      <name>Alper Demir</name>
+    </author>
+    <author>
+      <name>M. Selim Hanay</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.30214v1</id>
+    <title>Underwater C3-JEPA: An Object-Centric Cross-View World Model for ROV Salvage</title>
+    <updated>2026-09-24T17:45:42Z</updated>
+    <link href="https://arxiv.org/abs/2609.30214v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.30214v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present Underwater C$^{3}$-JEPA (cross-view, control-conditioned, context-extended), an object-centric multi-view predictive world model for near-field heavy-load underwater ROV salvage. Without contact sensors, it predicts in latent space how the task-object state evolves through contact interaction and under the hydrodynamic lag of the vehicle, from synchronized multi-view RGB observations and vehicle control signals. C$^{3}$-JEPA encodes multi-camera observations into task-object and context tokens, fuses cross-camera evidence through held-out-view attention, and directly predicts future states conditioned on control. Weak binding anchors the target and gripper at low annotation cost, while SIGReg sharpens the geometric representation. Experiments show that the learned representation transfers substantially more task-relevant information to downstream probes than a reconstruction-free latent baseline, while keeping the predictor lightweight. The resulting predictive interface supports model-predictive-control (MPC) candidate evaluation and imagined-rollout behavior-agent training. Validation on real underwater video shows the same architecture recovering a withheld camera's object state and staying ahead of persistence, so the recipe transfers beyond simulation.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-24T17:45:42Z</published>
+    <arxiv:comment>Submitted to the IEEE for possible publication. 12 pages, 14 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Yuncong Yang</name>
+    </author>
+    <author>
+      <name>Jinlong Li</name>
+    </author>
+    <author>
+      <name>Yulong Xue</name>
+    </author>
+    <author>
+      <name>Feng Wu</name>
+    </author>
+    <author>
+      <name>Chunwen Zhang</name>
+    </author>
+    <author>
+      <name>Lei Qiao</name>
+    </author>
+    <author>
+      <name>Xuyang Wang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.28979v1</id>
+    <title>Spectral Graph Neural Networks with Hermite Polynomials: A Comprehensive Study</title>
+    <updated>2026-09-24T03:46:45Z</updated>
+    <link href="https://arxiv.org/abs/2609.28979v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.28979v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study spectral graph neural networks built from Hermite polynomials and propose HermNet, a simple model that combines a nodewise predictor with normalized Hermite propagation. Its sparse recurrence requires neither eigendecomposition nor a learned basis. We distinguish the basic model from optional coordinate calibration, response normalization and Gaussian derivative regularization. Hermite and other complete polynomial bases span the same degree-bounded filter space, but their coordinates can produce different optimization behavior under limited training budgets. We analyze this behavior through spectral signal energy, label sampling, changes in learned features and the bias--variance trade-off of regularization. Controlled synthetic experiments identify a regime in which plain HermNet outperforms matched polynomial-basis alternatives, including with a jointly trained nonlinear predictor. Curvature regularization further improves HermNet when the same functional penalty is available to every comparator. Fixed-predictor controls support the advantage under short training budgets, but longer training removes the plain-model lead. Matched real-data comparisons show accuracy deficits, and architectural and numerical studies identify further limits. Together, the analysis and experiments clarify when Hermite propagation is useful and how calibration and regularization affect its performance.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-24T03:46:45Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Shuang Wu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.28823v1</id>
+    <title>Network Design against the Bullwhip Effect in Complex Supply Chains</title>
+    <updated>2026-09-23T22:04:07Z</updated>
+    <link href="https://arxiv.org/abs/2609.28823v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.28823v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper studies the bullwhip effect, the amplification of demand fluctuations into larger order fluctuations upstream, in supply chain networks where each firm orders from several suppliers over routes with different lead times. We show that on a directed acyclic network every response from demand to orders is a sum over paths of products of nodal responses, so that the stability and stability margins of the network are determined by those of its individual nodes, and that a node which splits its orders across routes of different lengths gains margin it can spend on a higher gain and a faster response. We then minimize the worst-case amplification of the network by choosing how each firm splits its orders among its suppliers, which route lead times to shorten, and each firm's ordering gain, with gradients from one adjoint pass per demand node and frequency. On a 14-city network the optimized design amplifies 20~dB less than cost-minimal routing and 17~dB less than a design that shortens the longest routes with the same budget, and is better connected than either. Amplification is therefore a property of routing and delay, not only of the ordering policy, and designing against it also makes the network more robust to a lost route.</summary>
+    <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-23T22:04:07Z</published>
+    <arxiv:comment>11 pages, 10 figures</arxiv:comment>
+    <arxiv:primary_category term="eess.SY"/>
+    <author>
+      <name>Lauren Bogo</name>
+    </author>
+    <author>
+      <name>Dominic Liao-McPherson</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.29171v1</id>
+    <title>Representation World Model: Learning States, Transition and Executable Plans in Representation</title>
+    <updated>2026-09-24T07:43:35Z</updated>
+    <link href="https://arxiv.org/abs/2609.29171v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.29171v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We propose the Representation World Model (RWM), which learns states, transitions, and executable plans directly in representation space. Unlike existing world models that typically learn latent representations together with explicit dynamics models and perform planning through search, optimization, or policy-based prediction, RWM directly incorporates planning into the learned representation geometry. RWM learns the representation geometry by applying inverse-dynamics supervision locally along latent paths constructed from endpoint representations, requiring these paths to preserve task-relevant state and transition information. At inference, planning is performed by directly constructing a latent path between the current and goal representations, with inverse dynamics used to recover the corresponding actions, without recursive rollouts or action-space search. Experiments on continuous-control benchmarks demonstrate the effectiveness of RWM for direct planning, while results on robotic manipulation further show its potential to extend to more complex embodied control tasks. These results suggest that planning directly in representation space provides a promising alternative to conventional world-model planning.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-24T07:43:35Z</published>
+    <arxiv:comment>Website: https://tsinghua-mars-lab.github.io/RepresentationWorldModel</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Yijun Yuan</name>
+    </author>
+    <author>
+      <name>Weicheng Zheng</name>
+    </author>
+    <author>
+      <name>Weibang Wang</name>
+    </author>
+    <author>
+      <name>Minghui Qin</name>
+    </author>
+    <author>
+      <name>Chang Sun</name>
+    </author>
+    <author>
+      <name>Junhao Huang</name>
+    </author>
+    <author>
+      <name>Kenan Li</name>
+    </author>
+    <author>
+      <name>Anmin Liu</name>
+    </author>
+    <author>
+      <name>Yicheng Yao</name>
+    </author>
+    <author>
+      <name>Hang Zhao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.29204v1</id>
+    <title>AdaHVLA: Adaptive Harnesses for Long-Horizon Vision-Language-Action Execution</title>
+    <updated>2026-09-24T08:14:03Z</updated>
+    <link href="https://arxiv.org/abs/2609.29204v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.29204v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Vision-language-action (VLA) models offer strong local control and instruction following but often struggle with long-horizon tasks requiring persistent memory and planning. Task harnesses provide persistent context for agent reasoning by retaining task history and tracking progress across execution stages. To bring these complementary capabilities together, we introduce AdaHVLA, an adaptive harness that refines code-based coordination policies through robot experience to better align agent reasoning and memory with VLA execution. Its decoupled multiagent adaptation process separates evidence analysis, harness revision, and behavioral assessment into distinct working contexts, using testable coordination hypotheses to guide revisions and subsequent rollouts to assess their predicted effects. A stateful revision graph links execution evidence, hypotheses, revisions, and observed effects, preserving alternative harnesses and adaptation memory to guide refinement across repeated attempts and continued adaptation across tasks and environments. In simulation, AdaHVLA raises mean test success on NaVILA-LH from 22.5\% to as high as 57.5\% and improves manipulation test success across three VLA backbones by up to 30.8 percentage points over the initial harness. Real-world deployment further illustrates how the adapted policies support stable execution across task stages.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-24T08:14:03Z</published>
+    <arxiv:comment>9 pages, 5 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Junyi Tang</name>
+    </author>
+    <author>
+      <name>Jie Peng</name>
+    </author>
+    <author>
+      <name>Zezhen Ding</name>
+    </author>
+    <author>
+      <name>Yuan Shen</name>
+    </author>
+    <author>
+      <name>Tianlong Chen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.29822v1</id>
+    <title>Self-Supervised Anchoring of Fingertip Sensing to Proprioception and Proactive Actions for Robot Imitation Learning</title>
+    <updated>2026-09-24T13:55:10Z</updated>
+    <link href="https://arxiv.org/abs/2609.29822v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.29822v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Robotic imitation learning often relies on external cameras, yet local interaction cues such as object proximity, contact onset, and grasp state are difficult to observe near the fingertips because of occlusion and limited temporal resolution. We study how to effectively incorporate complementary fingertip sensing into imitation learning using pressure-sensitive tactile and reflective proximity sensors, along with pretrained sensor encoders. The two modalities provide information at different manipulation phases: proximity sensing is informative before contact, whereas tactile sensing becomes informative after contact. However, naively adding these signals to a policy does not consistently improve performance and can even underperform vision-only policies, suggesting that sparse, phase-dependent sensor signals are difficult to exploit from limited demonstrations. We therefore propose a proprioception-anchored pretraining method, PROprioceptive-and-PRoactive Anchoring (PROPRA), which independently aligns each fingertip sensor history with proprioceptive and action segments. This provides a continuously available sensorimotor reference, allowing each sensor to be aligned independently during its informative phases. Experiments on real-world manipulation tasks show that our pretraining method improves average success rates over vision-only policies and image-anchored pretraining baselines. Representation analysis further shows that it preserves richer information about pre-contact states, enabling more effective use of complementary fingertip sensing. Please refer to our project page: https://tomohiromotoda.github.io/nia.propra/</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-24T13:55:10Z</published>
+    <arxiv:comment>Project page is available at https://tomohiromotoda.github.io/nia.propra/</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Tomohiro Motoda</name>
+    </author>
+    <author>
+      <name>Masaki Murooka</name>
+    </author>
+    <author>
+      <name>Keisuke Shirai</name>
+    </author>
+    <author>
+      <name>Hanbit Oh</name>
+    </author>
+    <author>
+      <name>Ryoichi Nakajo</name>
+    </author>
+    <author>
+      <name>Shotaro Miwa</name>
+    </author>
+    <author>
+      <name>Roman Mykhailyshyn</name>
+    </author>
+    <author>
+      <name>Hugo Duarte</name>
+    </author>
+    <author>
+      <name>Yukiyasu Domae</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.30023v1</id>
+    <title>Res-HIL: Human-Guided Residual Reinforcement Learning for Sample-Efficient Dexterous Manipulation</title>
+    <updated>2026-09-24T16:00:02Z</updated>
+    <link href="https://arxiv.org/abs/2609.30023v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.30023v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Imitation learning enables robots to acquire manipulation skills from demonstrations, but the resulting policies can fail outside the training data, while collecting more demonstrations requires substantial human effort. Human-in-the-loop reinforcement learning uses corrective feedback during online training, but typically learns the complete task policy rather than refining a pretrained imitation policy. We introduce Res-HIL, a human-in-the-loop residual reinforcement learning framework that learns corrective actions on top of a frozen imitation policy. Each human intervention provides two complementary learning signals: direct supervision of the residual policy and reward shaping of preceding autonomous behavior. Res-HIL combines these signals with zero initialization of the residual policy to stabilize and accelerate online learning. We evaluate Res-HIL on five contact-rich manipulation tasks spanning high-precision and long-horizon behaviors. With only 20 initial demonstrations, Res-HIL outperforms state-of-the-art full-policy human-in-the-loop reinforcement learning and residual fine-tuning without human guidance on every task after ten minutes of online training. Res-HIL improves its pretrained base policies and outperforms imitation policies trained with five times more demonstrations. An ablation study shows that direct residual supervision is critical to performance, while intervention-aware reward shaping substantially improves training efficiency.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-24T16:00:02Z</published>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Mariia Iavorskaia</name>
+    </author>
+    <author>
+      <name>Christian Dietz</name>
+    </author>
+    <author>
+      <name>Sebastian Albrecht</name>
+    </author>
+    <author>
+      <name>Majid Khadiv</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.29394v1</id>
+    <title>RACaP: Agentic Reasoning, Acting, and Coding as Policies for Evolvable Robot Learning</title>
+    <updated>2026-09-24T11:22:45Z</updated>
+    <link href="https://arxiv.org/abs/2609.29394v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.29394v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>General-purpose robot agents must learn from experience, transfer to new tasks, and act efficiently. Code as Policies (CaP) methods generate and repair programs at runtime, incurring latency and entangling reusable mechanisms with task-specific decisions. We introduce RACaP, an agentic framework that moves coding to evolution and uses a Reasoning-and-Acting (ReAct) loop to call frozen, typed Policy APIs at deployment. A two-phase strategy combines capability curriculum learning with autonomous self-evolution to improve the APIs, the ReAct harness, and experience memory. The APIs encode reusable physical mechanisms while exposing arguments for runtime adaptation. ReAct combines task-specific working memory, long-term experience memory, and visual feedback to select actions, verify outcomes, and recover from failures without modifying source code. RACaP achieves 54.4% success on LIBERO-90, 45.0% on zero-shot LIBERO-PRO, and 46.0% on LIBERO-Long, compared with at most 4.0% for CaP baselines on long-horizon tasks. On LIBERO-PRO, it achieves 2.5 times the success rate of CaP baselines and a 1.9-fold speedup in median policy time. For efficient on-robot deployment, rejection-sampled fine-tuning distills GPT-5.6 ReAct decisions into Qwen3-VL-8B-Instruct, yielding a 13.2-fold per-decision inference speedup and reducing repeated physical calls from 16 to 4. These results show that separating reusable code from runtime decisions supports continued evolution, effective transfer, and efficient long-horizon control.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-24T11:22:45Z</published>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Zexi Li</name>
+    </author>
+    <author>
+      <name>Yehang Zhang</name>
+    </author>
+    <author>
+      <name>Haojian Huang</name>
+    </author>
+    <author>
+      <name>Bohan Zhou</name>
+    </author>
+    <author>
+      <name>Wenqian Li</name>
+    </author>
+    <author>
+      <name>Chenxu Wang</name>
+    </author>
+    <author>
+      <name>Yifan Chang</name>
+    </author>
+    <author>
+      <name>Yangkai Wei</name>
+    </author>
+    <author>
+      <name>Tianyi Zhang</name>
+    </author>
+    <author>
+      <name>Ying-Cong Chen</name>
+    </author>
+    <author>
+      <name>Kaiwen Zhou</name>
+    </author>
+    <author>
+      <name>Yinchuan Li</name>
+    </author>
+    <author>
+      <name>James Cheng</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.28920v1</id>
+    <title>Koopman-Accelerated Model-Based Diffusion for Real-Time Robot Control</title>
+    <updated>2026-09-24T02:03:00Z</updated>
+    <link href="https://arxiv.org/abs/2609.28920v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.28920v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Conventional model-based diffusion (MBD) achieves effective trajectory optimization by leveraging noise annealing. However, its high computational cost, primarily arising from repeated rollouts of the plant dynamics, has largely confined its use to offline settings. To address this limitation, this paper proposes bilinear Koopman model-based diffusion (BK-MBD). The proposed method lifts the robot's state into a high-dimensional space only once per control step and propagates all candidates in the lifted space thereafter, so each rollout reduces to a fixed number of matrix-vector multiplications. The lifted dynamics are bilinear, allowing the predicted input gain to vary with the robot's configuration, which a linear lifted model cannot represent. In simulation, BK-MBD completed each planning update in at most 14.7 ms within a 50 ms control period and reached the goal on every trial, whereas a linear lift almost never did. The annealed schedule improves closed-loop accuracy over fixed-noise schedules under the learned rollout. Under the exact rollout, both the annealed and fixed-narrow schedules reach every goal, indicating that annealing reduces sensitivity to surrogate-model error. BK-MBD also threaded a passage that no single convex region covers, whereas a convexified bilinear controller rarely succeeded. On a physical manipulator, BK-MBD tracked an initially unknown moving target within the control period and was the only method that met both the tracking task and the deadline. The project page is available at https://rcilab.khu.ac.kr/bkmbd/.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-24T02:03:00Z</published>
+    <arxiv:comment>8 pages</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Bohyeong Pak</name>
+    </author>
+    <author>
+      <name>Kangmin Lee</name>
+    </author>
+    <author>
+      <name>Sanghyun Kim</name>
+    </author>
+  </entry>
+</feed>

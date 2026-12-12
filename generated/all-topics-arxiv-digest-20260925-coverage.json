@@ -1,0 +1,1818 @@
+{
+ "receipt_type": "all-topics-arxiv-digest-import-and-c2c-classification",
+ "generated_on": "2026-09-26",
+ "digest_date": "2026-09-25",
+ "digest_artifact": "attachments/digests/all-topics-arxiv-digest-20260925.md",
+ "digest_artifact_sha256": "9d33408f85d3495777f619c71ec5109b15bcc19b356e78724b9e1aa36f72c9bc",
+ "corpus_snapshot": "corpus-92b04db81c08890e2d3e26df",
+ "indexed_documents": 4320,
+ "identity_sources": [
+  "https://export.arxiv.org/api/query",
+  "https://arxiv.org/abs/<id> (live page, hashed)",
+  "https://api.datacite.org/dois/<doi>"
+ ],
+ "denominator": {
+  "digest_reported_records": 1347,
+  "digest_reported_shortlist": 180,
+  "digest_annotated_papers": 65,
+  "digest_withdrawn_status_checks": 3,
+  "enumerated_ids": 68,
+  "resolved_ids": 68,
+  "withdrawn": 3,
+  "datacite_title_disagreements": 0,
+  "new_canonical_notes": 65,
+  "withdrawn_ineligible_notes": 3,
+  "reused_canonical_notes": 0,
+  "not_enumerated_shortlist_records": 115,
+  "note": "The 115 shortlist records not annotated in the supplied digest are not enumerable from the artifact and are a declared coverage gap, not excluded candidates. Withdrawn identities are preserved as ineligible records, never as evidence."
+ },
+ "c2c_frozen_proposition": "SYN-C2C-LATENT-BRIDGE-INTERPRETABILITY-CONTINUATION-20260923",
+ "c2c_prior_external_denominator": "generated/c2c-continuation-recall-gate-coverage-20260923.json",
+ "c2c_prior_denominator_overlap": [],
+ "sep24_digest_overlap": [],
+ "c2c_disposition_counts": {
+  "excluded": 59,
+  "invalidated (withdrawn record)": 3,
+  "partial/changed estimand": 5,
+  "directly relevant": 1
+ },
+ "records": [
+  {
+   "arxiv_id": "2603.27188",
+   "paper_id": "PPR-DOI-D515EEF2016B42CF",
+   "title": "Persistent Memory Through Triple-Loop Consolidation Under Stochastic Unit Turnover",
+   "canonical_relative_path": "papers/PPR-DOI-D515EEF2016B42CF.md",
+   "disposition": "new-canonical-note",
+   "withdrawn": false,
+   "digest_dates": [
+    "2026-09-25"
+   ],
+   "digest_priority": "Revisit",
+   "ledger_section": "Memory systems, persistence, retrieval scope, and retention",
+   "digest_link_title": "Persistent Memory Through Triple-Loop Consolidation Under Stochastic Unit Turnover",
+   "latest_version": "v3",
+   "versions": [
+    "v1",
+    "v2",
+    "v3"
+   ],
+   "published": "2026-03-28",
+   "arxiv_abs_html_sha256": "b53871a35ffd72afa71ff4edb5b0fb2f14d0abd40e35552e21d1eaff1b392688",
+   "datacite_json_sha256": "4d268dbeab47e8de15b53c3cbc212c188bfc4df0d60b79703e7a39e84d40e9a8",
+   "datacite_title_agrees": true,
+   "source_index_hit_count": 0,
+   "c2c_disposition": "excluded",
+   "c2c_reason": "outside the frozen C2C proposition: agent/robot memory lane, text or symbolic channel",
+   "c2c_limit": ""
+  },
+  {
+   "arxiv_id": "2606.13877",
+   "paper_id": "PPR-DOI-6AD88E590D90B04E",
+   "title": "ContactWorld: What Representations Matter for Vision-Tactile Latent World Models in Contact-Rich Manipulation",
+   "canonical_relative_path": "papers/PPR-DOI-6AD88E590D90B04E.md",
+   "disposition": "new-canonical-note",
+   "withdrawn": false,
+   "digest_dates": [
+    "2026-09-25"
+   ],
+   "digest_priority": "Revisit benchmark",
+   "ledger_section": "Robotics foundation models, world models, planning, and embodied adaptation",
+   "digest_link_title": "ContactWorld: What Representations Matter for Vision-Tactile Latent World Models in Contact-Rich Manipulation",
+   "latest_version": "v3",
+   "versions": [
+    "v1",
+    "v2",
+    "v3"
+   ],
+   "published": "2026-06-11",
+   "arxiv_abs_html_sha256": "f43bd0bd30f9dc1dc197f4cd3875fbd440080329761ab8bee6480d7135912209",
+   "datacite_json_sha256": "42d72d865817f40ab91ee4e3164bba383382721b335f51482dc5a641ab898c24",
+   "datacite_title_agrees": true,
+   "source_index_hit_count": 0,
+   "c2c_disposition": "excluded",
+   "c2c_reason": "outside the frozen C2C proposition: robotics/world-model lane",
+   "c2c_limit": ""
+  },
+  {
+   "arxiv_id": "2608.06825",
+   "paper_id": "PPR-DOI-B09CB877E053C051",
+   "title": "Multiscale Reward Hedging from Correct Demonstrations",
+   "canonical_relative_path": "papers/PPR-DOI-B09CB877E053C051.md",
+   "disposition": "withdrawn-ineligible-record-preserved",
+   "withdrawn": true,
+   "digest_dates": [
+    "2026-09-25"
+   ],
+   "digest_priority": "Withdrawn (excluded by digest)",
+   "ledger_section": "Current-status exclusions",
+   "digest_link_title": "Multiscale Reward Hedging from Correct Demonstrations",
+   "latest_version": "v2",
+   "versions": [
+    "v1",
+    "v2"
+   ],
+   "published": "2026-08-07",
+   "arxiv_abs_html_sha256": "f681935ef9846de42c803b04a6b93f1c091a07314b376eae2096fcd0af2f064b",
+   "datacite_json_sha256": "54d0f83d9f8f337c6b6d50223a5d682c794ec0d5330d07012636bb6d366d466b",
+   "datacite_title_agrees": true,
+   "source_index_hit_count": 0,
+   "c2c_disposition": "invalidated (withdrawn record)",
+   "c2c_reason": "arXiv administrative withdrawal on the current record; ineligible as evidence for any proposition",
+   "c2c_limit": ""
+  },
+  {
+   "arxiv_id": "2608.24098",
+   "paper_id": "PPR-DOI-68C0956C5DFE36E8",
+   "title": "The Sharp Tail of Uniform Stability",
+   "canonical_relative_path": "papers/PPR-DOI-68C0956C5DFE36E8.md",
+   "disposition": "withdrawn-ineligible-record-preserved",
+   "withdrawn": true,
+   "digest_dates": [
+    "2026-09-25"
+   ],
+   "digest_priority": "Withdrawn (excluded by digest)",
+   "ledger_section": "Current-status exclusions",
+   "digest_link_title": "The Sharp Tail of Uniform Stability",
+   "latest_version": "v2",
+   "versions": [
+    "v1",
+    "v2"
+   ],
+   "published": "2026-08-25",
+   "arxiv_abs_html_sha256": "f2450d82f252274fbef6477bf8a9efc98844004883bbbc41ddd825c27d470c2c",
+   "datacite_json_sha256": "15a2a45b2bb9c91f9b7596982f0b51d9dc99b9a40df25d27056c70fee6ba7c53",
+   "datacite_title_agrees": true,
+   "source_index_hit_count": 0,
+   "c2c_disposition": "invalidated (withdrawn record)",
+   "c2c_reason": "arXiv administrative withdrawal on the current record; ineligible as evidence for any proposition",
+   "c2c_limit": ""
+  },
+  {
+   "arxiv_id": "2608.25326",
+   "paper_id": "PPR-DOI-87DC701D83F7A8A6",
+   "title": "Two Dimensions Govern Agnostic Multiclass Transductive Learning",
+   "canonical_relative_path": "papers/PPR-DOI-87DC701D83F7A8A6.md",
+   "disposition": "withdrawn-ineligible-record-preserved",
+   "withdrawn": true,
+   "digest_dates": [
+    "2026-09-25"
+   ],
+   "digest_priority": "Withdrawn (excluded by digest)",
+   "ledger_section": "Current-status exclusions",
+   "digest_link_title": "Two Dimensions Govern Agnostic Multiclass Transductive Learning",
+   "latest_version": "v2",
+   "versions": [
+    "v1",
+    "v2"
+   ],
+   "published": "2026-08-26",
+   "arxiv_abs_html_sha256": "9845e09488e305d6de1db252a028d3d7c036588088afa177c1d5df112dda175e",
+   "datacite_json_sha256": "36433bfd57d0bb1eacc861b5060c6775e3ed257b7b1518be0f6e7bd82cbf7ff5",
+   "datacite_title_agrees": true,
+   "source_index_hit_count": 0,
+   "c2c_disposition": "invalidated (withdrawn record)",
+   "c2c_reason": "arXiv administrative withdrawal on the current record; ineligible as evidence for any proposition",
+   "c2c_limit": ""
+  },
+  {
+   "arxiv_id": "2609.21102",
+   "paper_id": "PPR-DOI-492B7BE0F81BB7EA",
+   "title": "Spectral Deflation for Factorization-Free Matrix Filtering in Muon and Semidefinite Programming",
+   "canonical_relative_path": "papers/PPR-DOI-492B7BE0F81BB7EA.md",
+   "disposition": "new-canonical-note",
+   "withdrawn": false,
+   "digest_dates": [
+    "2026-09-25"
+   ],
+   "digest_priority": "Revisit theory / systems",
+   "ledger_section": "Representation geometry, SAEs, spectral features, and optimizer mechanics",
+   "digest_link_title": "Spectral Deflation for Factorization-Free Matrix Filtering in Muon and Semidefinite Programming",
+   "latest_version": "v2",
+   "versions": [
+    "v1",
+    "v2"
+   ],
+   "published": "2026-09-17",
+   "arxiv_abs_html_sha256": "83b6e887d5c1aeb0967d74a8c6a8406c63da966736f813533302291d25e862a9",
+   "datacite_json_sha256": "8cf752706e2e0822bb8a36a07cd808ce1112a4b6984e76cb65cfecf8a781b1dd",
+   "datacite_title_agrees": true,
+   "source_index_hit_count": 0,
+   "c2c_disposition": "excluded",
+   "c2c_reason": "outside the frozen C2C proposition: representation/optimizer lane, no cross-model state transfer",
+   "c2c_limit": ""
+  },
+  {
+   "arxiv_id": "2609.27735",
+   "paper_id": "PPR-DOI-D0CD3D6ECC5BEF8E",
+   "title": "NS-ATTENTION: Newton-Schulz Transformations of Attention Outputs in Vision Transformers",
+   "canonical_relative_path": "papers/PPR-DOI-D0CD3D6ECC5BEF8E.md",
+   "disposition": "new-canonical-note",
+   "withdrawn": false,
+   "digest_dates": [
+    "2026-09-25"
+   ],
+   "digest_priority": "Revisit / implementable",
+   "ledger_section": "Representation geometry, SAEs, spectral features, and optimizer mechanics",
+   "digest_link_title": "NS-ATTENTION: Newton-Schulz Transformations of Attention Outputs in Vision Transformers",
+   "latest_version": "v2",
+   "versions": [
+    "v1",
+    "v2"
+   ],
+   "published": "2026-09-23",
+   "arxiv_abs_html_sha256": "25eb345947c36d77275c001d2e8e37783fa937cc830460ec53a51996aabb8b64",
+   "datacite_json_sha256": "e913fc5c645406f8de71507fa7fa7513efd63b01c33ba8f34dfe3ccabc8948a6",
+   "datacite_title_agrees": true,
+   "source_index_hit_count": 0,
+   "c2c_disposition": "excluded",
+   "c2c_reason": "outside the frozen C2C proposition: representation/optimizer lane, no cross-model state transfer",
+   "c2c_limit": ""
+  },
+  {
+   "arxiv_id": "2609.28561",
+   "paper_id": "PPR-DOI-22B37416792A0B2D",
+   "title": "CARE: Condition-Aware Representation Regularization for Diffusion Models",
+   "canonical_relative_path": "papers/PPR-DOI-22B37416792A0B2D.md",
+   "disposition": "new-canonical-note",
+   "withdrawn": false,
+   "digest_dates": [
+    "2026-09-25"
+   ],
+   "digest_priority": "Watch",
+   "ledger_section": "Representation geometry, SAEs, spectral features, and optimizer mechanics",
+   "digest_link_title": "CARE: Condition-Aware Representation Regularization for Diffusion Models",
+   "latest_version": "v1",
+   "versions": [
+    "v1"
+   ],
+   "published": "2026-09-23",
+   "arxiv_abs_html_sha256": "44aec474d66d61ca9ca3223806e3c352fecb69f47d5a9c37832784910a451939",
+   "datacite_json_sha256": "18b56e38cc2e77f40c453a753f307296906d5df47456a6eea87e9c575c1a33c3",
+   "datacite_title_agrees": true,
+   "source_index_hit_count": 0,
+   "c2c_disposition": "excluded",
+   "c2c_reason": "outside the frozen C2C proposition: representation/optimizer lane, no cross-model state transfer",
+   "c2c_limit": ""
+  },
+  {
+   "arxiv_id": "2609.28575",
+   "paper_id": "PPR-DOI-F636F8E7EB5DCB40",
+   "title": "TWIST: A Proposed Benchmark for Intervention Quality in Conversational Memory, with a Human-Validated Draft-Alignment",
+   "canonical_relative_path": "papers/PPR-DOI-F636F8E7EB5DCB40.md",
+   "disposition": "new-canonical-note",
+   "withdrawn": false,
+   "digest_dates": [
+    "2026-09-25"
+   ],
+   "digest_priority": "Promote benchmark",
+   "ledger_section": "Memory systems, persistence, retrieval scope, and retention",
+   "digest_link_title": "TWIST: A Proposed Benchmark for Intervention Quality in Conversational Memory, with a Human-Validated Draft-Alignment",
+   "latest_version": "v1",
+   "versions": [
+    "v1"
+   ],
+   "published": "2026-09-23",
+   "arxiv_abs_html_sha256": "8aee2d505f86dcd9361b6720d59b471de93c71c2cc50da9256c7e9d96b23b2c0",
+   "datacite_json_sha256": "2a28a6a1b739b5cca651950a85476a801c4d1f5fb26eb2d2bd26acc373c82ca3",
+   "datacite_title_agrees": true,
+   "source_index_hit_count": 0,
+   "c2c_disposition": "excluded",
+   "c2c_reason": "outside the frozen C2C proposition: agent/robot memory lane, text or symbolic channel",
+   "c2c_limit": ""
+  },
+  {
+   "arxiv_id": "2609.28609",
+   "paper_id": "PPR-DOI-6004A2A466F28AF9",
+   "title": "Adversarial Closed-Loop Curriculum for Evolving Role-Playing Agents",
+   "canonical_relative_path": "papers/PPR-DOI-6004A2A466F28AF9.md",
+   "disposition": "new-canonical-note",
+   "withdrawn": false,
+   "digest_dates": [
+    "2026-09-25"
+   ],
+   "digest_priority": "Promote",
+   "ledger_section": "Data valuation, learnability, curriculum, and intervention effects",
+   "digest_link_title": "Adversarial Closed-Loop Curriculum for Evolving Role-Playing Agents",
+   "latest_version": "v1",
+   "versions": [
+    "v1"
+   ],
+   "published": "2026-09-23",
+   "arxiv_abs_html_sha256": "abd5b5dfa79530fc0dffaac94bd42f345cbdb4ed46ef62b892614ddc640ef122",
+   "datacite_json_sha256": "81a36de9095fad76ffefa4e03b29ebc7291985cff68f42d78da64d5220c78fb1",
+   "datacite_title_agrees": true,
+   "source_index_hit_count": 0,
+   "c2c_disposition": "excluded",
+   "c2c_reason": "outside the frozen C2C proposition: learnability/data-value lane (belongs to the learner-state program, not the bridge)",
+   "c2c_limit": ""
+  },
+  {
+   "arxiv_id": "2609.28611",
+   "paper_id": "PPR-DOI-4E47C790E97F25BD",
+   "title": "Global Convergence of Third-Order Langevin Dynamics for Non-Convex Optimization via Simulated Annealing",
+   "canonical_relative_path": "papers/PPR-DOI-4E47C790E97F25BD.md",
+   "disposition": "new-canonical-note",
+   "withdrawn": false,
+   "digest_dates": [
+    "2026-09-25"
+   ],
+   "digest_priority": "Watch sampling theory",
+   "ledger_section": "Energy models, statistical mechanics, stochastic dynamics, and spectral graphs",
+   "digest_link_title": "Global Convergence of Third-Order Langevin Dynamics for Non-Convex Optimization via Simulated Annealing",
+   "latest_version": "v1",
+   "versions": [
+    "v1"
+   ],
+   "published": "2026-09-23",
+   "arxiv_abs_html_sha256": "481bea87c10ceed451b4195ae979a739b74effd0192b01ceff9dbe75c5b589b7",
+   "datacite_json_sha256": "5904d45a0c88e8b740e7989cc234334a4aca24dda15f31c58fbc58ed12a610d7",
+   "datacite_title_agrees": true,
+   "source_index_hit_count": 0,
+   "c2c_disposition": "excluded",
+   "c2c_reason": "outside the frozen C2C proposition: EBM/statistical-mechanics lane",
+   "c2c_limit": ""
+  },
+  {
+   "arxiv_id": "2609.28625",
+   "paper_id": "PPR-DOI-2FF0F3436EC02AE4",
+   "title": "RLVR landscapes for iterated multiplications can be benign: Insights from spin-glass theory",
+   "canonical_relative_path": "papers/PPR-DOI-2FF0F3436EC02AE4.md",
+   "disposition": "new-canonical-note",
+   "withdrawn": false,
+   "digest_dates": [
+    "2026-09-25"
+   ],
+   "digest_priority": "Promote theory",
+   "ledger_section": "Energy models, statistical mechanics, stochastic dynamics, and spectral graphs",
+   "digest_link_title": "RLVR landscapes for iterated multiplications can be benign: Insights from spin-glass theory",
+   "latest_version": "v1",
+   "versions": [
+    "v1"
+   ],
+   "published": "2026-09-23",
+   "arxiv_abs_html_sha256": "2bc9e5fac01eb77d6cec1ad75ebd4921d438e61b8e2b76dace32a08db3bd5fde",
+   "datacite_json_sha256": "91ce51b9321b5fed41bff0fed43a11793330ae21308d0f7b3bf8e97babfdd73a",
+   "datacite_title_agrees": true,
+   "source_index_hit_count": 0,
+   "c2c_disposition": "excluded",
+   "c2c_reason": "outside the frozen C2C proposition: EBM/statistical-mechanics lane",
+   "c2c_limit": ""
+  },
+  {
+   "arxiv_id": "2609.28682",
+   "paper_id": "PPR-DOI-14FDF601521C9D48",
+   "title": "Thinking Leakage: A Causal Audit of NoThink Post-Training in Hybrid Reasoning Models",
+   "canonical_relative_path": "papers/PPR-DOI-14FDF601521C9D48.md",
+   "disposition": "new-canonical-note",
+   "withdrawn": false,
+   "digest_dates": [
+    "2026-09-25"
+   ],
+   "digest_priority": "Promote causal audit",
+   "ledger_section": "Reasoning, causal audits, validation, and selective compute",
+   "digest_link_title": "Thinking Leakage: A Causal Audit of NoThink Post-Training in Hybrid Reasoning Models",
+   "latest_version": "v1",
+   "versions": [
+    "v1"
+   ],
+   "published": "2026-09-23",
+   "arxiv_abs_html_sha256": "674668c9e052f5e731b97ffb3b9a17f181f9e1cc323745080f4b396f840d7ddb",
+   "datacite_json_sha256": "38cba2d78b4c3b093a2275bbc87cec447ff88e8a482fd859885d3679bb908b7c",
+   "datacite_title_agrees": true,
+   "source_index_hit_count": 0,
+   "c2c_disposition": "partial/changed estimand",
+   "c2c_reason": "Bidirectional steering along a single base-derived activation direction, with a causal-mediation leakage ratio (42\u201379%) across nine checkpoints. A template for asserting that a direction is used, not just readable; the first-party refusal-direction edits were indistinguishable from random directions, so this is the standard a bridge-side direction would have to meet. Single model, post-training audit.",
+   "c2c_limit": "method or finding transfers; population/intervention differs from the frozen proposition"
+  },
+  {
+   "arxiv_id": "2609.28726",
+   "paper_id": "PPR-DOI-4D15797FEB6B39FF",
+   "title": "Associative Memory for Quantum Entangled States",
+   "canonical_relative_path": "papers/PPR-DOI-4D15797FEB6B39FF.md",
+   "disposition": "new-canonical-note",
+   "withdrawn": false,
+   "digest_dates": [
+    "2026-09-25"
+   ],
+   "digest_priority": "Watch theory",
+   "ledger_section": "Energy models, statistical mechanics, stochastic dynamics, and spectral graphs",
+   "digest_link_title": "Associative Memory for Quantum Entangled States",
+   "latest_version": "v1",
+   "versions": [
+    "v1"
+   ],
+   "published": "2026-09-23",
+   "arxiv_abs_html_sha256": "58007d278029de97887e5c7d588cd77ec2f225c09ee084e3d0dac11b1b70d9ba",
+   "datacite_json_sha256": "87581ab82fcc8cefa70f42970f9afd8a1067506dfda60cc2ea4827fe575414d0",
+   "datacite_title_agrees": true,
+   "source_index_hit_count": 0,
+   "c2c_disposition": "excluded",
+   "c2c_reason": "outside the frozen C2C proposition: EBM/statistical-mechanics lane",
+   "c2c_limit": ""
+  },
+  {
+   "arxiv_id": "2609.28782",
+   "paper_id": "PPR-DOI-C8E1F5B402F14965",
+   "title": "The Mechanics of Delta Learning: Target Design for Generalizable Scientific Machine Learning",
+   "canonical_relative_path": "papers/PPR-DOI-C8E1F5B402F14965.md",
+   "disposition": "new-canonical-note",
+   "withdrawn": false,
+   "digest_dates": [
+    "2026-09-25"
+   ],
+   "digest_priority": "Read first",
+   "ledger_section": "Data valuation, learnability, curriculum, and intervention effects",
+   "digest_link_title": "The Mechanics of Delta Learning: Target Design for Generalizable Scientific Machine Learning",
+   "latest_version": "v1",
+   "versions": [
+    "v1"
+   ],
+   "published": "2026-09-23",
+   "arxiv_abs_html_sha256": "e11829cf26be88e34f1dfa1bed2383cbffd45e2e21beb58b012f3b3b6bc48b05",
+   "datacite_json_sha256": "c4fa42d3cedbd0eb2b1e8d93d37ab2ead66b54bcbc1bb47576fb843e205496a8",
+   "datacite_title_agrees": true,
+   "source_index_hit_count": 0,
+   "c2c_disposition": "excluded",
+   "c2c_reason": "outside the frozen C2C proposition: learnability/data-value lane (belongs to the learner-state program, not the bridge)",
+   "c2c_limit": ""
+  },
+  {
+   "arxiv_id": "2609.28798",
+   "paper_id": "PPR-DOI-E17D3FDA5A5D5024",
+   "title": "OCC4M: Object-Centric 4D Memory for Spatiotemporal Reasoning in Long-Horizon Manipulation",
+   "canonical_relative_path": "papers/PPR-DOI-E17D3FDA5A5D5024.md",
+   "disposition": "new-canonical-note",
+   "withdrawn": false,
+   "digest_dates": [
+    "2026-09-25"
+   ],
+   "digest_priority": "Promote",
+   "ledger_section": "Memory systems, persistence, retrieval scope, and retention",
+   "digest_link_title": "OCC4M: Object-Centric 4D Memory for Spatiotemporal Reasoning in Long-Horizon Manipulation",
+   "latest_version": "v1",
+   "versions": [
+    "v1"
+   ],
+   "published": "2026-09-23",
+   "arxiv_abs_html_sha256": "fc392a1e5f02ced268f1041f66359e2cf3d301cd9e6bfa15384c9ec9925bbbaf",
+   "datacite_json_sha256": "8b59e2594d9a65cb568a92cf2cda2de0e4174f8553d36b93b510a309f406ac4a",
+   "datacite_title_agrees": true,
+   "source_index_hit_count": 0,
+   "c2c_disposition": "excluded",
+   "c2c_reason": "outside the frozen C2C proposition: agent/robot memory lane, text or symbolic channel",
+   "c2c_limit": ""
+  },
+  {
+   "arxiv_id": "2609.28807",
+   "paper_id": "PPR-DOI-2EAAD5F817CB8874",
+   "title": "An Analysis of Streaming Deep Reinforcement Learning for Adaptive Continual Learning in Robotics",
+   "canonical_relative_path": "papers/PPR-DOI-2EAAD5F817CB8874.md",
+   "disposition": "new-canonical-note",
+   "withdrawn": false,
+   "digest_dates": [
+    "2026-09-25"
+   ],
+   "digest_priority": "Promote",
+   "ledger_section": "Data valuation, learnability, curriculum, and intervention effects",
+   "digest_link_title": "An Analysis of Streaming Deep Reinforcement Learning for Adaptive Continual Learning in Robotics",
+   "latest_version": "v1",
+   "versions": [
+    "v1"
+   ],
+   "published": "2026-09-23",
+   "arxiv_abs_html_sha256": "ec7babb37279c36c515e7c0f4e46b64d1106cd90450224140d3ce40947179343",
+   "datacite_json_sha256": "baed4aeb1086e9b9eecea8653bc6209b89bc89e62f52f0655aee851ef1567e21",
+   "datacite_title_agrees": true,
+   "source_index_hit_count": 0,
+   "c2c_disposition": "excluded",
+   "c2c_reason": "outside the frozen C2C proposition: learnability/data-value lane (belongs to the learner-state program, not the bridge)",
+   "c2c_limit": ""
+  },
+  {
+   "arxiv_id": "2609.28811",
+   "paper_id": "PPR-DOI-82E4E5BE1FBDF8C7",
+   "title": "DeltaWAM: Delta World Action Models for Bimanual Manipulation",
+   "canonical_relative_path": "papers/PPR-DOI-82E4E5BE1FBDF8C7.md",
+   "disposition": "new-canonical-note",
+   "withdrawn": false,
+   "digest_dates": [
+    "2026-09-25"
+   ],
+   "digest_priority": "Promote",
+   "ledger_section": "Robotics foundation models, world models, planning, and embodied adaptation",
+   "digest_link_title": "DeltaWAM: Delta World Action Models for Bimanual Manipulation",
+   "latest_version": "v1",
+   "versions": [
+    "v1"
+   ],
+   "published": "2026-09-23",
+   "arxiv_abs_html_sha256": "17b71b70694f91a19016a5c74b9b5d2a48c5e4b63b1efe9e6444cec0ae0cc845",
+   "datacite_json_sha256": "05794057354b3bca0a6c999ed250aee686aaebd105ca17bd7be3c64e38037ffd",
+   "datacite_title_agrees": true,
+   "source_index_hit_count": 0,
+   "c2c_disposition": "excluded",
+   "c2c_reason": "outside the frozen C2C proposition: robotics/world-model lane",
+   "c2c_limit": ""
+  },
+  {
+   "arxiv_id": "2609.28823",
+   "paper_id": "PPR-DOI-B240FFF0F5E92FE5",
+   "title": "Network Design against the Bullwhip Effect in Complex Supply Chains",
+   "canonical_relative_path": "papers/PPR-DOI-B240FFF0F5E92FE5.md",
+   "disposition": "new-canonical-note",
+   "withdrawn": false,
+   "digest_dates": [
+    "2026-09-25"
+   ],
+   "digest_priority": "Watch input-output control",
+   "ledger_section": "Non-modal amplification, input-output operators, and pseudospectral boundaries",
+   "digest_link_title": "Network Design against the Bullwhip Effect in Complex Supply Chains",
+   "latest_version": "v1",
+   "versions": [
+    "v1"
+   ],
+   "published": "2026-09-23",
+   "arxiv_abs_html_sha256": "ac0eb4ae88b4c84ab965c1d570b2045d67dc734b38672982c79993f5fb4f84ef",
+   "datacite_json_sha256": "17abcc624f47aa6ef6d01cc5f9c27308ae8fa0af9422e1b03c51c4d934b7a7e6",
+   "datacite_title_agrees": true,
+   "source_index_hit_count": 0,
+   "c2c_disposition": "excluded",
+   "c2c_reason": "outside the frozen C2C proposition: pseudospectra lane, physics substrate, not applied to the bridge",
+   "c2c_limit": ""
+  },
+  {
+   "arxiv_id": "2609.28865",
+   "paper_id": "PPR-DOI-FF67C7D3DD022323",
+   "title": "Direction-Scale Decomposition in Action Representation: Rethinking What to Tokenize for Vision-Language-Action Models",
+   "canonical_relative_path": "papers/PPR-DOI-FF67C7D3DD022323.md",
+   "disposition": "new-canonical-note",
+   "withdrawn": false,
+   "digest_dates": [
+    "2026-09-25"
+   ],
+   "digest_priority": "Promote",
+   "ledger_section": "Representation geometry, SAEs, spectral features, and optimizer mechanics",
+   "digest_link_title": "Direction-Scale Decomposition in Action Representation: Rethinking What to Tokenize for Vision-Language-Action Models",
+   "latest_version": "v1",
+   "versions": [
+    "v1"
+   ],
+   "published": "2026-09-24",
+   "arxiv_abs_html_sha256": "dfa484e0b97a49a27145d6820de0ecdbf699cf90deb74065f80cbced26d32710",
+   "datacite_json_sha256": "78fe0133b9f72a577fd81ba7e425fc171ff3e71692254bb29d4ccee70e76403f",
+   "datacite_title_agrees": true,
+   "source_index_hit_count": 0,
+   "c2c_disposition": "excluded",
+   "c2c_reason": "outside the frozen C2C proposition: representation/optimizer lane, no cross-model state transfer",
+   "c2c_limit": ""
+  },
+  {
+   "arxiv_id": "2609.28885",
+   "paper_id": "PPR-DOI-CBB1DEB0BF40B002",
+   "title": "Global modal/non-modal analysis of high-enthalpy Martian entry vehicles",
+   "canonical_relative_path": "papers/PPR-DOI-CBB1DEB0BF40B002.md",
+   "disposition": "new-canonical-note",
+   "withdrawn": false,
+   "digest_dates": [
+    "2026-09-25"
+   ],
+   "digest_priority": "Promote direct non-modal physics",
+   "ledger_section": "Non-modal amplification, input-output operators, and pseudospectral boundaries",
+   "digest_link_title": "Global modal/non-modal analysis of high-enthalpy Martian entry vehicles",
+   "latest_version": "v1",
+   "versions": [
+    "v1"
+   ],
+   "published": "2026-09-24",
+   "arxiv_abs_html_sha256": "4a83a175149dbb8d30cc8290206413384a8a13625f05c7cad620c2bfca3e2fd8",
+   "datacite_json_sha256": "030c66463bfce5aca6fad6637f2708e96987ff596b35774b1010c2ddf5c3cb79",
+   "datacite_title_agrees": true,
+   "source_index_hit_count": 0,
+   "c2c_disposition": "excluded",
+   "c2c_reason": "outside the frozen C2C proposition: pseudospectra lane, physics substrate, not applied to the bridge",
+   "c2c_limit": ""
+  },
+  {
+   "arxiv_id": "2609.28920",
+   "paper_id": "PPR-DOI-0363514399F7CF84",
+   "title": "Koopman-Accelerated Model-Based Diffusion for Real-Time Robot Control",
+   "canonical_relative_path": "papers/PPR-DOI-0363514399F7CF84.md",
+   "disposition": "new-canonical-note",
+   "withdrawn": false,
+   "digest_dates": [
+    "2026-09-25"
+   ],
+   "digest_priority": "Promote",
+   "ledger_section": "Robotics foundation models, world models, planning, and embodied adaptation",
+   "digest_link_title": "Koopman-Accelerated Model-Based Diffusion for Real-Time Robot Control",
+   "latest_version": "v1",
+   "versions": [
+    "v1"
+   ],
+   "published": "2026-09-24",
+   "arxiv_abs_html_sha256": "fe7ebe6dfb563b26eff3a07673a2f1a3befedaddc165464ab6b85b8a9ec5615c",
+   "datacite_json_sha256": "065023a84a6d9e96dc184a554804bbce57e06184da58993e7f6f3ebee55917d5",
+   "datacite_title_agrees": true,
+   "source_index_hit_count": 0,
+   "c2c_disposition": "excluded",
+   "c2c_reason": "outside the frozen C2C proposition: robotics/world-model lane",
+   "c2c_limit": ""
+  },
+  {
+   "arxiv_id": "2609.28979",
+   "paper_id": "PPR-DOI-6805231A036AD402",
+   "title": "Spectral Graph Neural Networks with Hermite Polynomials: A Comprehensive Study",
+   "canonical_relative_path": "papers/PPR-DOI-6805231A036AD402.md",
+   "disposition": "new-canonical-note",
+   "withdrawn": false,
+   "digest_dates": [
+    "2026-09-25"
+   ],
+   "digest_priority": "Promote controls",
+   "ledger_section": "Energy models, statistical mechanics, stochastic dynamics, and spectral graphs",
+   "digest_link_title": "Spectral Graph Neural Networks with Hermite Polynomials: A Comprehensive Study",
+   "latest_version": "v1",
+   "versions": [
+    "v1"
+   ],
+   "published": "2026-09-24",
+   "arxiv_abs_html_sha256": "e56045034c5116955bbe95d0720cbb896e66b96961aa6995d2d2f6832ea3b0d2",
+   "datacite_json_sha256": "065007c565133d4ca163b3cbf8d2f7abdde906717b0080fe1fcb19261eceb6cc",
+   "datacite_title_agrees": true,
+   "source_index_hit_count": 0,
+   "c2c_disposition": "excluded",
+   "c2c_reason": "outside the frozen C2C proposition: EBM/statistical-mechanics lane",
+   "c2c_limit": ""
+  },
+  {
+   "arxiv_id": "2609.28999",
+   "paper_id": "PPR-DOI-DF870867693180D6",
+   "title": "On the numerical limitations of dual Koopman von Neumann embeddings for solving conservative nonlinear ordinary differential equations on quantum computers",
+   "canonical_relative_path": "papers/PPR-DOI-DF870867693180D6.md",
+   "disposition": "new-canonical-note",
+   "withdrawn": false,
+   "digest_dates": [
+    "2026-09-25"
+   ],
+   "digest_priority": "Watch negative theory",
+   "ledger_section": "Energy models, statistical mechanics, stochastic dynamics, and spectral graphs",
+   "digest_link_title": "On the numerical limitations of dual Koopman von Neumann embeddings for solving conservative nonlinear ordinary differential equations on quantum computers",
+   "latest_version": "v1",
+   "versions": [
+    "v1"
+   ],
+   "published": "2026-09-24",
+   "arxiv_abs_html_sha256": "bf31f7c3019df5f49fcad8f532fd943651ea502ef0bab5c4340451c38eaee57c",
+   "datacite_json_sha256": "3689df49a95bd5e1c4d3c4d3a2b94ea9e08276333d1d42058f889627c6471ee1",
+   "datacite_title_agrees": true,
+   "source_index_hit_count": 0,
+   "c2c_disposition": "excluded",
+   "c2c_reason": "outside the frozen C2C proposition: EBM/statistical-mechanics lane",
+   "c2c_limit": ""
+  },
+  {
+   "arxiv_id": "2609.29000",
+   "paper_id": "PPR-DOI-3B4E5A014BE32DFB",
+   "title": "Learning from Mixed-Quality Deployment Experience for Robot Manipulation",
+   "canonical_relative_path": "papers/PPR-DOI-3B4E5A014BE32DFB.md",
+   "disposition": "new-canonical-note",
+   "withdrawn": false,
+   "digest_dates": [
+    "2026-09-25"
+   ],
+   "digest_priority": "Promote",
+   "ledger_section": "Data valuation, learnability, curriculum, and intervention effects",
+   "digest_link_title": "Learning from Mixed-Quality Deployment Experience for Robot Manipulation",
+   "latest_version": "v1",
+   "versions": [
+    "v1"
+   ],
+   "published": "2026-09-24",
+   "arxiv_abs_html_sha256": "0817a723bddfbad7090de86548fa0638c9f56ef029512ae06a6a091119361467",
+   "datacite_json_sha256": "d078dc998dab1c03146681b8987b1cef62909a3e3595943f7ca4ca6e008126d7",
+   "datacite_title_agrees": true,
+   "source_index_hit_count": 0,
+   "c2c_disposition": "excluded",
+   "c2c_reason": "outside the frozen C2C proposition: learnability/data-value lane (belongs to the learner-state program, not the bridge)",
+   "c2c_limit": ""
+  },
+  {
+   "arxiv_id": "2609.29045",
+   "paper_id": "PPR-DOI-748AC21C9A43632D",
+   "title": "The Tokens Remember: When Tokenization Bypasses Knowledge Editing and Unlearning",
+   "canonical_relative_path": "papers/PPR-DOI-748AC21C9A43632D.md",
+   "disposition": "new-canonical-note",
+   "withdrawn": false,
+   "digest_dates": [
+    "2026-09-25"
+   ],
+   "digest_priority": "Promote negative result",
+   "ledger_section": "Memory systems, persistence, retrieval scope, and retention",
+   "digest_link_title": "The Tokens Remember: When Tokenization Bypasses Knowledge Editing and Unlearning",
+   "latest_version": "v1",
+   "versions": [
+    "v1"
+   ],
+   "published": "2026-09-24",
+   "arxiv_abs_html_sha256": "775fdbbd438e3a452862e172d70be68f7864c32877c10540d4511c54859a55de",
+   "datacite_json_sha256": "0f8e7bcf7379e880972272d6ea1e9f5441f1a9c21523866218dde523fa443a61",
+   "datacite_title_agrees": true,
+   "source_index_hit_count": 0,
+   "c2c_disposition": "excluded",
+   "c2c_reason": "alternative tokenizations bypass edits within one released model; the C2C pair shares a tokenizer family, and no editing is involved",
+   "c2c_limit": ""
+  },
+  {
+   "arxiv_id": "2609.29060",
+   "paper_id": "PPR-DOI-F1F36484F44BEF3A",
+   "title": "Transformers as Cross-Task Learners: Shared Structure Drives Sample Efficiency in In-Context Learning",
+   "canonical_relative_path": "papers/PPR-DOI-F1F36484F44BEF3A.md",
+   "disposition": "new-canonical-note",
+   "withdrawn": false,
+   "digest_dates": [
+    "2026-09-25"
+   ],
+   "digest_priority": "Watch theory",
+   "ledger_section": "Data valuation, learnability, curriculum, and intervention effects",
+   "digest_link_title": "Transformers as Cross-Task Learners: Shared Structure Drives Sample Efficiency in In-Context Learning",
+   "latest_version": "v1",
+   "versions": [
+    "v1"
+   ],
+   "published": "2026-09-24",
+   "arxiv_abs_html_sha256": "43f593694f6975fee8ef8fc472797b346f6fa8900c7cdcb3f5b028064e4c461c",
+   "datacite_json_sha256": "b0ba01e19af499ea2a093598d3db303a2e19bf1601c5db449354cf71493f1b46",
+   "datacite_title_agrees": true,
+   "source_index_hit_count": 0,
+   "c2c_disposition": "excluded",
+   "c2c_reason": "outside the frozen C2C proposition: learnability/data-value lane (belongs to the learner-state program, not the bridge)",
+   "c2c_limit": ""
+  },
+  {
+   "arxiv_id": "2609.29109",
+   "paper_id": "PPR-DOI-FD05DE860CCCC6B6",
+   "title": "CounterRoute: Self-Routed Reasoning via Hierarchical Counterfactual Credit Assignment",
+   "canonical_relative_path": "papers/PPR-DOI-FD05DE860CCCC6B6.md",
+   "disposition": "new-canonical-note",
+   "withdrawn": false,
+   "digest_dates": [
+    "2026-09-25"
+   ],
+   "digest_priority": "Promote",
+   "ledger_section": "Data valuation, learnability, curriculum, and intervention effects",
+   "digest_link_title": "CounterRoute: Self-Routed Reasoning via Hierarchical Counterfactual Credit Assignment",
+   "latest_version": "v1",
+   "versions": [
+    "v1"
+   ],
+   "published": "2026-09-24",
+   "arxiv_abs_html_sha256": "5878a80904e7bdb3251b288869e71b900493e6fd5e98782cce62cadb4b48c128",
+   "datacite_json_sha256": "475a602231acc56ca3e576c49dc3911dccc2cf377252473a13514df586d7065e",
+   "datacite_title_agrees": true,
+   "source_index_hit_count": 0,
+   "c2c_disposition": "excluded",
+   "c2c_reason": "outside the frozen C2C proposition: learnability/data-value lane (belongs to the learner-state program, not the bridge)",
+   "c2c_limit": ""
+  },
+  {
+   "arxiv_id": "2609.29137",
+   "paper_id": "PPR-DOI-9F699DDA4762B22E",
+   "title": "Amplified Memory and Finite-Time Regularity in Driven Non-Hermitian Systems",
+   "canonical_relative_path": "papers/PPR-DOI-9F699DDA4762B22E.md",
+   "disposition": "new-canonical-note",
+   "withdrawn": false,
+   "digest_dates": [
+    "2026-09-25"
+   ],
+   "digest_priority": "Read / adjacent physics",
+   "ledger_section": "Energy models, statistical mechanics, stochastic dynamics, and spectral graphs",
+   "digest_link_title": "Amplified Memory and Finite-Time Regularity in Driven Non-Hermitian Systems",
+   "latest_version": "v1",
+   "versions": [
+    "v1"
+   ],
+   "published": "2026-09-24",
+   "arxiv_abs_html_sha256": "e6ae63a430c18cc26b6a294613b0b310c754977f62d0062e2de8cf6f24d1cb1e",
+   "datacite_json_sha256": "eb83b09d2696c6f280256b4ea7f7d9957a16be8d702107bb7530ef780f31bb38",
+   "datacite_title_agrees": true,
+   "source_index_hit_count": 0,
+   "c2c_disposition": "excluded",
+   "c2c_reason": "outside the frozen C2C proposition: EBM/statistical-mechanics lane",
+   "c2c_limit": ""
+  },
+  {
+   "arxiv_id": "2609.29144",
+   "paper_id": "PPR-DOI-E58B29C6441B603C",
+   "title": "Scope Before You Persist: Preventing Cross-Family Interference in Agent Memory",
+   "canonical_relative_path": "papers/PPR-DOI-E58B29C6441B603C.md",
+   "disposition": "new-canonical-note",
+   "withdrawn": false,
+   "digest_dates": [
+    "2026-09-25"
+   ],
+   "digest_priority": "Read first",
+   "ledger_section": "Memory systems, persistence, retrieval scope, and retention",
+   "digest_link_title": "Scope Before You Persist: Preventing Cross-Family Interference in Agent Memory",
+   "latest_version": "v1",
+   "versions": [
+    "v1"
+   ],
+   "published": "2026-09-24",
+   "arxiv_abs_html_sha256": "ab3e7ec13b406b7f50b842d1f4a8abadd3e349bde75bd5fe302dc14a928842a2",
+   "datacite_json_sha256": "2217d9140404a0cb85d88d8e9b4a5f182b1e4d699be8dab1c720d538ede44100",
+   "datacite_title_agrees": true,
+   "source_index_hit_count": 0,
+   "c2c_disposition": "excluded",
+   "c2c_reason": "outside the frozen C2C proposition: agent/robot memory lane, text or symbolic channel",
+   "c2c_limit": ""
+  },
+  {
+   "arxiv_id": "2609.29166",
+   "paper_id": "PPR-DOI-131024E1B41B3A54",
+   "title": "HarnessPAI: An Evolving Harness for Physical AI",
+   "canonical_relative_path": "papers/PPR-DOI-131024E1B41B3A54.md",
+   "disposition": "new-canonical-note",
+   "withdrawn": false,
+   "digest_dates": [
+    "2026-09-25"
+   ],
+   "digest_priority": "Promote",
+   "ledger_section": "Robotics foundation models, world models, planning, and embodied adaptation",
+   "digest_link_title": "HarnessPAI: An Evolving Harness for Physical AI",
+   "latest_version": "v1",
+   "versions": [
+    "v1"
+   ],
+   "published": "2026-09-24",
+   "arxiv_abs_html_sha256": "bf443d775fad95c982a4545cd8489b6b14768c0243fc1c9935eb83c8664dba2a",
+   "datacite_json_sha256": "526c0fda483ce8ceeba0fa36265ff07176e18a1eb9d75344c18196d1d83afaa0",
+   "datacite_title_agrees": true,
+   "source_index_hit_count": 0,
+   "c2c_disposition": "excluded",
+   "c2c_reason": "outside the frozen C2C proposition: robotics/world-model lane",
+   "c2c_limit": ""
+  },
+  {
+   "arxiv_id": "2609.29171",
+   "paper_id": "PPR-DOI-34466CA47B89F1DD",
+   "title": "Representation World Model: Learning States, Transition and Executable Plans in Representation",
+   "canonical_relative_path": "papers/PPR-DOI-34466CA47B89F1DD.md",
+   "disposition": "new-canonical-note",
+   "withdrawn": false,
+   "digest_dates": [
+    "2026-09-25"
+   ],
+   "digest_priority": "Promote",
+   "ledger_section": "Robotics foundation models, world models, planning, and embodied adaptation",
+   "digest_link_title": "Representation World Model: Learning States, Transition and Executable Plans in Representation",
+   "latest_version": "v1",
+   "versions": [
+    "v1"
+   ],
+   "published": "2026-09-24",
+   "arxiv_abs_html_sha256": "00e23ccac43bb7ccd527b49308e1ef63ad3b945f30290bb5a1c4046ebc9a11e6",
+   "datacite_json_sha256": "59d6c7916616d598b8613e78c54c58a72b71aac925de93db65144f948a688bdb",
+   "datacite_title_agrees": true,
+   "source_index_hit_count": 0,
+   "c2c_disposition": "excluded",
+   "c2c_reason": "outside the frozen C2C proposition: robotics/world-model lane",
+   "c2c_limit": ""
+  },
+  {
+   "arxiv_id": "2609.29204",
+   "paper_id": "PPR-DOI-91F3D02D2A0E5325",
+   "title": "AdaHVLA: Adaptive Harnesses for Long-Horizon Vision-Language-Action Execution",
+   "canonical_relative_path": "papers/PPR-DOI-91F3D02D2A0E5325.md",
+   "disposition": "new-canonical-note",
+   "withdrawn": false,
+   "digest_dates": [
+    "2026-09-25"
+   ],
+   "digest_priority": "Promote",
+   "ledger_section": "Robotics foundation models, world models, planning, and embodied adaptation",
+   "digest_link_title": "AdaHVLA: Adaptive Harnesses for Long-Horizon Vision-Language-Action Execution",
+   "latest_version": "v1",
+   "versions": [
+    "v1"
+   ],
+   "published": "2026-09-24",
+   "arxiv_abs_html_sha256": "3cb4a2b0a21e03df7615a0749442d6cb611f0eb38f49de0a234b02742ad3a871",
+   "datacite_json_sha256": "f3b0e8862a0385a281d9f196b92f5d93891fa30aeda6b3c4b488e21e4842dd8e",
+   "datacite_title_agrees": true,
+   "source_index_hit_count": 0,
+   "c2c_disposition": "excluded",
+   "c2c_reason": "outside the frozen C2C proposition: robotics/world-model lane",
+   "c2c_limit": ""
+  },
+  {
+   "arxiv_id": "2609.29252",
+   "paper_id": "PPR-DOI-6684A854F454EF1F",
+   "title": "IronViT: Toward Efficient Generalist Visual Representation Learning",
+   "canonical_relative_path": "papers/PPR-DOI-6684A854F454EF1F.md",
+   "disposition": "new-canonical-note",
+   "withdrawn": false,
+   "digest_dates": [
+    "2026-09-25"
+   ],
+   "digest_priority": "Promote",
+   "ledger_section": "Representation geometry, SAEs, spectral features, and optimizer mechanics",
+   "digest_link_title": "IronViT: Toward Efficient Generalist Visual Representation Learning",
+   "latest_version": "v1",
+   "versions": [
+    "v1"
+   ],
+   "published": "2026-09-24",
+   "arxiv_abs_html_sha256": "50a03888a385e68326d97fc408435fb60522592faec682cc89bed4006ec6eeaa",
+   "datacite_json_sha256": "9dec0b8571c07d52e6c2f6bbc463993ccd6373910ca8efd3e25c9a28870c5049",
+   "datacite_title_agrees": true,
+   "source_index_hit_count": 0,
+   "c2c_disposition": "excluded",
+   "c2c_reason": "outside the frozen C2C proposition: representation/optimizer lane, no cross-model state transfer",
+   "c2c_limit": ""
+  },
+  {
+   "arxiv_id": "2609.29268",
+   "paper_id": "PPR-DOI-1EE2A85CE931042D",
+   "title": "BridgeMem: Causal Dyadic Transition Residuals for Temporal Knowledge Graph Forecasting",
+   "canonical_relative_path": "papers/PPR-DOI-1EE2A85CE931042D.md",
+   "disposition": "new-canonical-note",
+   "withdrawn": false,
+   "digest_dates": [
+    "2026-09-25"
+   ],
+   "digest_priority": "Watch",
+   "ledger_section": "Memory systems, persistence, retrieval scope, and retention",
+   "digest_link_title": "BridgeMem: Causal Dyadic Transition Residuals for Temporal Knowledge Graph Forecasting",
+   "latest_version": "v1",
+   "versions": [
+    "v1"
+   ],
+   "published": "2026-09-24",
+   "arxiv_abs_html_sha256": "4066785f30b7f7c697cc8416075e399f8e27a47b0366c38ab4f71b75d3916e54",
+   "datacite_json_sha256": "bf27fc22f9ae7f294c8ba1766c471004d66a41423c7fd27de02d96e5ee773900",
+   "datacite_title_agrees": true,
+   "source_index_hit_count": 0,
+   "c2c_disposition": "excluded",
+   "c2c_reason": "outside the frozen C2C proposition: agent/robot memory lane, text or symbolic channel",
+   "c2c_limit": ""
+  },
+  {
+   "arxiv_id": "2609.29278",
+   "paper_id": "PPR-DOI-6312183089C7B4D7",
+   "title": "Reasoning Instructions Can Break Answer Decoding in Vision--Language Models",
+   "canonical_relative_path": "papers/PPR-DOI-6312183089C7B4D7.md",
+   "disposition": "new-canonical-note",
+   "withdrawn": false,
+   "digest_dates": [
+    "2026-09-25"
+   ],
+   "digest_priority": "Read first evaluation control",
+   "ledger_section": "Reasoning, causal audits, validation, and selective compute",
+   "digest_link_title": "Reasoning Instructions Can Break Answer Decoding in Vision--Language Models",
+   "latest_version": "v1",
+   "versions": [
+    "v1"
+   ],
+   "published": "2026-09-24",
+   "arxiv_abs_html_sha256": "be1216a1d8db539780b23b8535d90c7f5fb799a478bde06963378428592fa452",
+   "datacite_json_sha256": "da7e398f7be9daabf2bd33717a043bc7d2b74a47e0ec3a5fb22c8fe261642cec",
+   "datacite_title_agrees": true,
+   "source_index_hit_count": 0,
+   "c2c_disposition": "partial/changed estimand",
+   "c2c_reason": "Answer information stays linearly recoverable in late-layer hidden states (probe 78.94%) while the immediate readout fails (45.48%) under a CoT prefix. Same shape as the first-party teacher-forced belief readouts failing on coverage while a probe/gradient monitor works: separate 'state not present' from 'readout interface mismatch'. Single VLM, no cross-model write.",
+   "c2c_limit": "method or finding transfers; population/intervention differs from the frozen proposition"
+  },
+  {
+   "arxiv_id": "2609.29350",
+   "paper_id": "PPR-DOI-F4F54FC637E911CA",
+   "title": "Learning a Flow to Self-Supervised Representations",
+   "canonical_relative_path": "papers/PPR-DOI-F4F54FC637E911CA.md",
+   "disposition": "new-canonical-note",
+   "withdrawn": false,
+   "digest_dates": [
+    "2026-09-25"
+   ],
+   "digest_priority": "Watch",
+   "ledger_section": "Representation geometry, SAEs, spectral features, and optimizer mechanics",
+   "digest_link_title": "Learning a Flow to Self-Supervised Representations",
+   "latest_version": "v1",
+   "versions": [
+    "v1"
+   ],
+   "published": "2026-09-24",
+   "arxiv_abs_html_sha256": "a015b789347130d3314e6261e12e8cb9facbfc308620dca5c1494cc9d469a7cd",
+   "datacite_json_sha256": "09ed6587c95dd42d8f4bf6170b1e0a5dddd17fd433b40f63c3923e821124d888",
+   "datacite_title_agrees": true,
+   "source_index_hit_count": 0,
+   "c2c_disposition": "excluded",
+   "c2c_reason": "outside the frozen C2C proposition: representation/optimizer lane, no cross-model state transfer",
+   "c2c_limit": ""
+  },
+  {
+   "arxiv_id": "2609.29382",
+   "paper_id": "PPR-DOI-DC8801562CEEC710",
+   "title": "Decoupled Early Exits for Task-Dependent Compute Allocation in Flow-Matching VLAs",
+   "canonical_relative_path": "papers/PPR-DOI-DC8801562CEEC710.md",
+   "disposition": "new-canonical-note",
+   "withdrawn": false,
+   "digest_dates": [
+    "2026-09-25"
+   ],
+   "digest_priority": "Promote",
+   "ledger_section": "Robotics foundation models, world models, planning, and embodied adaptation",
+   "digest_link_title": "Decoupled Early Exits for Task-Dependent Compute Allocation in Flow-Matching VLAs",
+   "latest_version": "v1",
+   "versions": [
+    "v1"
+   ],
+   "published": "2026-09-24",
+   "arxiv_abs_html_sha256": "2e85e90611f3cec194c128984430cef047d25c7c0ac17421341f38f9c373b94a",
+   "datacite_json_sha256": "01b5b04b29f560b7a62cc257e6318d77780d9cce733a7f79bd94de812e0ff48e",
+   "datacite_title_agrees": true,
+   "source_index_hit_count": 0,
+   "c2c_disposition": "excluded",
+   "c2c_reason": "outside the frozen C2C proposition: robotics/world-model lane",
+   "c2c_limit": ""
+  },
+  {
+   "arxiv_id": "2609.29394",
+   "paper_id": "PPR-DOI-FCBFF61E18A64EF7",
+   "title": "RACaP: Agentic Reasoning, Acting, and Coding as Policies for Evolvable Robot Learning",
+   "canonical_relative_path": "papers/PPR-DOI-FCBFF61E18A64EF7.md",
+   "disposition": "new-canonical-note",
+   "withdrawn": false,
+   "digest_dates": [
+    "2026-09-25"
+   ],
+   "digest_priority": "Promote",
+   "ledger_section": "Robotics foundation models, world models, planning, and embodied adaptation",
+   "digest_link_title": "RACaP: Agentic Reasoning, Acting, and Coding as Policies for Evolvable Robot Learning",
+   "latest_version": "v1",
+   "versions": [
+    "v1"
+   ],
+   "published": "2026-09-24",
+   "arxiv_abs_html_sha256": "2f69a51c3c1c1f123f77704373b7ed85e7fbfa716398c0fc8e64f71ab79777a1",
+   "datacite_json_sha256": "2b763eeeb552292634ca1e3940acd619fc0164ba688336d77688b028060cea97",
+   "datacite_title_agrees": true,
+   "source_index_hit_count": 0,
+   "c2c_disposition": "excluded",
+   "c2c_reason": "outside the frozen C2C proposition: robotics/world-model lane",
+   "c2c_limit": ""
+  },
+  {
+   "arxiv_id": "2609.29409",
+   "paper_id": "PPR-DOI-FC84047E39E1BF93",
+   "title": "Machine Unlearning for Gibbs Supervised Learning Algorithms",
+   "canonical_relative_path": "papers/PPR-DOI-FC84047E39E1BF93.md",
+   "disposition": "new-canonical-note",
+   "withdrawn": false,
+   "digest_dates": [
+    "2026-09-25"
+   ],
+   "digest_priority": "Promote theory",
+   "ledger_section": "Data valuation, learnability, curriculum, and intervention effects",
+   "digest_link_title": "Machine Unlearning for Gibbs Supervised Learning Algorithms",
+   "latest_version": "v1",
+   "versions": [
+    "v1"
+   ],
+   "published": "2026-09-24",
+   "arxiv_abs_html_sha256": "523013e6a6cac0f1c2ff199e12f39c1ab01dfd7c4cb0ee517179e6473d42fe0e",
+   "datacite_json_sha256": "c01544e3039b44fe73a12c7e5a7662c2b38a57b7b6a8e2ef37687df2fd259cb0",
+   "datacite_title_agrees": true,
+   "source_index_hit_count": 0,
+   "c2c_disposition": "excluded",
+   "c2c_reason": "outside the frozen C2C proposition: learnability/data-value lane (belongs to the learner-state program, not the bridge)",
+   "c2c_limit": ""
+  },
+  {
+   "arxiv_id": "2609.29437",
+   "paper_id": "PPR-DOI-FCC07764022F4F4C",
+   "title": "Learning Operators of Geometry with an Interface Autoencoder",
+   "canonical_relative_path": "papers/PPR-DOI-FCC07764022F4F4C.md",
+   "disposition": "new-canonical-note",
+   "withdrawn": false,
+   "digest_dates": [
+    "2026-09-25"
+   ],
+   "digest_priority": "Watch theory",
+   "ledger_section": "Representation geometry, SAEs, spectral features, and optimizer mechanics",
+   "digest_link_title": "Learning Operators of Geometry with an Interface Autoencoder",
+   "latest_version": "v1",
+   "versions": [
+    "v1"
+   ],
+   "published": "2026-09-24",
+   "arxiv_abs_html_sha256": "a22e096f98bb98cca2a0ece5a67fd18a38dd7e71e047a4934b4c4dfe067763ad",
+   "datacite_json_sha256": "fa2538f2c75f60eef56e62f66cc3de697974f1c38c17cede40b7663d0c466327",
+   "datacite_title_agrees": true,
+   "source_index_hit_count": 0,
+   "c2c_disposition": "excluded",
+   "c2c_reason": "outside the frozen C2C proposition: representation/optimizer lane, no cross-model state transfer",
+   "c2c_limit": ""
+  },
+  {
+   "arxiv_id": "2609.29496",
+   "paper_id": "PPR-DOI-CA46058684BD9C75",
+   "title": "Evaluating Explanation-Driven Vision-Language Reasoning via Generation Order Interventions",
+   "canonical_relative_path": "papers/PPR-DOI-CA46058684BD9C75.md",
+   "disposition": "new-canonical-note",
+   "withdrawn": false,
+   "digest_dates": [
+    "2026-09-25"
+   ],
+   "digest_priority": "Watch",
+   "ledger_section": "Reasoning, causal audits, validation, and selective compute",
+   "digest_link_title": "Evaluating Explanation-Driven Vision-Language Reasoning via Generation Order Interventions",
+   "latest_version": "v1",
+   "versions": [
+    "v1"
+   ],
+   "published": "2026-08-26",
+   "arxiv_abs_html_sha256": "31d6b508f3e4312515bee2d1f1ebf49c2a2a748bf659198f76c049bc7832d8c4",
+   "datacite_json_sha256": "55c796c903133313e2446fd57d1e266ddf6a75b8852bac824a85f8219cbcd32a",
+   "datacite_title_agrees": true,
+   "source_index_hit_count": 0,
+   "c2c_disposition": "excluded",
+   "c2c_reason": "outside the frozen C2C proposition: reasoning/evaluation lane, single-model",
+   "c2c_limit": ""
+  },
+  {
+   "arxiv_id": "2609.29499",
+   "paper_id": "PPR-DOI-A467FAF80271EFB0",
+   "title": "Task-Aware Spectral Pruning: A Mixture-of-Masks Framework for Efficient LLM Inference",
+   "canonical_relative_path": "papers/PPR-DOI-A467FAF80271EFB0.md",
+   "disposition": "new-canonical-note",
+   "withdrawn": false,
+   "digest_dates": [
+    "2026-09-25"
+   ],
+   "digest_priority": "Read first",
+   "ledger_section": "Representation geometry, SAEs, spectral features, and optimizer mechanics",
+   "digest_link_title": "Task-Aware Spectral Pruning: A Mixture-of-Masks Framework for Efficient LLM Inference",
+   "latest_version": "v1",
+   "versions": [
+    "v1"
+   ],
+   "published": "2026-08-24",
+   "arxiv_abs_html_sha256": "54b62c0da5cabc05f0fcb030992a6cfb5d8c6ccac97e6b9abda6de78531db9d3",
+   "datacite_json_sha256": "b3539f586acc26eba927aac126b27d38ca02d8c533cbe2dc37586ad12415ee13",
+   "datacite_title_agrees": true,
+   "source_index_hit_count": 0,
+   "c2c_disposition": "excluded",
+   "c2c_reason": "module-ablation spectral calibration; model-dependent applicability gate is a useful program-level pattern but the intervention is pruning, not a cache write",
+   "c2c_limit": ""
+  },
+  {
+   "arxiv_id": "2609.29505",
+   "paper_id": "PPR-DOI-085D492A1435876D",
+   "title": "Spectral-Guided Diffusion: Accelerating Inference via Static Spectral Layer Scheduling",
+   "canonical_relative_path": "papers/PPR-DOI-085D492A1435876D.md",
+   "disposition": "new-canonical-note",
+   "withdrawn": false,
+   "digest_dates": [
+    "2026-09-25"
+   ],
+   "digest_priority": "Promote with caveat",
+   "ledger_section": "Representation geometry, SAEs, spectral features, and optimizer mechanics",
+   "digest_link_title": "Spectral-Guided Diffusion: Accelerating Inference via Static Spectral Layer Scheduling",
+   "latest_version": "v1",
+   "versions": [
+    "v1"
+   ],
+   "published": "2026-08-24",
+   "arxiv_abs_html_sha256": "7b00d5789c72551b83810af76e3dadca2456d2abb59d29ccf29fa73ded8c1cd2",
+   "datacite_json_sha256": "5f75f013e66b8aa6d0ad00aa33009b85895a136c4623b0c49ae9e0f02d1163c8",
+   "datacite_title_agrees": true,
+   "source_index_hit_count": 0,
+   "c2c_disposition": "excluded",
+   "c2c_reason": "outside the frozen C2C proposition: representation/optimizer lane, no cross-model state transfer",
+   "c2c_limit": ""
+  },
+  {
+   "arxiv_id": "2609.29530",
+   "paper_id": "PPR-DOI-4BA66D2615FCFAF8",
+   "title": "The Impossible Trinity of Time-Series Validation: A Conservation Law among Training Sufficiency, Test Coverage, and Temporal Causality",
+   "canonical_relative_path": "papers/PPR-DOI-4BA66D2615FCFAF8.md",
+   "disposition": "new-canonical-note",
+   "withdrawn": false,
+   "digest_dates": [
+    "2026-09-25"
+   ],
+   "digest_priority": "Watch theory / audit",
+   "ledger_section": "Reasoning, causal audits, validation, and selective compute",
+   "digest_link_title": "The Impossible Trinity of Time-Series Validation: A Conservation Law among Training Sufficiency, Test Coverage, and Temporal Causality",
+   "latest_version": "v1",
+   "versions": [
+    "v1"
+   ],
+   "published": "2026-09-02",
+   "arxiv_abs_html_sha256": "da2ea858a1e6ffda3c48c5629c49845ef34ab192da08c79d29497e0093edca52",
+   "datacite_json_sha256": "6b5cfaabcdc4dc4e3237a909cd2701762e419e79c53a0235ed6d0f662fc603e3",
+   "datacite_title_agrees": true,
+   "source_index_hit_count": 0,
+   "c2c_disposition": "excluded",
+   "c2c_reason": "outside the frozen C2C proposition: reasoning/evaluation lane, single-model",
+   "c2c_limit": ""
+  },
+  {
+   "arxiv_id": "2609.29532",
+   "paper_id": "PPR-DOI-74CB6E2F6B7E3887",
+   "title": "Dynamical Diversity for Reservoir Computing in Reconfigurable Nanomechanics",
+   "canonical_relative_path": "papers/PPR-DOI-74CB6E2F6B7E3887.md",
+   "disposition": "new-canonical-note",
+   "withdrawn": false,
+   "digest_dates": [
+    "2026-09-25"
+   ],
+   "digest_priority": "Promote adjacent experiment",
+   "ledger_section": "Energy models, statistical mechanics, stochastic dynamics, and spectral graphs",
+   "digest_link_title": "Dynamical Diversity for Reservoir Computing in Reconfigurable Nanomechanics",
+   "latest_version": "v1",
+   "versions": [
+    "v1"
+   ],
+   "published": "2026-09-24",
+   "arxiv_abs_html_sha256": "a99113203f56013c0961edcade357b4a974995ca2e1eb55e40bf51de61b653b2",
+   "datacite_json_sha256": "2a30109f65b41f57a611aacf7a5eb1d3fded62706c5dda8911e2111ab55e90e6",
+   "datacite_title_agrees": true,
+   "source_index_hit_count": 0,
+   "c2c_disposition": "excluded",
+   "c2c_reason": "outside the frozen C2C proposition: EBM/statistical-mechanics lane",
+   "c2c_limit": ""
+  },
+  {
+   "arxiv_id": "2609.29545",
+   "paper_id": "PPR-DOI-07CF46362CAE8F1C",
+   "title": "ERRAND: Budgeted Maintenance of Agent Memory",
+   "canonical_relative_path": "papers/PPR-DOI-07CF46362CAE8F1C.md",
+   "disposition": "new-canonical-note",
+   "withdrawn": false,
+   "digest_dates": [
+    "2026-09-25"
+   ],
+   "digest_priority": "Read first",
+   "ledger_section": "Memory systems, persistence, retrieval scope, and retention",
+   "digest_link_title": "ERRAND: Budgeted Maintenance of Agent Memory",
+   "latest_version": "v1",
+   "versions": [
+    "v1"
+   ],
+   "published": "2026-09-02",
+   "arxiv_abs_html_sha256": "85d2c9b0c29ba3d9ac5dd97b18840b730d5f3338505839d4c8e7d0e20250fbe6",
+   "datacite_json_sha256": "8a5dffc174005a3f298ee39991c02a701333d1ed4dd87754a15387e368ec36e0",
+   "datacite_title_agrees": true,
+   "source_index_hit_count": 0,
+   "c2c_disposition": "excluded",
+   "c2c_reason": "outside the frozen C2C proposition: agent/robot memory lane, text or symbolic channel",
+   "c2c_limit": ""
+  },
+  {
+   "arxiv_id": "2609.29546",
+   "paper_id": "PPR-DOI-000681D8E4EA20EA",
+   "title": "Generalized Graph Variational Autoencoders: Bounded Divergences Control Posterior Collapse",
+   "canonical_relative_path": "papers/PPR-DOI-000681D8E4EA20EA.md",
+   "disposition": "new-canonical-note",
+   "withdrawn": false,
+   "digest_dates": [
+    "2026-09-25"
+   ],
+   "digest_priority": "Promote negative result",
+   "ledger_section": "Representation geometry, SAEs, spectral features, and optimizer mechanics",
+   "digest_link_title": "Generalized Graph Variational Autoencoders: Bounded Divergences Control Posterior Collapse",
+   "latest_version": "v1",
+   "versions": [
+    "v1"
+   ],
+   "published": "2026-08-25",
+   "arxiv_abs_html_sha256": "8756b53cfc4fe0e2dfcc207540b35471b75759d419a606eb7095d780644211e5",
+   "datacite_json_sha256": "72ad1ec50f0106052ecd2872cd04fa3528570fa867ed95fd5a644b256a2d3068",
+   "datacite_title_agrees": true,
+   "source_index_hit_count": 0,
+   "c2c_disposition": "excluded",
+   "c2c_reason": "outside the frozen C2C proposition: representation/optimizer lane, no cross-model state transfer",
+   "c2c_limit": ""
+  },
+  {
+   "arxiv_id": "2609.29551",
+   "paper_id": "PPR-DOI-00AFA3D4D79F6C67",
+   "title": "HiPACE: Hierarchical Phase-Boundary Analysis and Controlled Evaluation of Feature Absorption in Sparse Autoencoders",
+   "canonical_relative_path": "papers/PPR-DOI-00AFA3D4D79F6C67.md",
+   "disposition": "new-canonical-note",
+   "withdrawn": false,
+   "digest_dates": [
+    "2026-09-25"
+   ],
+   "digest_priority": "Read first",
+   "ledger_section": "Representation geometry, SAEs, spectral features, and optimizer mechanics",
+   "digest_link_title": "HiPACE: Hierarchical Phase-Boundary Analysis and Controlled Evaluation of Feature Absorption in Sparse Autoencoders",
+   "latest_version": "v1",
+   "versions": [
+    "v1"
+   ],
+   "published": "2026-08-26",
+   "arxiv_abs_html_sha256": "0675cf2bb29496da6232d41e739844809e9b2a717d67f336d9b4200707f9d0e4",
+   "datacite_json_sha256": "1c1a65cc989374e6793c3f1131e5a74c0167e4baf8aadbb856719eaee431ce49",
+   "datacite_title_agrees": true,
+   "source_index_hit_count": 0,
+   "c2c_disposition": "partial/changed estimand",
+   "c2c_reason": "Closed-form SAE parent/child absorption boundary \u03bbc(k,\u03b1)=\u03b1\u00b2k/(k\u22121) with held-out families and a failed preregistered instance-level proxy. Bears on why the two first-party feature-dictionary routes failed: one atom need not equal one concept, and family-level directions can be the cost-optimal code. Pythia-160m SAEs only.",
+   "c2c_limit": "method or finding transfers; population/intervention differs from the frozen proposition"
+  },
+  {
+   "arxiv_id": "2609.29555",
+   "paper_id": "PPR-DOI-D98EAB5B7F99B21A",
+   "title": "Visual Representation and History Modeling for Navigation World Models",
+   "canonical_relative_path": "papers/PPR-DOI-D98EAB5B7F99B21A.md",
+   "disposition": "new-canonical-note",
+   "withdrawn": false,
+   "digest_dates": [
+    "2026-09-25"
+   ],
+   "digest_priority": "Promote",
+   "ledger_section": "Representation geometry, SAEs, spectral features, and optimizer mechanics",
+   "digest_link_title": "Visual Representation and History Modeling for Navigation World Models",
+   "latest_version": "v1",
+   "versions": [
+    "v1"
+   ],
+   "published": "2026-08-26",
+   "arxiv_abs_html_sha256": "d9b720117d5a1c29582f22edfa2e56ee9f803760614bf01c37e40a71ec43425b",
+   "datacite_json_sha256": "70333ffb28d18b685d76191a465be4971787af24cba6b199308cc073b0ad4f58",
+   "datacite_title_agrees": true,
+   "source_index_hit_count": 0,
+   "c2c_disposition": "excluded",
+   "c2c_reason": "outside the frozen C2C proposition: representation/optimizer lane, no cross-model state transfer",
+   "c2c_limit": ""
+  },
+  {
+   "arxiv_id": "2609.29664",
+   "paper_id": "PPR-DOI-85DC508AE17173DC",
+   "title": "To Think or Not to Think: Allocating Reasoning Where It Helps",
+   "canonical_relative_path": "papers/PPR-DOI-85DC508AE17173DC.md",
+   "disposition": "new-canonical-note",
+   "withdrawn": false,
+   "digest_dates": [
+    "2026-09-25"
+   ],
+   "digest_priority": "Promote",
+   "ledger_section": "Reasoning, causal audits, validation, and selective compute",
+   "digest_link_title": "To Think or Not to Think: Allocating Reasoning Where It Helps",
+   "latest_version": "v1",
+   "versions": [
+    "v1"
+   ],
+   "published": "2026-08-30",
+   "arxiv_abs_html_sha256": "198c6312b0d98ed25603d4a758660c956e424946cfd31bd5b5de125811192387",
+   "datacite_json_sha256": "54337c2a3c95b4e2509684a71bf8ebc52be5f75cc9e4b6f4cd9ec381b6edc775",
+   "datacite_title_agrees": true,
+   "source_index_hit_count": 0,
+   "c2c_disposition": "excluded",
+   "c2c_reason": "outside the frozen C2C proposition: reasoning/evaluation lane, single-model",
+   "c2c_limit": ""
+  },
+  {
+   "arxiv_id": "2609.29669",
+   "paper_id": "PPR-DOI-5D5E514ED8B87773",
+   "title": "Do World Models Make Better Robots? A Survey of Evaluation Benchmarks for Predictive Embodied Intelligence",
+   "canonical_relative_path": "papers/PPR-DOI-5D5E514ED8B87773.md",
+   "disposition": "new-canonical-note",
+   "withdrawn": false,
+   "digest_dates": [
+    "2026-09-25"
+   ],
+   "digest_priority": "Promote survey",
+   "ledger_section": "Robotics foundation models, world models, planning, and embodied adaptation",
+   "digest_link_title": "Do World Models Make Better Robots? A Survey of Evaluation Benchmarks for Predictive Embodied Intelligence",
+   "latest_version": "v1",
+   "versions": [
+    "v1"
+   ],
+   "published": "2026-08-30",
+   "arxiv_abs_html_sha256": "9ffc85d1cfd469105562eb8bc7042d4cd68617186d1a525868fb77455901e328",
+   "datacite_json_sha256": "628c73c13e25915070ba3a77964e3f542b5fa6a61dd469728861e6f2c1165956",
+   "datacite_title_agrees": true,
+   "source_index_hit_count": 0,
+   "c2c_disposition": "excluded",
+   "c2c_reason": "outside the frozen C2C proposition: robotics/world-model lane",
+   "c2c_limit": ""
+  },
+  {
+   "arxiv_id": "2609.29735",
+   "paper_id": "PPR-DOI-1383680296E7820B",
+   "title": "C3M: Cross-Session Multimodal Memory Maintenance for Long-Horizon Tasks",
+   "canonical_relative_path": "papers/PPR-DOI-1383680296E7820B.md",
+   "disposition": "new-canonical-note",
+   "withdrawn": false,
+   "digest_dates": [
+    "2026-09-25"
+   ],
+   "digest_priority": "Promote",
+   "ledger_section": "Memory systems, persistence, retrieval scope, and retention",
+   "digest_link_title": "C3M: Cross-Session Multimodal Memory Maintenance for Long-Horizon Tasks",
+   "latest_version": "v1",
+   "versions": [
+    "v1"
+   ],
+   "published": "2026-09-24",
+   "arxiv_abs_html_sha256": "9cbad906832d3e0acb8949abd610b9fb299d627bb7c22d138cbab8ba9b2653d5",
+   "datacite_json_sha256": "fc53b73ee9155d767f44cccc866edc506b35a41b12233775c2a9e2d823beffc7",
+   "datacite_title_agrees": true,
+   "source_index_hit_count": 0,
+   "c2c_disposition": "excluded",
+   "c2c_reason": "outside the frozen C2C proposition: agent/robot memory lane, text or symbolic channel",
+   "c2c_limit": ""
+  },
+  {
+   "arxiv_id": "2609.29756",
+   "paper_id": "PPR-DOI-70186AB8B18502B6",
+   "title": "Boolean threshold functions, neuron capacity, and memory retrieval",
+   "canonical_relative_path": "papers/PPR-DOI-70186AB8B18502B6.md",
+   "disposition": "new-canonical-note",
+   "withdrawn": false,
+   "digest_dates": [
+    "2026-09-25"
+   ],
+   "digest_priority": "Watch foundational",
+   "ledger_section": "Energy models, statistical mechanics, stochastic dynamics, and spectral graphs",
+   "digest_link_title": "Boolean threshold functions, neuron capacity, and memory retrieval",
+   "latest_version": "v1",
+   "versions": [
+    "v1"
+   ],
+   "published": "2026-09-24",
+   "arxiv_abs_html_sha256": "e13fcfc390b9f2c059e57887e821422c9e9e26e1610109218bc3dce31f1abfc2",
+   "datacite_json_sha256": "2343461a7b893d9a42081a07faed44d7398f9aee4d427bf258e8786816d7c64c",
+   "datacite_title_agrees": true,
+   "source_index_hit_count": 0,
+   "c2c_disposition": "excluded",
+   "c2c_reason": "outside the frozen C2C proposition: EBM/statistical-mechanics lane",
+   "c2c_limit": ""
+  },
+  {
+   "arxiv_id": "2609.29812",
+   "paper_id": "PPR-DOI-5C35907E48AB5B58",
+   "title": "FlashLoop: Fast and Memory-Efficient Looped Transformers via Lazy Updates",
+   "canonical_relative_path": "papers/PPR-DOI-5C35907E48AB5B58.md",
+   "disposition": "new-canonical-note",
+   "withdrawn": false,
+   "digest_dates": [
+    "2026-09-25"
+   ],
+   "digest_priority": "Watch systems",
+   "ledger_section": "Memory systems, persistence, retrieval scope, and retention",
+   "digest_link_title": "FlashLoop: Fast and Memory-Efficient Looped Transformers via Lazy Updates",
+   "latest_version": "v1",
+   "versions": [
+    "v1"
+   ],
+   "published": "2026-09-24",
+   "arxiv_abs_html_sha256": "6949bc7807edd8eac227902039f15473d3ceff967a79c59dfe4a38a3e8fff365",
+   "datacite_json_sha256": "8f43830d8a9817168953fe26d80857981031e978c3e20fe140551583c41b109b",
+   "datacite_title_agrees": true,
+   "source_index_hit_count": 0,
+   "c2c_disposition": "partial/changed estimand",
+   "c2c_reason": "KV residuals between adjacent loops concentrate on a sparse, stable subset of tokens/key columns and become low-bit quantizable. An observation about which part of a KV cache carries state change, adjacent to the tail-8-token concentration of the bridge write. Looped Transformer inference, no cross-model write.",
+   "c2c_limit": "method or finding transfers; population/intervention differs from the frozen proposition"
+  },
+  {
+   "arxiv_id": "2609.29822",
+   "paper_id": "PPR-DOI-E1D8C8F538814A67",
+   "title": "Self-Supervised Anchoring of Fingertip Sensing to Proprioception and Proactive Actions for Robot Imitation Learning",
+   "canonical_relative_path": "papers/PPR-DOI-E1D8C8F538814A67.md",
+   "disposition": "new-canonical-note",
+   "withdrawn": false,
+   "digest_dates": [
+    "2026-09-25"
+   ],
+   "digest_priority": "Promote",
+   "ledger_section": "Robotics foundation models, world models, planning, and embodied adaptation",
+   "digest_link_title": "Self-Supervised Anchoring of Fingertip Sensing to Proprioception and Proactive Actions for Robot Imitation Learning",
+   "latest_version": "v1",
+   "versions": [
+    "v1"
+   ],
+   "published": "2026-09-24",
+   "arxiv_abs_html_sha256": "45bd248c8d40212c2831a634230960f9a5d12790e4e8b4c57421219585c2de50",
+   "datacite_json_sha256": "c7e5a4c64f19cf007a6c0a320e08b928a2b49e0126ba30d22b188b7b7b5d8a67",
+   "datacite_title_agrees": true,
+   "source_index_hit_count": 0,
+   "c2c_disposition": "excluded",
+   "c2c_reason": "outside the frozen C2C proposition: robotics/world-model lane",
+   "c2c_limit": ""
+  },
+  {
+   "arxiv_id": "2609.29863",
+   "paper_id": "PPR-DOI-C94D915DAEF0BD45",
+   "title": "Modelling dynamic systems transfer functions from events in computational neuromorphic imaging",
+   "canonical_relative_path": "papers/PPR-DOI-C94D915DAEF0BD45.md",
+   "disposition": "new-canonical-note",
+   "withdrawn": false,
+   "digest_dates": [
+    "2026-09-25"
+   ],
+   "digest_priority": "Watch measurement theory",
+   "ledger_section": "Non-modal amplification, input-output operators, and pseudospectral boundaries",
+   "digest_link_title": "Modelling dynamic systems transfer functions from events in computational neuromorphic imaging",
+   "latest_version": "v1",
+   "versions": [
+    "v1"
+   ],
+   "published": "2026-09-24",
+   "arxiv_abs_html_sha256": "9d3607c17c3787328c3e5f114c3b82532f9740ee48979252f0423b4afb94bbf5",
+   "datacite_json_sha256": "ca7ec58c8376d59e614ccb60d0775357aba1d5e9b6ea2125a9efc01f8c8e207a",
+   "datacite_title_agrees": true,
+   "source_index_hit_count": 0,
+   "c2c_disposition": "excluded",
+   "c2c_reason": "outside the frozen C2C proposition: pseudospectra lane, physics substrate, not applied to the bridge",
+   "c2c_limit": ""
+  },
+  {
+   "arxiv_id": "2609.29875",
+   "paper_id": "PPR-DOI-4D35C75F1F710994",
+   "title": "When Can Agents Forget Their Reasoning? ICLR for Long-Horizon Agent Context Compression",
+   "canonical_relative_path": "papers/PPR-DOI-4D35C75F1F710994.md",
+   "disposition": "new-canonical-note",
+   "withdrawn": false,
+   "digest_dates": [
+    "2026-09-25"
+   ],
+   "digest_priority": "Promote",
+   "ledger_section": "Memory systems, persistence, retrieval scope, and retention",
+   "digest_link_title": "When Can Agents Forget Their Reasoning? ICLR for Long-Horizon Agent Context Compression",
+   "latest_version": "v1",
+   "versions": [
+    "v1"
+   ],
+   "published": "2026-09-24",
+   "arxiv_abs_html_sha256": "2813b1917f1fbb0a868267720247da7c1ce1ac9e82f20c63f59b76bdab55bd50",
+   "datacite_json_sha256": "dcbebffbb468f1715f33629adf99abb099b3ca02e450de803c6a362c2810c127",
+   "datacite_title_agrees": true,
+   "source_index_hit_count": 0,
+   "c2c_disposition": "partial/changed estimand",
+   "c2c_reason": "Activation patching and probing show historical reasoning becomes replaceable once derived state is externalized; deletion produces nonlinear 'trajectory amplification'. Adjacent to the \u03bc/\u03b4 question of what the receiver actually needs from a prefix. Text-channel agent, no latent bridge.",
+   "c2c_limit": "method or finding transfers; population/intervention differs from the frozen proposition"
+  },
+  {
+   "arxiv_id": "2609.29951",
+   "paper_id": "PPR-DOI-D05CFBC727654F70",
+   "title": "Tracking States or Tracking Cosets? An Algebraic Account of Learned State Tracking",
+   "canonical_relative_path": "papers/PPR-DOI-D05CFBC727654F70.md",
+   "disposition": "new-canonical-note",
+   "withdrawn": false,
+   "digest_dates": [
+    "2026-09-25"
+   ],
+   "digest_priority": "Read first",
+   "ledger_section": "Representation geometry, SAEs, spectral features, and optimizer mechanics",
+   "digest_link_title": "Tracking States or Tracking Cosets? An Algebraic Account of Learned State Tracking",
+   "latest_version": "v1",
+   "versions": [
+    "v1"
+   ],
+   "published": "2026-09-24",
+   "arxiv_abs_html_sha256": "65eccc8a2adbf786312d44f19ea5a5b88b6a461d8beb1634d5cb85627ef5c7f8",
+   "datacite_json_sha256": "5accaf341e78d3204bafc044a1d9a656ec4fb2d241c3f71d12589596a5310554",
+   "datacite_title_agrees": true,
+   "source_index_hit_count": 0,
+   "c2c_disposition": "directly relevant",
+   "c2c_reason": "Recurrent-state subspace swaps transfer donor coset information through a shared suffix, verified against an exact algebraic ground truth (running products in finite groups; A5 non-normal cosets in low-dimensional subspaces). This is the same estimand as belief-transport Step 4: does a transplanted internal state carry information the recipient did not hold, scored against a generator you own. Also supplies a census result: Transformers recover only normal-subgroup coset partitions, recurrent nets pass through non-normal stages.",
+   "c2c_limit": "Population is small Transformers/RNNs trained from scratch on group products, not a released cross-model bridge; the swap is within one model's recurrent state, not a projector write into another model's cache."
+  },
+  {
+   "arxiv_id": "2609.29988",
+   "paper_id": "PPR-DOI-0AF31812DB81C3C6",
+   "title": "Let Training Guide Selection: Online Synthetic Data Filtering via Real-Anchored Utility",
+   "canonical_relative_path": "papers/PPR-DOI-0AF31812DB81C3C6.md",
+   "disposition": "new-canonical-note",
+   "withdrawn": false,
+   "digest_dates": [
+    "2026-09-25"
+   ],
+   "digest_priority": "Read first",
+   "ledger_section": "Data valuation, learnability, curriculum, and intervention effects",
+   "digest_link_title": "Let Training Guide Selection: Online Synthetic Data Filtering via Real-Anchored Utility",
+   "latest_version": "v1",
+   "versions": [
+    "v1"
+   ],
+   "published": "2026-09-24",
+   "arxiv_abs_html_sha256": "3ff0f8b49b81696e525d70b545a13f7134587a10adc8733f15646d2fbff4a3e3",
+   "datacite_json_sha256": "00fe7f41a992c00b863dfdf29dfdb6572c802d06906838ee8a916c010a021f76",
+   "datacite_title_agrees": true,
+   "source_index_hit_count": 0,
+   "c2c_disposition": "excluded",
+   "c2c_reason": "outside the frozen C2C proposition: learnability/data-value lane (belongs to the learner-state program, not the bridge)",
+   "c2c_limit": ""
+  },
+  {
+   "arxiv_id": "2609.30023",
+   "paper_id": "PPR-DOI-7E05199FDBAF99CF",
+   "title": "Res-HIL: Human-Guided Residual Reinforcement Learning for Sample-Efficient Dexterous Manipulation",
+   "canonical_relative_path": "papers/PPR-DOI-7E05199FDBAF99CF.md",
+   "disposition": "new-canonical-note",
+   "withdrawn": false,
+   "digest_dates": [
+    "2026-09-25"
+   ],
+   "digest_priority": "Promote",
+   "ledger_section": "Robotics foundation models, world models, planning, and embodied adaptation",
+   "digest_link_title": "Res-HIL: Human-Guided Residual Reinforcement Learning for Sample-Efficient Dexterous Manipulation",
+   "latest_version": "v1",
+   "versions": [
+    "v1"
+   ],
+   "published": "2026-09-24",
+   "arxiv_abs_html_sha256": "75b07ea11a42669ddaac3c8ed7fcfcb8d22459d21fb575c03ec5294ce9b811f0",
+   "datacite_json_sha256": "57e120c62c41d81dd195f69d4e8651d85d43b9a3b8f5e864f9ad4abfe04712ed",
+   "datacite_title_agrees": true,
+   "source_index_hit_count": 0,
+   "c2c_disposition": "excluded",
+   "c2c_reason": "outside the frozen C2C proposition: robotics/world-model lane",
+   "c2c_limit": ""
+  },
+  {
+   "arxiv_id": "2609.30063",
+   "paper_id": "PPR-DOI-A16A794346FC711D",
+   "title": "Self-Play Pretraining with Zero Data",
+   "canonical_relative_path": "papers/PPR-DOI-A16A794346FC711D.md",
+   "disposition": "new-canonical-note",
+   "withdrawn": false,
+   "digest_dates": [
+    "2026-09-25"
+   ],
+   "digest_priority": "Read first",
+   "ledger_section": "Data valuation, learnability, curriculum, and intervention effects",
+   "digest_link_title": "Self-Play Pretraining with Zero Data",
+   "latest_version": "v1",
+   "versions": [
+    "v1"
+   ],
+   "published": "2026-09-24",
+   "arxiv_abs_html_sha256": "4d1f1e689f872dc4cbc341f55462cd75ead511cb3113c9c1a2b87b84475c4234",
+   "datacite_json_sha256": "d47752b8dd0f9596d56ffe5a8fa51957091bb06d2bc83a056cc1af554682e6b1",
+   "datacite_title_agrees": true,
+   "source_index_hit_count": 0,
+   "c2c_disposition": "excluded",
+   "c2c_reason": "outside the frozen C2C proposition: learnability/data-value lane (belongs to the learner-state program, not the bridge)",
+   "c2c_limit": ""
+  },
+  {
+   "arxiv_id": "2609.30185",
+   "paper_id": "PPR-DOI-C8CFDEE760673D43",
+   "title": "Intrinsic-Extrinsic Coupling in Learning Dynamics",
+   "canonical_relative_path": "papers/PPR-DOI-C8CFDEE760673D43.md",
+   "disposition": "new-canonical-note",
+   "withdrawn": false,
+   "digest_dates": [
+    "2026-09-25"
+   ],
+   "digest_priority": "Read first",
+   "ledger_section": "Data valuation, learnability, curriculum, and intervention effects",
+   "digest_link_title": "Intrinsic-Extrinsic Coupling in Learning Dynamics",
+   "latest_version": "v1",
+   "versions": [
+    "v1"
+   ],
+   "published": "2026-09-24",
+   "arxiv_abs_html_sha256": "56446a3575d51a6eb68fd79e9970d2941b56dae5fd2bcd506a922bde667dec4b",
+   "datacite_json_sha256": "d25f4a77a60a10ca4c11f3a190c18f139de04809e019527f1409c8a041f0e98a",
+   "datacite_title_agrees": true,
+   "source_index_hit_count": 0,
+   "c2c_disposition": "excluded",
+   "c2c_reason": "continuation-conditioned intervention value is the learnability program's estimand (data \u2192 learner update), not the bridge's (write \u2192 receiver read); recorded for that program",
+   "c2c_limit": ""
+  },
+  {
+   "arxiv_id": "2609.30192",
+   "paper_id": "PPR-DOI-9FB269E65F4D602F",
+   "title": "SAGE: Mitigating Long-Horizon Reasoning Biases via Topological Guidance",
+   "canonical_relative_path": "papers/PPR-DOI-9FB269E65F4D602F.md",
+   "disposition": "new-canonical-note",
+   "withdrawn": false,
+   "digest_dates": [
+    "2026-09-25"
+   ],
+   "digest_priority": "Watch",
+   "ledger_section": "Reasoning, causal audits, validation, and selective compute",
+   "digest_link_title": "SAGE: Mitigating Long-Horizon Reasoning Biases via Topological Guidance",
+   "latest_version": "v1",
+   "versions": [
+    "v1"
+   ],
+   "published": "2026-09-24",
+   "arxiv_abs_html_sha256": "bbc6b2834e837d106de855d3bcb8c02e95e05b1dd83e572c7042de5017b5060b",
+   "datacite_json_sha256": "f746e0542f76192c0e635627c0646394e24bdb089288e1712280fc44316771b7",
+   "datacite_title_agrees": true,
+   "source_index_hit_count": 0,
+   "c2c_disposition": "excluded",
+   "c2c_reason": "outside the frozen C2C proposition: reasoning/evaluation lane, single-model",
+   "c2c_limit": ""
+  },
+  {
+   "arxiv_id": "2609.30198",
+   "paper_id": "PPR-DOI-DAD9A97303566119",
+   "title": "Beyond Compression: Training Latent Representations for Stable Long-Horizon Rollout in Neural Surrogate Solvers",
+   "canonical_relative_path": "papers/PPR-DOI-DAD9A97303566119.md",
+   "disposition": "new-canonical-note",
+   "withdrawn": false,
+   "digest_dates": [
+    "2026-09-25"
+   ],
+   "digest_priority": "Promote",
+   "ledger_section": "Representation geometry, SAEs, spectral features, and optimizer mechanics",
+   "digest_link_title": "Beyond Compression: Training Latent Representations for Stable Long-Horizon Rollout in Neural Surrogate Solvers",
+   "latest_version": "v1",
+   "versions": [
+    "v1"
+   ],
+   "published": "2026-09-24",
+   "arxiv_abs_html_sha256": "7bbfeb352d35da35baa1d1e9f7ec97573ade55b4597b5b4634fb4092b66b5acf",
+   "datacite_json_sha256": "8537d19de5a882e0473122237714de5978bed6f142bb5ab3ad1269d5dcb5f636",
+   "datacite_title_agrees": true,
+   "source_index_hit_count": 0,
+   "c2c_disposition": "excluded",
+   "c2c_reason": "outside the frozen C2C proposition: representation/optimizer lane, no cross-model state transfer",
+   "c2c_limit": ""
+  },
+  {
+   "arxiv_id": "2609.30214",
+   "paper_id": "PPR-DOI-488BC7203A68022A",
+   "title": "Underwater C3-JEPA: An Object-Centric Cross-View World Model for ROV Salvage",
+   "canonical_relative_path": "papers/PPR-DOI-488BC7203A68022A.md",
+   "disposition": "new-canonical-note",
+   "withdrawn": false,
+   "digest_dates": [
+    "2026-09-25"
+   ],
+   "digest_priority": "Watch",
+   "ledger_section": "Robotics foundation models, world models, planning, and embodied adaptation",
+   "digest_link_title": "Underwater C3-JEPA: An Object-Centric Cross-View World Model for ROV Salvage",
+   "latest_version": "v1",
+   "versions": [
+    "v1"
+   ],
+   "published": "2026-09-24",
+   "arxiv_abs_html_sha256": "0267be7169bd1496392499a0453462645c46e6808becf7f047e1dc4f54539669",
+   "datacite_json_sha256": "257ffea7a2ad05989fe2172ba361ad963631c52ee89898beae4881a3c57ff2ba",
+   "datacite_title_agrees": true,
+   "source_index_hit_count": 0,
+   "c2c_disposition": "excluded",
+   "c2c_reason": "outside the frozen C2C proposition: robotics/world-model lane",
+   "c2c_limit": ""
+  },
+  {
+   "arxiv_id": "2609.30247",
+   "paper_id": "PPR-DOI-6368A2B008C4F6A6",
+   "title": "Rolling-WAM: World Action Models with Rolling Imagination",
+   "canonical_relative_path": "papers/PPR-DOI-6368A2B008C4F6A6.md",
+   "disposition": "new-canonical-note",
+   "withdrawn": false,
+   "digest_dates": [
+    "2026-09-25"
+   ],
+   "digest_priority": "Promote",
+   "ledger_section": "Robotics foundation models, world models, planning, and embodied adaptation",
+   "digest_link_title": "Rolling-WAM: World Action Models with Rolling Imagination",
+   "latest_version": "v1",
+   "versions": [
+    "v1"
+   ],
+   "published": "2026-09-24",
+   "arxiv_abs_html_sha256": "b2fa7a488e711ad1f313aac5d5f1d213e403e5f4793c8a2b479bd30dbb6b6f0e",
+   "datacite_json_sha256": "c02784283ded6caca7887e69e871219bb035fe08ee8dd78c1ccd6943a225d0e1",
+   "datacite_title_agrees": true,
+   "source_index_hit_count": 0,
+   "c2c_disposition": "excluded",
+   "c2c_reason": "outside the frozen C2C proposition: robotics/world-model lane",
+   "c2c_limit": ""
+  },
+  {
+   "arxiv_id": "2609.30264",
+   "paper_id": "PPR-DOI-D030DF890E58A38D",
+   "title": "AD-WM: Action-Discriminative World Models for Counterfactual Model Predictive Control",
+   "canonical_relative_path": "papers/PPR-DOI-D030DF890E58A38D.md",
+   "disposition": "new-canonical-note",
+   "withdrawn": false,
+   "digest_dates": [
+    "2026-09-25"
+   ],
+   "digest_priority": "Read first",
+   "ledger_section": "Robotics foundation models, world models, planning, and embodied adaptation",
+   "digest_link_title": "AD-WM: Action-Discriminative World Models for Counterfactual Model Predictive Control",
+   "latest_version": "v1",
+   "versions": [
+    "v1"
+   ],
+   "published": "2026-09-24",
+   "arxiv_abs_html_sha256": "20208b5b64afda7d8eb244c26c3e8ada0d69827b5c7f28fc91cedf6d9ddc54e0",
+   "datacite_json_sha256": "72a88d69a61255ef39e9c2422603fa2fa0e43bf0bf711d64ceeabcb83c3dd85e",
+   "datacite_title_agrees": true,
+   "source_index_hit_count": 0,
+   "c2c_disposition": "excluded",
+   "c2c_reason": "outside the frozen C2C proposition: robotics/world-model lane",
+   "c2c_limit": ""
+  }
+ ]
+}

@@ -40,6 +40,14 @@ class CuratedSnapshotTests(unittest.TestCase):
             (vault / "maps" / "Generated.md").write_text(
                 "---\ngenerated: true\n---\n# Generated\n", encoding="utf-8"
             )
+            (vault / ".pytest_cache").mkdir()
+            (vault / ".pytest_cache" / "README.md").write_text(
+                "# Pytest cache\n", encoding="utf-8"
+            )
+            (vault / "notes" / ".tool-cache").mkdir(parents=True)
+            (vault / "notes" / ".tool-cache" / "README.md").write_text(
+                "# Tool cache\n", encoding="utf-8"
+            )
             (vault / "sources" / "repositories" / "repo.md").write_text(
                 "---\ngenerated: true\n---\n# Repo\n", encoding="utf-8"
             )

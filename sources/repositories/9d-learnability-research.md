@@ -3,9 +3,9 @@ type: source-repository
 source_id: 9d-learnability-research
 family: learnability
 git_branch: "main"
-git_head: "343f487f8c9a45903bcc700d66a8d2b461a6ab99"
-tracked_dirty: false
-corpus_snapshot_id: corpus-7ca780b83ff718e813410163
+git_head: "b391c678479a2174e97a631cd45df07b7dcc2dc7"
+tracked_dirty: true
+corpus_snapshot_id: corpus-92b04db81c08890e2d3e26df
 generated: true
 ---
 
@@ -13,25 +13,25 @@ generated: true
 
 Source root: [/Users/jonathangorbachev/dev/9d-learnability-research](file:///Users/jonathangorbachev/dev/9d-learnability-research)
 
-Git revision: `main@343f487f8c9a`; tracked working tree clean.
+Git revision: `main@b391c678479a`; tracked working tree dirty.
 
 > This is a generated inventory card. It identifies candidates; it does not certify scientific claims.
-> Corpus snapshot: [[Corpus Snapshot Receipt|`corpus-7ca780b83ff718e813410163`]].
+> Corpus snapshot: [[Corpus Snapshot Receipt|`corpus-92b04db81c08890e2d3e26df`]].
 
 ## Coverage
 
-- Manifested selected files: 842
-- Retrieval representatives indexed: 101
-- evidence: 278
-- implementation: 368
-- knowledge: 174
+- Manifested selected files: 875
+- Retrieval representatives indexed: 121
+- evidence: 295
+- implementation: 379
+- knowledge: 179
 - structured-data: 22
 
 ## Candidate signals
 
-- empirical-evidence-candidate: 435
+- empirical-evidence-candidate: 454
 - paper-candidate: 7
-- protocol-or-plan: 16
+- protocol-or-plan: 17
 - smoke-only: 19
 - theory-candidate: 193
 

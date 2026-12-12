@@ -1,0 +1,612 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/Z2QukBNUrVUFO8lhrzpOYNi3LcI</id>
+  <title>arXiv Query: search_query=&amp;id_list=2609.29988,2609.30185,2609.30264,2609.29546,2609.29499,2609.28782,2609.29551,2609.29144,2609.29545,2609.29278,2609.28609,2609.30063,2609.29109,2609.29166,2609.29000,2609.28807,2609.29060,2609.29409,2609.29951,2609.30198&amp;start=0&amp;max_results=20</title>
+  <updated>2026-09-26T00:59:06Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=&amp;start=0&amp;max_results=20&amp;id_list=2609.29988,2609.30185,2609.30264,2609.29546,2609.29499,2609.28782,2609.29551,2609.29144,2609.29545,2609.29278,2609.28609,2609.30063,2609.29109,2609.29166,2609.29000,2609.28807,2609.29060,2609.29409,2609.29951,2609.30198" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>20</opensearch:itemsPerPage>
+  <opensearch:totalResults>20</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2609.29060v1</id>
+    <title>Transformers as Cross-Task Learners: Shared Structure Drives Sample Efficiency in In-Context Learning</title>
+    <updated>2026-09-24T05:46:07Z</updated>
+    <link href="https://arxiv.org/abs/2609.29060v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.29060v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Transformers achieve remarkable performance by jointly learning broad families of tasks during pretraining and adapting to unseen tasks from only a short prompt. Yet a rigorous mathematical and statistical understanding of this phenomenon remains limited. This paper aims to study how Transformers exploit shared cross-task structure and how this structure affects the sample complexity of in-context learning (ICL). Specifically, we characterize task-space complexity through covering numbers under a prescribed metric, thereby quantifying the low-dimensional cross-task structure without requiring an explicit parametric representation. The resulting cover provides a set of anchor functions, which we use to introduce a task-identification-and-evaluation procedure: context observations localize an unseen task among the anchor functions, and the response at a query is predicted by aggregating the corresponding anchor function query evaluations. For approximation, we explicitly construct a Transformer with Softmax attention to approximate this procedure. For generalization, we derive an error bound that separates the effects of the number of pretraining tasks and the prompt length. The scaling with respect to the number of pretraining tasks is governed by the intrinsic dimensions of the task space and input domain; once sufficiently many tasks are available, the dependence on the prompt context length becomes dimension-free. To the best of our knowledge, this is the first work to quantify cross-task complexity for general nonlinear task families and explicitly construct a Transformer that exploits their low-dimensional structure to perform ICL. Our theory provides a quantitative explanation of how joint pretraining across related tasks improves in-context generalization.</summary>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-24T05:46:07Z</published>
+    <arxiv:primary_category term="stat.ML"/>
+    <author>
+      <name>Zhongjie Shi</name>
+    </author>
+    <author>
+      <name>Rongjie Lai</name>
+    </author>
+    <author>
+      <name>Alexander Cloninger</name>
+    </author>
+    <author>
+      <name>Wenjing Liao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.29166v1</id>
+    <title>HarnessPAI: An Evolving Harness for Physical AI</title>
+    <updated>2026-09-24T07:40:00Z</updated>
+    <link href="https://arxiv.org/abs/2609.29166v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.29166v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Physical AI aims to build embodied agents that perceive the world, understand and reason about it, and decide how to act. Yet the field has focused primarily on the last component: the action model that maps observations to low-level controls. The prevailing training recipe can erode the perceptual and reasoning capabilities needed for robust behavior, leaving even strong action models vulnerable to scene perturbations and long-horizon tasks. We introduce HarnessPAI, a model- and embodiment-agnostic Harness framework for Physical AI that treats code as the executable and evolvable interface that organizes the underlying action primitive. The framework separates two timescales: within a rollout, it executes open-loop at the program level, with a fixed program guiding and checking execution; across rollouts, it evolves closed-loop, using execution feedback to revise the program and distill failures into reusable skills. Across desktop robot arms, household robots, a robot vacuum, and a legged walking agent, HarnessPAI improves on both pure action models and code-as-policy baselines without retraining the underlying model: a 61.6-point gain over $π_{0.5}$ on LIBERO-PRO and a 27.2-point gain over WorldDreamer on RoboCasa atomic tasks. Once a program is selected, rollout execution requires no online high-level LLM deliberation. Beyond execution, the converged program is also a cheap and reliable expert-data collector, and fine-tuning $π_{0.5}$ on collected expert data lifts success rate on LIBERO-PRO by 38.8 points. Our results suggest that the frontier of Physical AI depends not only on stronger action models, but also on executable harnesses that integrate perception, task understanding and reasoning, and action execution into a unified, verifiable, and feedback-driven system. Website: https://darwin-agent.github.io/HarnessPAI</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-24T07:40:00Z</published>
+    <arxiv:comment>45 pages, 23 figures, 15 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Xin Wang</name>
+    </author>
+    <author>
+      <name>Wenhao Wu</name>
+    </author>
+    <author>
+      <name>Menghao Zhang</name>
+    </author>
+    <author>
+      <name>Zhi Wang</name>
+    </author>
+    <author>
+      <name>Kun Shao</name>
+    </author>
+    <author>
+      <name>Jian Luan</name>
+    </author>
+    <author>
+      <name>Yang Li</name>
+    </author>
+    <author>
+      <name>Qing Li</name>
+    </author>
+    <author>
+      <name>Shangding Gu</name>
+    </author>
+    <author>
+      <name>Huichi Zhou</name>
+    </author>
+    <author>
+      <name>Shuqing Shi</name>
+    </author>
+    <author>
+      <name>Fei Ni</name>
+    </author>
+    <author>
+      <name>Shuo Lu</name>
+    </author>
+    <author>
+      <name>Weicheng Meng</name>
+    </author>
+    <author>
+      <name>Kang Li</name>
+    </author>
+    <author>
+      <name>Jin Wu</name>
+    </author>
+    <author>
+      <name>Kang Zhao</name>
+    </author>
+    <author>
+      <name>Shangmin Guo</name>
+    </author>
+    <author>
+      <name>Gen Li</name>
+    </author>
+    <author>
+      <name>Yongqiang Tang</name>
+    </author>
+    <author>
+      <name>Zhizhong Zhang</name>
+    </author>
+    <author>
+      <name>Yuan Xie</name>
+    </author>
+    <author>
+      <name>Heng Qu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.29109v1</id>
+    <title>CounterRoute: Self-Routed Reasoning via Hierarchical Counterfactual Credit Assignment</title>
+    <updated>2026-09-24T06:39:23Z</updated>
+    <link href="https://arxiv.org/abs/2609.29109v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.29109v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Reasoning-capable language models often produce long chains of thought when direct answers suffice, wasting inference compute. Many dual-mode models leave this choice to users. Automating it is challenging because routing targets evolve with the policy, initial mode preferences destabilize exploration, and sequence-level objectives entangle routing with response learning. We introduce CounterRoute, an online reinforcement-learning framework that jointly learns routing and modeconditioned responses in one shared policy directly from a native dual-mode checkpoint, without method-specific SFT warm-up. Paired current-policy counterfactual rollouts assign cross-mode credit only to the routing token, while within-mode GRPO trains response tokens. A paired-to-self-routed curriculum stabilizes early training with forced rollouts from both modes, then increases self-routed updates to improve autonomous routing. Across nine benchmarks, CounterRoute better balances accuracy and efficiency than heuristic and learned adaptive-routing methods. Relative to always-thinking checkpoints, it improves macro-average accuracy while reducing mean generated tokens by 51% for Qwen3-8B and 41% for Qwen3-14B. On instruction-following and commonsense benchmarks where direct answering is strong, think rates fall as low as 1% while response quality improves. Despite training only on math and instruction following, its routing behavior and response quality generalize to held-out coding, science, knowledge, and commonsense benchmarks.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-24T06:39:23Z</published>
+    <arxiv:comment>16 pages including 7 tables and 4 figures, under review</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Ruochen Jiao</name>
+    </author>
+    <author>
+      <name>Besnik Fetahu</name>
+    </author>
+    <author>
+      <name>Zhenyu Shi</name>
+    </author>
+    <author>
+      <name>Priyanka Nigam</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.28807v1</id>
+    <title>An Analysis of Streaming Deep Reinforcement Learning for Adaptive Continual Learning in Robotics</title>
+    <updated>2026-09-23T21:41:16Z</updated>
+    <link href="https://arxiv.org/abs/2609.28807v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.28807v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Over the course of a lifetime, robots may encounter novel scenarios unaccounted for in its original training that result in performance degradation. One common approach to mitigating this issue is to further grow the offline training dataset in hopes of producing a policy robust to these changes. In contrast, biological learning occurs moment-to-moment via a stream of experience, unlike the predominantly batch-based and offline nature of deep learning. Although recent works show the feasibility of stream-based deep reinforcement learning, where updates use only the latest experience, none have shown it to be a viable continual learning framework for adapting robotic policies to unseen changes. In this paper, we present the first analysis of streaming deep reinforcement learning for adaptive continual learning in robotics. In particular, we show that, following an initial pretraining phase, streaming deep RL can enable a robot to successfully adapt to unforeseen changes to itself, its environment, or goals. Our primary experiments within quadruped locomotion demonstrate that a deep neural network robotic policy with certain optimizers and plasticity loss mitigation techniques can successfully leverage domain task knowledge from its pretraining to quickly adapt online to diverse changes via stream learning, outperforming batch-based on-policy methods and improving task success rates by up to 90% over the pretrained policy. Furthermore, we perform additional evaluations on robotic manipulation tasks to determine if our previous observations extend to different robotic morphologies and scenarios. Our results show that the successes observed in quadruped locomotion can be partially realized in manipulation with stability and performance limitations. We conclude with a discussion on the limitations of our work and its implications for the future of continual robot learning.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-23T21:41:16Z</published>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Teeratham Vitchutripop</name>
+    </author>
+    <author>
+      <name>Alyssa Quarles</name>
+    </author>
+    <author>
+      <name>Wenhe Zhang</name>
+    </author>
+    <author>
+      <name>Richard Xue</name>
+    </author>
+    <author>
+      <name>Daniel Rakita</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.29551v1</id>
+    <title>HiPACE: Hierarchical Phase-Boundary Analysis and Controlled Evaluation of Feature Absorption in Sparse Autoencoders</title>
+    <updated>2026-08-26T04:55:30Z</updated>
+    <link href="https://arxiv.org/abs/2609.29551v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.29551v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Sparse autoencoders (SAEs) decompose LLM activations into sparse dictionary atoms, so that each distinct concept gets its own feature. One recurring behavior complicates this premise: feature absorption, in which a parent concept and its children--fruit and {apple, banana, pear}, say--collapse into a shared family direction. Prior work documents absorption empirically; missing is a closed-form prediction of when the shared direction is the cost-optimal representation of an active semantic family. This paper closes that gap. For a hierarchical Bernoulli generator with $k$ active children and residual scale $α$, the $L_0$-penalized reconstruction objective admits a closed-form phase boundary $λ_c(k,α)=α^2 k/(k-1)$: above it, pure parent absorption is strictly cheaper than pure child coding. Building on this boundary, we introduce HiPACE, an evaluation protocol that tests the boundary's structural consequence in real SAE dictionaries--measuring parent--child decoder structure over WordNet families, freezing the discovery-selected statistic before testing on unseen families, and contrasting genuine families against randomized sibling nulls. The boundary proves sharp in its native regime, predicting the synthetic transition within $\pm15%$ on all 30 tested cells. In Pythia-160m SAEs, the parent--child decoder gap recovers the predicted ordering with partial correlations up to $-0.93$ that sustain on the locked holdout and exclude sibling nulls ($p=0.002$). Controlled activation composition connects the theory's active-child count to the recovered family directions, and residual-stream interventions show that signed family directions increase parent-category logits, reversing under sign flip and vanishing under random controls--establishing causal sufficiency at the family-subspace level.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-08-26T04:55:30Z</published>
+    <arxiv:comment>13 pages, 13 figures; appendices included</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Jinyuan Zhang</name>
+    </author>
+    <author>
+      <name>Peng He</name>
+    </author>
+    <author>
+      <name>Yin Yuan</name>
+    </author>
+    <author>
+      <name>He Hu</name>
+    </author>
+    <author>
+      <name>ShengShuo Jiao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.30198v1</id>
+    <title>Beyond Compression: Training Latent Representations for Stable Long-Horizon Rollout in Neural Surrogate Solvers</title>
+    <updated>2026-09-24T17:36:46Z</updated>
+    <link href="https://arxiv.org/abs/2609.30198v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.30198v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Latent neural surrogate solvers, or latent dynamics models, accelerate simulations of time-dependent physical systems by evolving a compressed latent space rather than resolving full-resolution fields directly. In principle this reduces computational cost and simplifies learning, but in practice errors often accumulate rapidly during long autoregressive rollouts, limiting predictive utility. We show that this instability does not stem from the latent representation itself, but arises when it is trained solely for reconstruction, producing representations poorly suited to long-horizon forecasting. We systematically evaluate training-level interventions that align latent representations with long-horizon rollout: Koopman operator learning and Hamming noise injection during autoencoder training to improve compression, together with noise injection and multi-step rollout fine-tuning to improve dynamics. Interventions that improve long-horizon rollout stability often degrade conventional training metrics, including reconstruction and one-step prediction accuracy. Collectively, these interventions reduce long-rollout error by approximately 40\% and match or exceed the accuracy of full-resolution models on two physics benchmarks, while requiring 2 orders of magnitude fewer floating point operations and half the GPU memory. Applied to mesoscale crystal-plasticity simulations of high-cycle fatigue, the resulting surrogate achieves stable extrapolation over horizons orders of magnitude beyond those observed during training. More broadly, these results show that neural compression should be designed not merely to reduce dimensionality, but to restructure the solution space for stable dynamical evolution, a key requirement for reliable, efficient neural surrogates in scientific applications.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cond-mat.mtrl-sci" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CE" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-24T17:36:46Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Andreas E. Robertson</name>
+    </author>
+    <author>
+      <name>Ashley T. Lenau</name>
+    </author>
+    <author>
+      <name>John D. Shimanek</name>
+    </author>
+    <author>
+      <name>Benjamin A. Jasperson</name>
+    </author>
+    <author>
+      <name>Vivek Oommen</name>
+    </author>
+    <author>
+      <name>David L. Damm</name>
+    </author>
+    <author>
+      <name>Krishna Garikipati</name>
+    </author>
+    <author>
+      <name>Remi Dingreville</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.29545v1</id>
+    <title>ERRAND: Budgeted Maintenance of Agent Memory</title>
+    <updated>2026-09-02T19:59:29Z</updated>
+    <link href="https://arxiv.org/abs/2609.29545v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.29545v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Deployed agents run on handed-over knowledge: a frozen policy consults a briefing of consolidated items written before the stream begins. The world then moves while the store stands still: paths close, flags change, price bands move; every item was true at handover, and the failure is staleness, not ignorance. We introduce ERRAND, which treats revalidation as a priced errand: a recheck competes with the task it protects for the same scarce actions, funded only when the value per action of resolving a doubt clears a running wage. The errand index is single-peaked, vanishing at both ends of belief, so certainty in either direction costs nothing; free en-route receipts maintain on-path knowledge, and repair writes a version, never a deletion. Under equal action budgets in two drifting tool-use worlds, ERRAND clears every non-oracle policy on the preregistered calibers, primary in every setting and conditional at every binding budget, leading eager revalidation by 10.0pp at the base cap. Restraint wins: given no cap, ERRAND stops on its own, spending 11.0% of steps, while uncapped eager revalidation spends 70.7% and still finishes 4.5pp behind capped ERRAND. The margin sits where the briefing's coverage is thinnest, the shadow price of long-tail knowledge: a small budget, well priced, beats a bigger store that never rechecks.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-02T19:59:29Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Beining Wu</name>
+    </author>
+    <author>
+      <name>Zihao Ding</name>
+    </author>
+    <author>
+      <name>Jun Huang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.29409v1</id>
+    <title>Machine Unlearning for Gibbs Supervised Learning Algorithms</title>
+    <updated>2026-09-24T11:33:22Z</updated>
+    <link href="https://arxiv.org/abs/2609.29409v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.29409v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, a method for achieving exact unlearning for Gibbs supervised learning algorithms is proposed using a variational formulation inspired by empirical risk minimization subject to relative entropy regularization (ERM-RER). Such a method consists of maximizing the expected empirical risk over the dataset to be unlearned subject to a regularization by relative entropy with respect to the original algorithm. The optimization variable is a probability measure on the models; and the solution is another Gibbs probability measure that represents a new Gibbs supervised learning algorithm. The method guarantees exact unlearning in the sense that the new Gibbs algorithm coincides in distribution with the algorithm that would have been obtained by retraining from scratch on the dataset to be retained. As a byproduct, a framework for reweighting data points in ERM-RER by strategically choosing both the reference measure and the regularization factor is obtained. In this framework, exact unlearning is the special case in which zero-weight is assigned to the contribution of the data points to be unlearned. More generally, depending on the choice of certain parameters, data points can be up-weighted or down-weighted in ERM-RER problems for particular purposes, e.g., controlling the generalization error of Gibbs algorithms. This paves the way for new constructive or adversarial views on classical reweighting data points in ERM-RER.</summary>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-24T11:33:22Z</published>
+    <arxiv:comment>In Proc. of the IEEE International Symposium on Information Theory (ISIT), Guangzhou, China, Jun., 2026. 2026 Jack Keil Wolf ISIT Student Paper Award</arxiv:comment>
+    <arxiv:primary_category term="stat.ML"/>
+    <author>
+      <name>Yaiza Bermudez</name>
+    </author>
+    <author>
+      <name>Samir M. Perlaza</name>
+    </author>
+    <author>
+      <name>Iñaki Esnaola</name>
+    </author>
+    <arxiv:doi>10.1109/ISIT62367.2026.11653818</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/ISIT62367.2026.11653818" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.29278v1</id>
+    <title>Reasoning Instructions Can Break Answer Decoding in Vision--Language Models</title>
+    <updated>2026-09-24T09:15:56Z</updated>
+    <link href="https://arxiv.org/abs/2609.29278v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.29278v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Chain-of-thought (CoT) instructions can distort multiple-choice VLM evaluation when a scorer appends a reasoning cue but reads answer-label logits before the model generates any rationale. We call this CoT-prefix scoring. On ScienceQA, Qwen2.5-VL-7B drops from 80.76% to 45.48%, and across five option-content permutations 93.54% of CoT-prefix predictions select the first slot. Condition-matched linear probes recover 78.94% from the same hidden states, while free generation restores 75.24%, showing that the answer often survives the prefix and the immediate readout fails. Vocabulary and layer diagnostics explain the mismatch: probability mass moves toward continuation tokens, while answer information remains linearly accessible in late layers. The effect recurs with varying severity across datasets and models, though not universally. These results show that CoT-prefix scoring can confound model knowledge with an evaluation-interface mismatch and should be avoided unless the requested and scored output events are aligned.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-24T09:15:56Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Zeyan Li</name>
+    </author>
+    <author>
+      <name>Siyuan Qiu</name>
+    </author>
+    <author>
+      <name>Jianfeng Xu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.28782v1</id>
+    <title>The Mechanics of Delta Learning: Target Design for Generalizable Scientific Machine Learning</title>
+    <updated>2026-09-23T20:57:09Z</updated>
+    <link href="https://arxiv.org/abs/2609.28782v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.28782v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In scientific machine learning, $Δ$-learning trains models on residual errors relative to physical baselines, assuming that more accurate baselines with smaller residual scales inherently improve downstream performance. Here, we demonstrate that residual scale alone is an insufficient heuristic for learnability. Evaluating molecular graph neural networks on total energy targets, we show that complex local descriptor baselines can yield small residual targets that are disproportionately rough within architecture-informed proxy spaces and harder to learn relative to their scale. Conversely, semi-empirical baseline reduces both scale and normalized roughness, improving in-domain and out-of-domain prediction. We introduce scale-normalized graph Dirichlet roughness ($D_{\text{IQR}}$) as a pre-training diagnostic for residual learnability and establish baseline complementarity as a core target-design principle, elevating target space formulation alongside model architecture as a key axis for scientific machine learning.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.chem-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.comp-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-23T20:57:09Z</published>
+    <arxiv:comment>41 pages, including 24 pages of Supplementary Information; 4 main-text figures</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Kareem M. Gameel</name>
+    </author>
+    <author>
+      <name>Ihor Neporozhnii</name>
+    </author>
+    <author>
+      <name>Sjoerd Hoogland</name>
+    </author>
+    <author>
+      <name>Oleksandr Voznyy</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.30063v1</id>
+    <title>Self-Play Pretraining with Zero Data</title>
+    <updated>2026-09-24T16:23:01Z</updated>
+    <link href="https://arxiv.org/abs/2609.30063v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.30063v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Advances in language modeling have been driven by scaling pretraining on ever more data. Yet, the training data is still largely curated on the model's behalf. A more general approach to pretraining would let the model learn to generate the data most useful for its own improvement. This would provide an effectively unbounded source of training data, limited by compute rather than human knowledge. We introduce Self-Play Pretraining with Zero Data, an initial proof-of-concept towards realizing this vision. Our procedure casts synthetic data generation as a search over the space of all computable structure, taking inspiration from Solomonoff induction. Starting from random initialization, two models learn in tandem: a generator proposes programs interpreted by a universal Turing machine, generating byte sequences, while a learner autoregressively predicts these byte sequences. The learner is trained with standard cross-entropy, while the generator is trained with reinforcement learning to produce sequences at the frontier of the learner's capabilities, yielding an adaptive curriculum. A universal Turing machine gives us a search space over all computable data-generating processes, imposing little domain-specific structure, and self-play searches over this space for useful training data. We test whether zero-shot performance on natural data improves predictably with self-play compute; this is a clean test of transfer since neither generator nor learner is trained on natural data. Across several natural datasets, zero-shot loss exhibits predictable scaling in compute. The models also exhibit in-context learning, and discover recognizable mathematical sequences during training.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-24T16:23:01Z</published>
+    <arxiv:comment>AC, KD, and MYL contributed equally; authors are listed alphabetically</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Aditya Cowsik</name>
+    </author>
+    <author>
+      <name>Kfir Dolev</name>
+    </author>
+    <author>
+      <name>Michael Y. Li</name>
+    </author>
+    <author>
+      <name>G. Bruno De Luca</name>
+    </author>
+    <author>
+      <name>Nourya Cohen</name>
+    </author>
+    <author>
+      <name>Noah D. Goodman</name>
+    </author>
+    <author>
+      <name>Yoav Levine</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.29988v1</id>
+    <title>Let Training Guide Selection: Online Synthetic Data Filtering via Real-Anchored Utility</title>
+    <updated>2026-09-24T15:38:45Z</updated>
+    <link href="https://arxiv.org/abs/2609.29988v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.29988v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Synthetic data can scale training supervision when real-world data are limited, but noise and distribution mismatch can reduce its value. Existing synthetic data selection methods often emphasize fidelity or diversity rather than the learner's evolving needs. We propose FROST, an online framework that estimates synthetic-data utility through gradient feedback anchored in real training data. It calibrates batch utility against recent history to determine when filtering is needed and filters samples only in out-of-band batches to determine what to retain, without an external verifier or held-out validation set. Experiments on two public benchmarks for image classification and LLM fine-tuning for text-to-SQL show that FROST filters out around 20--30% of the synthetic data while improving real-task performance compared with training on the full synthetic data pool. We further apply FROST during training in a large-scale industrial ads re-ranking system, achieving significant performance gains over a highly optimized production baseline, demonstrating its effectiveness and generalizability.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-24T15:38:45Z</published>
+    <arxiv:comment>21 pages, 6 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Yanran Wu</name>
+    </author>
+    <author>
+      <name>Sana Lakdawala</name>
+    </author>
+    <author>
+      <name>Renzo Tassara Miller</name>
+    </author>
+    <author>
+      <name>Chongyang Bai</name>
+    </author>
+    <author>
+      <name>Sharath Ciddu</name>
+    </author>
+    <author>
+      <name>Shivendra Pratap Singh</name>
+    </author>
+    <author>
+      <name>Kungang Li</name>
+    </author>
+    <author>
+      <name>Sandeep Pandey</name>
+    </author>
+    <author>
+      <name>Chunwei Liu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.30264v1</id>
+    <title>AD-WM: Action-Discriminative World Models for Counterfactual Model Predictive Control</title>
+    <updated>2026-09-24T17:59:41Z</updated>
+    <link href="https://arxiv.org/abs/2609.30264v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.30264v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Latent world models are typically trained to predict factual transitions, whereas model predictive control (MPC) must compare alternative actions from the same state. A model can therefore achieve low factual prediction error yet poorly distinguish candidate actions. We introduce AD-WM, an action-discriminative joint-embedding world model for counterfactual MPC. AD-WM combines residual latent dynamics with predictor-level action-recovery regularization, using inverse dynamics and a normalized recovery objective motivated by conditional mutual information. Both objectives encourage planning transitions to preserve action information; their auxiliary heads are discarded at test time, leaving MPC unchanged. On OGBench-Cube, AD-WM improves hard-start success from 3.7% to 52.0% over a matched LeWM baseline and improves mean success over the reproduced baseline in four of five simulation environments. Planning diagnostics show that factual prediction error and whole-bank action ranking do not follow the closed-loop success ordering, whereas CEM-aligned elite regret tracks success more closely. With a frozen V-JEPA 2 encoder and matched DROID post-training, AD-WM also improves zero-shot transfer to our Franka setup, increasing basic pick-and-place success from 42.2% to 71.1% without lab-specific adaptation. These results suggest that world models for planning should preserve action-dependent differences needed for counterfactual selection, rather than optimize factual prediction accuracy alone. More videos and code are available at https://ad-wm.github.io/.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-24T17:59:41Z</published>
+    <arxiv:comment>9 pages, 5 figures, 4 tables. Project page: https://ad-wm.github.io/</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Jiabin Qiu</name>
+    </author>
+    <author>
+      <name>Zixuan Chen</name>
+    </author>
+    <author>
+      <name>Hongye Cao</name>
+    </author>
+    <author>
+      <name>Jieqi Shi</name>
+    </author>
+    <author>
+      <name>Jing Huo</name>
+    </author>
+    <author>
+      <name>Yang Gao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.30185v1</id>
+    <title>Intrinsic-Extrinsic Coupling in Learning Dynamics</title>
+    <updated>2026-09-24T17:30:22Z</updated>
+    <link href="https://arxiv.org/abs/2609.30185v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.30185v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A learner's current observations need not determine its response to further training. We formulate intrinsic-extrinsic coupling through the continuation-conditioned value of a constrained learning-state intervention, with observation-relative fibers describing present agreement. An executable finite-frame classifier-head write protects current logits while repairing specified historical margins under finite-precision acceptance checks. We distinguish local admissibility, continuation-conditioned intervention value, and complete-policy performance. A matched four-cell contrast identifies readout-specific non-additivity between the same intrinsic intervention and alternative external continuations. In a CLINC-derived class-incremental setting, replay changes the write's 32-update contribution from five correct predictions to zero. Nonzero interactions also occur under output distillation, with a RoBERTa backbone, and under optimizer-native SGDW dynamics. Under SGDW, correct-count interactions are negative in all three activated roots at 128 updates, showing that coupling need not imply positive synergy. The mathematical analysis distinguishes feasible local repairs and favorable terminal outputs from training-reachable repair regions. Separate coordination tests show that content controls match or exceed the development gain, while a five-root fresh-test comparison with Fiber present in every arm shows root-dependent rather than uniformly beneficial correct-count effects. On the secondary cross-entropy readout, guided allocation yields lower mean loss than standard replay in all five pairs. Together, these results make intrinsic-extrinsic coupling operational by connecting executable state geometry to continuation-conditioned value, matched interaction identification, and closed-loop coordination, while separating identified coupling from complete-policy performance.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-24T17:30:22Z</published>
+    <arxiv:comment>39 pages, 4 figures, 23 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Qinyou Wang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.29000v1</id>
+    <title>Learning from Mixed-Quality Deployment Experience for Robot Manipulation</title>
+    <updated>2026-09-24T04:08:59Z</updated>
+    <link href="https://arxiv.org/abs/2609.29000v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.29000v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Robot policies deployed in real environments naturally accumulate mixed-quality experience, including successful executions, partial progress, and failures. Although these rollouts provide valuable information for further learning, directly incorporating them into imitation learning may reinforce undesirable behaviors, while offline reinforcement learning often suffers from unreliable value estimation under sparse rewards and limited data coverage. We consider a practical post-deployment setting where learning relies only on naturally accumulated autonomous rollouts, without additional human corrections or exploratory interaction. To effectively exploit such experience, we propose Predictive Action Chunk Learning (PACL). PACL first learns a predictive chunk-level critic that evaluates temporally extended action sequences and augments temporal difference learning with future latent prediction, providing richer supervision for long-horizon value estimation. The learned critic then converts chunk-level Q-values into discrete quality conditions, which guide a diffusion actor to learn jointly from these mixed-quality experiences without treating all behaviors as equivalent supervision. At inference, the actor generates multiple action chunks and the critic selects the highest valued candidate. Experiments across simulated and real-world robot manipulation tasks show that PACL consistently improves the pretrained policy and outperforms strong imitation learning and offline reinforcement learning baselines.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-24T04:08:59Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Yangang Ren</name>
+    </author>
+    <author>
+      <name>Yujie Yan</name>
+    </author>
+    <author>
+      <name>Zirui Li</name>
+    </author>
+    <author>
+      <name>Jiaming Guo</name>
+    </author>
+    <author>
+      <name>Di Zeng</name>
+    </author>
+    <author>
+      <name>Ji Tao</name>
+    </author>
+    <author>
+      <name>Lan Yu</name>
+    </author>
+    <author>
+      <name>Xuesong Tian</name>
+    </author>
+    <author>
+      <name>Chen Lv</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.28609v1</id>
+    <title>Adversarial Closed-Loop Curriculum for Evolving Role-Playing Agents</title>
+    <updated>2026-09-23T16:58:08Z</updated>
+    <link href="https://arxiv.org/abs/2609.28609v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.28609v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Role-playing agents based on large language models have been widely applied in areas such as personalized assistance and social simulation. Recent RL methods typically train on a fixed scenario pool collected before learning begins. This creates a distributional bottleneck: as the agent improves, the scenarios where it performs poorly also change, while the training distribution remains static. Therefore, we propose AdvRole, an adversarial context rewriting framework that turns role-playing RL into a closed-loop curriculum. AdvRole alternates between an Actor that learns to role-play and a Rewriter that edits character profiles and dialogue contexts into actor-specific hard scenarios. The Rewriter is trained with a performance-gap reward, which favors rewrites that reduce the current Actor's score relative to the original scenario. As a result, the scenario pool evolves with the Actor and continuously targets under-mastered regions of the character-context space. Experiments on three role-playing benchmarks covering English and Chinese, as well as a new multilingual benchmark we release, show that AdvRole consistently outperforms baselines.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-23T16:58:08Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Zheng Zhang</name>
+    </author>
+    <author>
+      <name>Liu Liu</name>
+    </author>
+    <author>
+      <name>Qi Chai</name>
+    </author>
+    <author>
+      <name>Deheng Ye</name>
+    </author>
+    <author>
+      <name>Peilin Zhao</name>
+    </author>
+    <author>
+      <name>Mao Zheng</name>
+    </author>
+    <author>
+      <name>Hao Wang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.29951v1</id>
+    <title>Tracking States or Tracking Cosets? An Algebraic Account of Learned State Tracking</title>
+    <updated>2026-09-24T15:10:02Z</updated>
+    <link href="https://arxiv.org/abs/2609.29951v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.29951v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>State tracking requires composing a sequence of updates, but accuracy alone does not reveal what a model has learned. We study neural networks trained to predict the running product of group elements. We identify quotient solutions in Transformers, where models recover the quotient class while predicting nearly uniformly among its members. The reciprocal of class size predicts partial accuracy without a fitted parameter, extending parity-based accounts to non-parity quotients. Our baseline Transformers' predictions change little under prefix reordering beyond the exact-tracking frontier. We prove that, for finite groups under uniform i.i.d. full-group inputs, optimal order-blind exact accuracy converges to the reciprocal of abelianization class size as prefix length grows, consistent with the observed abelianization plateaus. Sequential updates permit more: any partition into right cosets of a subgroup, normal or not, survives sequential updates. In our census of standard Transformers, every recovered coset partition comes from a normal subgroup, whereas parameter-matched recurrent networks pass through both normal and non-normal right-coset stages during training. On $A_5$, we identify low-dimensional subspaces of the recurrent state that encode non-normal cosets. In the three-dimensional cases, coset mean vectors form approximate dodecahedra, and swapping the state components in these subspaces transfers the donor's coset state through a shared input suffix. Our results connect partial accuracy, learning stages, and internal computation through the subgroup cosets that models learn to track.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-24T15:10:02Z</published>
+    <arxiv:comment>69 pages including appendices; 9 pages of main text</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Zhiyu Zhang</name>
+    </author>
+    <author>
+      <name>Yupeng Li</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.29144v1</id>
+    <title>Scope Before You Persist: Preventing Cross-Family Interference in Agent Memory</title>
+    <updated>2026-09-24T07:22:10Z</updated>
+    <link href="https://arxiv.org/abs/2609.29144v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.29144v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Persistent memory lets language-model agents improve prompts and skills without updating model weights. We show that matching retrieval scope to certification scope enables these edits to support reliable repeated adaptation across recurring task families. We study frozen-model agents on ProcStream-RSI, a 12-round code-repair stream, using Orthogonal Regression Control (ORC), an execution-grounded gate for persistent skill edits. In an intervention that holds proposals and gate decisions fixed, retrieving each accepted skill only for its originating family raises mean hidden trajectory utility from 0.713 under global memory to 0.816 and changes harmful deployments from six of eight to none. In 27 paired randomized-order streams, Scoped-ORC improves mean trajectory utility by 0.063 [0.037, 0.094] over Global-ORC, accepts 63 rather than 12 updates, and produces multiple accepted updates in 19/27 streams, with 0/63 harmful acceptances. The global control reaches 0.713, below the static agent's 0.775, because locally valid edits can interfere with unrelated families. These results establish scope matching as a complementary control for persistent agent memory: certification determines whether an edit is supported, while retrieval scope determines where that evidence authorizes its use.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-24T07:22:10Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Yezhou Cheng</name>
+    </author>
+    <author>
+      <name>Runjia Du</name>
+    </author>
+    <author>
+      <name>Zeming Liu</name>
+    </author>
+    <author>
+      <name>Qibai Chen</name>
+    </author>
+    <author>
+      <name>Hang Lyu</name>
+    </author>
+    <author>
+      <name>Yankai Zeng</name>
+    </author>
+    <author>
+      <name>Yilan Wei</name>
+    </author>
+    <author>
+      <name>Bojun Lin</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.29546v1</id>
+    <title>Generalized Graph Variational Autoencoders: Bounded Divergences Control Posterior Collapse</title>
+    <updated>2026-08-25T22:59:23Z</updated>
+    <link href="https://arxiv.org/abs/2609.29546v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.29546v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The variational graph autoencoder (VGAE) regularizes its posterior toward the prior with the Kullback-Leibler divergence, a choice inherited from the variational autoencoder rather than argued for. We introduce the generalized graph variational autoencoder (GGVA), which replaces that term with any member of the Rényi-Tsallis family of order $q$ while leaving every other part of the model untouched. Both members admit closed forms for diagonal Gaussians and both recover the KL exactly as $q \to 1$, so the VGAE is the $q=1$ arm of our own model rather than a separate baseline, and any measured difference is attributable to a single scalar. Our analysis identifies boundedness, not the order, as the operative property: for $q&lt;1$ the Tsallis divergence is bounded above by $1/(1-q)$, independently of the latent width, whereas the KL and the Rényi divergence of the same order are unbounded. On ten graphs spanning three synthetic families, a social network, three citation networks, a connectome, a power grid and a road network, $q$ moves the retained posterior information by up to $49\times$ relative to the VGAE, while the Rényi arm at the same order stays within $1.02$-$1.30\times$ of it on all six larger real graphs (isolating the bound as the cause). The retained information is usable: probing the frozen embedding for node class, a label absent from the objective, gives GGVA up to $+0.14$ macro-F1 over the VGAE on CiteSeer, with the Rényi control again tracking the VGAE. We also report what the design was built to expose: none of this reaches held-out link-prediction accuracy on any of the six larger real graphs, and boundedness delays posterior collapse rather than preventing it.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-08-25T22:59:23Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Kleyton da Costa</name>
+    </author>
+    <author>
+      <name>Bernardo Modenesi</name>
+    </author>
+    <author>
+      <name>Ivan F. M. Menezes</name>
+    </author>
+    <author>
+      <name>Helio Lopes</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.29499v1</id>
+    <title>Task-Aware Spectral Pruning: A Mixture-of-Masks Framework for Efficient LLM Inference</title>
+    <updated>2026-08-24T14:24:05Z</updated>
+    <link href="https://arxiv.org/abs/2609.29499v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.29499v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Static pruning imposes one sparse structure on every prompt, even though reasoning, retrieval, generation, coding, and translation can depend on different parts of a language model. We introduce Task-Aware Spectral Pruning (TASP), a post-training framework that calibrates module-level spectral descriptors against measured task-specific ablation effects, closes grouped-query-attention and SwiGLU dependencies during sparse-mask construction, and routes each user turn to one compiled mask that remains fixed throughout prefill and decoding. A module-disjoint pilot first determines whether the spectral signal is informative before full calibration. Under the stated retrospective operating rule, the pilot passes on the evaluated Llama-3-8B and Llama-3-70B checkpoints but rejects Qwen2.5-1.5B, demonstrating that applicability is model-dependent rather than universal. At a 43% active-FLOP reduction, the Llama-3-70B benchmark harness retains 97.7 +/- 0.2% of the dense BF16 score. In the deployment-matched INT8-weight/BF16-compute runtime on a single A100 80GB, the compiled sparse path retains 97.3 +/- 0.2% relative to dense BF16 and reduces decode latency from 45.2 +/- 0.4 to 31.3 +/- 0.4 ms/token, yielding a 1.44x speedup. Factorized ablations, disjoint-module tests, compiled structured baselines, routing-corruption studies, and an explicit 136-GPU-hour calibration audit further delimit the source and operating regime of these gains</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-08-24T14:24:05Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Ibne Farabi Shihab</name>
+    </author>
+    <author>
+      <name>Fariya Afrin</name>
+    </author>
+    <author>
+      <name>Sanjeda Akter</name>
+    </author>
+    <author>
+      <name>Anuj Sharma</name>
+    </author>
+  </entry>
+</feed>

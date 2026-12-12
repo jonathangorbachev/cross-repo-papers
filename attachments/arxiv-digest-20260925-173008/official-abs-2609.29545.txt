@@ -1,0 +1,21 @@
+extracted identity fields; full downloaded abstract deliberately not reproduced
+{
+ "citation_arxiv_id": "2609.29545",
+ "citation_authors": [
+  "Wu, Beining",
+  "Ding, Zihao",
+  "Huang, Jun"
+ ],
+ "citation_date": "2026/09/02",
+ "citation_title": "ERRAND: Budgeted Maintenance of Agent Memory",
+ "doi_displayed": null,
+ "latest_version": "v1",
+ "submitted": "2 Sep 2026",
+ "this_version": null,
+ "versions_on_page": [
+  "v1"
+ ],
+ "withdrawal_text": null,
+ "withdrawn": false,
+ "year": "2026"
+}

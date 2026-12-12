@@ -5,7 +5,7 @@ family: reasoning
 git_branch: "agent/vum-spectral-grip-stage1"
 git_head: "f059d5960084fb94e51ab12c8d43187f0ad9bfae"
 tracked_dirty: false
-corpus_snapshot_id: corpus-7ca780b83ff718e813410163
+corpus_snapshot_id: corpus-92b04db81c08890e2d3e26df
 generated: true
 ---
 
@@ -16,24 +16,24 @@ Source root: [/Users/jonathangorbachev/dev/9d-reasoning](file:///Users/jonathang
 Git revision: `agent/vum-spectral-grip-stage1@f059d5960084`; tracked working tree clean.
 
 > This is a generated inventory card. It identifies candidates; it does not certify scientific claims.
-> Corpus snapshot: [[Corpus Snapshot Receipt|`corpus-7ca780b83ff718e813410163`]].
+> Corpus snapshot: [[Corpus Snapshot Receipt|`corpus-92b04db81c08890e2d3e26df`]].
 
 ## Coverage
 
-- Manifested selected files: 33839
-- Retrieval representatives indexed: 1973
-- evidence: 1916
-- implementation: 17591
-- knowledge: 2083
-- structured-data: 12249
+- Manifested selected files: 34062
+- Retrieval representatives indexed: 2060
+- evidence: 1977
+- implementation: 17644
+- knowledge: 2125
+- structured-data: 12316
 
 ## Candidate signals
 
-- empirical-evidence-candidate: 2621
+- empirical-evidence-candidate: 2698
 - literature-candidate: 63
 - paper-candidate: 22
-- protocol-or-plan: 703
-- smoke-only: 450
+- protocol-or-plan: 738
+- smoke-only: 452
 - synthetic-or-fixture: 509
 - theory-candidate: 9
 

@@ -4,8 +4,8 @@ source_id: 9d-memory-theory
 family: memory
 git_branch: "main"
 git_head: "7ccfd19e3e5a3aad73026e99137ac695e22f02ca"
-tracked_dirty: true
-corpus_snapshot_id: corpus-7ca780b83ff718e813410163
+tracked_dirty: null
+corpus_snapshot_id: corpus-92b04db81c08890e2d3e26df
 generated: true
 ---
 
@@ -13,15 +13,15 @@ generated: true
 
 Source root: [/Users/jonathangorbachev/Documents/9d-memory](file:///Users/jonathangorbachev/Documents/9d-memory)
 
-Git revision: `main@7ccfd19e3e5a`; tracked working tree dirty.
+Git revision: `main@7ccfd19e3e5a`; tracked working tree status unknown.
 
 > This is a generated inventory card. It identifies candidates; it does not certify scientific claims.
-> Corpus snapshot: [[Corpus Snapshot Receipt|`corpus-7ca780b83ff718e813410163`]].
+> Corpus snapshot: [[Corpus Snapshot Receipt|`corpus-92b04db81c08890e2d3e26df`]].
 
 ## Coverage
 
 - Manifested selected files: 576
-- Retrieval representatives indexed: 225
+- Retrieval representatives indexed: 0
 - evidence: 342
 - implementation: 134
 - knowledge: 90

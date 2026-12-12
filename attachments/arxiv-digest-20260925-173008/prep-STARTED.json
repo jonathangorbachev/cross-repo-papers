@@ -1,0 +1,36 @@
+{
+  "task": "arxiv-digest-20260925 preparation (freeze + enumerate + inventory + official metadata)",
+  "worker": "deepseek-flash",
+  "status": "started",
+  "started_at_utc": "2026-09-26T00:43:00Z",
+  "writable_root": "/Users/jonathangorbachev/dev/cross-repo-papers/.cache/arxiv-digest-20260925-173008/prep",
+  "readonly_roots": [
+    "/Users/jonathangorbachev/dev/cross-repo-papers",
+    "/Users/jonathangorbachev/.hermes/state.db",
+    "/Users/jonathangorbachev/dev/9d-learnability-research/workspaces/gradient-selection/pdf_replication/CONTRACT.md"
+  ],
+  "corpus_snapshot_id_current": "corpus-92b04db81c08890e2d3e26df",
+  "corpus_snapshot_id_prior_candidates": "corpus-7ca780b83ff718e813410163",
+  "candidate_snapshot_id": "candidates-298a42f2471c81b1d2456951",
+  "declared_digest_hypothesis": "65 selected + 3 withdrawn (to be checked, not assumed)",
+  "steps_planned": [
+    "STARTED.json",
+    "probe state.db schema and candidate messages",
+    "freeze exact digest substring + source message",
+    "enumerate arXiv identities (links + bare tokens + ledger rows + withdrawn rows)",
+    "frontmatter identity inventory across papers/**/*.md and coverage receipts",
+    "pre-existing vault content hash snapshot",
+    "arXiv API + abs page + DataCite retrieval",
+    "normalized metadata.json + inventory.json",
+    "FINISHED.json"
+  ],
+  "authorizations_absent": [
+    "no model training",
+    "no cloud jobs",
+    "no package installs",
+    "no git mutation",
+    "no credential reads",
+    "no experiment changes",
+    "no writes outside writable_root"
+  ]
+}

@@ -58,6 +58,10 @@ Plans and source under `docs/` and `src/reasoning_tomography/` cover formal, phy
 
 Current benchmark trees include frozen-policy failure-memory and video/action lanes. These belong to the same first-party memory lineage as `9d-memory`, not to external reasoning consensus.
 
+### Predictive-state geometry
+
+[[SYN-NONERGODIC-BELIEF-AND-LEARNING-GEOMETRIES-20260909|The nonergodic-belief geometry cross-reference]] records an external synthetic result in which full-future predictive beliefs are linearly decodable from transformer activations. It is relevant to state sufficiency, but decodability is not causal use, persistent procedural memory, adaptation reachability, or action improvement.
+
 ## Claim boundary
 
 - A completed infrastructure canary is not a scientific result.

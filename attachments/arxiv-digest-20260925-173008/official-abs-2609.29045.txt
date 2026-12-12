@@ -1,0 +1,22 @@
+extracted identity fields; full downloaded abstract deliberately not reproduced
+{
+ "citation_arxiv_id": "2609.29045",
+ "citation_authors": [
+  "Baser, Manit",
+  "Nawal, Aditya",
+  "Divakaran, Dinil Mon",
+  "Gurusamy, Mohan"
+ ],
+ "citation_date": "2026/09/24",
+ "citation_title": "The Tokens Remember: When Tokenization Bypasses Knowledge Editing and Unlearning",
+ "doi_displayed": null,
+ "latest_version": "v1",
+ "submitted": "24 Sep 2026",
+ "this_version": null,
+ "versions_on_page": [
+  "v1"
+ ],
+ "withdrawal_text": null,
+ "withdrawn": false,
+ "year": "2026"
+}

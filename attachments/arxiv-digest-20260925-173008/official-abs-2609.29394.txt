@@ -1,0 +1,31 @@
+extracted identity fields; full downloaded abstract deliberately not reproduced
+{
+ "citation_arxiv_id": "2609.29394",
+ "citation_authors": [
+  "Li, Zexi",
+  "Zhang, Yehang",
+  "Huang, Haojian",
+  "Zhou, Bohan",
+  "Li, Wenqian",
+  "Wang, Chenxu",
+  "Chang, Yifan",
+  "Wei, Yangkai",
+  "Zhang, Tianyi",
+  "Chen, Ying-Cong",
+  "Zhou, Kaiwen",
+  "Li, Yinchuan",
+  "Cheng, James"
+ ],
+ "citation_date": "2026/09/24",
+ "citation_title": "RACaP: Agentic Reasoning, Acting, and Coding as Policies for Evolvable Robot Learning",
+ "doi_displayed": null,
+ "latest_version": "v1",
+ "submitted": "24 Sep 2026",
+ "this_version": null,
+ "versions_on_page": [
+  "v1"
+ ],
+ "withdrawal_text": null,
+ "withdrawn": false,
+ "year": "2026"
+}

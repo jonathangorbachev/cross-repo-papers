@@ -1,0 +1,1701 @@
+{
+  "type": "folded-arxiv-digest-curation-coverage",
+  "source_session": "@session:default/20260914_114557_d41b9f",
+  "source_artifact_sha256": "164d13f1097ce5d51a6e382e32ed1fa3b272e76499c8a00ee17c5113c5e94061",
+  "denominator_rule": "Every unique arXiv-shaped identifier appearing anywhere in the supplied folded Sep 14-18 artifact, including URL and link(title,id) placeholders; version suffixes normalized away.",
+  "corpus_snapshot_id": "corpus-92b04db81c08890e2d3e26df",
+  "metadata_verified_on": "2026-09-19",
+  "requested_count": 104,
+  "new_note_count": 100,
+  "existing_note_count": 4,
+  "withdrawn_count": 2,
+  "records": [
+    {
+      "arxiv_id": "2601.19406",
+      "paper_id": "PPR-DOI-55B9D5F55B513968",
+      "title": "Sim-and-Human Co-training for Data-Efficient and Scene-Generalizable Bimanual Manipulation",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-55B9D5F55B513968.md",
+      "canonical_note": "PPR-DOI-55B9D5F55B513968",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-18"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-55B9D5F55B513968.md",
+      "canonical_note_sha256": "aedba979c0a616ed82ba067c7358e9aa30ad2a8ffbf9190beee268efb69c1e42",
+      "canonical_note_bytes": 6089,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2603.15412",
+      "paper_id": "PPR-DOI-E745BBAE1AE24ED1",
+      "title": "The Metric Slingshot: Navigational Reuse as Width-Optimal Structural Decoupling in Continual Learning",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-E745BBAE1AE24ED1.md",
+      "canonical_note": "PPR-DOI-E745BBAE1AE24ED1",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-15"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-E745BBAE1AE24ED1.md",
+      "canonical_note_sha256": "22bfdf7aee43d0fe3be4408e848a4dea79d3d97a74ccae766de17de556459277",
+      "canonical_note_bytes": 6658,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2604.15678",
+      "paper_id": "PPR-DOI-C0050958F7B201B4",
+      "title": "HyCal: A Training-Free Prototype Calibration Method for Cross-Discipline Few-Shot Class-Incremental Learning",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-C0050958F7B201B4.md",
+      "canonical_note": "PPR-DOI-C0050958F7B201B4",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-16"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-C0050958F7B201B4.md",
+      "canonical_note_sha256": "99c7f2eab37361797b456faa6b91f82d4473bf4cf426890ef45fb817f8277dcb",
+      "canonical_note_bytes": 6317,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2604.23272",
+      "paper_id": "PPR-DOI-5E58C00EE7D941BD",
+      "title": "Modular Sensory Stream for Integrating Physical Feedback in Vision-Language-Action Models",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-5E58C00EE7D941BD.md",
+      "canonical_note": "PPR-DOI-5E58C00EE7D941BD",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-14"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-5E58C00EE7D941BD.md",
+      "canonical_note_sha256": "67697068288baefac47a2a110363e1f123bf403c301e010a5881fdcf733bb03c",
+      "canonical_note_bytes": 6035,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2604.25323",
+      "paper_id": "PPR-DOI-F42DCAA3D9FB0F03",
+      "title": "ANCHOR: A Physically Grounded Closed-Loop Framework for Robust Home-Service Mobile Manipulation",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-F42DCAA3D9FB0F03.md",
+      "canonical_note": "PPR-DOI-F42DCAA3D9FB0F03",
+      "disposition": "new-canonical-note",
+      "withdrawn": true,
+      "digest_dates": [
+        "2026-09-18"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-F42DCAA3D9FB0F03.md",
+      "canonical_note_sha256": "e4d8f32e1749775f3d18e7e2897aa08e4ec470695539dca25820628a84d37286",
+      "canonical_note_bytes": 7221,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2605.10840",
+      "paper_id": "PPR-DOI-D628143C8B38C014",
+      "title": "Clin-JEPA: A Multi-Phase Co-Training Framework for Joint-Embedding Predictive Pretraining on EHR Patient Trajectories",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-D628143C8B38C014.md",
+      "canonical_note": "PPR-DOI-D628143C8B38C014",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-18"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-D628143C8B38C014.md",
+      "canonical_note_sha256": "45fc094368556595fbce9a6b28b4e2a2cb853eb1068a2c94fcf2fdb702b9f822",
+      "canonical_note_bytes": 6954,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2606.08015",
+      "paper_id": "PPR-DOI-C91B917C3908AB48",
+      "title": "Q-VGM: Q-Guided Value-Gradient Matching for Offline-to-Online RL of Flow-Matching VLA Policies",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-C91B917C3908AB48.md",
+      "canonical_note": "PPR-DOI-C91B917C3908AB48",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-18"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-C91B917C3908AB48.md",
+      "canonical_note_sha256": "1e249fde132016f60bfe4808835702a480996bd9c167996f4f02bd2efea10160",
+      "canonical_note_bytes": 6116,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2606.18960",
+      "paper_id": "PPR-DOI-B787EBD4FE97787A",
+      "title": "Mem-World: Memory-Augmented Action-Conditioned World Models for Persistent Robot Manipulation",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-B787EBD4FE97787A.md",
+      "canonical_note": "PPR-DOI-B787EBD4FE97787A",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-16"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-B787EBD4FE97787A.md",
+      "canonical_note_sha256": "a1caa9487a3684d64b54f0707ff44d732fc5430451dac37fc716e508ebbd27b4",
+      "canonical_note_bytes": 6468,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2606.31672",
+      "paper_id": "PPR-DOI-6AD8C280BD0916E0",
+      "title": "WorldRoamBench: An Open-World Benchmark for Long-Horizon Stability of Interactive World Models",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-6AD8C280BD0916E0.md",
+      "canonical_note": "PPR-DOI-6AD8C280BD0916E0",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-18"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-6AD8C280BD0916E0.md",
+      "canonical_note_sha256": "350d00a951538999b8fa628025b38a216a6b79849908a7053ec16f62d5e860f3",
+      "canonical_note_bytes": 6560,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2607.17213",
+      "paper_id": "PPR-DOI-5210A693CB83E098",
+      "title": "Retriever: Composing the Perception-Reasoning-Action Loop for Long-Horizon Manipulation",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-5210A693CB83E098.md",
+      "canonical_note": "PPR-DOI-5210A693CB83E098",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-14"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-5210A693CB83E098.md",
+      "canonical_note_sha256": "d34a604b8663285b84606a37b6899c6f5e41515cfcf4b97633cd468f22f8e162",
+      "canonical_note_bytes": 6195,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2608.04765",
+      "paper_id": "PPR-DOI-4832497792B973C3",
+      "title": "Explicit Language Memory for Long-Horizon Planning in Vision-Language-Action Models",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-4832497792B973C3.md",
+      "canonical_note": "PPR-DOI-4832497792B973C3",
+      "disposition": "new-canonical-note",
+      "withdrawn": true,
+      "digest_dates": [
+        "2026-09-18"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-4832497792B973C3.md",
+      "canonical_note_sha256": "ed193f31ed4bd20f7b5911579e32e718a806ce5e891fc0e4d716a5899049946e",
+      "canonical_note_bytes": 6962,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2608.11025",
+      "paper_id": "PPR-ARXIV-2608.11025",
+      "title": "Data Attribution of Emergent Misalignment with Persona Features",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-ARXIV-2608.11025.md",
+      "canonical_note": "PPR-ARXIV-2608.11025",
+      "disposition": "existing-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-15"
+      ],
+      "digest_titles": [
+        "Data Attribution of Emergent Misalignment with Persona Features"
+      ],
+      "canonical_relative_path": "papers/PPR-ARXIV-2608.11025.md",
+      "canonical_note_sha256": "c729147ffda9ff0483db36cef0adcbb876359ce2881dd6c0cdf7d9b1ab96eeb7",
+      "canonical_note_bytes": 6045,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2608.14160",
+      "paper_id": "PPR-DOI-47C1E7E1836A041E",
+      "title": "OccPlanner: Goal-Aware Occupancy-Conditioned Diffusion Planner for PixelGoal Navigation",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-47C1E7E1836A041E.md",
+      "canonical_note": "PPR-DOI-47C1E7E1836A041E",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-18"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-47C1E7E1836A041E.md",
+      "canonical_note_sha256": "f19f89dcce1ed3ade6a41ed83441beb87b18e1e93b86f7cbb93cd2c962b73e44",
+      "canonical_note_bytes": 6126,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2608.17209",
+      "paper_id": "PPR-DOI-715429D0E052E2A4",
+      "title": "Teach and Grow: An Agent-Centered Architecture for General Robot Learning",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-715429D0E052E2A4.md",
+      "canonical_note": "PPR-DOI-715429D0E052E2A4",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-18"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-715429D0E052E2A4.md",
+      "canonical_note_sha256": "c68cb0166eb6683dc877a396e7bf44ab214e5e544b48e9a6257a49cb25c13d91",
+      "canonical_note_bytes": 6359,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2608.23200",
+      "paper_id": "PPR-DOI-F07BCC77542676C1",
+      "title": "LongWoF-Bench: Evaluating EvoMap Genes for Verifiable Long-Workflow Tasks",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-F07BCC77542676C1.md",
+      "canonical_note": "PPR-DOI-F07BCC77542676C1",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-16"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-F07BCC77542676C1.md",
+      "canonical_note_sha256": "5e6c4cbfa644ea0eaaa58e7e4eb158599f56d603db9eaa211461db80981df5ea",
+      "canonical_note_bytes": 6361,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2608.24794",
+      "paper_id": "PPR-DOI-E6CF96867DE1D1F7",
+      "title": "CAFE: Self-Improving Search Agents Need Co-Evolving Feedback",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-E6CF96867DE1D1F7.md",
+      "canonical_note": "PPR-DOI-E6CF96867DE1D1F7",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-16"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-E6CF96867DE1D1F7.md",
+      "canonical_note_sha256": "9686200eaadf2c5d731ef2b656325439ecd5acbe9bb1d03afae0e397c1559bc9",
+      "canonical_note_bytes": 6789,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.03225",
+      "paper_id": "PPR-DOI-28A4A37059069C85",
+      "title": "Long-Horizon Consistent and Interaction-Aware World Models for Multi-Style End-to-End Driving",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-28A4A37059069C85.md",
+      "canonical_note": "PPR-DOI-28A4A37059069C85",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-18"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-28A4A37059069C85.md",
+      "canonical_note_sha256": "c752e8edf97b41bd574e03e3f901e1a2f7c30fcfc2b99045353342e8cf855b93",
+      "canonical_note_bytes": 6577,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.04280",
+      "paper_id": "PPR-DOI-10B115AEA97ACC3F",
+      "title": "EvoHarnessBench: Can Your Agents Keep Pace with an Evolving Harness?",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-10B115AEA97ACC3F.md",
+      "canonical_note": "PPR-DOI-10B115AEA97ACC3F",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-14"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-10B115AEA97ACC3F.md",
+      "canonical_note_sha256": "3d4e9bc16b32c2ca21085cdfae91d4638d6f3e5f794540a2654a6e4b8e8a950b",
+      "canonical_note_bytes": 6691,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.05178",
+      "paper_id": "PPR-DOI-CFEDB286429FF8CF",
+      "title": "LIBERO-RECOVER: Beyond Task Success Towards Failure Recovery in Robotic Manipulation Models",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-CFEDB286429FF8CF.md",
+      "canonical_note": "PPR-DOI-CFEDB286429FF8CF",
+      "disposition": "existing-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-15"
+      ],
+      "digest_titles": [
+        "LIBERO-RECOVER",
+        "LIBERO-RECOVER: Beyond Task Success Towards Failure Recovery in Robotic Manipulation Models"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-CFEDB286429FF8CF.md",
+      "canonical_note_sha256": "ffe607ae66fd02c82235a7aedf256c419acb8199b442c37370ff777c319bf0f7",
+      "canonical_note_bytes": 9311,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.08292",
+      "paper_id": "PPR-DOI-7F020143C95B34CB",
+      "title": "EvoNav-Bench: Benchmarking Lifelong Navigation in Evolving Environments",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-7F020143C95B34CB.md",
+      "canonical_note": "PPR-DOI-7F020143C95B34CB",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-15"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-7F020143C95B34CB.md",
+      "canonical_note_sha256": "b52369398ffad361c78e1e0dfcbf6108014c8ff9000e8008e46dd697b5eeddb2",
+      "canonical_note_bytes": 6374,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.08981",
+      "paper_id": "PPR-DOI-1E172D05CA949FA4",
+      "title": "Transformers as In-Context Samplers: From Closed-Form Diffusion to Estimation-Free Sampling",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-1E172D05CA949FA4.md",
+      "canonical_note": "PPR-DOI-1E172D05CA949FA4",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-14"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-1E172D05CA949FA4.md",
+      "canonical_note_sha256": "64e9dde1e0de985e15b4fd42aa41eca6d142f6d3f8ee574f5989870b64836091",
+      "canonical_note_bytes": 6384,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.09148",
+      "paper_id": "PPR-DOI-2CAF1271793CACB1",
+      "title": "Proxy Policy Steering",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-2CAF1271793CACB1.md",
+      "canonical_note": "PPR-DOI-2CAF1271793CACB1",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-15"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-2CAF1271793CACB1.md",
+      "canonical_note_sha256": "3c68f0231e666e88634027c3e59d1cfa1139799486f6ae6ffb9767d9352d7f0a",
+      "canonical_note_bytes": 6333,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.10313",
+      "paper_id": "PPR-DOI-213B0C38352AF5F1",
+      "title": "Semiparametric Inference for Conditional Shapley Feature Importance",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-213B0C38352AF5F1.md",
+      "canonical_note": "PPR-DOI-213B0C38352AF5F1",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-14",
+        "2026-09-15"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-213B0C38352AF5F1.md",
+      "canonical_note_sha256": "63062f63cb7100cd066dca44367d957f388fb81eb21945a556d67e670739cce0",
+      "canonical_note_bytes": 6147,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.11948",
+      "paper_id": "PPR-DOI-B886E7A09064C5F8",
+      "title": "Climate-model factor separation with Shapley values and efficient sampling",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-B886E7A09064C5F8.md",
+      "canonical_note": "PPR-DOI-B886E7A09064C5F8",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-14",
+        "2026-09-15"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-B886E7A09064C5F8.md",
+      "canonical_note_sha256": "98432afa68e03cb2fa337fa5a83cf24e945f10a2e02fc00625e63748366edbee",
+      "canonical_note_bytes": 5798,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.12022",
+      "paper_id": "PPR-DOI-F02F83BD2C340141",
+      "title": "Continuous Learning of Gravity Field Irregularities Around Small Bodies via Neural Hamiltonian ODEs",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-F02F83BD2C340141.md",
+      "canonical_note": "PPR-DOI-F02F83BD2C340141",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-14"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-F02F83BD2C340141.md",
+      "canonical_note_sha256": "f5a2f7a818e0df315c1d9f1efa4cfd3e2f7a013ce9bce6f567c45240b13ef8aa",
+      "canonical_note_bytes": 6217,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.12036",
+      "paper_id": "PPR-DOI-A782DEE799A0AC89",
+      "title": "Pelican-Sim 1.0: A General World Model Simulator for Embodied Intelligence",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-A782DEE799A0AC89.md",
+      "canonical_note": "PPR-DOI-A782DEE799A0AC89",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-14"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-A782DEE799A0AC89.md",
+      "canonical_note_sha256": "d01bb831dcc9e0183fc274cf14c75e6136d0aa05dd245a7ffac01036df6f01c6",
+      "canonical_note_bytes": 6785,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.12245",
+      "paper_id": "PPR-DOI-7F3249487A40FADE",
+      "title": "DIA: Denoising Intermediate Advantage for Diffusion Policy Optimization",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-7F3249487A40FADE.md",
+      "canonical_note": "PPR-DOI-7F3249487A40FADE",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-14"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-7F3249487A40FADE.md",
+      "canonical_note_sha256": "330e68043e0c9d8d6142114be8e5173fcda1df7fef8e511cdfa0caa9e3370816",
+      "canonical_note_bytes": 6331,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.12316",
+      "paper_id": "PPR-DOI-E80872B4E9E47329",
+      "title": "DATAFARM: Distribution-Aligned Task and Motion Planning for Fine-Tuning Vision-Language-Action Models",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-E80872B4E9E47329.md",
+      "canonical_note": "PPR-DOI-E80872B4E9E47329",
+      "disposition": "existing-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-14"
+      ],
+      "digest_titles": [
+        "DATAFARM",
+        "DATAFARM: Distribution-Aligned Task and Motion Planning for Fine-Tuning Vision-Language-Action Models"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-E80872B4E9E47329.md",
+      "canonical_note_sha256": "eca02881ea173814a00d52e0555b59be211b52c73837d2e2d38699b9db578d28",
+      "canonical_note_bytes": 5656,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.12347",
+      "paper_id": "PPR-DOI-AA0A9E39A67B7D01",
+      "title": "DWMP: Leveraging Dual World Models for Humanoid Obstacle Traversal",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-AA0A9E39A67B7D01.md",
+      "canonical_note": "PPR-DOI-AA0A9E39A67B7D01",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-14"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-AA0A9E39A67B7D01.md",
+      "canonical_note_sha256": "dd3708991e1416d36164048c1b9ca5506e177d3d8c4a2440a65b3bfaad9d39fc",
+      "canonical_note_bytes": 6041,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.12371",
+      "paper_id": "PPR-DOI-D880B8462613C93B",
+      "title": "READ: Learning Risk-Informed Fields for End-to-End Autonomous Driving",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-D880B8462613C93B.md",
+      "canonical_note": "PPR-DOI-D880B8462613C93B",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-14"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-D880B8462613C93B.md",
+      "canonical_note_sha256": "6ed5481d4dacf37ff1a39ddc9aafa9f3885ac9c20b23e21a52fb9d20bc5b6175",
+      "canonical_note_bytes": 6410,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.12424",
+      "paper_id": "PPR-DOI-32E870942AD0278C",
+      "title": "Granularity-Adaptive Credit Assignment for Long-Horizon LLM Agent Reinforcement Learning",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-32E870942AD0278C.md",
+      "canonical_note": "PPR-DOI-32E870942AD0278C",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-14"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-32E870942AD0278C.md",
+      "canonical_note_sha256": "d557609a1918d2e947dd73e196f1a4ca0603d4269b50d0ae2f9def9acef18cce",
+      "canonical_note_bytes": 6467,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.12441",
+      "paper_id": "PPR-DOI-80191B0FD07C040A",
+      "title": "IMPLY: Physically Anchored Consistency for World-Model Rollouts",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-80191B0FD07C040A.md",
+      "canonical_note": "PPR-DOI-80191B0FD07C040A",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-14"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-80191B0FD07C040A.md",
+      "canonical_note_sha256": "a27b6dc399309201f418da8b14e50a9c277afcf489648eb802b2b6c132344de0",
+      "canonical_note_bytes": 6234,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.12549",
+      "paper_id": "PPR-DOI-74D3C36A9A26B9F3",
+      "title": "STAR: Sparse Tactile Representation Learning in Vision-Tactile-Language-Action Models for Dexterous Manipulation",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-74D3C36A9A26B9F3.md",
+      "canonical_note": "PPR-DOI-74D3C36A9A26B9F3",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-14"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-74D3C36A9A26B9F3.md",
+      "canonical_note_sha256": "885a1c91bc6599678c91e67e5f0f595245c06339c279d448084fe0332669a422",
+      "canonical_note_bytes": 6001,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.12620",
+      "paper_id": "PPR-DOI-1166EFECDF83B98F",
+      "title": "Correlation-Guided Fast Machine Unlearning via Hessian Analysis",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-1166EFECDF83B98F.md",
+      "canonical_note": "PPR-DOI-1166EFECDF83B98F",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-14"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-1166EFECDF83B98F.md",
+      "canonical_note_sha256": "fe706beb81eff3bccd4525b2a3c464a8e1a3ecc5f91a48e975878f88da95301a",
+      "canonical_note_bytes": 6296,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.12641",
+      "paper_id": "PPR-DOI-6C09495D9F41A2B2",
+      "title": "Breaking the Vision-Action Shortcut: Latent Interface Training for Generalizable Robotics Foundation Models",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-6C09495D9F41A2B2.md",
+      "canonical_note": "PPR-DOI-6C09495D9F41A2B2",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-14"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-6C09495D9F41A2B2.md",
+      "canonical_note_sha256": "21366c09d0fb4e372a3c5a66966cba0a776524b76c54c28b5eb33f53a5ef37b1",
+      "canonical_note_bytes": 6674,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.12655",
+      "paper_id": "PPR-DOI-872C12019F219C17",
+      "title": "LifeMem: Enabling Lifelong Experience Reuse for LLM Agents",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-872C12019F219C17.md",
+      "canonical_note": "PPR-DOI-872C12019F219C17",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-14"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-872C12019F219C17.md",
+      "canonical_note_sha256": "c7038f4ee3074f7effe61e89e78ea13c874cc850a9b8d311a71fbef7c1d8e441",
+      "canonical_note_bytes": 5940,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.12721",
+      "paper_id": "PPR-DOI-A9C544E0590AAFD0",
+      "title": "Improving Imitation Learning Efficiency for Manipulation through Geometric Prior Pretraining",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-A9C544E0590AAFD0.md",
+      "canonical_note": "PPR-DOI-A9C544E0590AAFD0",
+      "disposition": "existing-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-14"
+      ],
+      "digest_titles": [
+        "Improving Imitation Learning Efficiency for Manipulation through Geometric Prior Pretraining"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-A9C544E0590AAFD0.md",
+      "canonical_note_sha256": "8f96fd03949022399f26a1e5ded7e0dd45e13f813f7cfaf642ba32e8b9961735",
+      "canonical_note_bytes": 5753,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.12897",
+      "paper_id": "PPR-DOI-1FD33D9F84EF9B9A",
+      "title": "Tracing and Coordinating Cross-Layer Influence for Multimodal Model Merging",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-1FD33D9F84EF9B9A.md",
+      "canonical_note": "PPR-DOI-1FD33D9F84EF9B9A",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-14"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-1FD33D9F84EF9B9A.md",
+      "canonical_note_sha256": "b5ef1c532d6964cfdffcdd59242edae597a14b66cdad58e477ff662c26a65ee4",
+      "canonical_note_bytes": 6321,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.13053",
+      "paper_id": "PPR-DOI-69B0C4321939D3E2",
+      "title": "Dynin-Robotics: Omnimodal Unified Diffusion Vision-Language-Action Model",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-69B0C4321939D3E2.md",
+      "canonical_note": "PPR-DOI-69B0C4321939D3E2",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-14"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-69B0C4321939D3E2.md",
+      "canonical_note_sha256": "a1b08acff69b137ffdfb21d0abd933d9d25d51b3ce563947cd816cea871fa29e",
+      "canonical_note_bytes": 6740,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.13236",
+      "paper_id": "PPR-DOI-CAAF74F7513B79A0",
+      "title": "Self-Evolving AI for Humanoids: Mechanisms, Safety, and Evaluation of Post-Deployment Self-Improvement",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-CAAF74F7513B79A0.md",
+      "canonical_note": "PPR-DOI-CAAF74F7513B79A0",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-15"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-CAAF74F7513B79A0.md",
+      "canonical_note_sha256": "60cf1bca3c3f52f709324fe47d24fb0ccb6f4d8da342f12313bd99041ee0a11d",
+      "canonical_note_bytes": 6642,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.13282",
+      "paper_id": "PPR-DOI-12A5152BCC6FFB83",
+      "title": "GaugeDefect: Detecting Surface Anomalies by Curvature of Feature Transport",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-12A5152BCC6FFB83.md",
+      "canonical_note": "PPR-DOI-12A5152BCC6FFB83",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-15"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-12A5152BCC6FFB83.md",
+      "canonical_note_sha256": "851f8a445386f9a1b52c94a8e7372611918c46e9ac504f7ffc0327a785cb4c61",
+      "canonical_note_bytes": 6339,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.13534",
+      "paper_id": "PPR-DOI-8121036E98CAD240",
+      "title": "Harmfulness Propagation Dynamics: Layer-wise Trajectories of Adversarial Intent in Large Language Models",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-8121036E98CAD240.md",
+      "canonical_note": "PPR-DOI-8121036E98CAD240",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-15"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-8121036E98CAD240.md",
+      "canonical_note_sha256": "aed4306183ed1c80e6e8223ebfb82c2fd1c7c6418dee1ad9ef17b4ac7971153a",
+      "canonical_note_bytes": 6637,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.13679",
+      "paper_id": "PPR-DOI-0C393FEBCCA5AAEA",
+      "title": "How to Better Train VLAs: Lessons Learned From the REAL-I Challenge at ICRA 2026",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-0C393FEBCCA5AAEA.md",
+      "canonical_note": "PPR-DOI-0C393FEBCCA5AAEA",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-18"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-0C393FEBCCA5AAEA.md",
+      "canonical_note_sha256": "ab16e677cee3230ca03f54556063f98872d34d969f54f136cdd56e3dd98f62eb",
+      "canonical_note_bytes": 6051,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.13771",
+      "paper_id": "PPR-DOI-D27DA9C8E7B527D1",
+      "title": "Homeostatic Continual Learning",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-D27DA9C8E7B527D1.md",
+      "canonical_note": "PPR-DOI-D27DA9C8E7B527D1",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-15"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-D27DA9C8E7B527D1.md",
+      "canonical_note_sha256": "c2b687948d84661fba1c5c55698c68cdd39826c3c733471a8e75764e461fe41f",
+      "canonical_note_bytes": 5482,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.13812",
+      "paper_id": "PPR-DOI-B3BBBA617583DB36",
+      "title": "GeomVLA: Unifying Scene, Motion, and Action in 3D",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-B3BBBA617583DB36.md",
+      "canonical_note": "PPR-DOI-B3BBBA617583DB36",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-15"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-B3BBBA617583DB36.md",
+      "canonical_note_sha256": "effad8260c378475cef4597dc78ae3c550d3483ee4a8425638ec0cb2f6ecc682",
+      "canonical_note_bytes": 5986,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.13845",
+      "paper_id": "PPR-DOI-D25500B3B3EF5932",
+      "title": "LePlanner: An Iterative Amortized Controller For World Models",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-D25500B3B3EF5932.md",
+      "canonical_note": "PPR-DOI-D25500B3B3EF5932",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-15"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-D25500B3B3EF5932.md",
+      "canonical_note_sha256": "963289374e03df4f5bfbde826fbb44c646fbf1b2eef22e3145e2c9d3e2d27363",
+      "canonical_note_bytes": 6463,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.13851",
+      "paper_id": "PPR-DOI-2D96C648BC6A5A68",
+      "title": "ReWeight: Leveraging Human Data for VLA Post-Training via Demonstration Retrieval and Sample Weighting",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-2D96C648BC6A5A68.md",
+      "canonical_note": "PPR-DOI-2D96C648BC6A5A68",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-15"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-2D96C648BC6A5A68.md",
+      "canonical_note_sha256": "d54fcd6e93a8b30b18f7612817bde898068ec80e66a95e1d5fe5a7309cf9ce83",
+      "canonical_note_bytes": 6401,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.13984",
+      "paper_id": "PPR-DOI-23294C4B1FF2A5DF",
+      "title": "What Makes an Efficient VLA? Navigating Action-Head Design, Scaling, and Latency",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-23294C4B1FF2A5DF.md",
+      "canonical_note": "PPR-DOI-23294C4B1FF2A5DF",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-15"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-23294C4B1FF2A5DF.md",
+      "canonical_note_sha256": "2dae1bcae262100bfaf266faf208733f0de34639e3400ad5b30808d0da653a77",
+      "canonical_note_bytes": 6783,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.14462",
+      "paper_id": "PPR-DOI-8FCE1B215159F04F",
+      "title": "AlayaVista: Streaming World Modeling from Panoramic States to Perspective Video",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-8FCE1B215159F04F.md",
+      "canonical_note": "PPR-DOI-8FCE1B215159F04F",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-15"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-8FCE1B215159F04F.md",
+      "canonical_note_sha256": "437de5662a4fb487d31ab3e2d5c10bb6015052ab027f51719dc241eef7fb6814",
+      "canonical_note_bytes": 6311,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.14561",
+      "paper_id": "PPR-DOI-F41C74B5D7A836D0",
+      "title": "GLAM: Training a latent world model over global spatiotemporal memory for active exploration and navigation",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-F41C74B5D7A836D0.md",
+      "canonical_note": "PPR-DOI-F41C74B5D7A836D0",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-15"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-F41C74B5D7A836D0.md",
+      "canonical_note_sha256": "1300165695c82a38375d7eaedd5b8af15a1ceb30b2a2c6ea0ee45663b6d7ccab",
+      "canonical_note_bytes": 6130,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.14633",
+      "paper_id": "PPR-DOI-687A35E424A746CD",
+      "title": "REVOLVE: An Automated Closed-Loop Framework for Evolving Robot Manipulation with Minimal Human Intervention",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-687A35E424A746CD.md",
+      "canonical_note": "PPR-DOI-687A35E424A746CD",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-15",
+        "2026-09-18"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-687A35E424A746CD.md",
+      "canonical_note_sha256": "35155569751ac29f8fe9690fd921f0f82ce0715ead6d6e3cbf92326eb0b701d8",
+      "canonical_note_bytes": 6585,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.14637",
+      "paper_id": "PPR-DOI-8ED73384BF6D34DF",
+      "title": "DynSTEER: Dynamic Stage-wise Trajectory Evaluation and Execution-time Review for Agents",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-8ED73384BF6D34DF.md",
+      "canonical_note": "PPR-DOI-8ED73384BF6D34DF",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-16"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-8ED73384BF6D34DF.md",
+      "canonical_note_sha256": "a37f8313af2075aad5f8fc9a8f1ec36951dbad860ad2672d1ba75276946e612f",
+      "canonical_note_bytes": 6157,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.14878",
+      "paper_id": "PPR-DOI-EB0FF180CA488447",
+      "title": "Real-World Reinforcement Learning with MPC Scaffolding for Dexterous Manipulation",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-EB0FF180CA488447.md",
+      "canonical_note": "PPR-DOI-EB0FF180CA488447",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-15"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-EB0FF180CA488447.md",
+      "canonical_note_sha256": "8fc9c02c3c02ef0a66432fc7cc019212a39f17d27267becd333b07a1524807fe",
+      "canonical_note_bytes": 6373,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.15005",
+      "paper_id": "PPR-DOI-A0041D7FDDDC1FCF",
+      "title": "IMPACT-VLA: Interaction-aware Multimodal Propagation Attribution via Counterfactual Trajectories for Vision-Language-Action Policies",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-A0041D7FDDDC1FCF.md",
+      "canonical_note": "PPR-DOI-A0041D7FDDDC1FCF",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-15"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-A0041D7FDDDC1FCF.md",
+      "canonical_note_sha256": "d78cfd23b26d3c6c4c9cabcb7a59fa1514bcb95aabd1207fe14c1a0fd0f40619",
+      "canonical_note_bytes": 6616,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.15382",
+      "paper_id": "PPR-DOI-03000AE9560283EE",
+      "title": "From Prediction to Decision: World-Model-Guided Action Selection for Continuous Pile Excavation",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-03000AE9560283EE.md",
+      "canonical_note": "PPR-DOI-03000AE9560283EE",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-15"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-03000AE9560283EE.md",
+      "canonical_note_sha256": "6c55145b363b20a18c637ee186a99bfd16fa1ef0e9b871c585a364432a4b405b",
+      "canonical_note_bytes": 6303,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.15570",
+      "paper_id": "PPR-DOI-7E7B0B15B3484757",
+      "title": "DIDO: Distilling Interaction-Centric Dynamics into One-Step Denoising for World Action Models",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-7E7B0B15B3484757.md",
+      "canonical_note": "PPR-DOI-7E7B0B15B3484757",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-15",
+        "2026-09-16"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-7E7B0B15B3484757.md",
+      "canonical_note_sha256": "c11cf4e2c8bb2afb401b0f0854bae8562e4585c123f38b0557a05afa3ba06e93",
+      "canonical_note_bytes": 6615,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.15716",
+      "paper_id": "PPR-DOI-3C6B514D3EA06D6E",
+      "title": "Continuous Manifold-Decomposed Impedance Retargeting for Contact-Rich Imitation Learning",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-3C6B514D3EA06D6E.md",
+      "canonical_note": "PPR-DOI-3C6B514D3EA06D6E",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-15"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-3C6B514D3EA06D6E.md",
+      "canonical_note_sha256": "a08ec1486f816d724dfdef55ac874df9c8b43a56d6492565b9dfb1ee4eccc626",
+      "canonical_note_bytes": 6116,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.15770",
+      "paper_id": "PPR-DOI-7B101B529F2EA33B",
+      "title": "JEPLO: Joint-Embedding Predictive Learning for LiDAR-Based Legged Locomotion",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-7B101B529F2EA33B.md",
+      "canonical_note": "PPR-DOI-7B101B529F2EA33B",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-15"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-7B101B529F2EA33B.md",
+      "canonical_note_sha256": "6f85dea4d52da58fc23e88f3fa20f81d732329831b3678847430386731966edc",
+      "canonical_note_bytes": 6127,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.15840",
+      "paper_id": "PPR-DOI-988700D48B7B4A93",
+      "title": "Uncertainty-Guided Sparse Refinement for Action Chunking Transformer Policies",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-988700D48B7B4A93.md",
+      "canonical_note": "PPR-DOI-988700D48B7B4A93",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-15"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-988700D48B7B4A93.md",
+      "canonical_note_sha256": "fd7424969de7c7e90e3ae8ff9b1ea6168dc8d378b52ca844096071758607275b",
+      "canonical_note_bytes": 6151,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.15940",
+      "paper_id": "PPR-DOI-7D1420CB2AB94931",
+      "title": "Beyond Single-Axis Testing: Paired Evaluation of Compound Robustness in Vision-Language-Action Policies",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-7D1420CB2AB94931.md",
+      "canonical_note": "PPR-DOI-7D1420CB2AB94931",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-15"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-7D1420CB2AB94931.md",
+      "canonical_note_sha256": "b3f98ac8977cee4287dfefbfbe2b54e55f807898114dc8570dcd8b27b5ae202a",
+      "canonical_note_bytes": 6608,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.16071",
+      "paper_id": "PPR-DOI-BC925391FE863CB3",
+      "title": "Schema-Adaptive Action-Conditioned JEPA for Cross-Machine CNC Transfer under Partial Sensor Overlap",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-BC925391FE863CB3.md",
+      "canonical_note": "PPR-DOI-BC925391FE863CB3",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-16"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-BC925391FE863CB3.md",
+      "canonical_note_sha256": "cdf41952b8350b4e29c4cd3de1a9dc88d0b5b4ba8237d7c2aa95e1d2e8b680c6",
+      "canonical_note_bytes": 6432,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.16073",
+      "paper_id": "PPR-DOI-F1C4021873C7F40E",
+      "title": "The Immutable Past: Formalizing State Mutability and Conflict Resolution in Mutable RAG",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-F1C4021873C7F40E.md",
+      "canonical_note": "PPR-DOI-F1C4021873C7F40E",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-16"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-F1C4021873C7F40E.md",
+      "canonical_note_sha256": "824318f70c3d42f4cd2959f042b29c922d4f645946e0185ae25624b6eaede661",
+      "canonical_note_bytes": 6385,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.16074",
+      "paper_id": "PPR-DOI-58EB36C75029D344",
+      "title": "World-Action Models for Robot Learning and Control: A Survey",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-58EB36C75029D344.md",
+      "canonical_note": "PPR-DOI-58EB36C75029D344",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-16"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-58EB36C75029D344.md",
+      "canonical_note_sha256": "8d19572037d629731fb4047b35f62ed72f6be4ced8bf4cdd46cf6b3bb80d8730",
+      "canonical_note_bytes": 6530,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.16075",
+      "paper_id": "PPR-DOI-DDF7669B3E4C8C01",
+      "title": "AssemblyGrid v1: A Benchmark for Multi-Robot Production with Temporary Coalitions, Local Information, and Geometric Constraints",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-DDF7669B3E4C8C01.md",
+      "canonical_note": "PPR-DOI-DDF7669B3E4C8C01",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-16"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-DDF7669B3E4C8C01.md",
+      "canonical_note_sha256": "955c18d8bac7ba8e4362607601383580fb67f832f7263f072247e70958d46671",
+      "canonical_note_bytes": 6661,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.16235",
+      "paper_id": "PPR-DOI-967118C207C05384",
+      "title": "Projection, Memory, and the Validity of Scalar Early-Warning Signals: A Schur--Volterra Theory with an AMOC Application",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-967118C207C05384.md",
+      "canonical_note": "PPR-DOI-967118C207C05384",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-16"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-967118C207C05384.md",
+      "canonical_note_sha256": "a36c240680c4e331b345f944fe5ffa6e65610c49ad9563e1052ce405a2f8b6f6",
+      "canonical_note_bytes": 6732,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.16305",
+      "paper_id": "PPR-DOI-3FA77807E4F65246",
+      "title": "BLINDSPOT: A Benchmark for Safety and Refusal Calibration in Long-Horizon Tool-Using Agents",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-3FA77807E4F65246.md",
+      "canonical_note": "PPR-DOI-3FA77807E4F65246",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-16"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-3FA77807E4F65246.md",
+      "canonical_note_sha256": "6371effaa6c06221c516649ebb84896a425f5431664f03b4f9201858db85eaa3",
+      "canonical_note_bytes": 6660,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.16437",
+      "paper_id": "PPR-DOI-B9D472E6BA0D7A70",
+      "title": "XRoboToolKit-T: Teleoperation with High Stability and Precision with Tactile Sensing for Contact-rich Manipulation",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-B9D472E6BA0D7A70.md",
+      "canonical_note": "PPR-DOI-B9D472E6BA0D7A70",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-16"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-B9D472E6BA0D7A70.md",
+      "canonical_note_sha256": "ef8df7a50a0e3bf35b669895f86607e34c021dab282221b5d3e4a23a6f255968",
+      "canonical_note_bytes": 6360,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.16564",
+      "paper_id": "PPR-DOI-68F754FD564574C2",
+      "title": "Query-Aware Source-Risk Triage for Retrieval-Augmented Generation",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-68F754FD564574C2.md",
+      "canonical_note": "PPR-DOI-68F754FD564574C2",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-16"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-68F754FD564574C2.md",
+      "canonical_note_sha256": "a03cef89e0d9d7a3a0f3196704118f5f8cc434c99fdf0948643541398cf528e1",
+      "canonical_note_bytes": 5881,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.16586",
+      "paper_id": "PPR-DOI-3E2CF9615154F3BB",
+      "title": "ProxiDex: Learning Dynamics-Guided Proximity Policy for Dexterous Manipulation",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-3E2CF9615154F3BB.md",
+      "canonical_note": "PPR-DOI-3E2CF9615154F3BB",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-16"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-3E2CF9615154F3BB.md",
+      "canonical_note_sha256": "e52f0fccce1cad8612c272c6b035805cdde5875e3b59c7e5b222efbafdff64a2",
+      "canonical_note_bytes": 6321,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.16621",
+      "paper_id": "PPR-DOI-14924CCEFDCF7E56",
+      "title": "Stable by Construction: Variational Latent Markov Operators for Long-Horizon PDE Prediction",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-14924CCEFDCF7E56.md",
+      "canonical_note": "PPR-DOI-14924CCEFDCF7E56",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-16"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-14924CCEFDCF7E56.md",
+      "canonical_note_sha256": "739b93cc53b731fde137984daf8f7359cdd368dc4d0835909ee53977fc7387ed",
+      "canonical_note_bytes": 6313,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.16697",
+      "paper_id": "PPR-DOI-206179AA08BF744F",
+      "title": "World Models for Embodied Intelligence: From Plausible to Controllable to Actionable",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-206179AA08BF744F.md",
+      "canonical_note": "PPR-DOI-206179AA08BF744F",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-16"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-206179AA08BF744F.md",
+      "canonical_note_sha256": "ede6b5ba64e1a9d8fcc27bb4dc8de1b42107b3529748a6a342a0e262ecd16a18",
+      "canonical_note_bytes": 6796,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.16705",
+      "paper_id": "PPR-DOI-A5612F9555E81C94",
+      "title": "The Robot Data Factory",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-A5612F9555E81C94.md",
+      "canonical_note": "PPR-DOI-A5612F9555E81C94",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-16"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-A5612F9555E81C94.md",
+      "canonical_note_sha256": "749bdbbaf34058e125284a893b5e6e75e4231fb0582bbc14ad7609e5b11c9a95",
+      "canonical_note_bytes": 6795,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.16724",
+      "paper_id": "PPR-DOI-3B097C79ABA78071",
+      "title": "CorrRisk-WM: Corridor-Conditioned Risk World Modeling for Safety-Critical Trajectory Planning",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-3B097C79ABA78071.md",
+      "canonical_note": "PPR-DOI-3B097C79ABA78071",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-16"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-3B097C79ABA78071.md",
+      "canonical_note_sha256": "b79b4c0017496dbc685d62d91879cea5ba1fcbd48caede0b93231cae2567108c",
+      "canonical_note_bytes": 6250,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.16827",
+      "paper_id": "PPR-DOI-470C0F1C7FB556D7",
+      "title": "Information Geometric Self-Organization at the Edge of Stability in High-Capacity Kernel Associative Memories",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-470C0F1C7FB556D7.md",
+      "canonical_note": "PPR-DOI-470C0F1C7FB556D7",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-16"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-470C0F1C7FB556D7.md",
+      "canonical_note_sha256": "d4406e6ef55b8195cbe7ea9b4ee8d744ad4680d0d37360fcf7416d2055bb71a1",
+      "canonical_note_bytes": 6318,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.17035",
+      "paper_id": "PPR-DOI-FF40BE74AB36F3FE",
+      "title": "SWIM: Vision-Language-Grounded Soft Whole-Body Interactive Manipulation",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-FF40BE74AB36F3FE.md",
+      "canonical_note": "PPR-DOI-FF40BE74AB36F3FE",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-16"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-FF40BE74AB36F3FE.md",
+      "canonical_note_sha256": "4bc9cb99a5acf0c699d6d25490ac6105d52611ad5a8f7b55490a1f4aaa64422e",
+      "canonical_note_bytes": 6328,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.17061",
+      "paper_id": "PPR-DOI-D0E37550D90172E9",
+      "title": "Repurposing Unified Topological Signatures for Graph Representation Learning",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-D0E37550D90172E9.md",
+      "canonical_note": "PPR-DOI-D0E37550D90172E9",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-16"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-D0E37550D90172E9.md",
+      "canonical_note_sha256": "145706bb422aefe3564ae85128515fa0c3f3f16f7f163d4d034b842fb22c9fa7",
+      "canonical_note_bytes": 6701,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.17099",
+      "paper_id": "PPR-DOI-B77FDFBBC7E22AAF",
+      "title": "GeoLAM: Learning Geometry-Grounded Latent Actions from Unlabeled Human Videos",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-B77FDFBBC7E22AAF.md",
+      "canonical_note": "PPR-DOI-B77FDFBBC7E22AAF",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-16"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-B77FDFBBC7E22AAF.md",
+      "canonical_note_sha256": "9d135dd20d3785fbce1d7cb54fe8ffb1b2124c153f7634f5ba9c6dbf2b411ee4",
+      "canonical_note_bytes": 6259,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.17115",
+      "paper_id": "PPR-DOI-FC8635CBD6DE6957",
+      "title": "Intrinsic Robot Rewarding: Reusing VLA Representations for Autonomous Evaluation and Policy Improvement",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-FC8635CBD6DE6957.md",
+      "canonical_note": "PPR-DOI-FC8635CBD6DE6957",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-16"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-FC8635CBD6DE6957.md",
+      "canonical_note_sha256": "ea57a5fd75594c18d438b8f520f66bdb83ec4f0b077a8f9e8515e1294da3e91a",
+      "canonical_note_bytes": 6449,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.17141",
+      "paper_id": "PPR-DOI-8CA4B07D0F11A085",
+      "title": "Continual Learning for Traversability Prediction with Uncertainty-Aware Adaptation",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-8CA4B07D0F11A085.md",
+      "canonical_note": "PPR-DOI-8CA4B07D0F11A085",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-16"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-8CA4B07D0F11A085.md",
+      "canonical_note_sha256": "141cc22165ac2b6e4cf0991d1c5da51bf988e6e855fc1e817771b1859860f590",
+      "canonical_note_bytes": 5955,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.17210",
+      "paper_id": "PPR-DOI-70ACA272FE314E94",
+      "title": "FluxVLA Engine: A One-Stop VLA Engineering Platform for Embodied Intelligence",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-70ACA272FE314E94.md",
+      "canonical_note": "PPR-DOI-70ACA272FE314E94",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-16"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-70ACA272FE314E94.md",
+      "canonical_note_sha256": "3b749ce75acc74d7008260bbd9680202c6c99f6347a9806ebb9a9c41c14c384c",
+      "canonical_note_bytes": 6657,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.17263",
+      "paper_id": "PPR-DOI-9C2807651D4EAEFF",
+      "title": "CAD-Based Relation Learning and Geometric-Symbolic Planning for Robotic Assembly",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-9C2807651D4EAEFF.md",
+      "canonical_note": "PPR-DOI-9C2807651D4EAEFF",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-16"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-9C2807651D4EAEFF.md",
+      "canonical_note_sha256": "5c7facbbc9852316fc2ca479ac6745f7d646b52b6e12b113f08bc36a725d9fd4",
+      "canonical_note_bytes": 6680,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.17346",
+      "paper_id": "PPR-DOI-3EFA6D466C58A134",
+      "title": "Where Should a Document Live: Context, Representations, or Parameters?",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-3EFA6D466C58A134.md",
+      "canonical_note": "PPR-DOI-3EFA6D466C58A134",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-16"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-3EFA6D466C58A134.md",
+      "canonical_note_sha256": "be42bc43dd0b239d017fb05e4960fce410eb25c0707123b51548f809b30b1f36",
+      "canonical_note_bytes": 6086,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.17524",
+      "paper_id": "PPR-DOI-00EB53956979B985",
+      "title": "Modality-Autoregressive World-Action Models",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-00EB53956979B985.md",
+      "canonical_note": "PPR-DOI-00EB53956979B985",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-16"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-00EB53956979B985.md",
+      "canonical_note_sha256": "dd517cb57cad7ed443a8a8352e00b0ed6f7e45d43da9d32ca25dfe6f870583d6",
+      "canonical_note_bytes": 6070,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.18117",
+      "paper_id": "PPR-DOI-4CD25A8BA57CCD51",
+      "title": "OpenDexGrasp: Open-vocabulary Task-Oriented Dexterous Grasping",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-4CD25A8BA57CCD51.md",
+      "canonical_note": "PPR-DOI-4CD25A8BA57CCD51",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-18"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-4CD25A8BA57CCD51.md",
+      "canonical_note_sha256": "25282ccae66a6572931ddc3208107009cb97360caa8746d68fba88f1914f6c75",
+      "canonical_note_bytes": 6319,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.19137",
+      "paper_id": "PPR-DOI-DABF8A74C91B5979",
+      "title": "Dreaming the Sound of Contact: Leveraging Video and Audio Generation for Zero-Shot Force-Aware Manipulation and Data Generation",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-DABF8A74C91B5979.md",
+      "canonical_note": "PPR-DOI-DABF8A74C91B5979",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-18"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-DABF8A74C91B5979.md",
+      "canonical_note_sha256": "d01f0c5e3e6a312b00f0c1e280f02ca412e5bf43e83d9162e2b6d689d395466f",
+      "canonical_note_bytes": 5972,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.19413",
+      "paper_id": "PPR-DOI-87D05271863A274F",
+      "title": "From Rollout to Reset: A Graph-Based Harness for Autonomous Long-Horizon Manipulation Evaluation",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-87D05271863A274F.md",
+      "canonical_note": "PPR-DOI-87D05271863A274F",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-18"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-87D05271863A274F.md",
+      "canonical_note_sha256": "54a038d39015d8d00f49864ef7d88a8dbc0138bb52dd6f400b9d7223ad416ed8",
+      "canonical_note_bytes": 6560,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.19512",
+      "paper_id": "PPR-DOI-FE3D3BE26F2DB311",
+      "title": "CoreSense: Traceable Failure Recall and Conflict-Aware Belief Gating for Auditable Robot Decisions",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-FE3D3BE26F2DB311.md",
+      "canonical_note": "PPR-DOI-FE3D3BE26F2DB311",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-18"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-FE3D3BE26F2DB311.md",
+      "canonical_note_sha256": "c3ed1dd61aa1cc286bedc29e7a9ea3ac2aa89f723e9b30ed856330c18ddd80f9",
+      "canonical_note_bytes": 6248,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.19613",
+      "paper_id": "PPR-DOI-3617330AB25AB385",
+      "title": "TacSushi: Tactile-Grounded World-Action Modeling for Dexterous Sushi Manipulation",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-3617330AB25AB385.md",
+      "canonical_note": "PPR-DOI-3617330AB25AB385",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-18"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-3617330AB25AB385.md",
+      "canonical_note_sha256": "a08c84fb81ffe106e0446651f0eff938fb9bbb3a806108f45e4d8aeca45713a9",
+      "canonical_note_bytes": 6308,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.19666",
+      "paper_id": "PPR-DOI-9213565E502A87B4",
+      "title": "Towards High-DoF Dexterous Manipulation through VLA Post-Training",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-9213565E502A87B4.md",
+      "canonical_note": "PPR-DOI-9213565E502A87B4",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-18"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-9213565E502A87B4.md",
+      "canonical_note_sha256": "1c102d7b3b345b07366b9b5fb5ce4cf1cc79ad1501fa73dd3144256046d196bc",
+      "canonical_note_bytes": 6415,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.19674",
+      "paper_id": "PPR-DOI-6675E324F5BC3B02",
+      "title": "Conservation Buys Stability and Factoring Buys Counterfactuals in Physical World Models",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-6675E324F5BC3B02.md",
+      "canonical_note": "PPR-DOI-6675E324F5BC3B02",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-18"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-6675E324F5BC3B02.md",
+      "canonical_note_sha256": "fab1e2a72faeed7b260a0818b2d699ec35476e5ef4a81ab8540249481ce02dc8",
+      "canonical_note_bytes": 6524,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.19796",
+      "paper_id": "PPR-DOI-81953231CD988578",
+      "title": "LIFD: Anchored Diffusion for 3D-Aware Scene Memory in Robotic Manipulation",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-81953231CD988578.md",
+      "canonical_note": "PPR-DOI-81953231CD988578",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-18"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-81953231CD988578.md",
+      "canonical_note_sha256": "0ab96ab2758b733c886fd4bf7d59e7d6bb0c035b1f4dd01fd863a646e14984a4",
+      "canonical_note_bytes": 6062,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.19863",
+      "paper_id": "PPR-DOI-36B2BD72C112484E",
+      "title": "Feeling Terrain Before Crossing: World Models for Off-Road Navigation",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-36B2BD72C112484E.md",
+      "canonical_note": "PPR-DOI-36B2BD72C112484E",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-18"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-36B2BD72C112484E.md",
+      "canonical_note_sha256": "a9c30a59bb61a52bc6704f7ce05b90742e00d373b930de9954de0dc2f97e66c0",
+      "canonical_note_bytes": 6334,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.20056",
+      "paper_id": "PPR-DOI-F6427F5CA36219C9",
+      "title": "MAGMA-GEN: Validated Recovery Supervision from Ambiguous Failures via Counterfactual Re-Execution",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-F6427F5CA36219C9.md",
+      "canonical_note": "PPR-DOI-F6427F5CA36219C9",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-18"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-F6427F5CA36219C9.md",
+      "canonical_note_sha256": "2c2c93825369d8ae8178dec8f94197aacb26d6f04796f7ce818427de11b6a749",
+      "canonical_note_bytes": 6126,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.20078",
+      "paper_id": "PPR-DOI-220B775DDE7C9870",
+      "title": "FlipToSee: A Probabilistic Stable Placement Prior for Active Visual Exploration via Regrasping",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-220B775DDE7C9870.md",
+      "canonical_note": "PPR-DOI-220B775DDE7C9870",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-18"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-220B775DDE7C9870.md",
+      "canonical_note_sha256": "bf0238eb533d4cbe056ab5056b2e79c69c76335d3790bed0e097c2d56c51abd0",
+      "canonical_note_bytes": 6126,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.20277",
+      "paper_id": "PPR-DOI-F64AAC75C9214A1E",
+      "title": "JEPA-WAM: Connecting Generated Visual Instructions to World Action Models through JEPA Latent Representations",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-F64AAC75C9214A1E.md",
+      "canonical_note": "PPR-DOI-F64AAC75C9214A1E",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-18"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-F64AAC75C9214A1E.md",
+      "canonical_note_sha256": "9f44d4913c7c641a111bc47eae5bb733d094caff712d77979dc8d0dca07f6827",
+      "canonical_note_bytes": 6682,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.20377",
+      "paper_id": "PPR-DOI-38E00668D956428C",
+      "title": "MM-Future: Multi-Mode Joint World-Action Modeling for Autonomous Driving",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-38E00668D956428C.md",
+      "canonical_note": "PPR-DOI-38E00668D956428C",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-18"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-38E00668D956428C.md",
+      "canonical_note_sha256": "af833936c9bdee85efce32d11513975479dae8897c61a49059fedec6fad36c5f",
+      "canonical_note_bytes": 5862,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.20396",
+      "paper_id": "PPR-DOI-8218984FF77074FC",
+      "title": "Imagine-TAMP: Imagination-Guided Task and Motion Planning in Partial Observability",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-8218984FF77074FC.md",
+      "canonical_note": "PPR-DOI-8218984FF77074FC",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-18"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-8218984FF77074FC.md",
+      "canonical_note_sha256": "a682d0dc84acd44c709d07f8ce0206a0d8ed7b805fcf29541ca35f726a13e27f",
+      "canonical_note_bytes": 6680,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.20582",
+      "paper_id": "PPR-DOI-6B572ED3AE8B132E",
+      "title": "V2-STRep: VLM-Grounded Structured Task Representations for Reusable Robot Skills Acquired from Generated Videos",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-6B572ED3AE8B132E.md",
+      "canonical_note": "PPR-DOI-6B572ED3AE8B132E",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-18"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-6B572ED3AE8B132E.md",
+      "canonical_note_sha256": "2a58ac40a1f6cb4571f4ab4019799710a41f09010940529347ecbb0514350e14",
+      "canonical_note_bytes": 6345,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.20646",
+      "paper_id": "PPR-DOI-5F75DA728D405FF1",
+      "title": "TraceFlow: Guiding Frozen Flow-Matching Robot Policies with Success and Failure Traces",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-5F75DA728D405FF1.md",
+      "canonical_note": "PPR-DOI-5F75DA728D405FF1",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-18"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-5F75DA728D405FF1.md",
+      "canonical_note_sha256": "0e7cdc51841ce91e221f8d9b68194a5ce791d26da509ebaf29218d4e6a6c6768",
+      "canonical_note_bytes": 6472,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.20648",
+      "paper_id": "PPR-DOI-D2B64F22B05DD4D0",
+      "title": "SkipVLA: Skipping VLA Steps with Classical Planning for Fast Robot Manipulation",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-D2B64F22B05DD4D0.md",
+      "canonical_note": "PPR-DOI-D2B64F22B05DD4D0",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-18"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-D2B64F22B05DD4D0.md",
+      "canonical_note_sha256": "766846afd67c14f619411c76c50dc26c9821f6b36edadc9e4f136b2ab922b484",
+      "canonical_note_bytes": 6194,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.20649",
+      "paper_id": "PPR-DOI-F448AA4C3E3DB02D",
+      "title": "DexTouch-WM: Learning Action-Conditioned Tactile World Models from Human Touch for Dexterous Robot Manipulation",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-F448AA4C3E3DB02D.md",
+      "canonical_note": "PPR-DOI-F448AA4C3E3DB02D",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-18"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-F448AA4C3E3DB02D.md",
+      "canonical_note_sha256": "0ed94b3353843a83910263b171d535618a9a60fd7dd179f6a0da9957bb502bb1",
+      "canonical_note_bytes": 6459,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.20761",
+      "paper_id": "PPR-DOI-8CE08FEFF820FD1B",
+      "title": "Agile-WAM: An Agile Tactile World Action Model for Contact-Rich Robot Control",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-8CE08FEFF820FD1B.md",
+      "canonical_note": "PPR-DOI-8CE08FEFF820FD1B",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-18"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-8CE08FEFF820FD1B.md",
+      "canonical_note_sha256": "9cdd8c17d86021fb5b0da840b707d3e2a14f17dfc08f723243ce38d398ce6600",
+      "canonical_note_bytes": 6682,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.20791",
+      "paper_id": "PPR-DOI-6EF73C4DA5CED18B",
+      "title": "StageGuard: Learning Stage Transitions for Long-Horizon Robot Tasks via Agentic Distillation",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-6EF73C4DA5CED18B.md",
+      "canonical_note": "PPR-DOI-6EF73C4DA5CED18B",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-18"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-6EF73C4DA5CED18B.md",
+      "canonical_note_sha256": "396bd06dde792abe5cfba64bf307537c4ddd7de9975e83cba27c49cca2ee1c12",
+      "canonical_note_bytes": 6228,
+      "frontmatter_identity_verified": true
+    },
+    {
+      "arxiv_id": "2609.20800",
+      "paper_id": "PPR-DOI-BE36C175A369E083",
+      "title": "JEPA-Anything: Learning Predictive Models across Different Worlds",
+      "canonical_path": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-BE36C175A369E083.md",
+      "canonical_note": "PPR-DOI-BE36C175A369E083",
+      "disposition": "new-canonical-note",
+      "withdrawn": false,
+      "digest_dates": [
+        "2026-09-18"
+      ],
+      "canonical_relative_path": "papers/PPR-DOI-BE36C175A369E083.md",
+      "canonical_note_sha256": "ed6e9b328f3161653a3375728087ec6c8943af4464788dfc559e62faf9402138",
+      "canonical_note_bytes": 6638,
+      "frontmatter_identity_verified": true
+    }
+  ],
+  "status": "complete-identity-and-metadata-curation",
+  "canonical_note_universe_sha256": "05d4cd6e7decff4a6470732f069de0a8056e3246022b8db5344142b91bad8c8f",
+  "curated_snapshot_id": "curated-8e120f3fb8e7de2e3984b6a8",
+  "curated_snapshot_file_count": 458,
+  "curation_completed_on": "2026-09-19"
+}

@@ -1,0 +1,23 @@
+extracted identity fields; full downloaded abstract deliberately not reproduced
+{
+ "citation_arxiv_id": "2609.28999",
+ "citation_authors": [
+  "Fredon, Thibault",
+  "Ram, Abhay K.",
+  "Debbasch, Fabrice",
+  "Zylberman, Julien",
+  "Loureiro, Nuno F."
+ ],
+ "citation_date": "2026/09/24",
+ "citation_title": "On the numerical limitations of dual Koopman von Neumann embeddings for solving conservative nonlinear ordinary differential equations on quantum computers",
+ "doi_displayed": null,
+ "latest_version": "v1",
+ "submitted": "24 Sep 2026",
+ "this_version": null,
+ "versions_on_page": [
+  "v1"
+ ],
+ "withdrawal_text": null,
+ "withdrawn": false,
+ "year": "2026"
+}

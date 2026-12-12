@@ -1,0 +1,22 @@
+extracted identity fields; full downloaded abstract deliberately not reproduced
+{
+ "citation_arxiv_id": "2609.29499",
+ "citation_authors": [
+  "Shihab, Ibne Farabi",
+  "Afrin, Fariya",
+  "Akter, Sanjeda",
+  "Sharma, Anuj"
+ ],
+ "citation_date": "2026/08/24",
+ "citation_title": "Task-Aware Spectral Pruning: A Mixture-of-Masks Framework for Efficient LLM Inference",
+ "doi_displayed": null,
+ "latest_version": "v1",
+ "submitted": "24 Aug 2026",
+ "this_version": null,
+ "versions_on_page": [
+  "v1"
+ ],
+ "withdrawal_text": null,
+ "withdrawn": false,
+ "year": "2026"
+}

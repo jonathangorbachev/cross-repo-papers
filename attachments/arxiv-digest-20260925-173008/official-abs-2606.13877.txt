@@ -1,0 +1,30 @@
+extracted identity fields; full downloaded abstract deliberately not reproduced
+{
+ "citation_arxiv_id": "2606.13877",
+ "citation_authors": [
+  "Zhang, Zhiyuan",
+  "Zhou, Pokuang",
+  "Zhang, Kaidi",
+  "Desai, Adeesh",
+  "Amosa, Temitope",
+  "Soleymanzadeh, Davood",
+  "Lei, Jiuzhou",
+  "Zhou, Yuhao",
+  "Zheng, Minghui",
+  "She, Yu"
+ ],
+ "citation_date": "2026/06/11",
+ "citation_title": "ContactWorld: What Representations Matter for Vision-Tactile Latent World Models in Contact-Rich Manipulation",
+ "doi_displayed": null,
+ "latest_version": "v3",
+ "submitted": "11 Jun 2026 ( v1 ), last revised 24 Sep 2026 (this version, v3)",
+ "this_version": "v3",
+ "versions_on_page": [
+  "v1",
+  "v2",
+  "v3"
+ ],
+ "withdrawal_text": null,
+ "withdrawn": false,
+ "year": "2026"
+}

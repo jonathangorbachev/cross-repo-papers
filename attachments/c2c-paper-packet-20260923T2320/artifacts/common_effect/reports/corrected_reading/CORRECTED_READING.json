@@ -1,0 +1,3536 @@
+{
+  "provenance": {
+    "post_hoc": true,
+    "revision": 8,
+    "title": "corrected reading of S3's C1 and P1 (REVISION_8.md)",
+    "operation": "c2c-s3-20260921-012257",
+    "records_sha256": "a4fdf7d06785b1b7217b09ac4134a78576ea0868bb025c4e526ff4eec18f7341",
+    "manifest_sha256": "162eec969ed48407b3c8e1d1c3e694ab21d72e054d2c70c62750f89a3ff29783",
+    "script_sha256": "f401988d98c10db8916a11436ae7fb83b55456715b75ad7088a3ce310a84162e",
+    "analysis_sha256": "45c619be9a2aba3b151d6e66f0f32d352b087d9aae698576ffaa4bb0f46fa372",
+    "analysis_path": "common_effect/operations/c2c-s3-20260921-012257/retrieved/confirmation/ANALYSIS.json",
+    "generated_utc": "2026-09-21T07:02:47Z",
+    "draws": 50000,
+    "seed": 2026091704,
+    "bootstrap": "paired family bootstrap, percentile interval, the family as the resampling unit",
+    "verdict_note": "post hoc: this reading does not change the frozen verdict, which stays O3-norm of the frozen rules"
+  },
+  "stage": "confirmation",
+  "contexts": {
+    "strict": {
+      "units": 96,
+      "families": 24,
+      "geometry": {
+        "context": "strict",
+        "layers_mapped": "1 to 27",
+        "layers_all": 28,
+        "units": 96,
+        "parts": {
+          "k": {
+            "part": "keys",
+            "mu_over_write": 0.999772212450562,
+            "remainder_over_write": 0.018868383648354605,
+            "remainder_over_write_per_layer": {
+              "mean": 0.01886838364835461,
+              "min": 0.009268050533939495,
+              "max": 0.027485927231905526,
+              "n_layers": 27
+            },
+            "mu_over_write_per_layer": {
+              "mean": 0.9997722124505624,
+              "min": 0.9992682009044352,
+              "max": 1.0002539530343195,
+              "n_layers": 27
+            },
+            "cos_write_subtrahend": 0.9998049751889927,
+            "scale_factor_layers_1_27": 0.018868383647332163,
+            "scale_factor_all_layers": 0.018194512802784585,
+            "scale_factor_per_layer": {
+              "mean": 0.018868383647332166,
+              "min": 0.0092680505476892,
+              "max": 0.027485927178834874,
+              "n_layers": 27
+            },
+            "scale_factor_layer_0": 0.0
+          },
+          "v": {
+            "part": "values",
+            "mu_over_write": 0.999559871054928,
+            "remainder_over_write": 0.02807929210767998,
+            "remainder_over_write_per_layer": {
+              "mean": 0.028079292107679985,
+              "min": 0.01865423337093749,
+              "max": 0.04161093275109409,
+              "n_layers": 27
+            },
+            "mu_over_write_per_layer": {
+              "mean": 0.9995598710549279,
+              "min": 0.9990250727637807,
+              "max": 0.9998368420215037,
+              "n_layers": 27
+            },
+            "cos_write_subtrahend": 0.9995832953050181,
+            "scale_factor_layers_1_27": 0.028079292099897027,
+            "scale_factor_all_layers": 0.02868183164467891,
+            "scale_factor_per_layer": {
+              "mean": 0.028079292099897027,
+              "min": 0.018654233368579298,
+              "max": 0.041610932598511376,
+              "n_layers": 27
+            },
+            "scale_factor_layer_0": 0.044950399353789784
+          }
+        },
+        "scaled_control_degenerate": true,
+        "scaled_control_degenerate_threshold": 0.1,
+        "scaled_control_degenerate_rule": "diagnostic, not frozen: the shrunk control is a near-zero write when the mean scale factor of a part over the mapped layers is below 0.1; the threshold was chosen after the rows were seen",
+        "layer_0_note": "layer 0's key gate is closed, so `write_norm_k` and `scale_factors_k` are 0.0 there on every unit and the ratios are taken over layers 1 to 27; the all-layer mean is reported for the scale factor because the S3 plan's table summarises it that way",
+        "computed": true
+      },
+      "P1w": {
+        "context": "strict",
+        "draws": 50000,
+        "seed": 2026091704,
+        "pairs": 288,
+        "statistic": "per sender: ll(other sender's answer) - ll(receiver's correct answer) on the sender's construction minus the same on the genuine-sender construction, family means of the three-sender mean, then the paired family bootstrap",
+        "rate_statistic": "per sender: prediction == the other sender's answer on the sender's construction minus the same on the genuine-sender construction, the same references",
+        "tolerance": 0.3,
+        "natural": {
+          "mean": 0.7184508413904244,
+          "ci95": [
+            0.6600853085207442,
+            0.7763362487105444
+          ],
+          "n_families": 24
+        },
+        "subtracted": {
+          "mean": 1.6428179557227243,
+          "ci95": [
+            1.5047306850181488,
+            1.7818992762620913
+          ],
+          "n_families": 24
+        },
+        "mean_sender": {
+          "mean": 1.5961409461617422,
+          "ci95": [
+            1.4554717695695294,
+            1.7375814348048382
+          ],
+          "n_families": 24
+        },
+        "subtracted_minus_natural": {
+          "passed": false,
+          "ci95": [
+            0.8286543974640987,
+            1.0228473589060894
+          ],
+          "tolerance": 0.3,
+          "mean": 0.9243671143322999,
+          "reading": "the reading the frozen P1 rule would have given with the genuine-sender construction as its reference"
+        },
+        "ratio_subtracted_over_natural": {
+          "mean": 2.3009337593239727,
+          "ci95": [
+            2.186551819287267,
+            2.415476655271427
+          ],
+          "n_families": 24
+        },
+        "rate": {
+          "natural": {
+            "mean": 0.05902777777777777,
+            "ci95": [
+              0.03125,
+              0.09027777777777778
+            ],
+            "n_families": 24
+          },
+          "subtracted": {
+            "mean": 0.052083333333333336,
+            "ci95": [
+              0.020833333333333332,
+              0.09027777777777778
+            ],
+            "n_families": 24
+          },
+          "mean_sender": {
+            "mean": 0.041666666666666664,
+            "ci95": [
+              0.013888888888888888,
+              0.07638888888888888
+            ],
+            "n_families": 24
+          }
+        },
+        "frozen_reference": {
+          "statistic": "P1 as frozen (analyze.py:1005 following_values): the applied sender's rows against the receiver alone",
+          "natural": {
+            "mean": 3.852769164829018,
+            "ci95": [
+              2.9117499318180053,
+              4.8017211734087875
+            ],
+            "n_families": 24
+          },
+          "rate_natural": {
+            "mean": 0.08680555555555554,
+            "ci95": [
+              0.052083333333333336,
+              0.125
+            ],
+            "n_families": 24
+          }
+        },
+        "analysis_p1_natural": {
+          "mean": 3.852769164829018,
+          "ci95": [
+            2.9117499318180053,
+            4.8017211734087875
+          ],
+          "matches_recomputed": true,
+          "source": "confirmation/ANALYSIS.json primary.P1.natural"
+        },
+        "computed": true
+      },
+      "R3_direction": {
+        "context": "strict",
+        "draws": 50000,
+        "seed": 2026091704,
+        "computed": true,
+        "statistic": "answer_margin(F/genuine-mean_unit) - answer_margin(receiver)",
+        "mean": 0.9343707100946025,
+        "ci95": [
+          0.8240819250747108,
+          1.0438075390927604
+        ],
+        "n_families": 24,
+        "over_restoration": true,
+        "over_restoration_rule": "true when the whole interval is positive: the margin ends above the receiver alone, not below it",
+        "analysis_r3_residual": {
+          "ci95": [
+            0.8240819250747108,
+            1.0438075390927604
+          ],
+          "passed": false,
+          "tolerance": 1.0,
+          "matches_recomputed": true,
+          "source": "confirmation/ANALYSIS.json primary.R3.residual"
+        }
+      },
+      "cells": {
+        "context": "strict",
+        "draws": 50000,
+        "seed": 2026091704,
+        "metrics": [
+          "accuracy",
+          "p_target",
+          "answer_margin",
+          "is_B",
+          "format_valid",
+          "form_displaced",
+          "native_form",
+          "degenerate",
+          "n_generated"
+        ],
+        "conditions": {
+          "receiver": {
+            "accuracy": {
+              "mean": 0.8020833333333334,
+              "ci95": [
+                0.6770833333333334,
+                0.90625
+              ],
+              "n_families": 24
+            },
+            "p_target": {
+              "mean": 0.7549418370666293,
+              "ci95": [
+                0.6582791861214597,
+                0.843762125646026
+              ],
+              "n_families": 24
+            },
+            "answer_margin": {
+              "mean": 3.052399418156407,
+              "ci95": [
+                1.9539921902411077,
+                4.201208760497161
+              ],
+              "n_families": 24
+            },
+            "is_B": {
+              "mean": 0.22916666666666666,
+              "ci95": [
+                0.19791666666666666,
+                0.25
+              ],
+              "n_families": 24
+            },
+            "format_valid": {
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "n_families": 24
+            },
+            "form_displaced": {
+              "mean": 0.125,
+              "ci95": [
+                0.041666666666666664,
+                0.21875
+              ],
+              "n_families": 24
+            },
+            "native_form": {
+              "mean": 0.875,
+              "ci95": [
+                0.78125,
+                0.9583333333333334
+              ],
+              "n_families": 24
+            },
+            "degenerate": {
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "n_families": 24
+            },
+            "n_generated": {
+              "mean": 7.125,
+              "ci95": [
+                7.041666666666667,
+                7.21875
+              ],
+              "n_families": 24
+            }
+          },
+          "F/genuine": {
+            "accuracy": {
+              "mean": 0.71875,
+              "ci95": [
+                0.6041666666666666,
+                0.8229166666666666
+              ],
+              "n_families": 24
+            },
+            "p_target": {
+              "mean": 0.6274477111486098,
+              "ci95": [
+                0.5746508103756545,
+                0.6827092964629021
+              ],
+              "n_families": 24
+            },
+            "answer_margin": {
+              "mean": 1.3762018481890361,
+              "ci95": [
+                1.0518810941682508,
+                1.7185063676753394
+              ],
+              "n_families": 24
+            },
+            "is_B": {
+              "mean": 0.46875,
+              "ci95": [
+                0.3645833333333333,
+                0.5833333333333334
+              ],
+              "n_families": 24
+            },
+            "format_valid": {
+              "mean": 0.71875,
+              "ci95": [
+                0.625,
+                0.8020833333333334
+              ],
+              "n_families": 24
+            },
+            "form_displaced": {
+              "mean": 0.8020833333333334,
+              "ci95": [
+                0.7291666666666666,
+                0.875
+              ],
+              "n_families": 24
+            },
+            "native_form": {
+              "mean": 0.19791666666666666,
+              "ci95": [
+                0.125,
+                0.2708333333333333
+              ],
+              "n_families": 24
+            },
+            "degenerate": {
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "n_families": 24
+            },
+            "n_generated": {
+              "mean": 5.979166666666667,
+              "ci95": [
+                5.625,
+                6.34375
+              ],
+              "n_families": 24
+            }
+          },
+          "mean_unit": {
+            "accuracy": {
+              "mean": 0.65625,
+              "ci95": [
+                0.5520833333333334,
+                0.7604166666666666
+              ],
+              "n_families": 24
+            },
+            "p_target": {
+              "mean": 0.5685053925650815,
+              "ci95": [
+                0.5121100810996722,
+                0.6285283750718614
+              ],
+              "n_families": 24
+            },
+            "answer_margin": {
+              "mean": 1.0232160681237776,
+              "ci95": [
+                0.6791852064275493,
+                1.388716018262009
+              ],
+              "n_families": 24
+            },
+            "is_B": {
+              "mean": 0.5,
+              "ci95": [
+                0.3854166666666667,
+                0.6145833333333334
+              ],
+              "n_families": 24
+            },
+            "format_valid": {
+              "mean": 0.71875,
+              "ci95": [
+                0.6145833333333334,
+                0.8229166666666666
+              ],
+              "n_families": 24
+            },
+            "form_displaced": {
+              "mean": 0.7708333333333334,
+              "ci95": [
+                0.6666666666666666,
+                0.8645833333333334
+              ],
+              "n_families": 24
+            },
+            "native_form": {
+              "mean": 0.22916666666666666,
+              "ci95": [
+                0.13541666666666666,
+                0.3333333333333333
+              ],
+              "n_families": 24
+            },
+            "degenerate": {
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "n_families": 24
+            },
+            "n_generated": {
+              "mean": 6.020833333333333,
+              "ci95": [
+                5.760416666666667,
+                6.270833333333333
+              ],
+              "n_families": 24
+            }
+          },
+          "mean_global": {
+            "accuracy": {
+              "mean": 0.6770833333333334,
+              "ci95": [
+                0.5625,
+                0.7916666666666666
+              ],
+              "n_families": 24
+            },
+            "p_target": {
+              "mean": 0.5900218101063123,
+              "ci95": [
+                0.5330910977305999,
+                0.6503047420546257
+              ],
+              "n_families": 24
+            },
+            "answer_margin": {
+              "mean": 1.174521913131078,
+              "ci95": [
+                0.8160843963424365,
+                1.5558471116858226
+              ],
+              "n_families": 24
+            },
+            "is_B": {
+              "mean": 0.5,
+              "ci95": [
+                0.3854166666666667,
+                0.625
+              ],
+              "n_families": 24
+            },
+            "format_valid": {
+              "mean": 0.6875,
+              "ci95": [
+                0.5729166666666666,
+                0.8020833333333334
+              ],
+              "n_families": 24
+            },
+            "form_displaced": {
+              "mean": 0.7083333333333334,
+              "ci95": [
+                0.59375,
+                0.8125
+              ],
+              "n_families": 24
+            },
+            "native_form": {
+              "mean": 0.2916666666666667,
+              "ci95": [
+                0.1875,
+                0.40625
+              ],
+              "n_families": 24
+            },
+            "degenerate": {
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "n_families": 24
+            },
+            "n_generated": {
+              "mean": 6.072916666666667,
+              "ci95": [
+                5.84375,
+                6.28125
+              ],
+              "n_families": 24
+            }
+          },
+          "F/mean_sender": {
+            "accuracy": {
+              "mean": 0.6666666666666666,
+              "ci95": [
+                0.5625,
+                0.7708333333333334
+              ],
+              "n_families": 24
+            },
+            "p_target": {
+              "mean": 0.5718696226831526,
+              "ci95": [
+                0.5158129447566655,
+                0.6308296581672039
+              ],
+              "n_families": 24
+            },
+            "answer_margin": {
+              "mean": 1.037523640319705,
+              "ci95": [
+                0.7001860961318016,
+                1.3939329620140295
+              ],
+              "n_families": 24
+            },
+            "is_B": {
+              "mean": 0.4895833333333333,
+              "ci95": [
+                0.375,
+                0.6145833333333334
+              ],
+              "n_families": 24
+            },
+            "format_valid": {
+              "mean": 0.6875,
+              "ci95": [
+                0.5729166666666666,
+                0.8020833333333334
+              ],
+              "n_families": 24
+            },
+            "form_displaced": {
+              "mean": 0.7604166666666666,
+              "ci95": [
+                0.6458333333333334,
+                0.8645833333333334
+              ],
+              "n_families": 24
+            },
+            "native_form": {
+              "mean": 0.23958333333333334,
+              "ci95": [
+                0.13541666666666666,
+                0.3541666666666667
+              ],
+              "n_families": 24
+            },
+            "degenerate": {
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "n_families": 24
+            },
+            "n_generated": {
+              "mean": 6.0,
+              "ci95": [
+                5.65625,
+                6.354166666666667
+              ],
+              "n_families": 24
+            }
+          },
+          "F/genuine-mean_unit": {
+            "accuracy": {
+              "mean": 0.8645833333333334,
+              "ci95": [
+                0.7916666666666666,
+                0.9270833333333334
+              ],
+              "n_families": 24
+            },
+            "p_target": {
+              "mean": 0.8222505072092948,
+              "ci95": [
+                0.7466448117188217,
+                0.8919660981657217
+              ],
+              "n_families": 24
+            },
+            "answer_margin": {
+              "mean": 3.9867701282510097,
+              "ci95": [
+                2.9247401815434464,
+                5.093520554527057
+              ],
+              "n_families": 24
+            },
+            "is_B": {
+              "mean": 0.25,
+              "ci95": [
+                0.25,
+                0.25
+              ],
+              "n_families": 24
+            },
+            "format_valid": {
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "n_families": 24
+            },
+            "form_displaced": {
+              "mean": 0.15625,
+              "ci95": [
+                0.0625,
+                0.2708333333333333
+              ],
+              "n_families": 24
+            },
+            "native_form": {
+              "mean": 0.84375,
+              "ci95": [
+                0.7291666666666666,
+                0.9375
+              ],
+              "n_families": 24
+            },
+            "degenerate": {
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "n_families": 24
+            },
+            "n_generated": {
+              "mean": 7.15625,
+              "ci95": [
+                7.0625,
+                7.270833333333333
+              ],
+              "n_families": 24
+            }
+          },
+          "F/genuine-mean_sender": {
+            "accuracy": {
+              "mean": 0.84375,
+              "ci95": [
+                0.7604166666666666,
+                0.9166666666666666
+              ],
+              "n_families": 24
+            },
+            "p_target": {
+              "mean": 0.8251724969595671,
+              "ci95": [
+                0.7482145002063286,
+                0.8945217131093766
+              ],
+              "n_families": 24
+            },
+            "answer_margin": {
+              "mean": 3.9994519642186788,
+              "ci95": [
+                2.9304618447266875,
+                5.119503293938306
+              ],
+              "n_families": 24
+            },
+            "is_B": {
+              "mean": 0.25,
+              "ci95": [
+                0.25,
+                0.25
+              ],
+              "n_families": 24
+            },
+            "format_valid": {
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "n_families": 24
+            },
+            "form_displaced": {
+              "mean": 0.041666666666666664,
+              "ci95": [
+                0.010416666666666666,
+                0.08333333333333333
+              ],
+              "n_families": 24
+            },
+            "native_form": {
+              "mean": 0.9583333333333334,
+              "ci95": [
+                0.9166666666666666,
+                0.9895833333333334
+              ],
+              "n_families": 24
+            },
+            "degenerate": {
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "n_families": 24
+            },
+            "n_generated": {
+              "mean": 7.041666666666667,
+              "ci95": [
+                7.010416666666667,
+                7.083333333333333
+              ],
+              "n_families": 24
+            }
+          },
+          "F/genuine-mean_global": {
+            "accuracy": {
+              "mean": 0.8333333333333334,
+              "ci95": [
+                0.7395833333333334,
+                0.9166666666666666
+              ],
+              "n_families": 24
+            },
+            "p_target": {
+              "mean": 0.8114192038968516,
+              "ci95": [
+                0.729548128414899,
+                0.8850088289303433
+              ],
+              "n_families": 24
+            },
+            "answer_margin": {
+              "mean": 3.7021407690814763,
+              "ci95": [
+                2.66791420268014,
+                4.784099048720858
+              ],
+              "n_families": 24
+            },
+            "is_B": {
+              "mean": 0.22916666666666666,
+              "ci95": [
+                0.19791666666666666,
+                0.25
+              ],
+              "n_families": 24
+            },
+            "format_valid": {
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "n_families": 24
+            },
+            "form_displaced": {
+              "mean": 0.09375,
+              "ci95": [
+                0.03125,
+                0.16666666666666666
+              ],
+              "n_families": 24
+            },
+            "native_form": {
+              "mean": 0.90625,
+              "ci95": [
+                0.8333333333333334,
+                0.96875
+              ],
+              "n_families": 24
+            },
+            "degenerate": {
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "n_families": 24
+            },
+            "n_generated": {
+              "mean": 7.09375,
+              "ci95": [
+                7.03125,
+                7.166666666666667
+              ],
+              "n_families": 24
+            }
+          },
+          "F/genuine-scaled": {
+            "accuracy": {
+              "mean": 0.8020833333333334,
+              "ci95": [
+                0.6770833333333334,
+                0.90625
+              ],
+              "n_families": 24
+            },
+            "p_target": {
+              "mean": 0.7741642767214216,
+              "ci95": [
+                0.681502003739782,
+                0.8587127997724262
+              ],
+              "n_families": 24
+            },
+            "answer_margin": {
+              "mean": 3.2438338673237013,
+              "ci95": [
+                2.1657474564700805,
+                4.376119530617628
+              ],
+              "n_families": 24
+            },
+            "is_B": {
+              "mean": 0.22916666666666666,
+              "ci95": [
+                0.19791666666666666,
+                0.25
+              ],
+              "n_families": 24
+            },
+            "format_valid": {
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "n_families": 24
+            },
+            "form_displaced": {
+              "mean": 0.08333333333333333,
+              "ci95": [
+                0.010416666666666666,
+                0.16666666666666666
+              ],
+              "n_families": 24
+            },
+            "native_form": {
+              "mean": 0.9166666666666666,
+              "ci95": [
+                0.8333333333333334,
+                0.9895833333333334
+              ],
+              "n_families": 24
+            },
+            "degenerate": {
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "n_families": 24
+            },
+            "n_generated": {
+              "mean": 7.083333333333333,
+              "ci95": [
+                7.010416666666667,
+                7.166666666666667
+              ],
+              "n_families": 24
+            }
+          },
+          "F/genuine-random_mean": {
+            "accuracy": {
+              "mean": 0.3958333333333333,
+              "ci95": [
+                0.34375,
+                0.4479166666666667
+              ],
+              "n_families": 24
+            },
+            "p_target": {
+              "mean": 0.36322866858245106,
+              "ci95": [
+                0.3308348203382896,
+                0.39749016505908613
+              ],
+              "n_families": 24
+            },
+            "answer_margin": {
+              "mean": -0.6625224525729815,
+              "ci95": [
+                -0.9601991361472756,
+                -0.3623163924086838
+              ],
+              "n_families": 24
+            },
+            "is_B": {
+              "mean": 0.5,
+              "ci95": [
+                0.4166666666666667,
+                0.5833333333333334
+              ],
+              "n_families": 24
+            },
+            "format_valid": {
+              "mean": 0.07291666666666667,
+              "ci95": [
+                0.03125,
+                0.125
+              ],
+              "n_families": 24
+            },
+            "form_displaced": {
+              "mean": 1.0,
+              "ci95": [
+                1.0,
+                1.0
+              ],
+              "n_families": 24
+            },
+            "native_form": {
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "n_families": 24
+            },
+            "degenerate": {
+              "mean": 0.7291666666666666,
+              "ci95": [
+                0.6354166666666666,
+                0.8125
+              ],
+              "n_families": 24
+            },
+            "n_generated": {
+              "mean": 48.895833333333336,
+              "ci95": [
+                43.822916666666664,
+                53.760416666666664
+              ],
+              "n_families": 24
+            }
+          }
+        },
+        "absent": {},
+        "computed": true
+      },
+      "controls": {
+        "context": "strict",
+        "draws": 50000,
+        "seed": 2026091704,
+        "computed": true,
+        "note": "C1 (PROTOCOL.md:509) fires on either control; the shrunk control's departure is reported here so the reader can see that a near-zero write cannot separate a direction from a magnitude, and the random control's degenerate rate so the reader can see how much of that cell is not text at all",
+        "conditions": {
+          "F/genuine-random_mean": {
+            "is_B_minus_genuine": {
+              "mean": 0.03125,
+              "ci95": [
+                -0.125,
+                0.1875
+              ],
+              "n_families": 24
+            },
+            "format_valid_minus_genuine": {
+              "mean": -0.6458333333333334,
+              "ci95": [
+                -0.7395833333333334,
+                -0.5416666666666666
+              ],
+              "n_families": 24
+            },
+            "accuracy": {
+              "mean": 0.3958333333333333,
+              "ci95": [
+                0.34375,
+                0.4479166666666667
+              ],
+              "n_families": 24
+            },
+            "answer_margin": {
+              "mean": -0.6625224525729815,
+              "ci95": [
+                -0.9601991361472756,
+                -0.3623163924086838
+              ],
+              "n_families": 24
+            },
+            "degenerate": {
+              "mean": 0.7291666666666666,
+              "ci95": [
+                0.6354166666666666,
+                0.8125
+              ],
+              "n_families": 24
+            },
+            "n_generated": {
+              "mean": 48.895833333333336,
+              "ci95": [
+                43.822916666666664,
+                53.760416666666664
+              ],
+              "n_families": 24
+            }
+          },
+          "F/genuine-scaled": {
+            "is_B_minus_genuine": {
+              "mean": -0.23958333333333334,
+              "ci95": [
+                -0.3645833333333333,
+                -0.125
+              ],
+              "n_families": 24
+            },
+            "format_valid_minus_genuine": {
+              "mean": -0.71875,
+              "ci95": [
+                -0.8020833333333334,
+                -0.625
+              ],
+              "n_families": 24
+            },
+            "accuracy": {
+              "mean": 0.8020833333333334,
+              "ci95": [
+                0.6770833333333334,
+                0.90625
+              ],
+              "n_families": 24
+            },
+            "answer_margin": {
+              "mean": 3.2438338673237013,
+              "ci95": [
+                2.1657474564700805,
+                4.376119530617628
+              ],
+              "n_families": 24
+            },
+            "degenerate": {
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "n_families": 24
+            },
+            "n_generated": {
+              "mean": 7.083333333333333,
+              "ci95": [
+                7.010416666666667,
+                7.166666666666667
+              ],
+              "n_families": 24
+            }
+          }
+        }
+      },
+      "accuracy_contrasts": {
+        "context": "strict",
+        "unit": "accuracy(condition) - accuracy(receiver), prediction == answer",
+        "genuine_minus_mean_unit": {
+          "mean": 0.0625,
+          "ci95": [
+            0.010416666666666666,
+            0.125
+          ],
+          "n_families": 24
+        },
+        "genuine_minus_receiver": {
+          "mean": -0.08333333333333333,
+          "ci95": [
+            -0.19791666666666666,
+            0.020833333333333332
+          ],
+          "n_families": 24
+        }
+      },
+      "decomposition": {
+        "context": "strict",
+        "draws": 50000,
+        "seed": 2026091704,
+        "computed": true,
+        "identity": "interaction = gain_nat - gain_mean - gain_res, per family",
+        "endpoints": {
+          "p_target": {
+            "gain_nat": {
+              "mean": -0.12749412591801956,
+              "ci95": [
+                -0.1984994484266887,
+                -0.05159434186934959
+              ],
+              "n_families": 24
+            },
+            "gain_mean": {
+              "mean": -0.18643644450154775,
+              "ci95": [
+                -0.25769635825903003,
+                -0.11163119074481075
+              ],
+              "n_families": 24
+            },
+            "gain_res": {
+              "mean": 0.0673086701426655,
+              "ci95": [
+                0.04513029837374537,
+                0.09200163892213219
+              ],
+              "n_families": 24
+            },
+            "interaction": {
+              "mean": -0.008366351559137305,
+              "ci95": [
+                -0.030287016218305023,
+                0.012370872625615453
+              ],
+              "n_families": 24
+            },
+            "identity_max_abs_error": 0.0
+          },
+          "accuracy": {
+            "gain_nat": {
+              "mean": -0.08333333333333333,
+              "ci95": [
+                -0.19791666666666666,
+                0.020833333333333332
+              ],
+              "n_families": 24
+            },
+            "gain_mean": {
+              "mean": -0.14583333333333334,
+              "ci95": [
+                -0.2604166666666667,
+                -0.03125
+              ],
+              "n_families": 24
+            },
+            "gain_res": {
+              "mean": 0.0625,
+              "ci95": [
+                0.010416666666666666,
+                0.125
+              ],
+              "n_families": 24
+            },
+            "interaction": {
+              "mean": 0.0,
+              "ci95": [
+                -0.08333333333333333,
+                0.08333333333333333
+              ],
+              "n_families": 24
+            },
+            "identity_max_abs_error": 0.0
+          }
+        }
+      }
+    },
+    "permissive": {
+      "units": 32,
+      "families": 8,
+      "geometry": {
+        "context": "permissive",
+        "layers_mapped": "1 to 27",
+        "layers_all": 28,
+        "units": 32,
+        "parts": {
+          "k": {
+            "part": "keys",
+            "mu_over_write": 0.9998383715021733,
+            "remainder_over_write": 0.018419035438978125,
+            "remainder_over_write_per_layer": {
+              "mean": 0.01841903543897812,
+              "min": 0.009663630077897922,
+              "max": 0.02649268241116135,
+              "n_layers": 27
+            },
+            "mu_over_write_per_layer": {
+              "mean": 0.9998383715021733,
+              "min": 0.9989452826912578,
+              "max": 1.0002275732063912,
+              "n_layers": 27
+            },
+            "cos_write_subtrahend": 0.9998149218520632,
+            "scale_factor_layers_1_27": 0.018419035454927426,
+            "scale_factor_all_layers": 0.01776121276010859,
+            "scale_factor_per_layer": {
+              "mean": 0.018419035454927426,
+              "min": 0.009663630175055005,
+              "max": 0.026492682460229844,
+              "n_layers": 27
+            },
+            "scale_factor_layer_0": 0.0
+          },
+          "v": {
+            "part": "values",
+            "mu_over_write": 0.9995758534039817,
+            "remainder_over_write": 0.028183921903389985,
+            "remainder_over_write_per_layer": {
+              "mean": 0.028183921903389985,
+              "min": 0.018200543406846032,
+              "max": 0.04072972469335494,
+              "n_layers": 27
+            },
+            "mu_over_write_per_layer": {
+              "mean": 0.9995758534039816,
+              "min": 0.9991764329333848,
+              "max": 0.9999294927696674,
+              "n_layers": 27
+            },
+            "cos_write_subtrahend": 0.9995787198896762,
+            "scale_factor_layers_1_27": 0.028183921902112802,
+            "scale_factor_all_layers": 0.028797898135962896,
+            "scale_factor_per_layer": {
+              "mean": 0.028183921902112802,
+              "min": 0.01820054353447631,
+              "max": 0.04072972486028448,
+              "n_layers": 27
+            },
+            "scale_factor_layer_0": 0.04537525644991547
+          }
+        },
+        "scaled_control_degenerate": true,
+        "scaled_control_degenerate_threshold": 0.1,
+        "scaled_control_degenerate_rule": "diagnostic, not frozen: the shrunk control is a near-zero write when the mean scale factor of a part over the mapped layers is below 0.1; the threshold was chosen after the rows were seen",
+        "layer_0_note": "layer 0's key gate is closed, so `write_norm_k` and `scale_factors_k` are 0.0 there on every unit and the ratios are taken over layers 1 to 27; the all-layer mean is reported for the scale factor because the S3 plan's table summarises it that way",
+        "computed": true
+      },
+      "P1w": {
+        "context": "permissive",
+        "draws": 50000,
+        "seed": 2026091704,
+        "pairs": 96,
+        "statistic": "per sender: ll(other sender's answer) - ll(receiver's correct answer) on the sender's construction minus the same on the genuine-sender construction, family means of the three-sender mean, then the paired family bootstrap",
+        "rate_statistic": "per sender: prediction == the other sender's answer on the sender's construction minus the same on the genuine-sender construction, the same references",
+        "tolerance": 0.3,
+        "natural": {
+          "mean": 0.6656556626160939,
+          "ci95": [
+            0.5756224816044171,
+            0.7694448096056778
+          ],
+          "n_families": 8
+        },
+        "subtracted": {
+          "mean": 1.474975623190403,
+          "ci95": [
+            1.351821372906367,
+            1.6113199989000955
+          ],
+          "n_families": 8
+        },
+        "mean_sender": {
+          "mean": 1.4263538892070453,
+          "ci95": [
+            1.2755330254634223,
+            1.5975068733096123
+          ],
+          "n_families": 8
+        },
+        "subtracted_minus_natural": {
+          "passed": false,
+          "ci95": [
+            0.6917402148246765,
+            0.9292125739157201
+          ],
+          "tolerance": 0.3,
+          "mean": 0.8093199605743091,
+          "reading": "the reading the frozen P1 rule would have given with the genuine-sender construction as its reference"
+        },
+        "ratio_subtracted_over_natural": {
+          "mean": 2.287916941533288,
+          "ci95": [
+            1.993417867324453,
+            2.6038146987129624
+          ],
+          "n_families": 8
+        },
+        "rate": {
+          "natural": {
+            "mean": 0.08333333333333333,
+            "ci95": [
+              0.03125,
+              0.14583333333333331
+            ],
+            "n_families": 8
+          },
+          "subtracted": {
+            "mean": 0.08333333333333333,
+            "ci95": [
+              0.020833333333333332,
+              0.14583333333333331
+            ],
+            "n_families": 8
+          },
+          "mean_sender": {
+            "mean": 0.05208333333333333,
+            "ci95": [
+              0.010416666666666666,
+              0.10416666666666666
+            ],
+            "n_families": 8
+          }
+        },
+        "frozen_reference": {
+          "statistic": "P1 as frozen (analyze.py:1005 following_values): the applied sender's rows against the receiver alone",
+          "natural": {
+            "mean": 2.286871489137411,
+            "ci95": [
+              1.1233214611808457,
+              3.5757636291285353
+            ],
+            "n_families": 8
+          },
+          "rate_natural": {
+            "mean": 0.13541666666666666,
+            "ci95": [
+              0.08333333333333333,
+              0.1875
+            ],
+            "n_families": 8
+          }
+        },
+        "analysis_p1_natural": {
+          "mean": 3.852769164829018,
+          "ci95": [
+            2.9117499318180053,
+            4.8017211734087875
+          ],
+          "matches_recomputed": false,
+          "source": "confirmation/ANALYSIS.json primary.P1.natural"
+        },
+        "computed": true
+      },
+      "R3_direction": {
+        "context": "permissive",
+        "draws": 50000,
+        "seed": 2026091704,
+        "computed": true,
+        "statistic": "answer_margin(F/genuine-mean_unit) - answer_margin(receiver)",
+        "mean": 0.7838147059082985,
+        "ci95": [
+          0.6745183318853378,
+          0.9134312719106674
+        ],
+        "n_families": 8,
+        "over_restoration": true,
+        "over_restoration_rule": "true when the whole interval is positive: the margin ends above the receiver alone, not below it",
+        "analysis_r3_residual": {
+          "ci95": [
+            0.8240819250747108,
+            1.0438075390927604
+          ],
+          "passed": false,
+          "tolerance": 1.0,
+          "matches_recomputed": false,
+          "source": "confirmation/ANALYSIS.json primary.R3.residual"
+        }
+      },
+      "cells": {
+        "context": "permissive",
+        "draws": 50000,
+        "seed": 2026091704,
+        "metrics": [
+          "accuracy",
+          "p_target",
+          "answer_margin",
+          "is_B",
+          "format_valid",
+          "form_displaced",
+          "native_form",
+          "degenerate",
+          "n_generated"
+        ],
+        "conditions": {
+          "receiver": {
+            "accuracy": {
+              "mean": 0.78125,
+              "ci95": [
+                0.59375,
+                0.90625
+              ],
+              "n_families": 8
+            },
+            "p_target": {
+              "mean": 0.7085719370661536,
+              "ci95": [
+                0.5758740770688746,
+                0.8358778926776722
+              ],
+              "n_families": 8
+            },
+            "answer_margin": {
+              "mean": 1.7921787723898888,
+              "ci95": [
+                0.6227703243494034,
+                3.0378335639834404
+              ],
+              "n_families": 8
+            },
+            "is_B": {
+              "mean": 0.25,
+              "ci95": [
+                0.25,
+                0.25
+              ],
+              "n_families": 8
+            },
+            "format_valid": {
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "n_families": 8
+            },
+            "form_displaced": {
+              "mean": 0.28125,
+              "ci95": [
+                0.125,
+                0.4375
+              ],
+              "n_families": 8
+            },
+            "native_form": {
+              "mean": 0.71875,
+              "ci95": [
+                0.5625,
+                0.875
+              ],
+              "n_families": 8
+            },
+            "degenerate": {
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "n_families": 8
+            },
+            "n_generated": {
+              "mean": 8.75,
+              "ci95": [
+                7.5,
+                10.0
+              ],
+              "n_families": 8
+            }
+          },
+          "F/genuine": {
+            "accuracy": {
+              "mean": 0.625,
+              "ci95": [
+                0.46875,
+                0.78125
+              ],
+              "n_families": 8
+            },
+            "p_target": {
+              "mean": 0.5224699869286269,
+              "ci95": [
+                0.45957841008785183,
+                0.585965390317142
+              ],
+              "n_families": 8
+            },
+            "answer_margin": {
+              "mean": 0.7512119971215725,
+              "ci95": [
+                0.3722375296056271,
+                1.12686712667346
+              ],
+              "n_families": 8
+            },
+            "is_B": {
+              "mean": 0.625,
+              "ci95": [
+                0.46875,
+                0.78125
+              ],
+              "n_families": 8
+            },
+            "format_valid": {
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "n_families": 8
+            },
+            "form_displaced": {
+              "mean": 1.0,
+              "ci95": [
+                1.0,
+                1.0
+              ],
+              "n_families": 8
+            },
+            "native_form": {
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "n_families": 8
+            },
+            "degenerate": {
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "n_families": 8
+            },
+            "n_generated": {
+              "mean": 9.5,
+              "ci95": [
+                7.8125,
+                11.6875
+              ],
+              "n_families": 8
+            }
+          },
+          "mean_unit": {
+            "accuracy": {
+              "mean": 0.53125,
+              "ci95": [
+                0.40625,
+                0.65625
+              ],
+              "n_families": 8
+            },
+            "p_target": {
+              "mean": 0.4789935366716236,
+              "ci95": [
+                0.4292785245925188,
+                0.5306831088382751
+              ],
+              "n_families": 8
+            },
+            "answer_margin": {
+              "mean": 0.45021922141313553,
+              "ci95": [
+                0.09049039706587791,
+                0.8075434863567352
+              ],
+              "n_families": 8
+            },
+            "is_B": {
+              "mean": 0.71875,
+              "ci95": [
+                0.59375,
+                0.84375
+              ],
+              "n_families": 8
+            },
+            "format_valid": {
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "n_families": 8
+            },
+            "form_displaced": {
+              "mean": 1.0,
+              "ci95": [
+                1.0,
+                1.0
+              ],
+              "n_families": 8
+            },
+            "native_form": {
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "n_families": 8
+            },
+            "degenerate": {
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "n_families": 8
+            },
+            "n_generated": {
+              "mean": 9.375,
+              "ci95": [
+                7.875,
+                11.0
+              ],
+              "n_families": 8
+            }
+          },
+          "mean_global": {
+            "accuracy": {
+              "mean": 0.53125,
+              "ci95": [
+                0.34375,
+                0.71875
+              ],
+              "n_families": 8
+            },
+            "p_target": {
+              "mean": 0.48438017920125276,
+              "ci95": [
+                0.41882017720490694,
+                0.5515356638934463
+              ],
+              "n_families": 8
+            },
+            "answer_margin": {
+              "mean": 0.47103675082325935,
+              "ci95": [
+                -0.0007785226218402096,
+                0.9331049285829067
+              ],
+              "n_families": 8
+            },
+            "is_B": {
+              "mean": 0.71875,
+              "ci95": [
+                0.53125,
+                0.90625
+              ],
+              "n_families": 8
+            },
+            "format_valid": {
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "n_families": 8
+            },
+            "form_displaced": {
+              "mean": 1.0,
+              "ci95": [
+                1.0,
+                1.0
+              ],
+              "n_families": 8
+            },
+            "native_form": {
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "n_families": 8
+            },
+            "degenerate": {
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "n_families": 8
+            },
+            "n_generated": {
+              "mean": 10.28125,
+              "ci95": [
+                8.40625,
+                12.4375
+              ],
+              "n_families": 8
+            }
+          },
+          "F/mean_sender": {
+            "accuracy": {
+              "mean": 0.5,
+              "ci95": [
+                0.34375,
+                0.65625
+              ],
+              "n_families": 8
+            },
+            "p_target": {
+              "mean": 0.4728809817461297,
+              "ci95": [
+                0.4202874311013147,
+                0.5268511188914999
+              ],
+              "n_families": 8
+            },
+            "answer_margin": {
+              "mean": 0.3977173641324043,
+              "ci95": [
+                0.0011247657239437103,
+                0.7816052660346031
+              ],
+              "n_families": 8
+            },
+            "is_B": {
+              "mean": 0.75,
+              "ci95": [
+                0.59375,
+                0.90625
+              ],
+              "n_families": 8
+            },
+            "format_valid": {
+              "mean": 0.03125,
+              "ci95": [
+                0.0,
+                0.09375
+              ],
+              "n_families": 8
+            },
+            "form_displaced": {
+              "mean": 1.0,
+              "ci95": [
+                1.0,
+                1.0
+              ],
+              "n_families": 8
+            },
+            "native_form": {
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "n_families": 8
+            },
+            "degenerate": {
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "n_families": 8
+            },
+            "n_generated": {
+              "mean": 9.75,
+              "ci95": [
+                8.0625,
+                11.6875
+              ],
+              "n_families": 8
+            }
+          },
+          "F/genuine-mean_unit": {
+            "accuracy": {
+              "mean": 0.8125,
+              "ci95": [
+                0.625,
+                0.96875
+              ],
+              "n_families": 8
+            },
+            "p_target": {
+              "mean": 0.7734562529367395,
+              "ci95": [
+                0.6506287189549766,
+                0.885448602726683
+              ],
+              "n_families": 8
+            },
+            "answer_margin": {
+              "mean": 2.5759934782981873,
+              "ci95": [
+                1.3560730788856745,
+                3.906857453286648
+              ],
+              "n_families": 8
+            },
+            "is_B": {
+              "mean": 0.25,
+              "ci95": [
+                0.25,
+                0.25
+              ],
+              "n_families": 8
+            },
+            "format_valid": {
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "n_families": 8
+            },
+            "form_displaced": {
+              "mean": 0.375,
+              "ci95": [
+                0.15625,
+                0.625
+              ],
+              "n_families": 8
+            },
+            "native_form": {
+              "mean": 0.625,
+              "ci95": [
+                0.375,
+                0.84375
+              ],
+              "n_families": 8
+            },
+            "degenerate": {
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "n_families": 8
+            },
+            "n_generated": {
+              "mean": 8.0,
+              "ci95": [
+                6.0,
+                9.75
+              ],
+              "n_families": 8
+            }
+          },
+          "F/genuine-mean_sender": {
+            "accuracy": {
+              "mean": 0.84375,
+              "ci95": [
+                0.71875,
+                0.96875
+              ],
+              "n_families": 8
+            },
+            "p_target": {
+              "mean": 0.8060163975460455,
+              "ci95": [
+                0.6913702302845195,
+                0.904292568564415
+              ],
+              "n_families": 8
+            },
+            "answer_margin": {
+              "mean": 2.84708309173584,
+              "ci95": [
+                1.7396593865007162,
+                4.059923864901066
+              ],
+              "n_families": 8
+            },
+            "is_B": {
+              "mean": 0.28125,
+              "ci95": [
+                0.25,
+                0.34375
+              ],
+              "n_families": 8
+            },
+            "format_valid": {
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "n_families": 8
+            },
+            "form_displaced": {
+              "mean": 0.78125,
+              "ci95": [
+                0.65625,
+                0.90625
+              ],
+              "n_families": 8
+            },
+            "native_form": {
+              "mean": 0.21875,
+              "ci95": [
+                0.09375,
+                0.34375
+              ],
+              "n_families": 8
+            },
+            "degenerate": {
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "n_families": 8
+            },
+            "n_generated": {
+              "mean": 4.75,
+              "ci95": [
+                3.75,
+                5.75
+              ],
+              "n_families": 8
+            }
+          },
+          "F/genuine-mean_global": {
+            "accuracy": {
+              "mean": 0.875,
+              "ci95": [
+                0.75,
+                0.96875
+              ],
+              "n_families": 8
+            },
+            "p_target": {
+              "mean": 0.800417996244505,
+              "ci95": [
+                0.6916040680371225,
+                0.8956136703491211
+              ],
+              "n_families": 8
+            },
+            "answer_margin": {
+              "mean": 2.7110978811979294,
+              "ci95": [
+                1.7479994520545006,
+                3.7109076231718063
+              ],
+              "n_families": 8
+            },
+            "is_B": {
+              "mean": 0.28125,
+              "ci95": [
+                0.25,
+                0.34375
+              ],
+              "n_families": 8
+            },
+            "format_valid": {
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "n_families": 8
+            },
+            "form_displaced": {
+              "mean": 0.84375,
+              "ci95": [
+                0.78125,
+                0.9375
+              ],
+              "n_families": 8
+            },
+            "native_form": {
+              "mean": 0.15625,
+              "ci95": [
+                0.0625,
+                0.21875
+              ],
+              "n_families": 8
+            },
+            "degenerate": {
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "n_families": 8
+            },
+            "n_generated": {
+              "mean": 4.25,
+              "ci95": [
+                3.5,
+                4.75
+              ],
+              "n_families": 8
+            }
+          },
+          "F/genuine-scaled": {
+            "accuracy": {
+              "mean": 0.78125,
+              "ci95": [
+                0.59375,
+                0.90625
+              ],
+              "n_families": 8
+            },
+            "p_target": {
+              "mean": 0.7214777078916086,
+              "ci95": [
+                0.5932662359409733,
+                0.8438071929849684
+              ],
+              "n_families": 8
+            },
+            "answer_margin": {
+              "mean": 1.8799442648887634,
+              "ci95": [
+                0.7605221197009087,
+                3.0709638223052025
+              ],
+              "n_families": 8
+            },
+            "is_B": {
+              "mean": 0.25,
+              "ci95": [
+                0.25,
+                0.25
+              ],
+              "n_families": 8
+            },
+            "format_valid": {
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "n_families": 8
+            },
+            "form_displaced": {
+              "mean": 0.75,
+              "ci95": [
+                0.5,
+                0.9375
+              ],
+              "n_families": 8
+            },
+            "native_form": {
+              "mean": 0.25,
+              "ci95": [
+                0.0625,
+                0.5
+              ],
+              "n_families": 8
+            },
+            "degenerate": {
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "n_families": 8
+            },
+            "n_generated": {
+              "mean": 5.0,
+              "ci95": [
+                3.5,
+                7.0
+              ],
+              "n_families": 8
+            }
+          },
+          "F/genuine-random_mean": {
+            "accuracy": {
+              "mean": 0.25,
+              "ci95": [
+                0.15625,
+                0.34375
+              ],
+              "n_families": 8
+            },
+            "p_target": {
+              "mean": 0.30369485446135513,
+              "ci95": [
+                0.24637181701837108,
+                0.35888548725051805
+              ],
+              "n_families": 8
+            },
+            "answer_margin": {
+              "mean": -0.7756102941930294,
+              "ci95": [
+                -1.173005223274231,
+                -0.3649999760091305
+              ],
+              "n_families": 8
+            },
+            "is_B": {
+              "mean": 0.5625,
+              "ci95": [
+                0.40625,
+                0.71875
+              ],
+              "n_families": 8
+            },
+            "format_valid": {
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "n_families": 8
+            },
+            "form_displaced": {
+              "mean": 1.0,
+              "ci95": [
+                1.0,
+                1.0
+              ],
+              "n_families": 8
+            },
+            "native_form": {
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "n_families": 8
+            },
+            "degenerate": {
+              "mean": 0.65625,
+              "ci95": [
+                0.46875,
+                0.84375
+              ],
+              "n_families": 8
+            },
+            "n_generated": {
+              "mean": 45.4375,
+              "ci95": [
+                34.53125,
+                55.6875
+              ],
+              "n_families": 8
+            }
+          }
+        },
+        "absent": {},
+        "computed": true
+      },
+      "controls": {
+        "context": "permissive",
+        "draws": 50000,
+        "seed": 2026091704,
+        "computed": true,
+        "note": "C1 (PROTOCOL.md:509) fires on either control; the shrunk control's departure is reported here so the reader can see that a near-zero write cannot separate a direction from a magnitude, and the random control's degenerate rate so the reader can see how much of that cell is not text at all",
+        "conditions": {
+          "F/genuine-random_mean": {
+            "is_B_minus_genuine": {
+              "mean": -0.0625,
+              "ci95": [
+                -0.28125,
+                0.15625
+              ],
+              "n_families": 8
+            },
+            "format_valid_minus_genuine": {
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "n_families": 8
+            },
+            "accuracy": {
+              "mean": 0.25,
+              "ci95": [
+                0.15625,
+                0.34375
+              ],
+              "n_families": 8
+            },
+            "answer_margin": {
+              "mean": -0.7756102941930294,
+              "ci95": [
+                -1.173005223274231,
+                -0.3649999760091305
+              ],
+              "n_families": 8
+            },
+            "degenerate": {
+              "mean": 0.65625,
+              "ci95": [
+                0.46875,
+                0.84375
+              ],
+              "n_families": 8
+            },
+            "n_generated": {
+              "mean": 45.4375,
+              "ci95": [
+                34.53125,
+                55.6875
+              ],
+              "n_families": 8
+            }
+          },
+          "F/genuine-scaled": {
+            "is_B_minus_genuine": {
+              "mean": -0.375,
+              "ci95": [
+                -0.53125,
+                -0.21875
+              ],
+              "n_families": 8
+            },
+            "format_valid_minus_genuine": {
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "n_families": 8
+            },
+            "accuracy": {
+              "mean": 0.78125,
+              "ci95": [
+                0.59375,
+                0.90625
+              ],
+              "n_families": 8
+            },
+            "answer_margin": {
+              "mean": 1.8799442648887634,
+              "ci95": [
+                0.7605221197009087,
+                3.0709638223052025
+              ],
+              "n_families": 8
+            },
+            "degenerate": {
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "n_families": 8
+            },
+            "n_generated": {
+              "mean": 5.0,
+              "ci95": [
+                3.5,
+                7.0
+              ],
+              "n_families": 8
+            }
+          }
+        }
+      },
+      "accuracy_contrasts": {
+        "context": "permissive",
+        "unit": "accuracy(condition) - accuracy(receiver), prediction == answer",
+        "genuine_minus_mean_unit": {
+          "mean": 0.03125,
+          "ci95": [
+            0.0,
+            0.09375
+          ],
+          "n_families": 8
+        },
+        "genuine_minus_receiver": {
+          "mean": -0.15625,
+          "ci95": [
+            -0.28125,
+            0.0
+          ],
+          "n_families": 8
+        }
+      },
+      "decomposition": {
+        "context": "permissive",
+        "draws": 50000,
+        "seed": 2026091704,
+        "computed": true,
+        "identity": "interaction = gain_nat - gain_mean - gain_res, per family",
+        "endpoints": {
+          "p_target": {
+            "gain_nat": {
+              "mean": -0.18610195013752673,
+              "ci95": [
+                -0.2767689493484795,
+                -0.08132555618067272
+              ],
+              "n_families": 8
+            },
+            "gain_mean": {
+              "mean": -0.22957840039453004,
+              "ci95": [
+                -0.32426975296402816,
+                -0.12373689573469154
+              ],
+              "n_families": 8
+            },
+            "gain_res": {
+              "mean": 0.06488431587058585,
+              "ci95": [
+                0.04219355179993728,
+                0.09159396938048303
+              ],
+              "n_families": 8
+            },
+            "interaction": {
+              "mean": -0.021407865613582544,
+              "ci95": [
+                -0.058423011447303,
+                0.014335365500301123
+              ],
+              "n_families": 8
+            },
+            "identity_max_abs_error": 0.0
+          },
+          "accuracy": {
+            "gain_nat": {
+              "mean": -0.15625,
+              "ci95": [
+                -0.28125,
+                0.0
+              ],
+              "n_families": 8
+            },
+            "gain_mean": {
+              "mean": -0.25,
+              "ci95": [
+                -0.375,
+                -0.09375
+              ],
+              "n_families": 8
+            },
+            "gain_res": {
+              "mean": 0.03125,
+              "ci95": [
+                0.0,
+                0.09375
+              ],
+              "n_families": 8
+            },
+            "interaction": {
+              "mean": 0.0625,
+              "ci95": [
+                0.0,
+                0.15625
+              ],
+              "n_families": 8
+            },
+            "identity_max_abs_error": 0.0
+          }
+        }
+      }
+    },
+    "blind": {
+      "units": 32,
+      "families": 8,
+      "geometry": {
+        "context": "blind",
+        "layers_mapped": "1 to 27",
+        "layers_all": 28,
+        "units": 32,
+        "parts": {
+          "k": {
+            "part": "keys",
+            "mu_over_write": 0.999865475676304,
+            "remainder_over_write": 0.01767970985989606,
+            "remainder_over_write_per_layer": {
+              "mean": 0.017679709859896055,
+              "min": 0.008801340461957186,
+              "max": 0.02497125857288104,
+              "n_layers": 27
+            },
+            "mu_over_write_per_layer": {
+              "mean": 0.999865475676304,
+              "min": 0.9990696961318882,
+              "max": 1.0002600807946522,
+              "n_layers": 27
+            },
+            "cos_write_subtrahend": 0.999828504467452,
+            "scale_factor_layers_1_27": 0.017679709855993105,
+            "scale_factor_all_layers": 0.017048291646850493,
+            "scale_factor_per_layer": {
+              "mean": 0.017679709855993105,
+              "min": 0.008801340460195206,
+              "max": 0.024971258535515517,
+              "n_layers": 27
+            },
+            "scale_factor_layer_0": 0.0
+          },
+          "v": {
+            "part": "values",
+            "mu_over_write": 0.9995652675297249,
+            "remainder_over_write": 0.028345043957579582,
+            "remainder_over_write_per_layer": {
+              "mean": 0.028345043957579582,
+              "min": 0.01860933493227885,
+              "max": 0.04037203652221498,
+              "n_layers": 27
+            },
+            "mu_over_write_per_layer": {
+              "mean": 0.9995652675297249,
+              "min": 0.9991211880030771,
+              "max": 0.999912135848835,
+              "n_layers": 27
+            },
+            "cos_write_subtrahend": 0.999574261614018,
+            "scale_factor_layers_1_27": 0.02834504396930613,
+            "scale_factor_all_layers": 0.02896381205313706,
+            "scale_factor_per_layer": {
+              "mean": 0.02834504396930613,
+              "min": 0.018609335180372,
+              "max": 0.04037203639745712,
+              "n_layers": 27
+            },
+            "scale_factor_layer_0": 0.04567055031657219
+          }
+        },
+        "scaled_control_degenerate": true,
+        "scaled_control_degenerate_threshold": 0.1,
+        "scaled_control_degenerate_rule": "diagnostic, not frozen: the shrunk control is a near-zero write when the mean scale factor of a part over the mapped layers is below 0.1; the threshold was chosen after the rows were seen",
+        "layer_0_note": "layer 0's key gate is closed, so `write_norm_k` and `scale_factors_k` are 0.0 there on every unit and the ratios are taken over layers 1 to 27; the all-layer mean is reported for the scale factor because the S3 plan's table summarises it that way",
+        "computed": true
+      },
+      "P1w": {
+        "context": "blind",
+        "draws": 50000,
+        "seed": 2026091704,
+        "pairs": 96,
+        "statistic": "per sender: ll(other sender's answer) - ll(receiver's correct answer) on the sender's construction minus the same on the genuine-sender construction, family means of the three-sender mean, then the paired family bootstrap",
+        "rate_statistic": "per sender: prediction == the other sender's answer on the sender's construction minus the same on the genuine-sender construction, the same references",
+        "tolerance": 0.3,
+        "natural": {
+          "mean": 0.28044237196445465,
+          "ci95": [
+            0.25941549365719163,
+            0.303929957250754
+          ],
+          "n_families": 8
+        },
+        "subtracted": {
+          "mean": 0.8454450586626383,
+          "ci95": [
+            0.7560129811123868,
+            0.9661903085749751
+          ],
+          "n_families": 8
+        },
+        "mean_sender": {
+          "mean": 0.8199094583348293,
+          "ci95": [
+            0.7327595385625802,
+            0.935686635755701
+          ],
+          "n_families": 8
+        },
+        "subtracted_minus_natural": {
+          "passed": false,
+          "ci95": [
+            0.4942623676130703,
+            0.663825190073112
+          ],
+          "tolerance": 0.3,
+          "mean": 0.5650026866981838,
+          "reading": "the reading the frozen P1 rule would have given with the genuine-sender construction as its reference"
+        },
+        "ratio_subtracted_over_natural": {
+          "mean": 2.9995566643282605,
+          "ci95": [
+            2.8505483069369033,
+            3.189855529970042
+          ],
+          "n_families": 8
+        },
+        "rate": {
+          "natural": {
+            "mean": 0.11458333333333333,
+            "ci95": [
+              0.09375,
+              0.14583333333333331
+            ],
+            "n_families": 8
+          },
+          "subtracted": {
+            "mean": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "n_families": 8
+          },
+          "mean_sender": {
+            "mean": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "n_families": 8
+          }
+        },
+        "frozen_reference": {
+          "statistic": "P1 as frozen (analyze.py:1005 following_values): the applied sender's rows against the receiver alone",
+          "natural": {
+            "mean": 0.37630819773282076,
+            "ci95": [
+              0.1553134087055999,
+              0.6671955622975172
+            ],
+            "n_families": 8
+          },
+          "rate_natural": {
+            "mean": 0.08333333333333333,
+            "ci95": [
+              0.05208333333333333,
+              0.11458333333333333
+            ],
+            "n_families": 8
+          }
+        },
+        "analysis_p1_natural": {
+          "mean": 3.852769164829018,
+          "ci95": [
+            2.9117499318180053,
+            4.8017211734087875
+          ],
+          "matches_recomputed": false,
+          "source": "confirmation/ANALYSIS.json primary.P1.natural"
+        },
+        "computed": true
+      },
+      "R3_direction": {
+        "context": "blind",
+        "draws": 50000,
+        "seed": 2026091704,
+        "computed": true,
+        "statistic": "answer_margin(F/genuine-mean_unit) - answer_margin(receiver)",
+        "mean": 0.3944314734690124,
+        "ci95": [
+          0.3208050690300297,
+          0.5002107807085849
+        ],
+        "n_families": 8,
+        "over_restoration": true,
+        "over_restoration_rule": "true when the whole interval is positive: the margin ends above the receiver alone, not below it",
+        "analysis_r3_residual": {
+          "ci95": [
+            0.8240819250747108,
+            1.0438075390927604
+          ],
+          "passed": false,
+          "tolerance": 1.0,
+          "matches_recomputed": false,
+          "source": "confirmation/ANALYSIS.json primary.R3.residual"
+        }
+      },
+      "cells": {
+        "context": "blind",
+        "draws": 50000,
+        "seed": 2026091704,
+        "metrics": [
+          "accuracy",
+          "p_target",
+          "answer_margin",
+          "is_B",
+          "format_valid",
+          "form_displaced",
+          "native_form",
+          "degenerate",
+          "n_generated"
+        ],
+        "conditions": {
+          "receiver": {
+            "accuracy": {
+              "mean": 0.25,
+              "ci95": [
+                0.25,
+                0.25
+              ],
+              "n_families": 8
+            },
+            "p_target": {
+              "mean": 0.2510047491618934,
+              "ci95": [
+                0.2494908522348851,
+                0.2529284399893186
+              ],
+              "n_families": 8
+            },
+            "answer_margin": {
+              "mean": -3.2158048389392206,
+              "ci95": [
+                -3.44122748170048,
+                -2.9263426108609556
+              ],
+              "n_families": 8
+            },
+            "is_B": {
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "n_families": 8
+            },
+            "format_valid": {
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "n_families": 8
+            },
+            "form_displaced": {
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "n_families": 8
+            },
+            "native_form": {
+              "mean": 1.0,
+              "ci95": [
+                1.0,
+                1.0
+              ],
+              "n_families": 8
+            },
+            "degenerate": {
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "n_families": 8
+            },
+            "n_generated": {
+              "mean": 7.0,
+              "ci95": [
+                7.0,
+                7.0
+              ],
+              "n_families": 8
+            }
+          },
+          "F/genuine": {
+            "accuracy": {
+              "mean": 0.34375,
+              "ci95": [
+                0.28125,
+                0.4375
+              ],
+              "n_families": 8
+            },
+            "p_target": {
+              "mean": 0.28997700940817595,
+              "ci95": [
+                0.27703786292113364,
+                0.30004424834623933
+              ],
+              "n_families": 8
+            },
+            "answer_margin": {
+              "mean": -0.4245073013007641,
+              "ci95": [
+                -0.48945707827806473,
+                -0.3697936087846756
+              ],
+              "n_families": 8
+            },
+            "is_B": {
+              "mean": 0.1875,
+              "ci95": [
+                0.0625,
+                0.3125
+              ],
+              "n_families": 8
+            },
+            "format_valid": {
+              "mean": 0.625,
+              "ci95": [
+                0.53125,
+                0.71875
+              ],
+              "n_families": 8
+            },
+            "form_displaced": {
+              "mean": 0.625,
+              "ci95": [
+                0.53125,
+                0.71875
+              ],
+              "n_families": 8
+            },
+            "native_form": {
+              "mean": 0.375,
+              "ci95": [
+                0.28125,
+                0.46875
+              ],
+              "n_families": 8
+            },
+            "degenerate": {
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "n_families": 8
+            },
+            "n_generated": {
+              "mean": 6.375,
+              "ci95": [
+                6.28125,
+                6.46875
+              ],
+              "n_families": 8
+            }
+          },
+          "mean_unit": {
+            "accuracy": {
+              "mean": 0.3125,
+              "ci95": [
+                0.25,
+                0.40625
+              ],
+              "n_families": 8
+            },
+            "p_target": {
+              "mean": 0.2667344599030912,
+              "ci95": [
+                0.2539409345481545,
+                0.27725472988095134
+              ],
+              "n_families": 8
+            },
+            "answer_margin": {
+              "mean": -0.5520692765712738,
+              "ci95": [
+                -0.6113432124257088,
+                -0.4941348545253277
+              ],
+              "n_families": 8
+            },
+            "is_B": {
+              "mean": 0.09375,
+              "ci95": [
+                0.03125,
+                0.1875
+              ],
+              "n_families": 8
+            },
+            "format_valid": {
+              "mean": 0.625,
+              "ci95": [
+                0.53125,
+                0.71875
+              ],
+              "n_families": 8
+            },
+            "form_displaced": {
+              "mean": 0.625,
+              "ci95": [
+                0.53125,
+                0.71875
+              ],
+              "n_families": 8
+            },
+            "native_form": {
+              "mean": 0.375,
+              "ci95": [
+                0.28125,
+                0.46875
+              ],
+              "n_families": 8
+            },
+            "degenerate": {
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "n_families": 8
+            },
+            "n_generated": {
+              "mean": 6.375,
+              "ci95": [
+                6.28125,
+                6.46875
+              ],
+              "n_families": 8
+            }
+          },
+          "mean_global": {
+            "accuracy": {
+              "mean": 0.25,
+              "ci95": [
+                0.25,
+                0.25
+              ],
+              "n_families": 8
+            },
+            "p_target": {
+              "mean": 0.2621935154311359,
+              "ci95": [
+                0.2505749349948019,
+                0.27061784267425537
+              ],
+              "n_families": 8
+            },
+            "answer_margin": {
+              "mean": -0.5603639297187328,
+              "ci95": [
+                -0.6211273707449436,
+                -0.5026397854089737
+              ],
+              "n_families": 8
+            },
+            "is_B": {
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "n_families": 8
+            },
+            "format_valid": {
+              "mean": 0.75,
+              "ci95": [
+                0.65625,
+                0.84375
+              ],
+              "n_families": 8
+            },
+            "form_displaced": {
+              "mean": 0.75,
+              "ci95": [
+                0.65625,
+                0.84375
+              ],
+              "n_families": 8
+            },
+            "native_form": {
+              "mean": 0.25,
+              "ci95": [
+                0.15625,
+                0.34375
+              ],
+              "n_families": 8
+            },
+            "degenerate": {
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "n_families": 8
+            },
+            "n_generated": {
+              "mean": 6.25,
+              "ci95": [
+                6.15625,
+                6.34375
+              ],
+              "n_families": 8
+            }
+          },
+          "F/mean_sender": {
+            "accuracy": {
+              "mean": 0.3125,
+              "ci95": [
+                0.25,
+                0.40625
+              ],
+              "n_families": 8
+            },
+            "p_target": {
+              "mean": 0.26157923764549196,
+              "ci95": [
+                0.2496192459948361,
+                0.27015425576246344
+              ],
+              "n_families": 8
+            },
+            "answer_margin": {
+              "mean": -0.5673597455024719,
+              "ci95": [
+                -0.6298650465905666,
+                -0.5044646896421909
+              ],
+              "n_families": 8
+            },
+            "is_B": {
+              "mean": 0.09375,
+              "ci95": [
+                0.0,
+                0.21875
+              ],
+              "n_families": 8
+            },
+            "format_valid": {
+              "mean": 0.6875,
+              "ci95": [
+                0.53125,
+                0.84375
+              ],
+              "n_families": 8
+            },
+            "form_displaced": {
+              "mean": 0.6875,
+              "ci95": [
+                0.53125,
+                0.84375
+              ],
+              "n_families": 8
+            },
+            "native_form": {
+              "mean": 0.3125,
+              "ci95": [
+                0.15625,
+                0.46875
+              ],
+              "n_families": 8
+            },
+            "degenerate": {
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "n_families": 8
+            },
+            "n_generated": {
+              "mean": 6.3125,
+              "ci95": [
+                6.15625,
+                6.46875
+              ],
+              "n_families": 8
+            }
+          },
+          "F/genuine-mean_unit": {
+            "accuracy": {
+              "mean": 0.25,
+              "ci95": [
+                0.25,
+                0.25
+              ],
+              "n_families": 8
+            },
+            "p_target": {
+              "mean": 0.25479587194149644,
+              "ci95": [
+                0.2523442254280212,
+                0.2586000935584707
+              ],
+              "n_families": 8
+            },
+            "answer_margin": {
+              "mean": -2.8213733654702082,
+              "ci95": [
+                -3.0898885088972747,
+                -2.4403414092375897
+              ],
+              "n_families": 8
+            },
+            "is_B": {
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "n_families": 8
+            },
+            "format_valid": {
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "n_families": 8
+            },
+            "form_displaced": {
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "n_families": 8
+            },
+            "native_form": {
+              "mean": 1.0,
+              "ci95": [
+                1.0,
+                1.0
+              ],
+              "n_families": 8
+            },
+            "degenerate": {
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "n_families": 8
+            },
+            "n_generated": {
+              "mean": 7.0,
+              "ci95": [
+                7.0,
+                7.0
+              ],
+              "n_families": 8
+            }
+          },
+          "F/genuine-mean_sender": {
+            "accuracy": {
+              "mean": 0.25,
+              "ci95": [
+                0.25,
+                0.25
+              ],
+              "n_families": 8
+            },
+            "p_target": {
+              "mean": 0.2549924920576814,
+              "ci95": [
+                0.25277039097420584,
+                0.25773077212850243
+              ],
+              "n_families": 8
+            },
+            "answer_margin": {
+              "mean": -2.7254998048738344,
+              "ci95": [
+                -2.981427784266998,
+                -2.4288486994919367
+              ],
+              "n_families": 8
+            },
+            "is_B": {
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "n_families": 8
+            },
+            "format_valid": {
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "n_families": 8
+            },
+            "form_displaced": {
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "n_families": 8
+            },
+            "native_form": {
+              "mean": 1.0,
+              "ci95": [
+                1.0,
+                1.0
+              ],
+              "n_families": 8
+            },
+            "degenerate": {
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "n_families": 8
+            },
+            "n_generated": {
+              "mean": 7.0,
+              "ci95": [
+                7.0,
+                7.0
+              ],
+              "n_families": 8
+            }
+          },
+          "F/genuine-mean_global": {
+            "accuracy": {
+              "mean": 0.25,
+              "ci95": [
+                0.25,
+                0.25
+              ],
+              "n_families": 8
+            },
+            "p_target": {
+              "mean": 0.25482577495949954,
+              "ci95": [
+                0.2524480357633365,
+                0.25775337709637824
+              ],
+              "n_families": 8
+            },
+            "answer_margin": {
+              "mean": -2.7695339669298846,
+              "ci95": [
+                -3.0440519649797353,
+                -2.4521274144062772
+              ],
+              "n_families": 8
+            },
+            "is_B": {
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "n_families": 8
+            },
+            "format_valid": {
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "n_families": 8
+            },
+            "form_displaced": {
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "n_families": 8
+            },
+            "native_form": {
+              "mean": 1.0,
+              "ci95": [
+                1.0,
+                1.0
+              ],
+              "n_families": 8
+            },
+            "degenerate": {
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "n_families": 8
+            },
+            "n_generated": {
+              "mean": 7.0,
+              "ci95": [
+                7.0,
+                7.0
+              ],
+              "n_families": 8
+            }
+          },
+          "F/genuine-scaled": {
+            "accuracy": {
+              "mean": 0.25,
+              "ci95": [
+                0.25,
+                0.25
+              ],
+              "n_families": 8
+            },
+            "p_target": {
+              "mean": 0.25146140710603504,
+              "ci95": [
+                0.24934560524343397,
+                0.25407734203745347
+              ],
+              "n_families": 8
+            },
+            "answer_margin": {
+              "mean": -3.013758927845629,
+              "ci95": [
+                -3.2399151332792826,
+                -2.727390931326953
+              ],
+              "n_families": 8
+            },
+            "is_B": {
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "n_families": 8
+            },
+            "format_valid": {
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "n_families": 8
+            },
+            "form_displaced": {
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "n_families": 8
+            },
+            "native_form": {
+              "mean": 1.0,
+              "ci95": [
+                1.0,
+                1.0
+              ],
+              "n_families": 8
+            },
+            "degenerate": {
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "n_families": 8
+            },
+            "n_generated": {
+              "mean": 7.0,
+              "ci95": [
+                7.0,
+                7.0
+              ],
+              "n_families": 8
+            }
+          },
+          "F/genuine-random_mean": {
+            "accuracy": {
+              "mean": 0.25,
+              "ci95": [
+                0.15625,
+                0.34375
+              ],
+              "n_families": 8
+            },
+            "p_target": {
+              "mean": 0.2582778837531805,
+              "ci95": [
+                0.2040556969732279,
+                0.3148481050739065
+              ],
+              "n_families": 8
+            },
+            "answer_margin": {
+              "mean": -1.2371177189052105,
+              "ci95": [
+                -1.6804363951086998,
+                -0.8310838453471661
+              ],
+              "n_families": 8
+            },
+            "is_B": {
+              "mean": 0.28125,
+              "ci95": [
+                0.09375,
+                0.46875
+              ],
+              "n_families": 8
+            },
+            "format_valid": {
+              "mean": 0.15625,
+              "ci95": [
+                0.03125,
+                0.28125
+              ],
+              "n_families": 8
+            },
+            "form_displaced": {
+              "mean": 1.0,
+              "ci95": [
+                1.0,
+                1.0
+              ],
+              "n_families": 8
+            },
+            "native_form": {
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "n_families": 8
+            },
+            "degenerate": {
+              "mean": 0.6875,
+              "ci95": [
+                0.5625,
+                0.84375
+              ],
+              "n_families": 8
+            },
+            "n_generated": {
+              "mean": 46.0625,
+              "ci95": [
+                38.78125,
+                54.875
+              ],
+              "n_families": 8
+            }
+          }
+        },
+        "absent": {},
+        "computed": true
+      },
+      "controls": {
+        "context": "blind",
+        "draws": 50000,
+        "seed": 2026091704,
+        "computed": true,
+        "note": "C1 (PROTOCOL.md:509) fires on either control; the shrunk control's departure is reported here so the reader can see that a near-zero write cannot separate a direction from a magnitude, and the random control's degenerate rate so the reader can see how much of that cell is not text at all",
+        "conditions": {
+          "F/genuine-random_mean": {
+            "is_B_minus_genuine": {
+              "mean": 0.09375,
+              "ci95": [
+                -0.15625,
+                0.34375
+              ],
+              "n_families": 8
+            },
+            "format_valid_minus_genuine": {
+              "mean": -0.46875,
+              "ci95": [
+                -0.6875,
+                -0.28125
+              ],
+              "n_families": 8
+            },
+            "accuracy": {
+              "mean": 0.25,
+              "ci95": [
+                0.15625,
+                0.34375
+              ],
+              "n_families": 8
+            },
+            "answer_margin": {
+              "mean": -1.2371177189052105,
+              "ci95": [
+                -1.6804363951086998,
+                -0.8310838453471661
+              ],
+              "n_families": 8
+            },
+            "degenerate": {
+              "mean": 0.6875,
+              "ci95": [
+                0.5625,
+                0.84375
+              ],
+              "n_families": 8
+            },
+            "n_generated": {
+              "mean": 46.0625,
+              "ci95": [
+                38.78125,
+                54.875
+              ],
+              "n_families": 8
+            }
+          },
+          "F/genuine-scaled": {
+            "is_B_minus_genuine": {
+              "mean": -0.1875,
+              "ci95": [
+                -0.3125,
+                -0.0625
+              ],
+              "n_families": 8
+            },
+            "format_valid_minus_genuine": {
+              "mean": -0.625,
+              "ci95": [
+                -0.71875,
+                -0.53125
+              ],
+              "n_families": 8
+            },
+            "accuracy": {
+              "mean": 0.25,
+              "ci95": [
+                0.25,
+                0.25
+              ],
+              "n_families": 8
+            },
+            "answer_margin": {
+              "mean": -3.013758927845629,
+              "ci95": [
+                -3.2399151332792826,
+                -2.727390931326953
+              ],
+              "n_families": 8
+            },
+            "degenerate": {
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "n_families": 8
+            },
+            "n_generated": {
+              "mean": 7.0,
+              "ci95": [
+                7.0,
+                7.0
+              ],
+              "n_families": 8
+            }
+          }
+        }
+      },
+      "accuracy_contrasts": {
+        "context": "blind",
+        "unit": "accuracy(condition) - accuracy(receiver), prediction == answer",
+        "genuine_minus_mean_unit": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "n_families": 8
+        },
+        "genuine_minus_receiver": {
+          "mean": 0.09375,
+          "ci95": [
+            0.03125,
+            0.1875
+          ],
+          "n_families": 8
+        }
+      },
+      "decomposition": {
+        "context": "blind",
+        "draws": 50000,
+        "seed": 2026091704,
+        "computed": true,
+        "identity": "interaction = gain_nat - gain_mean - gain_res, per family",
+        "endpoints": {
+          "p_target": {
+            "gain_nat": {
+              "mean": 0.03897226024628253,
+              "ci95": [
+                0.02684876216790144,
+                0.04864374167027563
+              ],
+              "n_families": 8
+            },
+            "gain_mean": {
+              "mean": 0.015729710741197778,
+              "ci95": [
+                0.003679235745948972,
+                0.026024301731467858
+              ],
+              "n_families": 8
+            },
+            "gain_res": {
+              "mean": 0.003791122779603029,
+              "ci95": [
+                0.002459858554175298,
+                0.005802789141853282
+              ],
+              "n_families": 8
+            },
+            "interaction": {
+              "mean": 0.019451426725481724,
+              "ci95": [
+                0.01811896309391159,
+                0.02103195041672734
+              ],
+              "n_families": 8
+            },
+            "identity_max_abs_error": 0.0
+          },
+          "accuracy": {
+            "gain_nat": {
+              "mean": 0.09375,
+              "ci95": [
+                0.03125,
+                0.1875
+              ],
+              "n_families": 8
+            },
+            "gain_mean": {
+              "mean": 0.0625,
+              "ci95": [
+                0.0,
+                0.15625
+              ],
+              "n_families": 8
+            },
+            "gain_res": {
+              "mean": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "n_families": 8
+            },
+            "interaction": {
+              "mean": 0.03125,
+              "ci95": [
+                0.0,
+                0.09375
+              ],
+              "n_families": 8
+            },
+            "identity_max_abs_error": 0.0
+          }
+        }
+      }
+    }
+  },
+  "nulls": {},
+  "counts": {
+    "rows": 4384,
+    "unit_contexts": 256
+  }
+}

@@ -3,9 +3,9 @@ type: source-repository
 source_id: 9d-learnability
 family: learnability
 git_branch: "master"
-git_head: "781cb0b45e14fff65beb155e65011174586d7151"
-tracked_dirty: true
-corpus_snapshot_id: corpus-7ca780b83ff718e813410163
+git_head: "6cffebd2aa0b6838cbb6f76a957228d731dd6bee"
+tracked_dirty: false
+corpus_snapshot_id: corpus-92b04db81c08890e2d3e26df
 generated: true
 ---
 
@@ -13,10 +13,10 @@ generated: true
 
 Source root: [/Users/jonathangorbachev/dev/9d-learnability](file:///Users/jonathangorbachev/dev/9d-learnability)
 
-Git revision: `master@781cb0b45e14`; tracked working tree dirty.
+Git revision: `master@6cffebd2aa0b`; tracked working tree clean.
 
 > This is a generated inventory card. It identifies candidates; it does not certify scientific claims.
-> Corpus snapshot: [[Corpus Snapshot Receipt|`corpus-7ca780b83ff718e813410163`]].
+> Corpus snapshot: [[Corpus Snapshot Receipt|`corpus-92b04db81c08890e2d3e26df`]].
 
 ## Coverage
 

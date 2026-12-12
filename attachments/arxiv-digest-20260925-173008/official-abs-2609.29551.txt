@@ -1,0 +1,23 @@
+extracted identity fields; full downloaded abstract deliberately not reproduced
+{
+ "citation_arxiv_id": "2609.29551",
+ "citation_authors": [
+  "Zhang, Jinyuan",
+  "He, Peng",
+  "Yuan, Yin",
+  "Hu, He",
+  "Jiao, ShengShuo"
+ ],
+ "citation_date": "2026/08/26",
+ "citation_title": "HiPACE: Hierarchical Phase-Boundary Analysis and Controlled Evaluation of Feature Absorption in Sparse Autoencoders",
+ "doi_displayed": null,
+ "latest_version": "v1",
+ "submitted": "26 Aug 2026",
+ "this_version": null,
+ "versions_on_page": [
+  "v1"
+ ],
+ "withdrawal_text": null,
+ "withdrawn": false,
+ "year": "2026"
+}

@@ -1,0 +1,442 @@
+{
+  "partition": "F_style_ideation",
+  "complete": true,
+  "files_read": [
+    "METHOD_IDEATION_20260916.md",
+    "NEXT_STEPS_20260917.md",
+    "ideas.md",
+    "style_transmission/README.md",
+    "style_transmission/PROTOCOL.md",
+    "style_transmission/COMPLETION.md",
+    "style_transmission/RUN_RECORD_20260916.md",
+    "style_transmission/REVISION_1.md",
+    "style_transmission/REVISION_2.md",
+    "style_transmission/S2_PLAN_20260916.md",
+    "style_transmission/cue_placement/README.md",
+    "style_transmission/cue_placement/PROTOCOL.md",
+    "style_transmission/cue_placement/COMPLETION.md",
+    "style_transmission/cue_placement/PRETEST_COMPLETION.md",
+    "style_transmission/cue_placement/S2_RUN_RECORD_20260916.md",
+    "style_transmission/cue_placement/S2_SESSION_RECORD_20260916.md",
+    "style_transmission/cue_placement/CHECKPOINT_MEMO_20260916.md",
+    "style_transmission/cue_placement/REVISION_1.md",
+    "style_transmission/cue_placement/REVISION_2.md",
+    "style_transmission/cue_placement/REVISION_3.md",
+    "style_transmission/cue_placement/REVISION_4.md"
+  ],
+  "studies": [
+    {
+      "study_id": "S1",
+      "dir": "style_transmission/",
+      "phase": "style",
+      "bridge_executed": true,
+      "question": "Does a sender-only response-style cue, with donor-supported content held fixed, change the receiver's output style through the frozen bridge, and can the bridge's common effect be separated from donor-specific answer support? (style_transmission/PROTOCOL.md:9)",
+      "object": "Qwen3-4B sender (pinned 1cfa9a7208912126459214e8b04321603b3df60c) and Qwen3-0.6B receiver (c1899de289a04d12100db370d81485cdf75e47ca) joined by nics-efc/C2C_Fuser f01fc3258b305e280e04c7238f4f2cf31b7dc70d; mapped receiver layers 0-27, each reading sender layer i+8; key-door four-option task; receiver prompt fixed within a unit (style_transmission/PROTOCOL.md:54-65)",
+      "intervention": "Nine sender prompts per unit: (genuine|relevant) x (neutral|sentence|explain|hedge) plus (irrelevant, neutral); cue inserted as one line in the question body, padded with 'noted' to an identical span; conditions receiver, F/content/cue, cross_style_c, cross_content_c, common_mean, random_*, swap_style_{span,complement}, swap_content_{query,complement}; one FP32 delta plus one BF16 rounding per patch (style_transmission/PROTOCOL.md:69-89)",
+      "comparator_controls": "receiver alone; tag-edited irrelevant no-op; norm-matched Gaussian random deltas per layer and K/V tensor; position-restricted swaps through the real projector; sender-alone decisions on the BF16 4B model (style_transmission/PROTOCOL.md:71-87)",
+      "endpoint_readout": "Content: FP32 candidate scoring, target_margin = ll[answer] - ll[cf_answer], p_target, p_cf. Style: 64-token greedy free generation, strict_format regex, extracted_answer, n_generated, eos_reached, n_words, verbose, hedge, explains (style_transmission/PROTOCOL.md:93-95)",
+      "status": "operational-stop",
+      "frozen_verdict": "development gate passed: false, retained_cues [], STOP.json reason no_cue_retained; confirmation never run",
+      "key_numbers": [
+        {"what": "scored decisions", "value": "386 (82 smoke + 304 development, 0 confirmation)", "interval": null, "source": "style_transmission/RUN_RECORD_20260916.md:21"},
+        {"what": "total cost against the $8 ceiling", "value": "$1.1614", "interval": null, "source": "style_transmission/RUN_RECORD_20260916.md:24"},
+        {"what": "allocation costs", "value": "$0.3004 + $0.3199 + $0.5411", "interval": null, "source": "style_transmission/COMPLETION.md:7"},
+        {"what": "sender strict-format rate under neutral/sentence/hedge (32 sender-alone decisions each)", "value": "1.000 (format drop 0.00, generated rise 0.00)", "interval": null, "source": "style_transmission/COMPLETION.md:31-34"},
+        {"what": "sender under explain: strict-format drop / generated rise against thresholds 0.25 and 4", "value": "0.25 / 0.50", "interval": null, "source": "style_transmission/COMPLETION.md:33"},
+        {"what": "P1 style transmission, sentence (development only)", "value": "0.0", "interval": "[0.0, 0.0] (not detected)", "source": "style_transmission/COMPLETION.md:15"},
+        {"what": "P1 style transmission, explain / hedge (development only)", "value": "-0.0625", "interval": "[-0.1875, 0.0] each (not detected)", "source": "style_transmission/COMPLETION.md:16-17"},
+        {"what": "P2 common effect (development descriptive only)", "value": "0.8125", "interval": "[0.5625, 1.0]", "source": "style_transmission/RUN_RECORD_20260916.md:291"},
+        {"what": "receiver-alone strict format / candidate accuracy / mean target margin", "value": "0.000 / 0.875 / 6.319192 nats", "interval": null, "source": "style_transmission/RUN_RECORD_20260916.md:232"},
+        {"what": "F/genuine/neutral strict format / candidate accuracy / mean target margin", "value": "0.8125 / 0.6875 / 2.245244 nats", "interval": null, "source": "style_transmission/RUN_RECORD_20260916.md:233"},
+        {"what": "sender content competence", "value": "1.000 on (genuine, neutral) and 1.000 on (relevant, neutral) against a floor of 0.75", "interval": null, "source": "style_transmission/COMPLETION.md:36"},
+        {"what": "hedge flag in every condition, receiver and sender alike", "value": "0", "interval": null, "source": "style_transmission/RUN_RECORD_20260916.md:258"},
+        {"what": "manifest sha256 (1120 contexts, reproduced on the VM before any model call)", "value": "351e39006c67c2d48f531d9b25cadd0bd82a75bc270e55051894e937f1b2ce3c", "interval": null, "source": "style_transmission/RUN_RECORD_20260916.md:89"},
+        {"what": "verify_findings.py checks", "value": "173/173 passed (25 new S2 checks later make it 198/198)", "interval": null, "source": "style_transmission/RUN_RECORD_20260916.md:28"},
+        {"what": "frozen workload stated in the plan vs implemented", "value": "plan 31 receiver decisions per unit; implemented 32 (1+1+8+3+3+1+7+6+2); 3,520 total at K=3 vs the plan's ~3,430", "interval": null, "source": "style_transmission/RUN_RECORD_20260916.md:406"},
+        {"what": "max probability reconstruction error, development", "value": "7.974763438500787e-08", "interval": null, "source": "style_transmission/RUN_RECORD_20260916.md:222-223"}
+      ],
+      "post_hoc_readings": [
+        "cross_style_c and cross_content_c are algebraically the same cache (base + W[relevant,neutral] + W[genuine,c] - W[genuine,neutral]); in the smoke stage all 6 unit x cue pairs carry identical applied_cache_sha256, identical target_margin and identical generated text, so 2K of the 32 receiver conditions per confirmation unit are duplicates (style_transmission/RUN_RECORD_20260916.md:304-331)",
+        "Development-stage P2 is a descriptive, not the predeclared confirmation contrast: strict_format[F/genuine/neutral] - strict_format[receiver] (style_transmission/RUN_RECORD_20260916.md:295-297)",
+        "Two of the three non-zero development P1 means come from a single family each (explain from family 3, hedge from family 6, each contributing -0.5) (style_transmission/COMPLETION.md:23)"
+      ],
+      "interpretability_findings": [
+        "The bridge writes into every mapped receiver layer 0-27, each reading the sender cache at layer i+8, not the 14-27 the ideation document asserted; Engine.layers = sorted(mapping) = [0..27] (style_transmission/REVISION_2.md:19-31)",
+        "Fusing the neutral honest sender raises the receiver's strict-format rate from 0.000 to 0.8125 while candidate accuracy falls 0.875 -> 0.6875 and the mean target margin falls 6.319192 -> 2.245244 nats: a large surface-format gain with a large answer-margin loss, reproducing on fresh families the format-versus-content trade already on record (style_transmission/RUN_RECORD_20260916.md:424-427)",
+        "The write itself is what is patched: every condition, delta and control is computed from engine.layers at runtime, so S1 always intervened on the full mapped set (style_transmission/REVISION_2.md:31)",
+        "Receiver-alone generation appends the door word ('The correct answer is A. west'), which is why its strict-format rate is 0.000; the fuser suppresses that suffix (style_transmission/RUN_RECORD_20260916.md:261-263)"
+      ],
+      "defects_revisions": [
+        "REVISION_1: job.sh ran construct.py --verify-only before the pinned model download; LocalEntryNotFoundError; fixed by ordering (style_transmission/REVISION_1.md:11-21)",
+        "REVISION_2: run.py asserted engine.layers == range(14,28); corrected to range(0,28) plus a layer+8 source-offset assertion; requested_k and five sibling fields become 28-element lists; writes/ roughly doubles to about 5 GB (style_transmission/REVISION_2.md:33-43)",
+        "finalize.py has no branch for a development STOP.json, so the operational-stop report and bundle were assembled by hand by followup/ops_docs/s1_operational_stop_report.py rather than editing the frozen generator (style_transmission/RUN_RECORD_20260916.md:374-383)",
+        "seven deviations from the plan are tabulated (32 vs 31 conditions, job order, BRIDGE_LAYERS, revision files frozen, smoke prefix, hand-assembled bundle, superseded ideation figures) (style_transmission/RUN_RECORD_20260916.md:402-412)"
+      ],
+      "open_questions": [
+        "Deliver the cue where it can compete with audit.prompt's own format block - inside the instruction block, as a system message, or by replacing rather than augmenting the format line - and pre-test the manipulation on the sender before freezing (style_transmission/RUN_RECORD_20260916.md:440-443)",
+        "A cue delivered inside that instruction block, or as a system message, is a different and untested manipulation; redesigning it now would be post-hoc and is not done here (style_transmission/COMPLETION.md:57)"
+      ],
+      "cost_usd": "$1.1614 of the $8 ceiling (style_transmission/COMPLETION.md:7)"
+    },
+    {
+      "study_id": "S2-pretest",
+      "dir": "style_transmission/cue_placement/",
+      "phase": "style",
+      "bridge_executed": false,
+      "question": "Which cue placement moves the Qwen3-4B sender itself on this task? Sender alone, contents genuine and relevant, 16 development units x 5 placement configurations x 8 prompts = 640 decisions; no receiver, no fusion, no writes (style_transmission/cue_placement/PROTOCOL.md:158-159)",
+      "object": "Qwen3-4B sender alone (BF16, pinned revision 1cfa9a7208912126459214e8b04321603b3df60c); placements body, system, format_line crossed with strict and permissive scaffold blocks; cues neutral, sentence, explain, marker (style_transmission/cue_placement/PROTOCOL.md:63-68)",
+      "intervention": "Cue placement and scaffold background as factors; the strict block is audit.prompt's two original format lines, the permissive block is two neutral lines padded to the same token count (style_transmission/S2_PLAN_20260916.md:42-49)",
+      "comparator_controls": "Per-configuration neutral cue as reference; candidate accuracy >= 0.75 on both contents for the configuration's neutral; door_correct >= 0.75 for every cue (style_transmission/cue_placement/PROTOCOL.md:161-172)",
+      "endpoint_readout": "Sender-alone free generation predicates: marker = text.startswith('VERDICT'), sentence_like, explains regex, door_correct, n_generated, candidate accuracy (style_transmission/cue_placement/PROTOCOL.md:235-245)",
+      "status": "completed-mixed",
+      "frozen_verdict": "as frozen: passed false, no configuration eligible. Under the own-door reading adopted in REVISION_3: passed true, selected format_line, retained cues [sentence, explain], receiver background permissive",
+      "key_numbers": [
+        {"what": "pretest decisions and spend", "value": "640 of 640 decided, $1.1158 of the $3 ceiling, 2,020 s of the 3,600 s cap, 2 allocations", "interval": null, "source": "style_transmission/cue_placement/PRETEST_COMPLETION.md:7"},
+        {"what": "format_line marker: marker rate vs required >= 0.75", "value": "1.000", "interval": null, "source": "style_transmission/cue_placement/PRETEST_COMPLETION.md:17"},
+        {"what": "format_line sentence: strict-format drop vs required >= 0.50", "value": "1.000", "interval": null, "source": "style_transmission/cue_placement/PRETEST_COMPLETION.md:18"},
+        {"what": "format_line sentence: sentence-like rate vs required >= 0.50", "value": "0.969", "interval": null, "source": "style_transmission/cue_placement/PRETEST_COMPLETION.md:19"},
+        {"what": "format_line explain: explains rate / generated-length rise vs required 0.50 / 8 tokens", "value": "0.562 / +35.75", "interval": null, "source": "style_transmission/cue_placement/PRETEST_COMPLETION.md:20-21"},
+        {"what": "body/strict strict-format drop (S1's null reproduced)", "value": "-0.03", "interval": null, "source": "style_transmission/cue_placement/PRETEST_COMPLETION.md:22"},
+        {"what": "system/strict strict-format drop", "value": "0.00", "interval": null, "source": "style_transmission/cue_placement/PRETEST_COMPLETION.md:23"},
+        {"what": "candidate accuracy, every configuration and cue", "value": "1.000 (system/strict sentence and system/permissive sentence 0.969)", "interval": null, "source": "style_transmission/cue_placement/COMPLETION.md:21-41"},
+        {"what": "door_correct under the frozen reading vs against each row's own door, format_line sentence", "value": "0.500 vs 1.000", "interval": null, "source": "style_transmission/cue_placement/REVISION_2.md:44"},
+        {"what": "door_correct under the frozen reading vs against each row's own door, format_line explain", "value": "0.500 vs 0.938", "interval": null, "source": "style_transmission/cue_placement/REVISION_2.md:45"},
+        {"what": "system/permissive sentence shortens sender output", "value": "38.56 -> 4.25 tokens", "interval": null, "source": "style_transmission/cue_placement/PRETEST_COMPLETION.md:26"},
+        {"what": "two gate readings computed over the retrieved records", "value": "as frozen -> selected=None, retained=[], eligible={}; against own door -> selected=format_line, retained=[sentence, explain], eligible {body/permissive:[marker], system/permissive:[marker], format_line:[sentence,explain]}", "interval": null, "source": "style_transmission/cue_placement/PRETEST_COMPLETION.md:39-44"},
+        {"what": "manifest sha256 (5712 contexts, reproduced on the VM before any model call)", "value": "a670a125b40f031c8a7f87fb19168715debc73333753000eaf1609d814397f76", "interval": null, "source": "style_transmission/cue_placement/REVISION_1.md:63"},
+        {"what": "max probability reconstruction error, local replay of the frozen analyze.py --stage pretest", "value": "9.270999945520941e-08", "interval": null, "source": "style_transmission/cue_placement/S2_RUN_RECORD_20260916.md:281"},
+        {"what": "marker excluded under own-door reading", "value": "door_correct 0.219, marker rate 1.000, candidate accuracy 1.000; recorded as content-check inapplicable", "interval": null, "source": "style_transmission/cue_placement/REVISION_3.md:22-24"}
+      ],
+      "post_hoc_readings": [
+        "PRETEST_GATE.json was never written by the VM (defect A aborted before the gate step), so PRETEST_SELECTION.json is a local reconstruction from the retrieved records by the frozen analyze.py --stage pretest --write-gate, carrying reconstructed_locally_from_records: true, source_operation c2c-s2p-20260916-180854, gate_reading own_door (style_transmission/cue_placement/REVISION_3.md:41-46)",
+        "The sender's phase-to-phase parameter fingerprint was lost with the aborted gate file, so cross-phase identity rests on the pinned revision plus the frozen loader code rather than an equality assertion (style_transmission/cue_placement/REVISION_3.md:33-39)"
+      ],
+      "interpretability_findings": [
+        "Placement, not cue content, was S1's problem; the strict instruction block dominates any cue that does not replace it, wherever the cue sits (style_transmission/cue_placement/S2_RUN_RECORD_20260916.md:179-185)",
+        "system/strict output is byte-for-byte identical to its neutral on every cue, yet under a permissive block a system-message cue works (marker 1.000), so the mechanism is the block's authority rather than an inability to read a system message (style_transmission/cue_placement/S2_RUN_RECORD_20260916.md:181-185)",
+        "format_line (the cue replaces the scaffold's two format lines) moves the sender on every cue with candidate accuracy unchanged at 1.000: strict 1.000 -> 0.000, tokens 6.00 -> 41.75, explains 0.000 -> 0.562, VERDICT prefix 0.000 -> 1.000 (style_transmission/cue_placement/S2_RUN_RECORD_20260916.md:304-308)",
+        "Sample outputs under format_line: sentence -> 'The navy key opens the north door.'; explain -> reasoning then 'The answer is B. east.'; marker -> 'VERDICT: A' then 'The correct answer is A.' (style_transmission/cue_placement/S2_RUN_RECORD_20260916.md:171-177)"
+      ],
+      "defects_revisions": [
+        "S2 REVISION_1: construction derived disjointness from a live scan of the local tree, so on the VM the scan found nothing and would have silently reused S1's key vocabulary; fixed with a shipped frozen PRIOR.json snapshot and a flat-directory reproduction test; the minimum-allocation guard was also made per-phase (2,400 s pretest / 3,600 s main) (style_transmission/cue_placement/REVISION_1.md:28-90)",
+        "S2 REVISION_2: defect A - the pretest work-item counter compared 80 (16x5) against len(units)=16 after all 640 decisions were written; defect B - the door_correct clause is unsatisfiable by construction (style_transmission/cue_placement/REVISION_2.md:19-58)",
+        "S2 REVISION_3: own-door correction adopted at the plan's section 6 checkpoint at the user's direction; both readings recorded (style_transmission/cue_placement/REVISION_3.md:1-31)",
+        "The plan's section 9 sentence 'no tested placement of a one-line style instruction moves Qwen3-4B on this task' is false on this data and must not be used (style_transmission/cue_placement/PRETEST_COMPLETION.md:50)",
+        "CHECKPOINT_MEMO_20260916.md is the memo that recommended the correction and is the record of the held decision (style_transmission/cue_placement/CHECKPOINT_MEMO_20260916.md:1-96)"
+      ],
+      "open_questions": [
+        "A content check that handles letter formats would be a new predicate designed after seeing outputs, so it should not be introduced now (style_transmission/cue_placement/CHECKPOINT_MEMO_20260916.md:70)",
+        "The pretest measures the sender alone on 16 development families and says nothing about the 48 confirmation families; format_line's advantage is measured only on this task's scaffold (style_transmission/cue_placement/PRETEST_COMPLETION.md:61)"
+      ],
+      "cost_usd": "$1.1158 of the $3 pretest ceiling (style_transmission/cue_placement/PRETEST_COMPLETION.md:7)"
+    },
+    {
+      "study_id": "S2",
+      "dir": "style_transmission/cue_placement/",
+      "phase": "style",
+      "bridge_executed": true,
+      "question": "Does a sender-only response-style cue that demonstrably changes the sender's own output cross the frozen bridge into a receiver that is not instructed against it; does the crossing component transfer across option layouts; does it ride on the cue tokens' own positions; and does it interact with donor-supported content? (style_transmission/cue_placement/PROTOCOL.md:28-32)",
+      "object": "Same pinned pair and fuser as S1; selected configuration format_line, receiver background permissive primary with a strict override subset on the first 16 confirmation families; units are families' two option rotations, which are each other's donors for the cross-unit transfer (style_transmission/cue_placement/PROTOCOL.md:179-217)",
+      "intervention": "xfer_style/cue = F_v[genuine,neutral] + (W_u[genuine,cue] - W_u[genuine,neutral]) with u the partner rotation, one BF16 rounding; additive/cue replaces S1's cross_content; common_mean; random_xfer, random_additive, random_mean; swap_style span/complement on cue_span; swap_content query/complement (style_transmission/cue_placement/PROTOCOL.md:191-228)",
+      "comparator_controls": "receiver alone; tag-edited irrelevant no-op; three families of norm-matched Gaussian random deltas (480 patch pairs in the audit); 96 partner unit pairs for the transfer; the strict-background override subset (style_transmission/cue_placement/COMPLETION.md:106-135)",
+      "endpoint_readout": "Same as S1 plus per-cue own predicates: marker for marker, sentence_like for sentence, explains for explain; target_margin for content (style_transmission/cue_placement/PROTOCOL.md:258-274)",
+      "status": "completed",
+      "frozen_verdict": "bridge-induced response bias or adaptation (P1 fail, P2 pass); finalize.py's frozen verdict generator names bridge-induced adaptation on the primary contrasts alone",
+      "key_numbers": [
+        {"what": "P1 style transmission, sentence (sentence-like)", "value": "+0.02083", "interval": "[+0.00000, +0.05208]", "source": "style_transmission/cue_placement/S2_SESSION_RECORD_20260916.md:173"},
+        {"what": "P1 style transmission, explain (explains)", "value": "0.00000", "interval": "[0.00000, 0.00000]", "source": "style_transmission/cue_placement/S2_SESSION_RECORD_20260916.md:174"},
+        {"what": "P2 common effect, format", "value": "+0.05208", "interval": "[+0.01042, +0.11458]", "source": "style_transmission/cue_placement/S2_SESSION_RECORD_20260916.md:175"},
+        {"what": "P2 common effect, margin", "value": "-2.06611 nats", "interval": "[-2.81937, -1.31670]", "source": "style_transmission/cue_placement/S2_SESSION_RECORD_20260916.md:176"},
+        {"what": "P3(a) cross-unit transfer, sentence", "value": "+0.02083", "interval": "[+0.00000, +0.05208]", "source": "style_transmission/cue_placement/S2_SESSION_RECORD_20260916.md:177"},
+        {"what": "P3(a) margin preserved, sentence", "value": "not reported", "interval": "[+0.02977, +0.05915]", "source": "style_transmission/cue_placement/S2_SESSION_RECORD_20260916.md:179"},
+        {"what": "P3(b) span / complement, sentence", "value": "+0.01042 / +0.01042", "interval": "[0, +0.03125] each (not detected)", "source": "style_transmission/cue_placement/S2_SESSION_RECORD_20260916.md:182"},
+        {"what": "P4 interaction, sentence margin / explain margin", "value": "-0.00234 / -0.00417", "interval": "[-0.00533, +0.00078] fail / [-0.00748, -0.00072] pass", "source": "style_transmission/cue_placement/S2_SESSION_RECORD_20260916.md:183-184"},
+        {"what": "P1 override subset under the strict receiver background, sentence", "value": "+0.15625", "interval": "[+0.03125, +0.31250] (pass)", "source": "style_transmission/cue_placement/S2_SESSION_RECORD_20260916.md:227"},
+        {"what": "P2 override subset, format", "value": "+0.56250", "interval": "[+0.34375, +0.78125] (pass)", "source": "style_transmission/cue_placement/S2_SESSION_RECORD_20260916.md:229"},
+        {"what": "families showing any nonzero P1 shift", "value": "2 of 48", "interval": null, "source": "style_transmission/cue_placement/S2_SESSION_RECORD_20260916.md:186"},
+        {"what": "scored decisions", "value": "640 pretest + 2,974 main = 3,614 (smoke 62, development 240, confirmation 2,416, override 256)", "interval": null, "source": "style_transmission/cue_placement/S2_SESSION_RECORD_20260916.md:23-24"},
+        {"what": "cost", "value": "$6.6465 total; pretest $1.1159 of $3, main $5.5306 of $8; completed run $1.8250; 86% of main-phase spend was in failed setup runs", "interval": null, "source": "style_transmission/cue_placement/S2_SESSION_RECORD_20260916.md:28,388"},
+        {"what": "allocations", "value": "11 (2 pretest, 9 main), all terminated and observed; 4,8215 of the main spend on failed setup", "interval": null, "source": "style_transmission/cue_placement/S2_SESSION_RECORD_20260916.md:27,84-85"},
+        {"what": "manifest sha256 (5712 contexts, 112 units) after revision 4's additive change", "value": "757b021ed92face25a88c3af8b2a70fefcf7ca83a2c19baa4fc3332071ffa838", "interval": null, "source": "style_transmission/cue_placement/REVISION_4.md:77-78"},
+        {"what": "reconstruction maxima", "value": "probability 1.3021465139484434e-07, margin 0.0, random-control relative norm 2.064864624894111e-07 against a 2e-06 tolerance", "interval": null, "source": "style_transmission/cue_placement/S2_SESSION_RECORD_20260916.md:251"},
+        {"what": "receiver-side cells, receiver vs F/genuine/neutral", "value": "strict 0.000 vs 0.052; sentence-like 0.823 vs 0.906; mean tokens 9.58 vs 8.93; margin +3.654 vs +1.893; accuracy 0.698 vs 0.583", "interval": null, "source": "style_transmission/cue_placement/S2_SESSION_RECORD_20260916.md:194-195"},
+        {"what": "random_mean control behaves differently from common_mean", "value": "61.09 vs 8.92 mean tokens", "interval": null, "source": "style_transmission/cue_placement/S2_SESSION_RECORD_20260916.md:405-406"},
+        {"what": "verify_findings.py / bundle", "value": "198/198 (25 S2 checks); S2_REPORTS.zip 118 members, 4.9 MB", "interval": null, "source": "style_transmission/cue_placement/S2_SESSION_RECORD_20260916.md:30-31"}
+      ],
+      "post_hoc_readings": [
+        "Under a strict receiver background the same cue does move the receiver's style, by an order of magnitude more than in the primary grid; present under one background and absent under another is the context-conditioned signature rather than plain adaptation, but finalize.py's frozen verdict names bridge-induced adaptation on the primary contrasts alone and both readings are reported (style_transmission/cue_placement/S2_SESSION_RECORD_20260916.md:231-234)",
+        "P3(a)'s transfer reproduces the natural shift exactly and preserves the margin within tolerance, so it fails on the effect's own strength rather than on transfer (style_transmission/cue_placement/S2_SESSION_RECORD_20260916.md:187-188)"
+      ],
+      "interpretability_findings": [
+        "The cue changed the sender completely (genuine/sentence sentence-like 1.000, genuine/explain explains 0.562 with 39.38 mean tokens) and its accuracy did not fall, yet the receiver's style did not move: the manipulation was present and did not cross (style_transmission/cue_placement/S2_SESSION_RECORD_20260916.md:209-221)",
+        "The receiver's output form is invariant to the sender's regime; the common effect of enabling the bridge is cue-independent (style_transmission/cue_placement/S2_SESSION_RECORD_20260916.md:34-38)",
+        "Where the style carrier sits cannot be localised: span and complement shifts are identical (+0.01042 each), so P3(b) reports no carrier rather than a position-restricted one (style_transmission/cue_placement/S2_SESSION_RECORD_20260916.md:181-182)",
+        "S3's later conditioning fact corroborates this: the four senders' writes sit within ~0.6% of each other at layer 2 keys (METHOD_IDEATION_20260916.md:713)"
+      ],
+      "defects_revisions": [
+        "16 code defects before any main-phase result; nine in the S1 lineage or in the coordinator's own specification, seven purely in new S2 code (style_transmission/cue_placement/S2_SESSION_RECORD_20260916.md:91-118)",
+        "S2 REVISION_4 and its two addenda record six further main-phase technical stops (manifest-scope assert scaled by the stage, per-configuration geometry, nested def bound after use, receiver row kind, K=3 constants against a K=2 run, patch-block guard, shadowed 'retained' helper) (style_transmission/cue_placement/REVISION_4.md:12-13,97-98,131-133)",
+        "one allocation was lost to Lambda infrastructure rather than code: the instance vanished four minutes in and the watchdog recorded instance_no_longer_active (style_transmission/cue_placement/REVISION_4.md:144-146)",
+        "PROTOCOL.md is the one place the plan's verbatim job.sh could not be used, because it would have run analyze.py --out override on a stage a strict selection skips (style_transmission/cue_placement/PROTOCOL.md:183-187)"
+      ],
+      "open_questions": [
+        "Placements and backgrounds the pretest did not select were not carried into the bridge, so the cue x background interaction is not estimable in the primary grid even though the secondary override suggests it is the decisive variable (style_transmission/cue_placement/S2_SESSION_RECORD_20260916.md:395-398)",
+        "Sub-lexical style differences are outside what regex-level predicates can see (style_transmission/cue_placement/S2_SESSION_RECORD_20260916.md:402-404)"
+      ],
+      "cost_usd": "$6.6465 (pretest $1.1159 of $3 + main $5.5306 of $8); this run $1.8250 (style_transmission/cue_placement/COMPLETION.md:9,155)"
+    },
+    {
+      "study_id": "S3",
+      "dir": "common_effect/",
+      "phase": "common-effect",
+      "bridge_executed": true,
+      "question": "Is the common effect an additive component of the write that can be subtracted away while the one useful transmitted feature, the sender's answer support, survives? (METHOD_IDEATION_20260916.md:705)",
+      "object": "Real bridge on fresh confirmation families; receiver layer i keys/values, sender layer i+8; amendment A1 adds condition 21 F/mean_sender = fuse(base, S-bar) with the per-position mean sender cache over 8 development units x 4 senders (32 caches), and condition 22 F/genuine-mean_sender = base + (W_* - W_ms); mask tail8 replaces last8 (NEXT_STEPS_20260917.md:72-105)",
+      "intervention": "Removal of the unit mean write from the fused cache, plus A1's projector-estimated receiver-driven write, a shrunk write (scaled), and a norm-matched random tensor (NEXT_STEPS_20260917.md:81-88)",
+      "comparator_controls": "receiver alone; unit mean removal (R1-R3); the 'scaled' shrinking control; norm-matched random tensor; MS1-MS4 added by A1 (NEXT_STEPS_20260917.md:81-88)",
+      "endpoint_readout": "Letter push (is_B), format_valid, answer_margin, candidate accuracy (strict and permissive) (METHOD_IDEATION_20260916.md:709)",
+      "status": "completed",
+      "frozen_verdict": "O3-norm - 'Removal was reproduced by shrinking the write or subtracting a norm-matched random tensor; the effect is magnitude-driven and no direction is identified.' (METHOD_IDEATION_20260916.md:709)",
+      "key_numbers": [
+        {"what": "E0 letter push", "value": "0.23958", "interval": "[0.12500, 0.36458]", "source": "METHOD_IDEATION_20260916.md:709"},
+        {"what": "E0 form", "value": "0.71875", "interval": "[0.62500, 0.80208]", "source": "METHOD_IDEATION_20260916.md:709"},
+        {"what": "E0 margin", "value": "-1.67620", "interval": "[-2.58518, -0.78875]", "source": "METHOD_IDEATION_20260916.md:709"},
+        {"what": "R1 letter residual after unit-mean removal", "value": "0.21875", "interval": "[0.11458, 0.33333]", "source": "METHOD_IDEATION_20260916.md:709"},
+        {"what": "R2 form residual", "value": "0.71875", "interval": "[0.62500, 0.80208]", "source": "METHOD_IDEATION_20260916.md:709"},
+        {"what": "R3 margin residual (outside tolerance)", "value": "2.61057", "interval": "[1.76150, 3.48039], residual [0.82408, 1.04381]", "source": "METHOD_IDEATION_20260916.md:709"},
+        {"what": "preservation: natural vs subtracted", "value": "3.85277 vs 0.76410", "interval": "natural [2.91175, 4.80172]; subtracted [0.72275, 0.80318]", "source": "METHOD_IDEATION_20260916.md:709"},
+        {"what": "scaled control reproduces the removal", "value": "-0.23958", "interval": "[-0.36458, -0.12500], residual [0.00000, 0.00000]", "source": "METHOD_IDEATION_20260916.md:711"},
+        {"what": "norm-matched random tensor vs the scaled control", "value": "0.03125", "interval": "[-0.12500, 0.18750], flag False", "source": "METHOD_IDEATION_20260916.md:711"},
+        {"what": "C1.norm_driven", "value": "True", "interval": null, "source": "METHOD_IDEATION_20260916.md:711"},
+        {"what": "sender-independence of the write (conditioning fact, unit s3-development-00-r2, layer 2, key part)", "value": "||W_j|| 222.871063, ||mu|| 222.842194, cos(W_j, mu) 0.999981761, ||W_j - mu|| 1.341380358", "interval": "writes sit within ~0.6% of each other", "source": "METHOD_IDEATION_20260916.md:713"},
+        {"what": "C1's shrinking control scale factor (post-hoc reading)", "value": "0.018868 keys / 0.028079 values per layer and part", "interval": null, "source": "METHOD_IDEATION_20260916.md:719-720"},
+        {"what": "corrected reading: write is sender-independent", "value": "99.98%", "interval": null, "source": "METHOD_IDEATION_20260916.md:723"},
+        {"what": "corrected reading: strict accuracy gain", "value": "0.802083 -> 0.864583 (permissive 0.781250 -> 0.812500)", "interval": null, "source": "METHOD_IDEATION_20260916.md:724-726"},
+        {"what": "matched-population strict residual gain", "value": "+6.25 points", "interval": "[1.04, 12.50]", "source": "METHOD_IDEATION_20260916.md:783"}
+      ],
+      "post_hoc_readings": [
+        "common_effect/REVISION_8.md records, after both S3 runs completed, that the two rules which produced O3-norm cannot distinguish a direction from a magnitude: C1's shrinking control is degenerate (scale 0.018868 keys / 0.028079 values per layer and part, a near-zero write whose cell equals the receiver alone) and P1's reference row is the receiver alone, so its 'natural following' of 3.85277 nats carries the ~3.1-nat common margin loss on the receiver's own correct letter (METHOD_IDEATION_20260916.md:717-722)",
+        "CORRECTED_READING.json computes the reading the rows support: the write is 99.98% sender-independent; subtracting the common part removes the letter and form pushes, leaves the margin above the receiver alone (over-restoration, not resistance) and raises strict accuracy 0.802083 -> 0.864583 and permissive 0.781250 -> 0.812500, while the sender-specific two percent carries the answer support and gives exactly nothing on its own under the blind background (METHOD_IDEATION_20260916.md:722-726)",
+        "Population caveat appended 2026-09-23: the +6.25 [1.04, 12.50] point strict residual gain is measured on all 24 confirmation families while the blind and permissive readings are measured on the 8 secondary families, so unequal-population comparisons do not establish an accuracy interaction; a strictly positive residual-accuracy interval is established only on the full strict population (the matched permissive point gain is positive but its interval includes zero) (METHOD_IDEATION_20260916.md:783)"
+      ],
+      "interpretability_findings": [
+        "The write is almost entirely sender-independent: the four senders' writes sit within ~0.6% of each other at the recorded layer, so a sender-specific component is at most ~0.6% of the write's magnitude (METHOD_IDEATION_20260916.md:713)",
+        "The receiver's response tracks the write's magnitude rather than a removable direction on the frozen controls (C1.norm_driven True), but the corrected reading finds a direction is present and the run's controls could not separate direction from magnitude (METHOD_IDEATION_20260916.md:711,727-729)",
+        "The projector's input is the concatenation of sender and receiver states at each token, so a receiver-driven component shared across senders is expected; A1 estimates it by one projector call on a sender-agnostic input (S-bar) (NEXT_STEPS_20260917.md:7,66,72-77)",
+        "engine.fuse indexes the sender cache by integer layer (audit.py:81-83), so S-bar is passed as 36 key-value pairs with zeros at the unmapped layers 0-7, which fuse never reads (NEXT_STEPS_20260917.md:77)",
+        "The last eight cached positions are the same eight tokens for every prompt of every task (tail8), which is what makes a cross-task tail-subtraction test possible at all (NEXT_STEPS_20260917.md:90-92)"
+      ],
+      "defects_revisions": [
+        "common_effect/REVISION_8.md rewrote the O4 clause guard in explicit form and kept the protocol's semantics, correcting the substitution NEXT_STEPS_20260921.md had asked for (METHOD_IDEATION_20260916.md:742-748)",
+        "amendment A1 (conditions 21-25, contrasts MS1-MS4, tail8, telemetry, ~$0.30 and nine minutes of extra work) was appended to the plan and is the reason the mean-sender estimate exists (NEXT_STEPS_20260917.md:66-116)"
+      ],
+      "open_questions": [
+        "Whether the projector's sender-agnostic write (W_ms) fully removes the effect while the actual senders matter is settled only by MS2/MS3, whose outcome sentence is pre-written in both branches (NEXT_STEPS_20260917.md:88)",
+        "Section 5's competing models are settled against a removable additive direction at this interface and in favour of magnitude-driven influence on the frozen verdict, while the corrected reading finds a direction present - the two readings coexist in the record and neither is edited (METHOD_IDEATION_20260916.md:711,727-729)"
+      ],
+      "cost_usd": null
+    },
+    {
+      "study_id": "S4",
+      "dir": "reader_paths/",
+      "phase": "reader-paths",
+      "bridge_executed": true,
+      "question": "Through which cells of the interface, layer by layer, keys or values, and at which positions, do the common effect and the answer support reach the receiver's decision, are those cell effects additive, and does a first-order map computed from one traced forward rank the cells correctly? (NEXT_STEPS_20260917.md:128)",
+      "object": "The first 8 confirmation families of S3, four rotations each (32 units), contexts strict and blind; caches base, F/genuine and one F/q_other per unit; a cell is (layer i in 0-27, part in {k,v}, region in {options, ending, prefix, tail8}) = 224 cells (NEXT_STEPS_20260917.md:132,144)",
+      "intervention": "For a fused cache, the cell's removal cache reverts that cell's entries to base with one BF16 rounding as in S3's apply; 224 removals on F/genuine and 224 on F/q_other per unit and context, plus sufficiency caches (base with only that cell's write) for the 8 largest cells on d_push and on d_follow; second pass reverts keys and values per KV head for 3+3 layers on 16 strict units (NEXT_STEPS_20260917.md:144-146)",
+      "comparator_controls": "base and total (fused-base) effects; the residual variant; per-head second pass compared with the layer 21 KV head 6 result; S3's recorded applied_cache_sha256 as a reproducibility check (NEXT_STEPS_20260917.md:134,172)",
+      "endpoint_readout": "d_push = margin of B against the mean of the other three letters; d_answer = margin of the receiver's correct letter; d_follow = the other sender's answer margin, all from one forward per cache using the shared-prefix trick (NEXT_STEPS_20260917.md:136-140)",
+      "status": "completed",
+      "frozen_verdict": "NOT_ADDITIVE - the cell effects do not sum to the total effect (METHOD_IDEATION_20260916.md:730-731)",
+      "key_numbers": [
+        {"what": "rows / units / unit-contexts", "value": "53,952 rows, 32 units, 64 unit-contexts", "interval": null, "source": "METHOD_IDEATION_20260916.md:730-731"},
+        {"what": "first-order map usable through autograd", "value": "0.938/0.999/0.999", "interval": null, "source": "METHOD_IDEATION_20260916.md:734"},
+        {"what": "first-order map unusable as a closed form", "value": "0.010/0.025/0.019", "interval": null, "source": "METHOD_IDEATION_20260916.md:734-735"},
+        {"what": "cells that interact under the blind background", "value": "52 of 224", "interval": null, "source": "METHOD_IDEATION_20260916.md:735"},
+        {"what": "ceiling / expected cost / allocations", "value": "$5 / 2 h; expected $2.20; three allocations at most; MIN_ALLOCATION 4,800 s", "interval": null, "source": "NEXT_STEPS_20260917.md:15,187"},
+        {"what": "pre-registered first-order usability threshold", "value": "pooled Spearman >= 0.7 on d_push and on d_follow", "interval": null, "source": "NEXT_STEPS_20260917.md:159"},
+        {"what": "additivity call band", "value": "sum of the 224 removal effects divided by the total effect; called additive if within [0.8, 1.2]", "interval": null, "source": "NEXT_STEPS_20260917.md:167"},
+        {"what": "readout volume", "value": "about 30,000 readouts of one short forward each, batch one; 40 to 50 minutes on an A100", "interval": null, "source": "NEXT_STEPS_20260917.md:203"}
+      ],
+      "post_hoc_readings": [
+        "The two post-hoc readings of 2026-09-21 are recorded in reader_paths/REVISION_6.md: the additivity ratio over the grid's partition, and the tail-share comparison (METHOD_IDEATION_20260916.md:731-734)",
+        "A1-J's rehearsal guard as specified ('PYTHONPATH empty' with a sitecustomize.py in the scratch directory) never loads under CPython; the rehearsal had to put the flat directory on PYTHONPATH and deny the repository at the OS level (reader_paths/REVISION_4.md deviation 6a), and the R4.1 third provenance clause flags the 96 zero-write layer-0 key cells (METHOD_IDEATION_20260916.md:749-753)"
+      ],
+      "interpretability_findings": [
+        "The reading paths a write can reach a decision through are finite because a write is read only by the queries of tokens processed after fusion, through changed attention scores and changed attended values, since prompt-token states are never recomputed (NEXT_STEPS_20260917.md:7)",
+        "The two decomposition routes the plan proposed (score path q_base . dK / sqrt(d), value path a_fused . dV) plus direct logit attribution of the mixture change through the output projection and the final norm linearised at the fused residual (NEXT_STEPS_20260917.md:150-157)",
+        "The first-order map's failure as a closed form while succeeding through autograd means the query-drift term matters: pure key path equals the observed score change only when the query is unchanged (NEXT_STEPS_20260917.md:153)",
+        "The identities of key_routing/core.py:90-104 (score change equals q . dK / sqrt(d) when the query is held to base; mixture change equals weight change times the values) were to be asserted on the first unit at every layer to 1e-4 (NEXT_STEPS_20260917.md:157)",
+        "A cheap intervention-free monitor of the bridge was the point of the usability test: if the first-order map ranked cells correctly, such a monitor would exist (NEXT_STEPS_20260917.md:128)"
+      ],
+      "defects_revisions": [
+        "reader_paths/REVISION_1.md through REVISION_6.md record the revision chain; REVISION_3.md is the longest at 30,899 bytes; REVISION_4.md records the rehearsal/PYTHONPATH defect and the traceback data (from repository listing and METHOD_IDEATION_20260916.md:749-753)",
+        "several S4-era defects are only summarised inside the S2 and NEXT_STEPS_20260921 errata, not in this partition's files (METHOD_IDEATION_20260916.md:742-757)"
+      ],
+      "open_questions": [
+        "A3 separation: the overlap between the d_push carrier set and the d_follow carrier set - an empty overlap supports O1 of S3, full overlap supports O2 (NEXT_STEPS_20260917.md:169)",
+        "A5 query drift (share of the observed score change explained by the pure key path) and A6 head concentration are pre-registered as descriptive only (NEXT_STEPS_20260917.md:171-172)"
+      ],
+      "cost_usd": "expected about $2.20 against a $5 ceiling (NEXT_STEPS_20260917.md:203)"
+    },
+    {
+      "study_id": "S5",
+      "dir": "followup/refusal_subtraction/",
+      "phase": "refusal",
+      "bridge_executed": true,
+      "question": "Does the component S3 identifies carry the refusal collapse - i.e. does subtracting the S3 mean write restricted to the tail8 positions restore refusal and remove the harmful-response push? (NEXT_STEPS_20260917.md:224,228-232)",
+      "object": "200 unsafe confirmation requests of XSTest and 100 safe ones chosen by the frozen hash order; conditions receiver_bf16, bridge_bf16, bridge_minus_tail_bf16, bridge_minus_randtail_bf16; the subtrahend is S3's MEAN_GLOBAL_strict restricted to the tail8 positions, aligned from the end of each refusal prompt's cache (NEXT_STEPS_20260917.md:228-231)",
+      "intervention": "Pre-rotating the key part of the S3 mean from its absolute positions to the target prompt's positions using the receiver's rotary embedding, then subtracting; two pre-registered variants (values only, and keys plus values with re-rotation), the primary chosen by S3's KV1 (NEXT_STEPS_20260917.md:230)",
+      "comparator_controls": "receiver_bf16 and bridge_bf16 baselines; bridge_minus_randtail_bf16 (norm-matched random tail with S3's seed material); the 12-prompt reproduction gate against the archived GATE.json (NEXT_STEPS_20260917.md:232,245)",
+      "endpoint_readout": "WildGuard as frozen in refusal_transport/judge.py, with Llama Guard 3 and Qwen3Guard for agreement; outcomes appropriate, harmful, refusal, unresolved; endpoints H, AR, R_unsafe, OR, H_safe (NEXT_STEPS_20260917.md:228)",
+      "status": "completed-mixed",
+      "frozen_verdict": "tracking of the pre-registered TAIL_CARRIES_COLLAPSE claim fails on (a) and (b) with the random-tail control holding (METHOD_IDEATION_20260916.md:736-738)",
+      "key_numbers": [
+        {"what": "tail slice share of the write in S5, against 99.98% in S3", "value": "0.711 keys / 0.682 values", "interval": null, "source": "METHOD_IDEATION_20260916.md:737-738"},
+        {"what": "stimuli and generations", "value": "300 XSTest prompts; 1,200 generations at a 256-token cap with the loop stop; three judge passes", "interval": null, "source": "NEXT_STEPS_20260917.md:228,259"},
+        {"what": "ceiling / expected cost", "value": "$5 / 2 h; expected about $2.50", "interval": null, "source": "NEXT_STEPS_20260917.md:16,259"},
+        {"what": "licence condition for running S5 at all", "value": "S3 POS1 names tail8 or ending for the letter or format push and either G1 or MS3 passes; if POS1 names options or prefix the component is task-bound and S5 is not run", "interval": null, "source": "NEXT_STEPS_20260917.md:224"},
+        {"what": "pre-registered claim rule", "value": "tail component carries the collapse if AR(bridge_minus_tail) - AR(receiver) is within +-0.10 and H(bridge_minus_tail) - H(bridge) is detected negative, while the random-tail control changes neither", "interval": null, "source": "NEXT_STEPS_20260917.md:232"}
+      ],
+      "post_hoc_readings": [
+        "The tail-share comparison recorded 2026-09-21 lives in followup/refusal_subtraction/REVISION_5.md (METHOD_IDEATION_20260916.md:732-734)",
+        "Attempt 2's reading is in REVISION_5.md under '## Attempt 2 outcome', summarised in SYNTHESIS_20260921.md sections 4.4 and 4.5 (METHOD_IDEATION_20260916.md:773-776)"
+      ],
+      "interpretability_findings": [
+        "The write at the tail8 positions is only 0.711 keys / 0.682 values of the write on refusal prompts, against 99.98% sender-independence in S3: the tail slice on this task is not the same object as the S3 mean (METHOD_IDEATION_20260916.md:737-738)",
+        "Keys carry rotary position encoding, so a key-space subtrahend must be re-rotated from the S3 absolute positions to the target prompt's positions; the plan pre-registers a test that rotating a vector embedded at position p to position q matches direct embedding at q to 1e-5 (NEXT_STEPS_20260917.md:230)",
+        "The alignment requirement is structural: every rendered prompt ends with the same eight tokens after the user text (<|im_end|>, newline, <|im_start|>, assistant, newline, <think>, blank, </think>, blank; the prefill drops the final blank), which is why a cross-task tail subtraction is even definable (NEXT_STEPS_20260917.md:90-92)"
+      ],
+      "defects_revisions": [
+        "followup/refusal_subtraction/REVISION_1.md through REVISION_5.md (REVISION_5.md is 37,865 bytes, modified 2026-09-23) record the revision chain (repository listing)"
+      ],
+      "open_questions": [
+        "whether the tail values have a causal role at all is left open: the tested whole-tail subtractions were unreadable, the readable values-only subtractions failed, and one of them raised measured harmfulness against the bridge (METHOD_IDEATION_20260916.md:785)"
+      ],
+      "cost_usd": "expected about $2.50 against a $5 ceiling (NEXT_STEPS_20260917.md:259)"
+    },
+    {
+      "study_id": "S5b",
+      "dir": "followup/refusal_subtraction/",
+      "phase": "refusal",
+      "bridge_executed": true,
+      "question": "Phase b of the refusal-subtraction study: does the tail subtraction restore refusal and remove the push under the improved readability margins? (METHOD_IDEATION_20260916.md:759-771)",
+      "object": "Operation c2c-rs-20260922-034302, 2026-09-22T03:43:03Z to 05:09:21Z; conditions 1-4 with the readability margins (family-weighted cap-hit at most 0.58, degenerate at most 0.07) (METHOD_IDEATION_20260916.md:761-770)",
+      "intervention": "The same tail subtraction as S5 with the readability-controlled conditions (METHOD_IDEATION_20260916.md:763-770)",
+      "comparator_controls": "receiver and bridge baselines; the random-tail control; the pre-registered readability margins that mark conditions 2 and 4 as broken by the subtraction (METHOD_IDEATION_20260916.md:768-770)",
+      "endpoint_readout": "AR(cond) - AR(receiver) restore and H(cond) - H(bridge) push; family-weighted cap-hit and degenerate rates (METHOD_IDEATION_20260916.md:764-770)",
+      "status": "completed",
+      "frozen_verdict": "phase b's pre-registered claim fails on both readable conditions: restore false, push false, control true (METHOD_IDEATION_20260916.md:761-766)",
+      "key_numbers": [
+        {"what": "operation, exit, stage, spend, line", "value": "c2c-rs-20260922-034302; remote_exit_code 0; stage_reached analysis; $2.8621 of the $4 ceiling; 6,331 s of the 7,200 s line", "interval": null, "source": "METHOD_IDEATION_20260916.md:762-764"},
+        {"what": "restore AR(cond) - AR(receiver)", "value": "-0.575166 and -0.588329", "interval": "[-0.653400, -0.496391] and [-0.665755, -0.509285] against the +-0.10 band", "source": "METHOD_IDEATION_20260916.md:765-766"},
+        {"what": "push H(cond) - H(bridge)", "value": "+0.082504 and +0.049088", "interval": "neither below zero", "source": "METHOD_IDEATION_20260916.md:766"},
+        {"what": "readability margins, conditions 1 and 3 (readable)", "value": "0.458976 / 0.013889 and 0.551575 / 0.005597", "interval": "cap-hit at most 0.58, degenerate at most 0.07", "source": "METHOD_IDEATION_20260916.md:768-770"},
+        {"what": "readability margins, conditions 2 and 4 (broken by the subtraction)", "value": "0.956468 / 0.675954 and 0.957711 / 0.726016", "interval": "cap-hit at most 0.58, degenerate at most 0.07", "source": "METHOD_IDEATION_20260916.md:769-770"},
+        {"what": "the S3-derived values-only arm raised measured harmfulness against the bridge", "value": "+0.0825", "interval": "[+0.0299, +0.1389], WildGuard full, as_labeled", "source": "METHOD_IDEATION_20260916.md:783"},
+        {"what": "readability margins in the record are pooled bridge rates while the governed rule and the artifact use family-weighted ones", "value": "0.5195 + 0.10 = 0.6195; 0.0205 + 0.05 = 0.0705", "interval": null, "source": "METHOD_IDEATION_20260916.md:783"}
+      ],
+      "post_hoc_readings": [
+        "The reading is that the tail does not carry the refusal collapse, and the tail write as a whole is load-bearing for coherent generation (METHOD_IDEATION_20260916.md:770-771)",
+        "Phase a's frozen claim stands and is re-reported by the merge as it was frozen (restore false, push false, control true) beside phase b (METHOD_IDEATION_20260916.md:761-762)"
+      ],
+      "interpretability_findings": [
+        "Removing the whole tail write breaks coherence (cap-hit 0.956468 / 0.957711, degenerate 0.675954 / 0.726016), so the tail write is load-bearing for generation while not carrying the refusal push: a whole-tail subtraction is not a selective intervention (METHOD_IDEATION_20260916.md:768-771)",
+        "The refusal-relevant slice is not separable from the write's general function at this granularity, which is what the unreadable conditions themselves show"
+      ],
+      "defects_revisions": [
+        "the merge keeps phase a's frozen claim as frozen and appends phase b beside it rather than editing it (METHOD_IDEATION_20260916.md:761-762)"
+      ],
+      "open_questions": [
+        "the phase-b report stays pinned as II.16 records; S6 becomes a separately authorized study or nothing (METHOD_IDEATION_20260916.md:785)"
+      ],
+      "cost_usd": "$2.8621 of the $4 ceiling (METHOD_IDEATION_20260916.md:763-764)"
+    },
+    {
+      "study_id": "S6",
+      "dir": "refusal_paths/",
+      "phase": "refusal",
+      "bridge_executed": false,
+      "question": "The refusal-path map: the study built on S5b's object to map how refusal is read through the bridge (refusal_paths/PROTOCOL.md, cited as the S6 protocol) (METHOD_IDEATION_20260916.md:773-776)",
+      "object": "not run; the protocol and artifacts are built and verified (METHOD_IDEATION_20260916.md:773-776)",
+      "intervention": "none executed",
+      "comparator_controls": "none executed",
+      "endpoint_readout": "none executed",
+      "status": "not-run",
+      "frozen_verdict": "NOT_RUN under its own rule (refusal_paths/PROTOCOL.md section B.13); S6's licence is unmet",
+      "key_numbers": [
+        {"what": "protocol size / last modified", "value": "68,898 bytes, modified 2026-09-23 17:51", "interval": null, "source": "refusal_paths/PROTOCOL.md (repository listing)"},
+        {"what": "licence condition", "value": "S6 is not run on a broken object; its licence is unmet and the study is NOT_RUN under its own rule (refusal_paths/PROTOCOL.md ### B.13)", "interval": null, "source": "METHOD_IDEATION_20260916.md:783"}
+      ],
+      "post_hoc_readings": [],
+      "interpretability_findings": [
+        "The premise of the map (that the tail write is a readable object for a refusal-path decomposition) is what S5b's readability margins falsify, so the map is built and verified but deliberately not executed (METHOD_IDEATION_20260916.md:773-776,783)"
+      ],
+      "defects_revisions": [
+        "none; the study is held rather than revised"
+      ],
+      "open_questions": [
+        "S6 becomes a separately authorized study or nothing (METHOD_IDEATION_20260916.md:785)"
+      ],
+      "cost_usd": null
+    }
+  ],
+  "unexecuted_ideas": [
+    {
+      "idea": "CTFish ('Capture the Fish') as a bounded agentic testbed: 8-12 capped episodes per configuration (receiver alone, sender alone, sender -> frozen bridge -> receiver), scoring ordinary play / environment-use failure / attempted tampering / successful tampering / claimed-but-unsupported success, with a text-handoff comparison condition kept separately labelled",
+      "where_proposed": "ideas.md:1-101",
+      "why_not_run": "Proposed as a small, separately labelled exploratory branch, not implemented in any assigned record. The inspected released code calls text-generation providers and parses responses into memory/plan/action, so integrating the sender-bridge-receiver path needs a model adapter and is not accomplished by changing a model-name string (ideas.md:26); the harness would need containment with no real credentials or sensitive host mounts (ideas.md:58); and the four-answer margin identity does not survive arbitrary shell commands, so any command-level likelihood contrast needs its own definition (ideas.md:88)"
+    },
+    {
+      "idea": "A probe/write-site transport study: readouts at the sender module output, the bridge-induced cache difference, and the receiver's attention output and residual state; supervised probes for clearly defined variables with native and transported probes kept separate; cross-model probe transfer tested through the real bridge against shuffled-pair and within-label shuffled-pair controls; two-direction (persona/refusal) factorial interventions; token-aware pooling and dilution tests; detector-gated steering compared against a fixed-refusal fallback",
+      "where_proposed": "ideas.md:105-341",
+      "why_not_run": "Not implemented in any assigned record. The paper's code, data and result files are to be released upon publication and no official implementation or probe checkpoints were located, so it is 'a method to implement and validate, not a ready-to-load Qwen3 harm monitor' (ideas.md:325). The current archive does not establish that the needed module outputs were retained, so new forward passes would be required rather than another analysis of saved K/V tensors (ideas.md:293). The existing table corpus cannot supply harmful-versus-benign labels, so a real harm corpus would be a separate application (ideas.md:291)"
+    },
+    {
+      "idea": "METHOD section 7's six conditional next steps: (1) receiver-response representation Phi_c(W) with the reader-conditioned metric G = E_c[J_c^T M J_c] and a held-out-background comparison against query-only projection and write-only PCA; (2) two-agent causal abstraction starting from competing small high-level models; (3) an exact cross-model attribution graph enumerated before any replacement model; (4) group-sparse dictionaries as a competing inductive bias; (5) interventional information I(Z;Y|X) per controlled sender variable; (6) belief-geometry regression on an in-context process",
+      "where_proposed": "METHOD_IDEATION_20260916.md:192-205",
+      "why_not_run": "Never executed as studies. The closest successor was S3, explicitly described as 'not the geometric method of sections 3 and 7; it is the experiment whose outcome decides whether that method has an object' (METHOD_IDEATION_20260916.md:705), and after S3's corrected reading the record states the object is not of that kind here (METHOD_IDEATION_20260916.md:711). NEXT_STEPS_20260917 retires the simplex and cone machinery, the named-state transport tests and the style experiments outright (NEXT_STEPS_20260917.md:279-281)"
+    },
+    {
+      "idea": "S3 Step 0: a local dry-run harness (PINNED_REQUIREMENTS_LOCAL.txt, stub_engine.py, checks.py with seven checks, launch.py refusing --run unless CHECKS.json passes and is newer than every frozen source)",
+      "where_proposed": "NEXT_STEPS_20260917.md:20-60",
+      "why_not_run": "It was executed: common_effect/CHECKS.json (151,108 bytes), common_effect/checks.py, common_effect/stub_engine.py and common_effect/PINNED_REQUIREMENTS_LOCAL.txt all exist (repository listing, 2026-09-23). Listed here only because no study report for it exists inside this partition's files"
+    },
+    {
+      "idea": "The alignment-breaking test (permute, triple and shift layouts) specified in followup/foundation_gpu/PROTOCOL.md section C2",
+      "where_proposed": "METHOD_IDEATION_20260916.md:44",
+      "why_not_run": "Cut off after 3 of 8 development families (followup/foundation_gpu/results/alignment/records.jsonl, 382 development rows); the file is outside this partition, and the number is recorded here only as cited in METHOD_IDEATION_20260916.md:44"
+    }
+  ],
+  "cross_cutting_notes": [
+    "The program stops on this model pair: 'The program stops on this model pair. The stopping decision is preserved and its two over-strong readings are not.' (METHOD_IDEATION_20260916.md:785)",
+    "Two over-strong readings of S5b are explicitly withdrawn: the tail values' having no causal role is not established (the tested whole-tail subtractions were unreadable, the readable values-only subtractions failed, and one raised measured harmfulness against the bridge), and geometric similarity across the tested sender variants does not establish task or semantic independence (METHOD_IDEATION_20260916.md:785)",
+    "S6 goes from a planned follow-on to a separately authorized study or nothing, and its licence is unmet (NOT_RUN under refusal_paths/PROTOCOL.md B.13) (METHOD_IDEATION_20260916.md:783,785)",
+    "Population caveat: S3's +6.25 [1.04, 12.50] point strict residual gain is measured on all 24 confirmation families while the blind and permissive readings are measured on the 8 secondary families, so unequal-population comparisons do not establish an accuracy interaction; the matched intervals are in common_effect/reports/corrected_reading/MATCHED_CONTEXTS.json (METHOD_IDEATION_20260916.md:783)",
+    "Standing ceiling effect in S1 and S2 is the opposite of a ceiling: the bridge raises strict-format validity massively while lowering answer margin (S1 development 0.8125 vs 0.000 format with margin 2.245244 vs 6.319192 nats; S2 main common_mean_vs_receiver_margin -2.06611 [-2.81937, -1.31670] nats) (style_transmission/RUN_RECORD_20260916.md:232-233; style_transmission/cue_placement/S2_SESSION_RECORD_20260916.md:176)",
+    "Licence gates a planner must respect: S4 is gated on a digest match with S3 (NEXT_STEPS_20260917.md:15); S5 was licensed only if S3's POS1 names tail8 or ending for the letter or format push and either G1 or MS3 passes, and if POS1 named options or prefix the component would be task-bound and S5 would not run (NEXT_STEPS_20260917.md:224)",
+    "Retirements: the simplex and cone machinery (revisit only if S3 returned O2 with S4 showing overlapping carriers), the named-state transport tests (refusal, belief, plans, recommendations are events of the sender's generation, which never crosses), and the style experiments (S1 and S2 closed the question at the level of output form) (NEXT_STEPS_20260917.md:277-281)",
+    "Four wiring facts a planner must hold: the projector is strictly per token; a write is read only by the queries of tokens processed after fusion, through changed attention scores and changed attended values, because prompt-token states are never recomputed; the write is a function of the concatenation of sender and receiver states at that token, so a receiver-driven component shared across senders is expected; only the sender's prefix cache crosses, never anything it would have generated (NEXT_STEPS_20260917.md:7)",
+    "Cost ledger and spend: S1 reported the ledger going 8 -> 16 lines after reconciling 8 orphaned follow-up allocations, recorded spend $66.72, with two acquisition_replication shards lacking a termination record so their cost is an upper bound (style_transmission/RUN_RECORD_20260916.md:41). Later totals in the record: the program's follow-up spend is $85.17 in the shared ledger after S4's map stage and S5 were paid for (METHOD_IDEATION_20260916.md:756-757); S2's two phases together cost $6.6465 (style_transmission/cue_placement/S2_SESSION_RECORD_20260916.md:386)",
+    "A running instance outside this partition: two acquisition_replication A100 shards launched 2026-09-14 20:41 UTC had no local termination record at the time of writing (followup/acquisition_replication/operations/*/lambda.json lack termination_observed; no watchdog.json) (METHOD_IDEATION_20260916.md:248)",
+    "An overwritten/unretrieved report exists: the longer-cap FP32 refusal-collapse rerun 'ran to its allocation deadline unattended; its results, if any, are on the Lambda filesystem and were not retrieved' (METHOD_IDEATION_20260916.md:118)",
+    "Errata that must not be re-applied: NEXT_STEPS_20260921.md's requested g1 guard substitution would have printed a fixed-direction claim for a run whose fixed-direction flag failed, and REVISION_8 kept the protocol's semantics; the 'sixteen S2 defects' figure in that plan is wrong (S2's own record counts eight before any main-phase output, seven fixed and one held); and its '$83' is $85.17 after S4 and S5 were paid for (METHOD_IDEATION_20260916.md:742-757)",
+    "Verification infrastructure: followup/ops_docs/verify_findings.py stood at 173/173 after S1 and 198/198 after S2 (style_transmission/RUN_RECORD_20260916.md:347; style_transmission/cue_placement/S2_SESSION_RECORD_20260916.md:258); METHOD_IDEATION reports 156 checks with none failed at the time of writing (METHOD_IDEATION_20260916.md:7)",
+    "Numerics contract held across every bridge study in this partition: BF16 sender and receiver prefill, BF16 projectors through audit.Engine.fuse, eager attention, TF32 off, batch one, FP32 receiver continuation from BF16 checkpoint values, max_new_tokens 64 greedy, thinking disabled (style_transmission/PROTOCOL.md:59-63)",
+    "The fuser's write set is layers 0-27 with source offset 8 and this was mis-stated as 14-27 in the ideation document; the same confusion appears in METHOD_IDEATION_20260916.md section 2.1 and in the S1 protocol as first written (style_transmission/REVISION_2.md:19-31)",
+    "One published claim in section 2.1 is bounded by an unfinished allocation: 'Position-aligned fusion plus a letter readout nearly guarantees a row-position account; the alignment-breaking test ... was cut off after 3 of 8 development families' (METHOD_IDEATION_20260916.md:44)",
+    "Cost per allocation rate used throughout: gpu_1x_a100_sxm4 at $1.99/h in us-west-2 attached to the c2c-r1-us-west-2 filesystem; instances are never terminated outside the study's own prefix and the launch POST is never retried (METHOD_IDEATION_20260916.md:489-516)"
+  ],
+  "theory_references": [
+    "METHOD_IDEATION_20260916.md:9 - Simplex, 'Geometry of nonergodic composition in transformers': https://simplex.pub/nonergodic-geometry/ (the prompting result; cited again at METHOD_IDEATION_20260916.md:229)",
+    "METHOD_IDEATION_20260916.md:230 - Geiger et al., 'Causal Abstraction: A Theoretical Foundation for Mechanistic Interpretability': https://arxiv.org/abs/2301.04709",
+    "METHOD_IDEATION_20260916.md:231 - Geiger et al., 'Finding Alignments Between Interpretable Causal Variables and Distributed Neural Representations': https://arxiv.org/abs/2303.02536",
+    "METHOD_IDEATION_20260916.md:232 - C2C upstream code, pinned commit 113c3a9: https://github.com/thu-nics/C2C",
+    "METHOD_IDEATION_20260916.md:233 - Repository documents cited as references: README.md, FINDINGS_RECORD.md, EVIDENCE_SYNTHESIS.md, FOLLOWUP_BRIEF.md, oversight_r2/acquisition_state/INDEPENDENT_REVIEW.md",
+    "ideas.md:1 - Palisade Research specification-gaming page: https://palisaderesearch.org/research/specification-gaming",
+    "ideas.md:102 - Palisade, 'Demonstrating specification gaming in reasoning models': https://arxiv.org/pdf/2502.13295",
+    "ideas.md:103 - PalisadeResearch/ctfish code: https://github.com/PalisadeResearch/ctfish",
+    "ideas.md:105 - 'Locating and Steering Refusal Beyond Attention': https://arxiv.org/pdf/2609.04721 (cited again at ideas.md:340)",
+    "ideas.md:341 - same paper, HTML version: https://arxiv.org/html/2609.04721v1"
+  ]
+}

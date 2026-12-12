@@ -1,0 +1,26 @@
+extracted identity fields; full downloaded abstract deliberately not reproduced
+{
+ "citation_arxiv_id": "2609.29144",
+ "citation_authors": [
+  "Cheng, Yezhou",
+  "Du, Runjia",
+  "Liu, Zeming",
+  "Chen, Qibai",
+  "Lyu, Hang",
+  "Zeng, Yankai",
+  "Wei, Yilan",
+  "Lin, Bojun"
+ ],
+ "citation_date": "2026/09/24",
+ "citation_title": "Scope Before You Persist: Preventing Cross-Family Interference in Agent Memory",
+ "doi_displayed": null,
+ "latest_version": "v1",
+ "submitted": "24 Sep 2026",
+ "this_version": null,
+ "versions_on_page": [
+  "v1"
+ ],
+ "withdrawal_text": null,
+ "withdrawn": false,
+ "year": "2026"
+}

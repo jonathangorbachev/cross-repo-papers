@@ -1,0 +1,20 @@
+extracted identity fields; full downloaded abstract deliberately not reproduced
+{
+ "citation_arxiv_id": "2609.29437",
+ "citation_authors": [
+  "Zhu, Aiqing",
+  "Jin, Pengzhan"
+ ],
+ "citation_date": "2026/09/24",
+ "citation_title": "Learning Operators of Geometry with an Interface Autoencoder",
+ "doi_displayed": null,
+ "latest_version": "v1",
+ "submitted": "24 Sep 2026",
+ "this_version": null,
+ "versions_on_page": [
+  "v1"
+ ],
+ "withdrawal_text": null,
+ "withdrawn": false,
+ "year": "2026"
+}

@@ -1,0 +1,20 @@
+extracted identity fields; full downloaded abstract deliberately not reproduced
+{
+ "citation_arxiv_id": "2608.25326",
+ "citation_authors": [
+  "Dewasurendra, Pahan"
+ ],
+ "citation_date": "2026/08/26",
+ "citation_title": "Two Dimensions Govern Agnostic Multiclass Transductive Learning",
+ "doi_displayed": null,
+ "latest_version": "v2",
+ "submitted": "26 Aug 2026 ( v1 ), last revised 24 Sep 2026 (this version, v2)",
+ "this_version": "v2",
+ "versions_on_page": [
+  "v1",
+  "v2"
+ ],
+ "withdrawal_text": "This paper has been withdrawn by arXiv Admin",
+ "withdrawn": true,
+ "year": "2026"
+}

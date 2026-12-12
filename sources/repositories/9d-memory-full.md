@@ -5,7 +5,7 @@ family: memory
 git_branch: "agent/eventvla-causal-memory"
 git_head: "a3435e00e57aaba85b6f25b818e6af89ed6a45df"
 tracked_dirty: null
-corpus_snapshot_id: corpus-7ca780b83ff718e813410163
+corpus_snapshot_id: corpus-92b04db81c08890e2d3e26df
 generated: true
 ---
 
@@ -16,12 +16,12 @@ Source root: [/Users/jonathangorbachev/Documents/9d-memory-full](file:///Users/j
 Git revision: `agent/eventvla-causal-memory@a3435e00e57a`; tracked working tree status unknown.
 
 > This is a generated inventory card. It identifies candidates; it does not certify scientific claims.
-> Corpus snapshot: [[Corpus Snapshot Receipt|`corpus-7ca780b83ff718e813410163`]].
+> Corpus snapshot: [[Corpus Snapshot Receipt|`corpus-92b04db81c08890e2d3e26df`]].
 
 ## Coverage
 
 - Manifested selected files: 3088
-- Retrieval representatives indexed: 30
+- Retrieval representatives indexed: 1
 - evidence: 720
 - implementation: 1338
 - knowledge: 185

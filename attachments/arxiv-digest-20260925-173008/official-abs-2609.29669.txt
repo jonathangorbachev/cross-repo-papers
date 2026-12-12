@@ -1,0 +1,24 @@
+extracted identity fields; full downloaded abstract deliberately not reproduced
+{
+ "citation_arxiv_id": "2609.29669",
+ "citation_authors": [
+  "Jena, Gaytri",
+  "Wanaskar, Kapil",
+  "Jain, Vinija",
+  "Chadha, Aman",
+  "Sharma, Vasu",
+  "Das, Amitava"
+ ],
+ "citation_date": "2026/08/30",
+ "citation_title": "Do World Models Make Better Robots? A Survey of Evaluation Benchmarks for Predictive Embodied Intelligence",
+ "doi_displayed": null,
+ "latest_version": "v1",
+ "submitted": "30 Aug 2026",
+ "this_version": null,
+ "versions_on_page": [
+  "v1"
+ ],
+ "withdrawal_text": null,
+ "withdrawn": false,
+ "year": "2026"
+}

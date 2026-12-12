@@ -1,0 +1,23 @@
+extracted identity fields; full downloaded abstract deliberately not reproduced
+{
+ "citation_arxiv_id": "2609.27735",
+ "citation_authors": [
+  "Jiang, Xiaohe",
+  "Zhang, Guoqiang",
+  "Huang, Tianjin",
+  "Mu, Ronghui"
+ ],
+ "citation_date": "2026/09/23",
+ "citation_title": "NS-ATTENTION: Newton-Schulz Transformations of Attention Outputs in Vision Transformers",
+ "doi_displayed": null,
+ "latest_version": "v2",
+ "submitted": "23 Sep 2026 ( v1 ), last revised 24 Sep 2026 (this version, v2)",
+ "this_version": "v2",
+ "versions_on_page": [
+  "v1",
+  "v2"
+ ],
+ "withdrawal_text": null,
+ "withdrawn": false,
+ "year": "2026"
+}

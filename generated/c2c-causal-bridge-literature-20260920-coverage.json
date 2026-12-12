@@ -1,0 +1,543 @@
+{
+  "collection_id": "SYN-C2C-CAUSAL-BRIDGE-CROSSREF-20260920",
+  "corpus_snapshot": "corpus-92c24eab30e4e33a6b31c1f2",
+  "corpus_snapshot_after": "corpus-92b04db81c08890e2d3e26df",
+  "canonical_paper_count_after": 439,
+  "curated_file_count_after": 506,
+  "curated_snapshot_after": "curated-5bc4197134059a0ef12797aa",
+  "curated_snapshot_before": "curated-8e120f3fb8e7de2e3984b6a8",
+  "evidence_cut_utc": "2026-09-21T03:49:46.387675Z",
+  "first_party_ledger_path": "generated/c2c-causal-bridge-first-party-ledger-20260921.json",
+  "first_party_ledger_sha256": "6a58b8bd0b4d49cdfa45c9f954883a5ea5b6f1c11091fb28d0453bbf7addb17c",
+  "limits": [
+    "No full-text claim audit was performed for the 14 original included papers or nine post-cut gap papers.",
+    "The original zero-direct-match result is bounded to the 393-note curated snapshot.",
+    "The 46 new canonical notes require classification before a new current-vault direct-match count.",
+    "S4 had two invalidated allocations and no claim-bearing reader-path result at this cut."
+  ],
+  "original_external_cut": {
+    "canonical_denominator": 393,
+    "classification_path": "generated/c2c-causal-bridge-393-classification-20260920.json",
+    "classification_sha256": "01a876705745eb2f8f0521d36ceb0417c3ae3b6a9b881d61a842b7fa5a5794b4",
+    "counts": {
+      "direct": 0,
+      "mechanistically_useful": 12,
+      "near_miss": 66,
+      "other": 313,
+      "partial_changed_estimand": 2
+    },
+    "curated_snapshot": "curated-8e120f3fb8e7de2e3984b6a8",
+    "included_papers": [
+      {
+        "arxiv": "2609.01081v1",
+        "disposition": "partial_changed_estimand",
+        "doi": null,
+        "evidence_scope": "metadata-and-abstract-verified-full-text-not-read",
+        "families": "activation_patching_causal_tracing;activation_steering_repe",
+        "note_sha256": "7350419b150912d80db45964edd4112eb5f90db205d8a0301590bfb5fb6d6311",
+        "paper_id": "PPR-ARXIV-2609.01081",
+        "rank": "3",
+        "reason": "StateSwap directly replaces residual-stream states between paired contexts and measures prediction changes. That satisfies the frozen rank-3 rule for same-model internal-state transfer with a behavioral endpoint; it remains below rank 4 because there is no cross-model projector or KV bridge.",
+        "relative_path": "papers/PPR-ARXIV-2609.01081.md",
+        "title": "StateSwap: Probing Support-Elimination Hidden States in Multiple-Choice Questions"
+      },
+      {
+        "arxiv": "2609.17346v1",
+        "disposition": "partial_changed_estimand",
+        "doi": "10.48550/arxiv.2609.17346",
+        "evidence_scope": "metadata-and-abstract-verified-full-text-not-read",
+        "families": "kv_cache_intervention",
+        "note_sha256": "be42bc43dd0b239d017fb05e4960fce410eb25c0707123b51548f809b30b1f36",
+        "paper_id": "PPR-DOI-3EFA6D466C58A134",
+        "rank": "3",
+        "reason": "Cartridges explicitly inject learned KV-cache representations into a frozen LLM and evaluate downstream accuracy. That satisfies the frozen rank-3 rule for same-model KV-state transfer with a behavioral endpoint; it remains below rank 4 because the abstract does not establish a frozen sender-to-receiver projector, donor substitution, or the C2C control set.",
+        "relative_path": "papers/PPR-DOI-3EFA6D466C58A134.md",
+        "title": "Where Should a Document Live: Context, Representations, or Parameters?"
+      },
+      {
+        "arxiv": "2301.04709v4",
+        "disposition": "mechanistically_relevant",
+        "doi": "10.48550/arxiv.2301.04709",
+        "evidence_scope": "metadata-and-abstract-verified-full-text-not-read",
+        "families": "causal_abstraction_interchange;activation_patching_causal_tracing",
+        "note_sha256": "a89d1737792153c8d07fe5e0e952add90f2404dbf52a939a546dfaff68e2ef6a",
+        "paper_id": "PPR-DOI-469EA3F7B55F05DF",
+        "rank": "2",
+        "reason": "Supplies the interchange/abstraction formalism (hard/soft mechanism replacement generalized to arbitrary mechanism transformation, unifying activation and path patching, causal scrubbing, causal tracing and steering) that C2C needs to justify and interpret transported-state interventions, while itself testing no cross-model cache transport and measuring no receiver behavior.",
+        "relative_path": "papers/PPR-DOI-469EA3F7B55F05DF.md",
+        "title": "Causal Abstraction: A Theoretical Foundation for Mechanistic Interpretability"
+      },
+      {
+        "arxiv": "2608.11025v1",
+        "disposition": "mechanistically_relevant",
+        "doi": "",
+        "evidence_scope": "metadata-and-abstract-verified-full-text-not-read",
+        "families": "activation_steering_repe;feature_transport_crosscoder_sae",
+        "note_sha256": "c729147ffda9ff0483db36cef0adcbb876359ce2881dd6c0cdf7d9b1ab96eeb7",
+        "paper_id": "PPR-ARXIV-2608.11025",
+        "rank": "2",
+        "reason": "SAE-based model diffing across four open-weight models isolates persona features, and steering those individual features causally moves emergent-misalignment rates in both directions (up to 62% induced in aligned models; misaligned models re-aligned to near baseline), i.e. a directional intervention on internal representations with a behavioural endpoint. It supplies C2C-relevant mechanism and directional-control literature, but everything stays within one model family and no sender-derived state is ever transported to a receiver, so it is mechanism evidence rather than transport evidence; abstract-level only.",
+        "relative_path": "papers/PPR-ARXIV-2608.11025.md",
+        "title": "Data Attribution of Emergent Misalignment with Persona Features"
+      },
+      {
+        "arxiv": "2608.28806v1",
+        "disposition": "mechanistically_relevant",
+        "doi": "",
+        "evidence_scope": "metadata-and-abstract-verified-full-text-not-read",
+        "families": "activation_steering_repe;feature_transport_crosscoder_sae",
+        "note_sha256": "b127e1a7ccbca9eefd9fcc67f284d29516ae8e276ae7d3652d73d1e83ea53fdd",
+        "paper_id": "PPR-ARXIV-2608.28806",
+        "rank": "2",
+        "reason": "NIFS shows that top-k statistical-score selection of SAE features misses effective steering features that sit in representationally adjacent, semantically similar groups, then selects features by representation similarity to steer LLMs, with steering-effect gains over conventional top-k across multiple SAE-based steering methods. SAE-feature selection for activation steering with behavioural effects is exactly the rank-2 mechanism family for C2C, but it is single-model and never transports state to a receiver.",
+        "relative_path": "papers/PPR-ARXIV-2608.28806.md",
+        "title": "Enhancing SAE-based Steering via Neighbor Integrated Feature Selection"
+      },
+      {
+        "arxiv": "2608.29431v1",
+        "disposition": "mechanistically_relevant",
+        "doi": "",
+        "evidence_scope": "metadata-and-abstract-verified-full-text-not-read",
+        "families": "activation_steering_repe",
+        "note_sha256": "34da0c13c8f9ea59f651f6f1db38e589f134a6d4f2ae003ed15b7fa69e19ecce",
+        "paper_id": "PPR-ARXIV-2608.29431",
+        "rank": "2",
+        "reason": "Cross-Rule Transfer audits localized representation steering for contradiction blindness and shows the intervention is a global label bias rather than a circuit repair - applying the steering vector to rules the model already handles drops accuracy from 99.6% to 40.4% - using four controls including direct logit-bias equivalence, control-vector label flipping, cross-model grafting and early-layer steering checks. Steering with behavioural endpoints plus explicit directional/magnitude control methodology is rank-2 literature for C2C; the cross-model grafting is a diagnostic control, not sender-derived KV-state transport to a receiver.",
+        "relative_path": "papers/PPR-ARXIV-2608.29431.md",
+        "title": "Evaluating the Semantic Specificity of Representation Steering in Language Models"
+      },
+      {
+        "arxiv": "2609.01878v1",
+        "disposition": "mechanistically_relevant",
+        "doi": null,
+        "evidence_scope": "metadata-and-abstract-verified-full-text-not-read",
+        "families": "activation_steering_repe",
+        "note_sha256": "24af46fe857b046b6101216bd39506efe520e7ad4808f730559d422adb4e3f86",
+        "paper_id": "PPR-ARXIV-2609.01878",
+        "rank": "2",
+        "reason": "Conditional dimension-level activation steering that gates which hidden dimensions receive a steering vector, evaluated on toxicity mitigation and concept removal against dense-vector conditional baselines; same-model steering with behavioral endpoints and gate ablations, not cross-model cache transport.",
+        "relative_path": "papers/PPR-ARXIV-2609.01878.md",
+        "title": "GAPS: Dimension-Level Gates for Conditional Activation Steering"
+      },
+      {
+        "arxiv": "2608.27510v1",
+        "disposition": "mechanistically_relevant",
+        "doi": "",
+        "evidence_scope": "metadata-and-abstract-verified-full-text-not-read",
+        "families": "activation_patching_causal_tracing;information_flow_path_attribution;feature_transport_crosscoder_sae",
+        "note_sha256": "8829c6da374dd84966efdc346675633bffa5f148ab81f06b98961087b48a56da",
+        "paper_id": "PPR-ARXIV-2608.27510",
+        "rank": "2",
+        "reason": "CTA trains transcoder attribution graphs against a linear probe direction and then causally ablates graph features: removing probe-relevant features lowers internal concept scores while largely preserving generated tokens, whereas removing logit-relevant features flips the generated token in 92-100% of cases with near-zero probe effect. That is activation-level ablation plus information-flow attribution with behavioural readouts - C2C mechanism/control literature - but it operates inside one model and never transports sender state to a receiver; evidence is abstract-level only.",
+        "relative_path": "papers/PPR-ARXIV-2608.27510.md",
+        "title": "How Do Linear Probes Emerge? A Circuit-Tracing Framework with Concept-Targeted Attribution"
+      },
+      {
+        "arxiv": "2608.30067v1",
+        "disposition": "mechanistically_relevant",
+        "doi": null,
+        "evidence_scope": "metadata-and-abstract-verified-full-text-not-read",
+        "families": "mean_ablation_subtraction_norm_controls",
+        "note_sha256": "0eb695f2ffbe3a0178f1138054ce2b6425fb0f26f6330cebf4695927b29898bf",
+        "paper_id": "PPR-ARXIV-2608.30067",
+        "rank": "2",
+        "reason": "Single-model LLM-agent study in which projection interventions that remove the world model's leading input directions change robustness/exploration behavior, and a training-free merge on the same input basis improves over an untreated baseline - a directional-ablation control with a behavioral endpoint comparable to C2C's write-direction vs write-magnitude controls. It is mechanism/control literature only: the ablated object is the additive parameter update rather than activations or KV writes, and no state is transported through any connector.",
+        "relative_path": "papers/PPR-ARXIV-2608.30067.md",
+        "title": "How do World Models and Policies Compose in LLM Agents? A Joint Spectral and Behavioral Account"
+      },
+      {
+        "arxiv": "2609.15005v1",
+        "disposition": "mechanistically_relevant",
+        "doi": "10.48550/arxiv.2609.15005",
+        "evidence_scope": "metadata-and-abstract-verified-full-text-not-read",
+        "families": "information_flow_path_attribution",
+        "note_sha256": "d78cfd23b26d3c6c4c9cabcb7a59fa1514bcb95aabd1207fe14c1a0fd0f40619",
+        "paper_id": "PPR-DOI-A0041D7FDDDC1FCF",
+        "rank": "2",
+        "reason": "Supplies an attribution/control methodology that bears on the frozen question's path/context clause: phase-modality blocks as attribution units, closed-loop counterfactual re-execution scoring each block's contribution to final task success, cross-phase non-additive interaction and trajectory-propagation analysis, with a declared comparator (Static Action Perturbation) and behavioral (task-success) endpoints; it does not transport or intervene on internal activations or KV state and tests no cross-model cache transport, so it is capped at rank 2, and the claim here is abstract-level only.",
+        "relative_path": "papers/PPR-DOI-A0041D7FDDDC1FCF.md",
+        "title": "IMPACT-VLA: Interaction-aware Multimodal Propagation Attribution via Counterfactual Trajectories for Vision-Language-Action Policies"
+      },
+      {
+        "arxiv": "2609.01048v1",
+        "disposition": "mechanistically_relevant",
+        "doi": null,
+        "evidence_scope": "metadata-and-abstract-verified-full-text-not-read",
+        "families": "activation_steering_repe",
+        "note_sha256": "05b588c6cd8c352db4be56cd0112d18883c9f83228033472483d8cad7c534dee",
+        "paper_id": "PPR-ARXIV-2609.01048",
+        "rank": "2",
+        "reason": "Across Pythia checkpoints it contrasts probe readability of a target variable with steering along that same direction, finding write-in null-equivalent in 43/48 cells under a pre-registered protocol; this is same-model activation steering with readout/behavioral endpoints and representation-headroom magnitude context, not cross-model cache transport, but it supplies a readable-vs-causal comparator and null-equivalence control for C2C.",
+        "relative_path": "papers/PPR-ARXIV-2609.01048.md",
+        "title": "Lagged Coupling: Internal Representations Become Readable Before They Become Causal"
+      },
+      {
+        "arxiv": "2609.09148v3",
+        "disposition": "mechanistically_relevant",
+        "doi": "10.48550/arxiv.2609.09148",
+        "evidence_scope": "metadata-and-abstract-verified-full-text-not-read",
+        "families": "activation_steering_repe",
+        "note_sha256": "3c68f0231e666e88634027c3e59d1cfa1139799486f6ae6ffb9767d9352d7f0a",
+        "paper_id": "PPR-DOI-2CAF1271793CACB1",
+        "rank": "2",
+        "reason": "PPS trains two lightweight proxy policies and injects their calibrated velocity-space difference as a residual that steers a frozen base sampler at every denoising step, then measures downstream success (+53 percent absolute on 8 real and 4 simulated tasks, zero-to-one gains) against LoRA, specialists, residual policies and prior inference-time steering. This is a same-model activation/flow steering intervention with behavioral effects and explicit isolation conditions, but it transports no sender-derived cache or hidden state across models, so it is mechanistically relevant rather than direct. Evidence is abstract-only triage; rank is provisional.",
+        "relative_path": "papers/PPR-DOI-2CAF1271793CACB1.md",
+        "title": "Proxy Policy Steering"
+      },
+      {
+        "arxiv": "2608.30585v1",
+        "disposition": "mechanistically_relevant",
+        "doi": null,
+        "evidence_scope": "metadata-and-abstract-verified-full-text-not-read",
+        "families": "activation_patching_causal_tracing;refusal_safety_directions",
+        "note_sha256": "fcabeab761245cfd35a2676f869418339b979e7ca7f96643e081941f5a3555b4",
+        "paper_id": "PPR-ARXIV-2608.30585",
+        "rank": "2",
+        "reason": "Same-model, component-resolved causal analysis: hidden-state contrasts are traced from request to final prompt state, wrapper operations are isolated with controlled counterfactuals, and intervening on / removing the associated activation directions in held-out requests restores refusal across three model families and four wrappers. That is a refusal-direction activation intervention with a compliance/refusal behavioral endpoint - the closest C2C control family in this half - but no state is transported between models or components, so it is not transport evidence.",
+        "relative_path": "papers/PPR-ARXIV-2608.30585.md",
+        "title": "The Safety Relay in Roleplay Jailbreaks: A Component-Resolved Causal Analysis of Harm Recognition and Refusal"
+      },
+      {
+        "arxiv": "2609.02438v1",
+        "disposition": "mechanistically_relevant",
+        "doi": "",
+        "evidence_scope": "metadata-and-abstract-verified-full-text-not-read",
+        "families": "activation_steering_repe;mean_ablation_subtraction_norm_controls",
+        "note_sha256": "ca4bdb1b18df26af1a8b30b9bd0860da5d034078774dec2979302d281109f174",
+        "paper_id": "PPR-ARXIV-2609.02438",
+        "rank": "2",
+        "reason": "Single-model study (five open-weight transformers) that decodes logical validity from hidden states and then intervenes along probe-derived validity directions against random controls with behavioral endpoints — the direction-specific vs nonspecific/random control family needed to interpret C2C transport, while explicitly reporting only weak, nonspecific intervention effects and doing no cross-model/cache transport.",
+        "relative_path": "papers/PPR-ARXIV-2609.02438.md",
+        "title": "When Decodability Is Not Enough: Logical Validity Representations, Behavioral Dissociation, and Causal Tests in Language Models"
+      }
+    ],
+    "original_coverage_receipt_sha256": "b714ab7358be7cd8b5a34334d8746b52ec13fd1f10500993cf44972ea64de9c1",
+    "original_final_report_sha256": "30ed6d7a6206239f9c56f1bbfdfc60de15b53c172839bbb6a3ec23dfa0d2aec7"
+  },
+  "post_cut_additions": {
+    "c2c_gap_note_count": 9,
+    "current_closed_world_c2c_status": "not-reclassified",
+    "expected_post_write_canonical_count": 439,
+    "gap_papers": [
+      {
+        "arxiv": "2309.16042v2",
+        "arxiv_abs_html_sha256": "7657f338f6cd0ccddf9bda32f685d42fb2d1d96cc3e92446bf20f4ebf21ea54a",
+        "candidate_registry": {
+          "hit": true,
+          "mention_count": 13,
+          "root_ids": [
+            "9d-memory-full",
+            "9d-reasoning"
+          ],
+          "source_count": 13,
+          "source_paths": [
+            "/Users/jonathangorbachev/Documents/9d-memory-full/general/headroom_aggregate_2_plan.md",
+            "/Users/jonathangorbachev/Documents/9d-memory-full/general/headroom_claude.md",
+            "/Users/jonathangorbachev/Documents/9d-memory-full/general/mechinter_map.md",
+            "/Users/jonathangorbachev/dev/9d-reasoning/artifacts/evidence-v2/protocol-freeze-20260731-v2-final-02/bound/paper/evidence-v2/references.bib",
+            "/Users/jonathangorbachev/dev/9d-reasoning/artifacts/evidence-v2/protocol-freeze-20260731-v2-final/bound/paper/evidence-v2/references.bib",
+            "/Users/jonathangorbachev/dev/9d-reasoning/artifacts/evidence-v2/protocol-freeze-20260731-v2-pre-collector-status-fix/bound/paper/evidence-v2/references.bib",
+            "/Users/jonathangorbachev/dev/9d-reasoning/artifacts/evidence-v2/protocol-freeze-20260731-v2-pre-final/bound/paper/evidence-v2/references.bib",
+            "/Users/jonathangorbachev/dev/9d-reasoning/citations/citations.md",
+            "/Users/jonathangorbachev/dev/9d-reasoning/paper/evidence-v2/references.bib",
+            "/Users/jonathangorbachev/dev/9d-reasoning/paper/manuscript/references.bib",
+            "/Users/jonathangorbachev/dev/9d-reasoning/tmp/pdfs/layout-atlas-audit/main.txt",
+            "/Users/jonathangorbachev/dev/9d-reasoning/tmp/pdfs/memory-method-audit/paper.txt",
+            "/Users/jonathangorbachev/dev/9d-reasoning/tmp/pdfs/model-plate-audit/manuscript.txt"
+          ]
+        },
+        "canonical_note": "papers/PPR-DOI-993BD8D019934DC2.md",
+        "collection": "c2c",
+        "datacite_json_sha256": "91381abeb19964d91075609f8535125ceaf283e8514cada24405be89651b3170",
+        "doi": "10.48550/arxiv.2309.16042",
+        "entry_id": "C2C-GAP-01",
+        "metadata_source": "official-arxiv+datacite",
+        "note_sha256": "99da0ba048f747c1e16f7d5db46fd0c212214bb61ac7d20c09c951299f8d2a4f",
+        "paper_id": "PPR-DOI-993BD8D019934DC2",
+        "title": "Towards Best Practices of Activation Patching in Language Models: Metrics and Methods"
+      },
+      {
+        "arxiv": "2311.17030v2",
+        "arxiv_abs_html_sha256": "1ea01a8633bed4cd87e1a0009474191b838050dfd9edb60309246608c029febd",
+        "candidate_registry": {
+          "hit": true,
+          "mention_count": 7,
+          "root_ids": [
+            "9d-reasoning"
+          ],
+          "source_count": 10,
+          "source_paths": [
+            "/Users/jonathangorbachev/dev/9d-reasoning/artifacts/evidence-v2/protocol-freeze-20260731-v2-final-02/bound/paper/evidence-v2/references.bib",
+            "/Users/jonathangorbachev/dev/9d-reasoning/artifacts/evidence-v2/protocol-freeze-20260731-v2-final/bound/paper/evidence-v2/references.bib",
+            "/Users/jonathangorbachev/dev/9d-reasoning/artifacts/evidence-v2/protocol-freeze-20260731-v2-pre-collector-status-fix/bound/paper/evidence-v2/references.bib",
+            "/Users/jonathangorbachev/dev/9d-reasoning/artifacts/evidence-v2/protocol-freeze-20260731-v2-pre-final/bound/paper/evidence-v2/references.bib",
+            "/Users/jonathangorbachev/dev/9d-reasoning/citations/citations.md",
+            "/Users/jonathangorbachev/dev/9d-reasoning/paper/evidence-v2/references.bib",
+            "/Users/jonathangorbachev/dev/9d-reasoning/paper/manuscript/references.bib",
+            "/Users/jonathangorbachev/dev/9d-reasoning/tmp/pdfs/layout-atlas-audit/main.txt",
+            "/Users/jonathangorbachev/dev/9d-reasoning/tmp/pdfs/memory-method-audit/paper.txt",
+            "/Users/jonathangorbachev/dev/9d-reasoning/tmp/pdfs/model-plate-audit/manuscript.txt"
+          ]
+        },
+        "canonical_note": "papers/PPR-DOI-5D097D4E22509B72.md",
+        "collection": "c2c",
+        "datacite_json_sha256": "6203a3cd82a612a9f3585d3ed381a9e6f1cb67de80241f36ba92acda34b8ad41",
+        "doi": "10.48550/arxiv.2311.17030",
+        "entry_id": "C2C-GAP-02",
+        "metadata_source": "official-arxiv+datacite",
+        "note_sha256": "277299b8f1d3e12d445543e7c3a4789320e116f90720f471ffb40dbf38f4d769",
+        "paper_id": "PPR-DOI-5D097D4E22509B72",
+        "title": "Is This the Subspace You Are Looking for? An Interpretability Illusion for Subspace Activation Patching"
+      },
+      {
+        "arxiv": "2308.10248v5",
+        "arxiv_abs_html_sha256": "3e337a818b6fa403010e2a2d615afdbf2fea5c4a68fbf75c51e98aded6fe78d7",
+        "candidate_registry": {
+          "hit": true,
+          "mention_count": 12,
+          "root_ids": [
+            "9d-memory-full",
+            "9d-reasoning"
+          ],
+          "source_count": 11,
+          "source_paths": [
+            "/Users/jonathangorbachev/Documents/9d-memory-full/general/headroom_aggregate_2_plan.md",
+            "/Users/jonathangorbachev/Documents/9d-memory-full/general/headroom_claude.md",
+            "/Users/jonathangorbachev/dev/9d-reasoning/artifacts/evidence-v2/protocol-freeze-20260731-v2-final-02/bound/paper/evidence-v2/references.bib",
+            "/Users/jonathangorbachev/dev/9d-reasoning/artifacts/evidence-v2/protocol-freeze-20260731-v2-final/bound/paper/evidence-v2/references.bib",
+            "/Users/jonathangorbachev/dev/9d-reasoning/artifacts/evidence-v2/protocol-freeze-20260731-v2-pre-collector-status-fix/bound/paper/evidence-v2/references.bib",
+            "/Users/jonathangorbachev/dev/9d-reasoning/artifacts/evidence-v2/protocol-freeze-20260731-v2-pre-final/bound/paper/evidence-v2/references.bib",
+            "/Users/jonathangorbachev/dev/9d-reasoning/paper/evidence-v2/references.bib",
+            "/Users/jonathangorbachev/dev/9d-reasoning/paper/manuscript/references.bib",
+            "/Users/jonathangorbachev/dev/9d-reasoning/tmp/pdfs/layout-atlas-audit/main.txt",
+            "/Users/jonathangorbachev/dev/9d-reasoning/tmp/pdfs/memory-method-audit/paper.txt",
+            "/Users/jonathangorbachev/dev/9d-reasoning/tmp/pdfs/model-plate-audit/manuscript.txt"
+          ]
+        },
+        "canonical_note": "papers/PPR-DOI-3390553485372085.md",
+        "collection": "c2c",
+        "datacite_json_sha256": "90d5054d5f6daead4b0a160453d5325a9b3705ab3a782768b04003a94551e995",
+        "doi": "10.48550/arxiv.2308.10248",
+        "entry_id": "C2C-GAP-03",
+        "metadata_source": "official-arxiv+datacite",
+        "note_sha256": "ed7b7c89ea86499aa06175578c2d5264e840fe92e5d0ded1b480ebbe182a7efb",
+        "paper_id": "PPR-DOI-3390553485372085",
+        "title": "Steering Language Models With Activation Engineering"
+      },
+      {
+        "arxiv": "2507.08799v2",
+        "arxiv_abs_html_sha256": "9f4883c9684942c5e5b86135e59fea26b0619236bcc9b030c4a5bc2773197a3c",
+        "candidate_registry": {
+          "hit": true,
+          "mention_count": 10,
+          "root_ids": [
+            "9d-reasoning"
+          ],
+          "source_count": 5,
+          "source_paths": [
+            "/Users/jonathangorbachev/dev/9d-reasoning/citations/citations.md",
+            "/Users/jonathangorbachev/dev/9d-reasoning/paper/manuscript/references.bib",
+            "/Users/jonathangorbachev/dev/9d-reasoning/tmp/pdfs/layout-atlas-audit/main.txt",
+            "/Users/jonathangorbachev/dev/9d-reasoning/tmp/pdfs/memory-method-audit/paper.txt",
+            "/Users/jonathangorbachev/dev/9d-reasoning/tmp/pdfs/model-plate-audit/manuscript.txt"
+          ]
+        },
+        "canonical_note": "papers/PPR-DOI-C6A14FA753A5888D.md",
+        "collection": "c2c",
+        "datacite_json_sha256": "57e1e73157ce1ccb4f523d1fc198b69758ed04b09f8f8cee77546513838cd9fb",
+        "doi": "10.48550/arxiv.2507.08799",
+        "entry_id": "C2C-GAP-04",
+        "metadata_source": "official-arxiv+datacite",
+        "note_sha256": "2e0fa6ba61941a58781d5564ca44a71a163ee6f5c2251c41509388b5e6a468d4",
+        "paper_id": "PPR-DOI-C6A14FA753A5888D",
+        "title": "KV Cache Steering for Controlling Frozen LLMs"
+      },
+      {
+        "arxiv": "2603.12433v3",
+        "arxiv_abs_html_sha256": "9db74e6c158f4efcd7b7bc99a4444e482d576e3f5c8dc30a529b053686d1909c",
+        "candidate_registry": {
+          "hit": true,
+          "mention_count": 2,
+          "root_ids": [
+            "9d-reasoning"
+          ],
+          "source_count": 1,
+          "source_paths": [
+            "/Users/jonathangorbachev/dev/9d-reasoning/citations/citations.md"
+          ]
+        },
+        "canonical_note": "papers/PPR-DOI-38FAF306997B4BFF.md",
+        "collection": "c2c",
+        "datacite_json_sha256": "c91fb12f51fdeaba6d435db398a04f67ff50962a1a51c580854f6ddf6286cb44",
+        "doi": "10.48550/arxiv.2603.12433",
+        "entry_id": "C2C-GAP-05",
+        "metadata_source": "official-arxiv+datacite",
+        "note_sha256": "2f04648a39b2958dcf1bc21ce9f6d2b214b0ec6c31fa8d5bb74f2de7ce64c9aa",
+        "paper_id": "PPR-DOI-38FAF306997B4BFF",
+        "title": "Revisiting Model Stitching In the Foundation Model Era"
+      },
+      {
+        "arxiv": "2505.20142v2",
+        "arxiv_abs_html_sha256": "a85167234c252232dd677ab6e8025488912361b2626c9e1da1ae01b823375e2b",
+        "candidate_registry": {
+          "hit": true,
+          "mention_count": 2,
+          "root_ids": [
+            "9d-reasoning"
+          ],
+          "source_count": 1,
+          "source_paths": [
+            "/Users/jonathangorbachev/dev/9d-reasoning/citations/citations.md"
+          ]
+        },
+        "canonical_note": "papers/PPR-DOI-3FC5E21A23F4BA27.md",
+        "collection": "c2c",
+        "datacite_json_sha256": "1942ca203bf2378182ee7a663e902cbeb6be29ef058583b6e512466596a0980d",
+        "doi": "10.48550/arxiv.2505.20142",
+        "entry_id": "C2C-GAP-06",
+        "metadata_source": "official-arxiv+datacite",
+        "note_sha256": "35341c685a2178786f9ed6b32fa6320805a1e34914324323c0c86a34c6e2e789",
+        "paper_id": "PPR-DOI-3FC5E21A23F4BA27",
+        "title": "Grounding Functional Similarity by Invariance-Aware Model Stitching"
+      },
+      {
+        "arxiv": "2405.07987v5",
+        "arxiv_abs_html_sha256": "ac3939ff0740cfff3739ecc0d4cb7c7552ef479b728c009bfb89626771649bb8",
+        "candidate_registry": {
+          "hit": true,
+          "mention_count": 14,
+          "root_ids": [
+            "9d-memory-dev",
+            "9d-memory-full",
+            "9d-reasoning"
+          ],
+          "source_count": 8,
+          "source_paths": [
+            "/Users/jonathangorbachev/Documents/9d-memory-full/action-model-citations.md",
+            "/Users/jonathangorbachev/dev/9d-memory/action-model-citations.md",
+            "/Users/jonathangorbachev/dev/9d-reasoning/citations/citations.md",
+            "/Users/jonathangorbachev/dev/9d-reasoning/citations/mech-interp.md",
+            "/Users/jonathangorbachev/dev/9d-reasoning/paper/manuscript/references.bib",
+            "/Users/jonathangorbachev/dev/9d-reasoning/tmp/pdfs/layout-atlas-audit/main.txt",
+            "/Users/jonathangorbachev/dev/9d-reasoning/tmp/pdfs/memory-method-audit/paper.txt",
+            "/Users/jonathangorbachev/dev/9d-reasoning/tmp/pdfs/model-plate-audit/manuscript.txt"
+          ]
+        },
+        "canonical_note": "papers/PPR-DOI-F2CD8E504379E78A.md",
+        "collection": "c2c",
+        "datacite_json_sha256": "f8eefe2dc5f1d3f4d9642243bb8db0a52209ac07fa74ae962a1ef4729e0c1859",
+        "doi": "10.48550/arxiv.2405.07987",
+        "entry_id": "C2C-GAP-07",
+        "metadata_source": "official-arxiv+datacite",
+        "note_sha256": "507d32b646059994d22821760193946536f09b3225f20371d1751272bf5cb98f",
+        "paper_id": "PPR-DOI-F2CD8E504379E78A",
+        "title": "The Platonic Representation Hypothesis"
+      },
+      {
+        "arxiv": "2403.19647v3",
+        "arxiv_abs_html_sha256": "a5bc7bb10c4a8644c115bc5f286ccbd4e9e4e82adea7d109b304bafed1c1b82f",
+        "candidate_registry": {
+          "hit": true,
+          "mention_count": 18,
+          "root_ids": [
+            "9d-memory-full",
+            "9d-reasoning"
+          ],
+          "source_count": 4,
+          "source_paths": [
+            "/Users/jonathangorbachev/Documents/9d-memory-full/general/headroom_aggregate_2_plan.md",
+            "/Users/jonathangorbachev/Documents/9d-memory-full/general/headroom_claude.md",
+            "/Users/jonathangorbachev/Documents/9d-memory-full/general/mechinter_map.md",
+            "/Users/jonathangorbachev/dev/9d-reasoning/citations/citations.md"
+          ]
+        },
+        "canonical_note": "papers/PPR-DOI-6EDA356FD90E741E.md",
+        "collection": "c2c",
+        "datacite_json_sha256": "f3c78ac285412d46d809e0248a4ebc8f7004f60146dac04ee25b2dce716550ba",
+        "doi": "10.48550/arxiv.2403.19647",
+        "entry_id": "C2C-GAP-08",
+        "metadata_source": "official-arxiv+datacite",
+        "note_sha256": "09aabc615bf67553286ef16898551f5f90602127e33f63a7ee61574205642830",
+        "paper_id": "PPR-DOI-6EDA356FD90E741E",
+        "title": "Sparse Feature Circuits: Discovering and Editing Interpretable Causal Graphs in Language Models"
+      },
+      {
+        "arxiv": "2401.12181v1",
+        "arxiv_abs_html_sha256": "1ae5f05b2854d1ad508edbeed474a53331e97daed03b9e75994b8f032c2e7aaf",
+        "candidate_registry": {
+          "hit": true,
+          "mention_count": 2,
+          "root_ids": [
+            "9d-reasoning"
+          ],
+          "source_count": 1,
+          "source_paths": [
+            "/Users/jonathangorbachev/dev/9d-reasoning/citations/citations.md"
+          ]
+        },
+        "canonical_note": "papers/PPR-DOI-2FF6AD2A5AFC09D9.md",
+        "collection": "c2c",
+        "datacite_json_sha256": "6c5fd6d765ede5cfb3babd99231deb8987d3d72aade1312ae74ef4b2e83bc839",
+        "doi": "10.48550/arxiv.2401.12181",
+        "entry_id": "C2C-GAP-09",
+        "metadata_source": "official-arxiv+datacite",
+        "note_sha256": "50f3d8bd23825630514f398d53d2b32cbf34998e32be7c3522d678632d4a9f49",
+        "paper_id": "PPR-DOI-2FF6AD2A5AFC09D9",
+        "title": "Universal Neurons in GPT2 Language Models"
+      }
+    ],
+    "new_canonical_note_count": 46,
+    "pseudospectra_paper_note_count": 37,
+    "unclassified_new_canonical_notes": [
+      "papers/PPR-DOI-F57BA5D0FBA26F77.md",
+      "papers/PPR-DOI-E2B8BF1DAD2294B9.md",
+      "papers/PPR-DOI-B131007900CF682C.md",
+      "papers/PPR-DOI-25A918B54904AD03.md",
+      "papers/PPR-DOI-ED0B7C9FFBE0514D.md",
+      "papers/PPR-DOI-1278DDD7A426B08B.md",
+      "papers/PPR-DOI-6270DEE6530543C2.md",
+      "papers/PPR-DOI-472FD45F0093BCA1.md",
+      "papers/PPR-DOI-75E35563DAB81444.md",
+      "papers/PPR-DOI-FC6DB6F29789CD2F.md",
+      "papers/PPR-DOI-C08F8768BC0F7571.md",
+      "papers/PPR-DOI-7829C5728053A32A.md",
+      "papers/PPR-DOI-BFF5FFAF20E8A0F2.md",
+      "papers/PPR-DOI-1B8641501B77B9A2.md",
+      "papers/PPR-DOI-EA1C723DA29047FF.md",
+      "papers/PPR-DOI-4F71E857FCD38F72.md",
+      "papers/PPR-DOI-004248987B5D40B8.md",
+      "papers/PPR-DOI-368A0F5D9F670DD9.md",
+      "papers/PPR-DOI-A9765CBE55FFAEBF.md",
+      "papers/PPR-DOI-AC218189AD6F9781.md",
+      "papers/PPR-DOI-CC1DC1DDE2C9B43B.md",
+      "papers/PPR-DOI-F8EC42D93629379D.md",
+      "papers/PPR-DOI-BB6815AED13C27E4.md",
+      "papers/PPR-DOI-633679529332AD96.md",
+      "papers/PPR-DOI-1166A1E3FF089F22.md",
+      "papers/PPR-DOI-6A1F6EC15F09B684.md",
+      "papers/PPR-DOI-18430D4DFC9A8E5F.md",
+      "papers/PPR-DOI-B08B7C957A0E00EC.md",
+      "papers/PPR-DOI-FE8A81B81471C982.md",
+      "papers/PPR-DOI-531093E7A61D71D3.md",
+      "papers/PPR-DOI-130C84080FB22212.md",
+      "papers/PPR-DOI-669D5695D0730A16.md",
+      "papers/PPR-DOI-5F2930A99AB41952.md",
+      "papers/PPR-DOI-65D3E58EAA641D00.md",
+      "papers/PPR-DOI-F91FC5F3826FB11D.md",
+      "papers/PPR-DOI-F2C82577E4039352.md",
+      "papers/PPR-DOI-D3A73E9D64797EDD.md",
+      "papers/PPR-DOI-993BD8D019934DC2.md",
+      "papers/PPR-DOI-5D097D4E22509B72.md",
+      "papers/PPR-DOI-3390553485372085.md",
+      "papers/PPR-DOI-C6A14FA753A5888D.md",
+      "papers/PPR-DOI-38FAF306997B4BFF.md",
+      "papers/PPR-DOI-3FC5E21A23F4BA27.md",
+      "papers/PPR-DOI-F2CD8E504379E78A.md",
+      "papers/PPR-DOI-6EDA356FD90E741E.md",
+      "papers/PPR-DOI-2FF6AD2A5AFC09D9.md"
+    ]
+  },
+  "schema": "c2c-causal-bridge-crossref-coverage-v2",
+  "synthesis_path": "syntheses/SYN-C2C-CAUSAL-BRIDGE-CROSSREF-20260920.md",
+  "synthesis_sha256": "4419b41596952ec5865673e63ec4e0b28d4b07cc04c2180e4682f7d341920b6b"
+}

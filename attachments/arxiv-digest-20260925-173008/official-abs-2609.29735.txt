@@ -1,0 +1,26 @@
+extracted identity fields; full downloaded abstract deliberately not reproduced
+{
+ "citation_arxiv_id": "2609.29735",
+ "citation_authors": [
+  "Chen, Xueshu",
+  "Wang, Yan",
+  "Xue, Zihao",
+  "Li, Jiefu",
+  "Liu, Zhenfang",
+  "Chen, Jayden",
+  "Bi, Zhen",
+  "Lou, Jungang"
+ ],
+ "citation_date": "2026/09/24",
+ "citation_title": "C3M: Cross-Session Multimodal Memory Maintenance for Long-Horizon Tasks",
+ "doi_displayed": null,
+ "latest_version": "v1",
+ "submitted": "24 Sep 2026",
+ "this_version": null,
+ "versions_on_page": [
+  "v1"
+ ],
+ "withdrawal_text": null,
+ "withdrawn": false,
+ "year": "2026"
+}

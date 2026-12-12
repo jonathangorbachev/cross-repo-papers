@@ -1,0 +1,1178 @@
+{
+  "canonical_paper_note_count": 37,
+  "collection_id": "SYN-PSEUDOSPECTRA-NONNORMAL-HIDDEN-AMPLIFICATION-20260920",
+  "corpus_snapshot": "corpus-92c24eab30e4e33a6b31c1f2",
+  "corpus_snapshot_after": "corpus-92b04db81c08890e2d3e26df",
+  "canonical_paper_count_after": 439,
+  "curated_file_count_after": 506,
+  "curated_snapshot_after": "curated-5bc4197134059a0ef12797aa",
+  "curated_snapshot_before": "curated-8e120f3fb8e7de2e3984b6a8",
+  "doi_collision_count": 0,
+  "doi_collisions": [],
+  "entries": [
+    {
+      "canonical_note": null,
+      "disposition": "typed_resource_in_synthesis",
+      "entry_id": "F01",
+      "kind": "book-excerpt",
+      "row_sha256": "90105ea32003d8aab7f8fdc8ccbab552760bf561915dc8a1a367e5915413d44c",
+      "section": "Mathematical foundations and introductions",
+      "source_urls": [
+        "https://beckassets.blob.core.windows.net/product/preamble/560317/9780691119465_intro_001.pdf"
+      ],
+      "verification": [
+        {
+          "resolved_url": "https://beckassets.blob.core.windows.net/product/preamble/560317/9780691119465_intro_001.pdf",
+          "status": "web-extract-ok",
+          "title": "(no title)",
+          "url": "https://beckassets.blob.core.windows.net/product/preamble/560317/9780691119465_intro_001.pdf"
+        }
+      ]
+    },
+    {
+      "arxiv": null,
+      "candidate_registry": {
+        "hit": false
+      },
+      "canonical_note": "papers/PPR-DOI-F57BA5D0FBA26F77.md",
+      "crossref_json_sha256": "c64ecb7c7e881e032a556def68c7468994b5467311a2f678d852eaa6250360d0",
+      "disposition": "canonical_note_create",
+      "doi": "10.1137/s0036144595295284",
+      "entry_id": "F02",
+      "kind": "paper",
+      "metadata_source": "crossref",
+      "note_sha256": "bf84cff64c087ec08ff35a41cd2102df4a2643c4eb24b1954d6373daf238f8fb",
+      "paper_id": "PPR-DOI-F57BA5D0FBA26F77",
+      "row_sha256": "3d95a60d43e4892f0c4b2831235bedce3d7e2f7e3fa5197c73f6dd8f213d163d",
+      "section": "Mathematical foundations and introductions",
+      "source_urls": [
+        "https://people.maths.ox.ac.uk/trefethen/publication/PDF/1997_72.pdf"
+      ],
+      "title": "Pseudospectra of Linear Operators"
+    },
+    {
+      "arxiv": null,
+      "candidate_registry": {
+        "hit": false
+      },
+      "canonical_note": "papers/PPR-DOI-E2B8BF1DAD2294B9.md",
+      "crossref_json_sha256": "efd38382d7c38e9573c6bf1215ca9562a99506eedbe84e06dbd5616aa733ab5d",
+      "disposition": "canonical_note_create",
+      "doi": "10.1126/science.261.5121.578",
+      "entry_id": "F03",
+      "kind": "paper",
+      "metadata_source": "crossref",
+      "note_sha256": "7e1e99ceb2ba6ca0701ab72b86aafc92a78370b7ffb70ad5a8fa9e233549eb33",
+      "paper_id": "PPR-DOI-E2B8BF1DAD2294B9",
+      "row_sha256": "97112d4ad1389ef61554937dc49f726bb66a41b9ef01fcc1bd9dcd6a867b19c9",
+      "section": "Mathematical foundations and introductions",
+      "source_urls": [
+        "https://people.maths.ox.ac.uk/trefethen/publication/PDF/1993_57.pdf"
+      ],
+      "title": "Hydrodynamic Stability Without Eigenvalues"
+    },
+    {
+      "arxiv": null,
+      "candidate_registry": {
+        "hit": false
+      },
+      "canonical_note": "papers/PPR-DOI-B131007900CF682C.md",
+      "crossref_json_sha256": "9df56225133b1c12a9d6d8fb99b4473dd3b91821a9fa810f324f5cb70a34ef12",
+      "disposition": "canonical_note_create",
+      "doi": "10.1137/s1064827500373012",
+      "entry_id": "F04",
+      "kind": "paper",
+      "metadata_source": "crossref",
+      "note_sha256": "27c55e822f6241eda8e50c515a75edf03aab78e3efeda47c265b40a381891b39",
+      "paper_id": "PPR-DOI-B131007900CF682C",
+      "row_sha256": "711d5a0f7345d0daebaac69cb60f6b75848eb6b95773b1e3c8fb2c2d7f885f2b",
+      "section": "Mathematical foundations and introductions",
+      "source_urls": [
+        "https://people.maths.ox.ac.uk/~trefethen/publication/PDF/2001_94.pdf"
+      ],
+      "title": "Generalizing Eigenvalue Theorems to Pseudospectra Theorems"
+    },
+    {
+      "canonical_note": null,
+      "disposition": "typed_resource_in_synthesis",
+      "entry_id": "F05",
+      "kind": "web-tutorial",
+      "row_sha256": "afb29d854a1f2942bb8a58fba99e76fec1dbb65481b064d1c75227a765cdeb99",
+      "section": "Mathematical foundations and introductions",
+      "source_urls": [
+        "https://www.cs.ox.ac.uk/pseudospectra/intro.html"
+      ],
+      "verification": [
+        {
+          "resolved_url": "https://www.cs.ox.ac.uk/pseudospectra/intro.html",
+          "status": "web-extract-ok",
+          "title": "Pseudospectra Gateway",
+          "url": "https://www.cs.ox.ac.uk/pseudospectra/intro.html"
+        }
+      ]
+    },
+    {
+      "canonical_note": null,
+      "disposition": "typed_resource_in_synthesis",
+      "entry_id": "F06",
+      "kind": "lecture-notes",
+      "row_sha256": "468637917a510cd8e32bcb8c9ddf6cd584e835d72305ac82f06a64570f05e3ae",
+      "section": "Mathematical foundations and introductions",
+      "source_urls": [
+        "https://people.maths.ox.ac.uk/trefethen/outline2.pdf"
+      ],
+      "verification": [
+        {
+          "resolved_url": "https://people.maths.ox.ac.uk/trefethen/outline2.pdf",
+          "status": "web-extract-ok",
+          "title": "Lecture 1.  Gaussian elimination",
+          "url": "https://people.maths.ox.ac.uk/trefethen/outline2.pdf"
+        }
+      ]
+    },
+    {
+      "canonical_note": null,
+      "disposition": "typed_resource_in_synthesis",
+      "entry_id": "F07",
+      "kind": "lecture-notes",
+      "row_sha256": "f9563ec23efc237cb4d6fe3a32c06a45cafd50bded22c546473d555e09d061cb",
+      "section": "Mathematical foundations and introductions",
+      "source_urls": [
+        "https://personal.math.vt.edu/embree/ELGERSBURG_2012/lecture2.pdf"
+      ],
+      "verification": [
+        {
+          "bytes": 716430,
+          "http_status": 200,
+          "sha256": "979b36d6e3f3b2e6ce683983186096ac2611be18eeb3f67d448deb7521779c4e",
+          "status": "direct-fetch-ok",
+          "url": "https://personal.math.vt.edu/embree/ELGERSBURG_2012/lecture2.pdf"
+        }
+      ]
+    },
+    {
+      "canonical_note": null,
+      "disposition": "typed_resource_in_synthesis",
+      "entry_id": "F08",
+      "kind": "tutorial",
+      "row_sha256": "dbad5d62c50e2a8bd0d077db05f4d3edecb4e5d6541d731fe4f4e24848f918b5",
+      "section": "Mathematical foundations and introductions",
+      "source_urls": [
+        "https://people.math.aau.dk/~matarne/pseudospectra90/reviewSEPT17.pdf"
+      ],
+      "verification": [
+        {
+          "bytes": 1173455,
+          "http_status": 200,
+          "sha256": "ee22556a8ce2d595d0215bb4ece59978ba6ae35c01f88014b20dbe12fb8e2632",
+          "status": "direct-fetch-ok",
+          "url": "https://people.math.aau.dk/~matarne/pseudospectra90/reviewSEPT17.pdf"
+        }
+      ]
+    },
+    {
+      "arxiv": null,
+      "candidate_registry": {
+        "hit": false
+      },
+      "canonical_note": "papers/PPR-DOI-25A918B54904AD03.md",
+      "crossref_json_sha256": "b3fed8605a3ab55e497a9e6f646dfda6c4b5a4fee524a7dbd4b723d48c2b6041",
+      "disposition": "canonical_note_create",
+      "doi": "10.4249/scholarpedia.2680",
+      "entry_id": "F09",
+      "kind": "paper",
+      "metadata_source": "crossref",
+      "note_sha256": "de880503d215ff2ca9bd06718beaca0394d34ecdc08d169dfc8bafa303396901",
+      "paper_id": "PPR-DOI-25A918B54904AD03",
+      "row_sha256": "9b0ad33eeb880253e048dbc9ab3864c50d878bf595190cfb701f106fee123dec",
+      "section": "Mathematical foundations and introductions",
+      "source_urls": [
+        "http://www.scholarpedia.org/article/Pseudospectrum"
+      ],
+      "title": "Pseudospectrum"
+    },
+    {
+      "arxiv": null,
+      "candidate_registry": {
+        "hit": false
+      },
+      "canonical_note": "papers/PPR-DOI-ED0B7C9FFBE0514D.md",
+      "crossref_json_sha256": "4697741ef30b0765add8f801f254fdd3513d88e510d7d21d1b538cf2d8fc4254",
+      "disposition": "canonical_note_create",
+      "doi": "10.1016/j.laa.2005.06.009",
+      "entry_id": "F10",
+      "kind": "paper",
+      "metadata_source": "crossref",
+      "note_sha256": "b5e95f45d3b6bb6c5bfc7e50e043420ea0ea7f10fec8c56b62360469cf74486c",
+      "paper_id": "PPR-DOI-ED0B7C9FFBE0514D",
+      "row_sha256": "1aae007ca363523bff8fb5cd6d276e9ccec1cd617b6d16276636f1e588329e6b",
+      "section": "Mathematical foundations and introductions",
+      "source_urls": [
+        "https://www.tuhh.de/ti3/paper/rump/Ru05.pdf"
+      ],
+      "title": "Eigenvalues, pseudospectrum and structured perturbations"
+    },
+    {
+      "arxiv": null,
+      "candidate_registry": {
+        "hit": false
+      },
+      "canonical_note": "papers/PPR-DOI-1278DDD7A426B08B.md",
+      "crossref_json_sha256": "79e90649773d1ebe48a94f389bd02f7d1aad477d48ce635bc3c72f78390067f4",
+      "disposition": "canonical_note_create",
+      "doi": "10.4064/bc91-0-19",
+      "entry_id": "C01",
+      "kind": "paper",
+      "metadata_source": "crossref",
+      "note_sha256": "8906c3d827172edf0f2efd00006f358480ed5dd00f2476e2260e7c6c0dd1a49e",
+      "paper_id": "PPR-DOI-1278DDD7A426B08B",
+      "row_sha256": "6d487d651dd5189e102b33742f21496d18496551e99ea07d170cd413c0cff11f",
+      "section": "Limits, control theory, and finite-time response",
+      "source_urls": [
+        "https://www.analyse.mat.ulaval.ca/abstracts/2010-01.pdf"
+      ],
+      "title": "Pseudospectra and matrix behaviour"
+    },
+    {
+      "arxiv": "2011.11154v2",
+      "arxiv_abs_html_sha256": "f8bab104920b48cf8e154fd95f5c915aaab91734bb931ab7e3b978eb694be838",
+      "candidate_registry": {
+        "hit": false
+      },
+      "canonical_note": "papers/PPR-DOI-6270DEE6530543C2.md",
+      "datacite_json_sha256": "e9708c8a12fc5c4f8c767b100782996abaa3979373ede22fa1b0c2a25e9ab53a",
+      "disposition": "canonical_note_create",
+      "doi": "10.48550/arxiv.2011.11154",
+      "entry_id": "C02",
+      "kind": "paper",
+      "metadata_source": "official-arxiv+datacite",
+      "note_sha256": "93b4acdf1bf2141dec6ecd8877b6fab8fb7a34ead6ae41aff001ddb1efc3e7c7",
+      "paper_id": "PPR-DOI-6270DEE6530543C2",
+      "row_sha256": "a4e1c04d8ca09c27aaa045fd9cdf80938a81c110e2e9d31584806aba737c8ed0",
+      "section": "Limits, control theory, and finite-time response",
+      "source_urls": [
+        "https://arxiv.org/html/2011.11154v2"
+      ],
+      "title": "Pseudospectra and Simultaneous Power Control"
+    },
+    {
+      "arxiv": "2210.08903v1",
+      "arxiv_abs_html_sha256": "c1f4f88129f3fb399d6f5b6fe416e4d5534b9c1bdbadb5ec9dc8f21be726917c",
+      "candidate_registry": {
+        "hit": false
+      },
+      "canonical_note": "papers/PPR-DOI-472FD45F0093BCA1.md",
+      "datacite_json_sha256": "08ec0a4fd010d5146d1fca02b370557c0a94061898034c5217875a7c576dcbc2",
+      "disposition": "canonical_note_create",
+      "doi": "10.48550/arxiv.2210.08903",
+      "entry_id": "C03",
+      "kind": "paper",
+      "metadata_source": "official-arxiv+datacite",
+      "note_sha256": "50f9b7d0d872076e851afc76578f166afefedaec6bfd5d6ab35eebf5dfb5e4d8",
+      "paper_id": "PPR-DOI-472FD45F0093BCA1",
+      "row_sha256": "f2584ae6241c45ba192ceb4bde0c358a7b6e0d8185016c99bb74a99ba7221456",
+      "section": "Limits, control theory, and finite-time response",
+      "source_urls": [
+        "https://arxiv.org/pdf/2210.08903"
+      ],
+      "title": "Input-Output Pseudospectral Bounds for Transient Analysis of Networked and High-Order Systems"
+    },
+    {
+      "arxiv": "1601.00044v3",
+      "arxiv_abs_html_sha256": "2432e5f762974103f0bf45da5c27c496f2bd35e6a116713b1c21b170b3de1b7f",
+      "candidate_registry": {
+        "hit": false
+      },
+      "canonical_note": "papers/PPR-DOI-75E35563DAB81444.md",
+      "datacite_json_sha256": "cef21ef7617b887216d7d0a51a83d16395010a8772f1d6cb9977e8667f2a55b9",
+      "disposition": "canonical_note_create",
+      "doi": "10.48550/arxiv.1601.00044",
+      "entry_id": "C04",
+      "kind": "paper",
+      "metadata_source": "official-arxiv+datacite",
+      "note_sha256": "bfd2b38cf5d7628c379b6fabbcd864295bfd19ca26a626fafb7f84dbffe56349",
+      "paper_id": "PPR-DOI-75E35563DAB81444",
+      "row_sha256": "bd8ae03135ec320b3e048259d38e61c463e0d3a637caa20d11b3e41a7e74d79d",
+      "section": "Limits, control theory, and finite-time response",
+      "source_urls": [
+        "https://arxiv.org/abs/1601.00044"
+      ],
+      "title": "Pseudospectra of Matrix Pencils for Transient Analysis of Differential-Algebraic Equations"
+    },
+    {
+      "arxiv": null,
+      "candidate_registry": {
+        "hit": false
+      },
+      "canonical_note": "papers/PPR-DOI-FC6DB6F29789CD2F.md",
+      "crossref_json_sha256": "3e253110342c0c2a883d140e2dac3568f056e95a3d101e776bd0c54d6e299af9",
+      "disposition": "canonical_note_create",
+      "doi": "10.1093/imanum/23.3.359",
+      "entry_id": "C05",
+      "kind": "paper",
+      "metadata_source": "crossref",
+      "note_sha256": "e2f09077d1ffacf93c230a1c02637042d0e78a21f17bc223220bd4b772f7bfe0",
+      "paper_id": "PPR-DOI-FC6DB6F29789CD2F",
+      "row_sha256": "b6c83e56d9f17a2f742f137cb0c701e5827bf6b76c10b787daa51e81331929a0",
+      "section": "Limits, control theory, and finite-time response",
+      "source_urls": [
+        "http://sites.math.washington.edu/~burke/papers/reprints/47-criss-cross.pdf"
+      ],
+      "title": "Robust stability and a criss-cross algorithm for pseudospectra"
+    },
+    {
+      "arxiv": null,
+      "candidate_registry": {
+        "hit": false
+      },
+      "canonical_note": "papers/PPR-DOI-C08F8768BC0F7571.md",
+      "crossref_json_sha256": "2020a6fc90c550e9e5fb5593b34daac1fa6cea562f1884a41595c743422a9935",
+      "disposition": "canonical_note_create",
+      "doi": "10.1017/jfm.2024.100",
+      "entry_id": "C06",
+      "kind": "paper",
+      "metadata_source": "crossref",
+      "note_sha256": "7999ba253c2365f6f2225427330a5ca48a8d320d226a144f47c0309e648b60a1",
+      "paper_id": "PPR-DOI-C08F8768BC0F7571",
+      "row_sha256": "c8db720a52a34c842473618014d57695ac8291750530caf53ca812d54d457902",
+      "section": "Limits, control theory, and finite-time response",
+      "source_urls": [
+        "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/D4C8ADCA45E1012800152DB2DF841EDC/S0022112024001009a.pdf/beyond_optimal_disturbances_a_statistical_framework_for_transient_growth.pdf"
+      ],
+      "title": "Beyond optimal disturbances: a statistical framework for transient growth"
+    },
+    {
+      "arxiv": "2507.02525v1",
+      "arxiv_abs_html_sha256": "f4b8bafe1c2361f0af006064347c45683549b887604add6a489f79ad307110c8",
+      "candidate_registry": {
+        "hit": false
+      },
+      "canonical_note": "papers/PPR-DOI-7829C5728053A32A.md",
+      "datacite_json_sha256": "41d2c7b1ef6f7486ed02dc53cb61492d82040418bc71d89a56a7c7346f3a6987",
+      "disposition": "canonical_note_create",
+      "doi": "10.48550/arxiv.2507.02525",
+      "entry_id": "C07",
+      "kind": "paper",
+      "metadata_source": "official-arxiv+datacite",
+      "note_sha256": "a3bcac8334ccfcc6c4302a01b82a13440635e852fa0f75913b2635c28134ff44",
+      "paper_id": "PPR-DOI-7829C5728053A32A",
+      "row_sha256": "5026072b5a31a132fcade91a482aac28d7dc3787d4bfeaaed6c860e71a331446",
+      "section": "Limits, control theory, and finite-time response",
+      "source_urls": [
+        "https://arxiv.org/abs/2507.02525"
+      ],
+      "title": "Data-Driven Transient Growth Analysis"
+    },
+    {
+      "arxiv": "1804.11313v1",
+      "arxiv_abs_html_sha256": "50de2e8123ac7a0a979db78af257e922a12ed832e7acd0f6bddbc6ff7e4eeabd",
+      "candidate_registry": {
+        "hit": false
+      },
+      "canonical_note": "papers/PPR-DOI-BFF5FFAF20E8A0F2.md",
+      "datacite_json_sha256": "99ae594d3d4a2cd870e5eeb26195def2d16cb64db6b6da56fa58f6fc284a6d79",
+      "disposition": "canonical_note_create",
+      "doi": "10.48550/arxiv.1804.11313",
+      "entry_id": "M01",
+      "kind": "paper",
+      "metadata_source": "official-arxiv+datacite",
+      "note_sha256": "269bf70b89ba05a040df43e8baec2d90794ae53302f1623254338b1a3ed7e223",
+      "paper_id": "PPR-DOI-BFF5FFAF20E8A0F2",
+      "row_sha256": "07c8b6f0f836520a4bcef9e7a8a1d6f4dc4e8eb090bbbb16e1bf4a38839dc689",
+      "section": "Direct pseudospectral applications to neural models and learning",
+      "source_urls": [
+        "https://arxiv.org/pdf/1804.11313"
+      ],
+      "title": "How Robust are Deep Neural Networks?"
+    },
+    {
+      "arxiv": null,
+      "candidate_registry": {
+        "hit": false
+      },
+      "canonical_note": "papers/PPR-DOI-1B8641501B77B9A2.md",
+      "crossref_json_sha256": "6248cb16bf6a2012a63de40320b1070fa508dfd36120a570eb7e604de8abbb43",
+      "disposition": "canonical_note_create",
+      "doi": "10.1016/j.neunet.2019.01.008",
+      "entry_id": "M02",
+      "kind": "paper",
+      "metadata_source": "crossref",
+      "note_sha256": "4c19d987ab8365921325012c07b66f9d5f53940af0e7d0dc4e8b50671b61bfce",
+      "paper_id": "PPR-DOI-1B8641501B77B9A2",
+      "row_sha256": "8681beacd55946b88173b7d860ce6b84fab67e3f3d80817a02aef919fbc58c1d",
+      "section": "Direct pseudospectral applications to neural models and learning",
+      "source_urls": [
+        "https://par.nsf.gov/servlets/purl/10133052"
+      ],
+      "title": "Contrastive Hebbian learning with random feedback weights"
+    },
+    {
+      "canonical_note": null,
+      "disposition": "typed_resource_in_synthesis",
+      "entry_id": "M03",
+      "kind": "conference-slides",
+      "row_sha256": "1b153b18ae6f02dbaa95917fb6fc619d98fc109bdb081a637243167960381630",
+      "section": "Direct pseudospectral applications to neural models and learning",
+      "source_urls": [
+        "https://indico.nbi.ku.dk/event/2067/contributions/15513/attachments/4754/7600/RNN_RC_Slides%20(7).pdf"
+      ],
+      "verification": [
+        {
+          "resolved_url": "https://indico.nbi.ku.dk/event/2067/contributions/15513/attachments/4754/7600/RNN_RC_Slides%20(7).pdf",
+          "status": "web-extract-ok",
+          "title": "Exploring the Impact of Pseudospectra on the Stability of Echo State Networks",
+          "url": "https://indico.nbi.ku.dk/event/2067/contributions/15513/attachments/4754/7600/RNN_RC_Slides%20(7).pdf"
+        }
+      ]
+    },
+    {
+      "arxiv": "2605.23476v1",
+      "arxiv_abs_html_sha256": "f28041bc97e66e84983a4f97453630917db5a367100d5d896fd0890974517f7a",
+      "candidate_registry": {
+        "hit": false
+      },
+      "canonical_note": "papers/PPR-DOI-EA1C723DA29047FF.md",
+      "datacite_json_sha256": "b71eb537531e39217136da6dff4f31eec69e258e31179e796ce5c4c5b9c32261",
+      "disposition": "canonical_note_create",
+      "doi": "10.48550/arxiv.2605.23476",
+      "entry_id": "M04",
+      "kind": "paper",
+      "metadata_source": "official-arxiv+datacite",
+      "note_sha256": "46d01b23c031c8f34b409d509182f18d0f5a6424f133e47f6b052b67f656ee7a",
+      "paper_id": "PPR-DOI-EA1C723DA29047FF",
+      "row_sha256": "14144617ef0ef358c9d533762babb5fc22121c561e0ed304fef2cfd9563542fb",
+      "section": "Direct pseudospectral applications to neural models and learning",
+      "source_urls": [
+        "https://arxiv.org/html/2605.23476v1"
+      ],
+      "title": "Non-normal spectral signatures of instability in neural network training dynamics"
+    },
+    {
+      "arxiv": "2606.04031v2",
+      "arxiv_abs_html_sha256": "36362bee092b04c4f0ae3f5fb8d534fcc0121f81c6bed8250dc8acf71755bcd8",
+      "candidate_registry": {
+        "hit": false
+      },
+      "canonical_note": "papers/PPR-DOI-4F71E857FCD38F72.md",
+      "datacite_json_sha256": "9de7a756f0cf9829894740b872eb6a99058663a905e64c674b339dd66298f76a",
+      "disposition": "canonical_note_create",
+      "doi": "10.48550/arxiv.2606.04031",
+      "entry_id": "M05",
+      "kind": "paper",
+      "metadata_source": "official-arxiv+datacite",
+      "note_sha256": "04aaea26f30eaa363d83b3ca2291441b29b967ab7d136bb9e7cf97cd7fec9b9a",
+      "paper_id": "PPR-DOI-4F71E857FCD38F72",
+      "row_sha256": "c91ad83aafa7460788da04172edaa4bdfa3912f3c437a1d47c2610f78c10856d",
+      "section": "Direct pseudospectral applications to neural models and learning",
+      "source_urls": [
+        "https://arxiv.org/pdf/2606.04031"
+      ],
+      "title": "Pseudospectral Bounds for Transient Amplification in Coupled Gradient Descent"
+    },
+    {
+      "arxiv": "2607.09279v1",
+      "arxiv_abs_html_sha256": "96b31ee815412987c8c521729cd86e51bd3c601c5d9543f018a64e076d519097",
+      "candidate_registry": {
+        "hit": false
+      },
+      "canonical_note": "papers/PPR-DOI-004248987B5D40B8.md",
+      "datacite_json_sha256": "9a1ffc1cbab624481c101a4356ebb59aa3b3e5efd0c663d507a28c0d66c8c187",
+      "disposition": "canonical_note_create",
+      "doi": "10.48550/arxiv.2607.09279",
+      "entry_id": "M06",
+      "kind": "paper",
+      "metadata_source": "official-arxiv+datacite",
+      "note_sha256": "4c75c0388996617028147093af61d2ba70403dec4ba247b069174f3791c0fbb1",
+      "paper_id": "PPR-DOI-004248987B5D40B8",
+      "row_sha256": "4419609547f93abbd1a9c42bc990125301f57e511ee55f9f77fdc0e7cafcab00",
+      "section": "Direct pseudospectral applications to neural models and learning",
+      "source_urls": [
+        "https://arxiv.org/html/2607.09279v1"
+      ],
+      "title": "Transient Reserves, Sink Dampers, and the Failure of Eigenvalue Reasoning in the Attention Propagator"
+    },
+    {
+      "arxiv": "2606.01227v1",
+      "arxiv_abs_html_sha256": "62cb2a077aedebe25c687fc0801d5eabd3c3c7c32fd7202c89c852b14b57c81e",
+      "candidate_registry": {
+        "hit": false
+      },
+      "canonical_note": "papers/PPR-DOI-368A0F5D9F670DD9.md",
+      "datacite_json_sha256": "3abecfd110a1948fd186c8008e0f9a85e5943f2bab5d90dc288be33a9d811581",
+      "disposition": "canonical_note_create",
+      "doi": "10.48550/arxiv.2606.01227",
+      "entry_id": "M07",
+      "kind": "paper",
+      "metadata_source": "official-arxiv+datacite",
+      "note_sha256": "1ef5b7678767f48ac3bf438af7273f9d31ad90b51249472da58aa21d8d9e8cfe",
+      "paper_id": "PPR-DOI-368A0F5D9F670DD9",
+      "row_sha256": "413c8ee751356bc5a205827d1c12c676ac926b17e8d2e09eb4304624303bad04",
+      "section": "Direct pseudospectral applications to neural models and learning",
+      "source_urls": [
+        "https://arxiv.org/pdf/2606.01227"
+      ],
+      "title": "DAGGER: Gradient-Free Construction of Transiently Amplifying Networks under Hard Connectivity Constraints"
+    },
+    {
+      "arxiv": "1905.12080v2",
+      "arxiv_abs_html_sha256": "999502bf0d63f1af9de386b34d722ab2988a6cb156f3af4a1737114aea7b3a2a",
+      "candidate_registry": {
+        "hit": false
+      },
+      "canonical_note": "papers/PPR-DOI-A9765CBE55FFAEBF.md",
+      "datacite_json_sha256": "026cb4eb6f1db45e7966ba89d74618444fab01cee1c991c646925b8dc010916a",
+      "disposition": "canonical_note_create",
+      "doi": "10.48550/arxiv.1905.12080",
+      "entry_id": "N01",
+      "kind": "paper",
+      "metadata_source": "official-arxiv+datacite",
+      "note_sha256": "22d13ee178f3dd53a90453da27f3acec60020f68ca2d640625cdae1c428ae932",
+      "paper_id": "PPR-DOI-A9765CBE55FFAEBF",
+      "row_sha256": "c693df9b84575a8cc200ca44e156e107831d6c5b2b531a3c1e27fef6441b0e95",
+      "section": "Neural dynamics, memory, and biological amplification",
+      "source_urls": [
+        "https://arxiv.org/html/1905.12080v2"
+      ],
+      "title": "Non-normal Recurrent Neural Network (nnRNN): learning long time dependencies while improving expressivity with transient dynamics"
+    },
+    {
+      "arxiv": null,
+      "candidate_registry": {
+        "hit": false
+      },
+      "canonical_note": "papers/PPR-DOI-AC218189AD6F9781.md",
+      "crossref_json_sha256": "9b3d2f9cc4511900bbff0e1bf7174637d4fafeee1e9518d57d2cb264f0e855d3",
+      "disposition": "canonical_note_create",
+      "doi": "10.1073/pnas.0804451105",
+      "entry_id": "N02",
+      "kind": "paper",
+      "metadata_source": "crossref",
+      "note_sha256": "a721b6b913df2943b42b75a881afdc3c3f9decbe84caf02e462edf51817bc3f3",
+      "paper_id": "PPR-DOI-AC218189AD6F9781",
+      "row_sha256": "95807a290edbeeef71a08c3aa357efc885bc6459c3451d33c1979d1faf931a70",
+      "section": "Neural dynamics, memory, and biological amplification",
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/19020074/"
+      ],
+      "title": "Memory traces in dynamical systems"
+    },
+    {
+      "arxiv": null,
+      "candidate_registry": {
+        "hit": false
+      },
+      "canonical_note": "papers/PPR-DOI-CC1DC1DDE2C9B43B.md",
+      "crossref_json_sha256": "336615abff0201d8131a520c47f3a1ab8ca0d4078133ee7844051a1903315001",
+      "disposition": "canonical_note_create",
+      "doi": "10.1016/j.neuron.2009.02.005",
+      "entry_id": "N03",
+      "kind": "paper",
+      "metadata_source": "crossref",
+      "note_sha256": "f43b8d0506c2d0cc085b4767bc44debcba1790af0e62380b53009481d14ddb4a",
+      "paper_id": "PPR-DOI-CC1DC1DDE2C9B43B",
+      "row_sha256": "04b8600c2d8d36414ff997ec6474fed2e1d667fbf70fcbe238a5529f85d06b10",
+      "section": "Neural dynamics, memory, and biological amplification",
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/19249282/"
+      ],
+      "title": "Balanced Amplification: A New Mechanism of Selective Amplification of Neural Activity Patterns"
+    },
+    {
+      "arxiv": null,
+      "candidate_registry": {
+        "hit": false
+      },
+      "canonical_note": "papers/PPR-DOI-F8EC42D93629379D.md",
+      "crossref_json_sha256": "94ad093316c171284af7d62ac5f692f3a895ad9072ea725559f4dd2d5116fde8",
+      "disposition": "canonical_note_create",
+      "doi": "10.1103/physreve.86.011909",
+      "entry_id": "N04",
+      "kind": "paper",
+      "metadata_source": "crossref",
+      "note_sha256": "fd2b1af6e91fdf0cfa386e7d40b06e5736faa6fe06c8a7c106f9680516445c4f",
+      "paper_id": "PPR-DOI-F8EC42D93629379D",
+      "row_sha256": "ad16cd0c5f27f043c77d0e101a25552f07d9ef818453048526d0d6a6b09c82ad",
+      "section": "Neural dynamics, memory, and biological amplification",
+      "source_urls": [
+        "https://link.aps.org/doi/10.1103/PhysRevE.86.011909"
+      ],
+      "title": "Non-normal amplification in random balanced neuronal networks"
+    },
+    {
+      "arxiv": null,
+      "candidate_registry": {
+        "hit": false
+      },
+      "canonical_note": "papers/PPR-DOI-BB6815AED13C27E4.md",
+      "crossref_json_sha256": "b2240e61f77cb5b13fee014fba2c08a95ea7e5ecfe24f4c3b11fd1a2055530fc",
+      "disposition": "canonical_note_create",
+      "doi": "10.1016/j.neuron.2014.04.045",
+      "entry_id": "N05",
+      "kind": "paper",
+      "metadata_source": "crossref",
+      "note_sha256": "628555606846d75374a365a6b985f523d71558aa08716c135bb0621162f58de9",
+      "paper_id": "PPR-DOI-BB6815AED13C27E4",
+      "row_sha256": "eb53d14e406ddacc296b582cede0698d7936f05acfccb5bf0eeb5aec537f9c8a",
+      "section": "Neural dynamics, memory, and biological amplification",
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/24945778/"
+      ],
+      "title": "Optimal Control of Transient Dynamics in Balanced Networks Supports Generation of Complex Movements"
+    },
+    {
+      "arxiv": null,
+      "candidate_registry": {
+        "hit": false
+      },
+      "canonical_note": "papers/PPR-DOI-633679529332AD96.md",
+      "crossref_json_sha256": "018403fe952919c7df32e784db33d15c4a8ceb3875ffac94c724a1be5a1566eb",
+      "disposition": "canonical_note_create",
+      "doi": "10.1371/journal.pcbi.1007655",
+      "entry_id": "N06",
+      "kind": "paper",
+      "metadata_source": "crossref",
+      "note_sha256": "4c7899e4e50fcb92a73f4aab5aee1795e29462c29ec8fab4d417797b5c56ca87",
+      "paper_id": "PPR-DOI-633679529332AD96",
+      "row_sha256": "786725fc8498d8433521b74e857bea20ed7636ebdf27a49f29c90fafc7b570ce",
+      "section": "Neural dynamics, memory, and biological amplification",
+      "source_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7043794/"
+      ],
+      "title": "Coding with transient trajectories in recurrent neural networks"
+    },
+    {
+      "arxiv": null,
+      "candidate_registry": {
+        "hit": false
+      },
+      "canonical_note": "papers/PPR-DOI-1166A1E3FF089F22.md",
+      "crossref_json_sha256": "2f52422ca773c3a6e85f52c77b52a34ee8ffb38e16b5070458fe047489e35223",
+      "disposition": "canonical_note_create",
+      "doi": "10.1371/journal.pcbi.1010365",
+      "entry_id": "N07",
+      "kind": "paper",
+      "metadata_source": "crossref",
+      "note_sha256": "838544c791a8f4a420fccaaa2f6412ce0228d335d1143ff2a60a891f8790c940",
+      "paper_id": "PPR-DOI-1166A1E3FF089F22",
+      "row_sha256": "4abc06db573274586448e427a08f5bda91b923222155953f8ee6f3055b996094",
+      "section": "Neural dynamics, memory, and biological amplification",
+      "source_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9377633/"
+      ],
+      "title": "Regimes and mechanisms of transient amplification in abstract and biological neural networks"
+    },
+    {
+      "arxiv": null,
+      "candidate_registry": {
+        "hit": false
+      },
+      "canonical_note": "papers/PPR-DOI-6A1F6EC15F09B684.md",
+      "crossref_json_sha256": "907da3d118d6c196d09354b653cb788346174c7407f33561e05d9da4b0c7fd16",
+      "disposition": "canonical_note_create",
+      "doi": "10.1117/12.2613472",
+      "entry_id": "N08",
+      "kind": "paper",
+      "metadata_source": "crossref",
+      "note_sha256": "1c409bd0c49b17675994eeac3a7464d24b5ca9c5ec8e737082e72a59069ed991",
+      "paper_id": "PPR-DOI-6A1F6EC15F09B684",
+      "row_sha256": "e77739a9851961d32ed67ad67412f8f225b0805cce00f68740ae3452b534a19a",
+      "section": "Neural dynamics, memory, and biological amplification",
+      "source_urls": [
+        "https://redwood.berkeley.edu/wp-content/uploads/2025/11/2022Kumar.pdf"
+      ],
+      "title": "Non-normality in neural networks"
+    },
+    {
+      "arxiv": "1803.07858v2",
+      "arxiv_abs_html_sha256": "ff37a544150718c85bee52408161cb97463a628393ba39a702221708aac4380e",
+      "candidate_registry": {
+        "hit": false
+      },
+      "canonical_note": "papers/PPR-DOI-18430D4DFC9A8E5F.md",
+      "datacite_json_sha256": "8b67122229a7347ea6cd5c32bdc9b0aa35b51b8c9982f685e42ed0bd37c6ad66",
+      "disposition": "canonical_note_create",
+      "doi": "10.48550/arxiv.1803.07858",
+      "entry_id": "N09",
+      "kind": "paper",
+      "metadata_source": "official-arxiv+datacite",
+      "note_sha256": "b188bdb47b309f059010e2912b6677c7620633b86930e4f0d7c3dd85c4c24a37",
+      "paper_id": "PPR-DOI-18430D4DFC9A8E5F",
+      "row_sha256": "65daf541d993b2d188de006100159a12a942af8e5d790ddc6bbee5101c44f902",
+      "section": "Neural dynamics, memory, and biological amplification",
+      "source_urls": [
+        "https://ar5iv.labs.arxiv.org/html/1803.07858"
+      ],
+      "title": "Non-normality, reactivity, and intrinsic stochasticity in neural dynamics: a non-equilibrium potential approach"
+    },
+    {
+      "arxiv": "2507.19127v2",
+      "arxiv_abs_html_sha256": "aa1b65049f1d38e9950af65edd091a7be8241e78e20f8dc7989134bb7131d05d",
+      "candidate_registry": {
+        "hit": false
+      },
+      "canonical_note": "papers/PPR-DOI-B08B7C957A0E00EC.md",
+      "datacite_json_sha256": "495c31acf7f270e6d4cd9644b07aae7fddc81586439337b42849127e6fc70c18",
+      "disposition": "canonical_note_create",
+      "doi": "10.48550/arxiv.2507.19127",
+      "entry_id": "N10",
+      "kind": "paper",
+      "metadata_source": "official-arxiv+datacite",
+      "note_sha256": "ace9214acaade5a5df8262c4ca01bb058e7e0129a59dad60740135655526510a",
+      "paper_id": "PPR-DOI-B08B7C957A0E00EC",
+      "row_sha256": "67a9d997593cac3c939049eb2b0985f0a2c2b47d570755ba202c54a0d547d803",
+      "section": "Neural dynamics, memory, and biological amplification",
+      "source_urls": [
+        "https://ar5iv.labs.arxiv.org/html/2507.19127"
+      ],
+      "title": "Non-normal Dynamics on Non-reciprocal Networks: Reactivity and Effective Dimensionality in Neural Circuits"
+    },
+    {
+      "arxiv": null,
+      "candidate_registry": {
+        "hit": false
+      },
+      "canonical_note": "papers/PPR-DOI-FE8A81B81471C982.md",
+      "crossref_json_sha256": "d536c85bc562ff37e162b20179cca5fe5acb7c4676051e9815a47410e911d6ba",
+      "disposition": "canonical_note_create",
+      "doi": "10.1016/j.jtbi.2019.07.004",
+      "entry_id": "N11",
+      "kind": "paper",
+      "metadata_source": "crossref",
+      "note_sha256": "d6a0a75249ec3748af05ab37a34a3e523fb6708258afd9bd507f73910c25f0a0",
+      "paper_id": "PPR-DOI-FE8A81B81471C982",
+      "row_sha256": "9287c4ff7b5b4e78934abb189b2086b169d386af0eb62994863a7b5de6ad50f0",
+      "section": "Neural dynamics, memory, and biological amplification",
+      "source_urls": [
+        "https://people.maths.ox.ac.uk/maini/PKM%20publications/458.pdf"
+      ],
+      "title": "Patterns of non-normality in networked systems"
+    },
+    {
+      "arxiv": "2605.14258v1",
+      "arxiv_abs_html_sha256": "ada45e1bfbdfbe826d62a578020303442605a13fd163ade5e4fdaea40880faf4",
+      "candidate_registry": {
+        "hit": true,
+        "mention_count": 5,
+        "root_ids": [
+          "9d-learnability",
+          "9d-learnability-integration",
+          "9d-learnability-jonat",
+          "9d-learnability-research",
+          "9d-learnability-robotwin",
+          "9d-spectral-research"
+        ],
+        "source_count": 30,
+        "source_paths": [
+          "/Users/jonathangorbachev/dev/9d-learnability-integration/previous/papers/backward_bottleneck/theory/gap2_self_reinforcing_bottleneck.md",
+          "/Users/jonathangorbachev/dev/9d-learnability-integration/previous/papers/backward_bottleneck/theory/lemma1_activation_decay.md",
+          "/Users/jonathangorbachev/dev/9d-learnability-integration/previous/papers/backward_bottleneck/theory/lemma2_error_rank.md",
+          "/Users/jonathangorbachev/dev/9d-learnability-integration/previous/papers/backward_bottleneck/theory/lemma3_5_residual_decorrelation.md",
+          "/Users/jonathangorbachev/dev/9d-learnability-integration/previous/papers/backward_bottleneck/theory/what_remains.md",
+          "/Users/jonathangorbachev/dev/9d-learnability-jonat/previous/papers/backward_bottleneck/theory/gap2_self_reinforcing_bottleneck.md",
+          "/Users/jonathangorbachev/dev/9d-learnability-jonat/previous/papers/backward_bottleneck/theory/lemma1_activation_decay.md",
+          "/Users/jonathangorbachev/dev/9d-learnability-jonat/previous/papers/backward_bottleneck/theory/lemma2_error_rank.md",
+          "/Users/jonathangorbachev/dev/9d-learnability-jonat/previous/papers/backward_bottleneck/theory/lemma3_5_residual_decorrelation.md",
+          "/Users/jonathangorbachev/dev/9d-learnability-jonat/previous/papers/backward_bottleneck/theory/what_remains.md",
+          "/Users/jonathangorbachev/dev/9d-learnability-research/previous/prior-results/backward_bottleneck/theory/gap2_self_reinforcing_bottleneck.md",
+          "/Users/jonathangorbachev/dev/9d-learnability-research/previous/prior-results/backward_bottleneck/theory/lemma1_activation_decay.md",
+          "/Users/jonathangorbachev/dev/9d-learnability-research/previous/prior-results/backward_bottleneck/theory/lemma2_error_rank.md",
+          "/Users/jonathangorbachev/dev/9d-learnability-research/previous/prior-results/backward_bottleneck/theory/lemma3_5_residual_decorrelation.md",
+          "/Users/jonathangorbachev/dev/9d-learnability-research/previous/prior-results/backward_bottleneck/theory/what_remains.md",
+          "/Users/jonathangorbachev/dev/9d-learnability-robotwin/previous/papers/backward_bottleneck/theory/gap2_self_reinforcing_bottleneck.md",
+          "/Users/jonathangorbachev/dev/9d-learnability-robotwin/previous/papers/backward_bottleneck/theory/lemma1_activation_decay.md",
+          "/Users/jonathangorbachev/dev/9d-learnability-robotwin/previous/papers/backward_bottleneck/theory/lemma2_error_rank.md",
+          "/Users/jonathangorbachev/dev/9d-learnability-robotwin/previous/papers/backward_bottleneck/theory/lemma3_5_residual_decorrelation.md",
+          "/Users/jonathangorbachev/dev/9d-learnability-robotwin/previous/papers/backward_bottleneck/theory/what_remains.md",
+          "/Users/jonathangorbachev/dev/9d-learnability/previous/papers/backward_bottleneck/theory/gap2_self_reinforcing_bottleneck.md",
+          "/Users/jonathangorbachev/dev/9d-learnability/previous/papers/backward_bottleneck/theory/lemma1_activation_decay.md",
+          "/Users/jonathangorbachev/dev/9d-learnability/previous/papers/backward_bottleneck/theory/lemma2_error_rank.md",
+          "/Users/jonathangorbachev/dev/9d-learnability/previous/papers/backward_bottleneck/theory/lemma3_5_residual_decorrelation.md",
+          "/Users/jonathangorbachev/dev/9d-learnability/previous/papers/backward_bottleneck/theory/what_remains.md",
+          "/Users/jonathangorbachev/dev/9d-spectral-research/papers/backward_bottleneck/theory/gap2_self_reinforcing_bottleneck.md",
+          "/Users/jonathangorbachev/dev/9d-spectral-research/papers/backward_bottleneck/theory/lemma1_activation_decay.md",
+          "/Users/jonathangorbachev/dev/9d-spectral-research/papers/backward_bottleneck/theory/lemma2_error_rank.md",
+          "/Users/jonathangorbachev/dev/9d-spectral-research/papers/backward_bottleneck/theory/lemma3_5_residual_decorrelation.md",
+          "/Users/jonathangorbachev/dev/9d-spectral-research/papers/backward_bottleneck/theory/what_remains.md"
+        ]
+      },
+      "canonical_note": "papers/PPR-DOI-531093E7A61D71D3.md",
+      "datacite_json_sha256": "d9f10f0e78981e219c101faa0952eec7a3b76b4874982621dbc67f5f68182467",
+      "disposition": "canonical_note_create",
+      "doi": "10.48550/arxiv.2605.14258",
+      "entry_id": "A01",
+      "kind": "paper",
+      "metadata_source": "official-arxiv+datacite",
+      "note_sha256": "db2a98903079b5df044e378834e1e71242cfcc2749ee6dcb451d7d0c47801bf2",
+      "paper_id": "PPR-DOI-531093E7A61D71D3",
+      "row_sha256": "f26a4f7fc7e6a15cf2bcc9ddec1adfb8c8fc999d148e10f161568663c8a3d0bc",
+      "section": "Transformer, optimization, and identifiability connections",
+      "source_urls": [
+        "https://arxiv.org/html/2605.14258v1"
+      ],
+      "title": "Dynamics of the Transformer Residual Stream: Coupling Spectral Geometry to Network Topology"
+    },
+    {
+      "arxiv": "2608.10172v1",
+      "arxiv_abs_html_sha256": "c1d5e7e90316403996a0d579d2cfb1c75b97d87088324db82d95e67bcf340965",
+      "candidate_registry": {
+        "hit": false
+      },
+      "canonical_note": "papers/PPR-DOI-130C84080FB22212.md",
+      "datacite_json_sha256": "9019f392275fec0d183f941a61373e232375444d81ba60bfe50dccc200849613",
+      "disposition": "canonical_note_create",
+      "doi": "10.48550/arxiv.2608.10172",
+      "entry_id": "A02",
+      "kind": "paper",
+      "metadata_source": "official-arxiv+datacite",
+      "note_sha256": "797421505b548249edf9af88babb42a6ccfd348e5251945e8815a959724b6a73",
+      "paper_id": "PPR-DOI-130C84080FB22212",
+      "row_sha256": "b9225e8383a8a21dc7366b34b059ce160c78851d324ec2381e0156f228ba04f0",
+      "section": "Transformer, optimization, and identifiability connections",
+      "source_urls": [
+        "https://arxiv.org/abs/2608.10172"
+      ],
+      "title": "Intrinsic Structure: Spectral Identifiability for Mechanistic Interpretability"
+    },
+    {
+      "arxiv": "2103.08017v2",
+      "arxiv_abs_html_sha256": "470e2877f00538fa1ea5ec46304b7812f3f0296e9eb2c6804d4f2c61812be6dc",
+      "candidate_registry": {
+        "hit": false
+      },
+      "canonical_note": "papers/PPR-DOI-669D5695D0730A16.md",
+      "datacite_json_sha256": "1b975d7804cf5ec9f4ab6bef1e6905ac2a33a54a69e2d57a70b1d08c60269414",
+      "disposition": "canonical_note_create",
+      "doi": "10.48550/arxiv.2103.08017",
+      "entry_id": "A03",
+      "kind": "paper",
+      "metadata_source": "official-arxiv+datacite",
+      "note_sha256": "d9300bf00f7a1ef81e29781b2bf321b51f08a2e86b963521265038d178b09e4b",
+      "paper_id": "PPR-DOI-669D5695D0730A16",
+      "row_sha256": "23af2e6bdd8eebd70285ea4055047d8bae27bfd7dbf587057917e3c63594ec86",
+      "section": "Transformer, optimization, and identifiability connections",
+      "source_urls": [
+        "https://arxiv.org/pdf/2103.08017"
+      ],
+      "title": "Transient growth of accelerated optimization algorithms"
+    },
+    {
+      "arxiv": "2603.07162v1",
+      "arxiv_abs_html_sha256": "5c7d8eebc6e272eac9a33aec7168b0149ac5f2ccd51eb9cf51ed1f14b8eb23e1",
+      "candidate_registry": {
+        "hit": false
+      },
+      "canonical_note": "papers/PPR-DOI-5F2930A99AB41952.md",
+      "datacite_json_sha256": "52b996d5fb351be3a5d9ba46049d30aad6ab93bac3142c0e5d89570a7fb36b02",
+      "disposition": "canonical_note_create",
+      "doi": "10.48550/arxiv.2603.07162",
+      "entry_id": "A04",
+      "kind": "paper",
+      "metadata_source": "official-arxiv+datacite",
+      "note_sha256": "414e991fa408841b34d2a73c58ebfee7e09cd1ba52df5ea9596bc5d4e222e851",
+      "paper_id": "PPR-DOI-5F2930A99AB41952",
+      "row_sha256": "3427f7baa6c073e319f5047735a5f0fe6005d4d664d7923af318f3cfae1fd502",
+      "section": "Transformer, optimization, and identifiability connections",
+      "source_urls": [
+        "https://arxiv.org/html/2603.07162v1"
+      ],
+      "title": "Spectral Conditioning of Attention Improves Transformer Performance"
+    },
+    {
+      "arxiv": "2506.08764v3",
+      "arxiv_abs_html_sha256": "b2228e0a880949cb9beb5b734acd963deb465ab64508dc7e3ba02cd3ea2a2a49",
+      "candidate_registry": {
+        "hit": false
+      },
+      "canonical_note": "papers/PPR-DOI-65D3E58EAA641D00.md",
+      "datacite_json_sha256": "a06378455c29b8373ed88e913c152f45c4d640d81be76790acbb9f3e0b0c43a7",
+      "disposition": "canonical_note_create",
+      "doi": "10.48550/arxiv.2506.08764",
+      "entry_id": "A05",
+      "kind": "paper",
+      "metadata_source": "official-arxiv+datacite",
+      "note_sha256": "bd6a550192a48da3acf39c5164025c851587b9c0016498c2d2324650210aff86",
+      "paper_id": "PPR-DOI-65D3E58EAA641D00",
+      "row_sha256": "bcdda73f444891eeb5837e923496587aa220b3172197f02b93678427fe03ca1c",
+      "section": "Transformer, optimization, and identifiability connections",
+      "source_urls": [
+        "https://arxiv.org/html/2506.08764v1"
+      ],
+      "title": "On the Stability of the Jacobian Matrix in Deep Neural Networks"
+    },
+    {
+      "canonical_note": null,
+      "disposition": "typed_resource_in_synthesis",
+      "entry_id": "L01",
+      "kind": "research-post",
+      "row_sha256": "3dcf83d95db1d90793852310e277d2985dae302c1021a0ea7097894a34fe6c99",
+      "section": "LessWrong posts: useful adjacent work, not pseudospectrum claims",
+      "source_urls": [
+        "https://www.lesswrong.com/posts/EAE9u4YnE75eoiWDg/power-steering-behavior-steering-via-layer-to-layer-jacobian"
+      ],
+      "verification": [
+        {
+          "resolved_url": "https://www.lesswrong.com/posts/EAE9u4YnE75eoiWDg/power-steering-behavior-steering-via-layer-to-layer-jacobian",
+          "status": "web-extract-ok",
+          "title": "Power Steering Behavior Steering Via Layer To Layer Jacobian",
+          "url": "https://www.lesswrong.com/posts/EAE9u4YnE75eoiWDg/power-steering-behavior-steering-via-layer-to-layer-jacobian"
+        }
+      ]
+    },
+    {
+      "canonical_note": null,
+      "disposition": "typed_resource_in_synthesis",
+      "entry_id": "L02",
+      "kind": "research-post",
+      "row_sha256": "55266331e37e61d3e0408d4479d47610c7da73025f1f5cc494ece71f4d369020",
+      "section": "LessWrong posts: useful adjacent work, not pseudospectrum claims",
+      "source_urls": [
+        "https://www.lesswrong.com/posts/ioPnHKFyy4Cw2Gr2x"
+      ],
+      "verification": [
+        {
+          "resolved_url": "https://www.lesswrong.com/posts/ioPnHKFyy4Cw2Gr2x",
+          "status": "web-extract-ok",
+          "title": "lesswrong.com",
+          "url": "https://www.lesswrong.com/posts/ioPnHKFyy4Cw2Gr2x"
+        }
+      ]
+    },
+    {
+      "canonical_note": null,
+      "disposition": "typed_resource_in_synthesis",
+      "entry_id": "L03",
+      "kind": "research-post",
+      "row_sha256": "f42391c1d8094afd367e5201f62ca176ed7db0b2fcac9ff055b9dc24bf676dbd",
+      "section": "LessWrong posts: useful adjacent work, not pseudospectrum claims",
+      "source_urls": [
+        "https://www.lesswrong.com/posts/fSRg5qs9TPbNy3sm5/deep-causal-transcoding-a-framework-for-mechanistically"
+      ],
+      "verification": [
+        {
+          "resolved_url": "https://www.lesswrong.com/posts/fSRg5qs9TPbNy3sm5/deep-causal-transcoding-a-framework-for-mechanistically",
+          "status": "web-extract-ok",
+          "title": "Deep Causal Transcoding A Framework For Mechanistically",
+          "url": "https://www.lesswrong.com/posts/fSRg5qs9TPbNy3sm5/deep-causal-transcoding-a-framework-for-mechanistically"
+        }
+      ]
+    },
+    {
+      "canonical_note": null,
+      "disposition": "typed_resource_in_synthesis",
+      "entry_id": "L04",
+      "kind": "research-post",
+      "row_sha256": "270eb53e43984d87f8a5907954be110d1cdc58957515308e22e531663507d224",
+      "section": "LessWrong posts: useful adjacent work, not pseudospectrum claims",
+      "source_urls": [
+        "https://www.lesswrong.com/posts/mkbGjzxD8d8XqKHzA/the-singular-value-decompositions-of-transformer-weight"
+      ],
+      "verification": [
+        {
+          "resolved_url": "https://www.lesswrong.com/posts/mkbGjzxD8d8XqKHzA/the-singular-value-decompositions-of-transformer-weight",
+          "status": "web-extract-ok",
+          "title": "The Singular Value Decompositions Of Transformer Weight",
+          "url": "https://www.lesswrong.com/posts/mkbGjzxD8d8XqKHzA/the-singular-value-decompositions-of-transformer-weight"
+        }
+      ]
+    },
+    {
+      "canonical_note": null,
+      "disposition": "typed_resource_in_synthesis",
+      "entry_id": "L05",
+      "kind": "research-post",
+      "row_sha256": "dc7e2f2f8837a3aae27ddfa9749fa4047fc154115903a08759688b5454e5a41e",
+      "section": "LessWrong posts: useful adjacent work, not pseudospectrum claims",
+      "source_urls": [
+        "https://www.lesswrong.com/posts/iupCxk3ddiJBAJkts/six-and-a-half-intuitions-for-svd"
+      ],
+      "verification": [
+        {
+          "resolved_url": "https://www.lesswrong.com/posts/iupCxk3ddiJBAJkts/six-and-a-half-intuitions-for-svd",
+          "status": "web-extract-ok",
+          "title": "Six (and a half) intuitions for SVD — LessWrong",
+          "url": "https://www.lesswrong.com/posts/iupCxk3ddiJBAJkts/six-and-a-half-intuitions-for-svd"
+        }
+      ]
+    },
+    {
+      "canonical_note": null,
+      "disposition": "typed_resource_in_synthesis",
+      "entry_id": "L06",
+      "kind": "research-post",
+      "row_sha256": "f44beedb38b5b7c42efa4b64346f7c2be44b377b357677f35e2ca481354b021e",
+      "section": "LessWrong posts: useful adjacent work, not pseudospectrum claims",
+      "source_urls": [
+        "https://www.lesswrong.com/posts/8mizBCm3dyc432nK8/residual-stream-norms-grow-exponentially-over-the-forward"
+      ],
+      "verification": [
+        {
+          "resolved_url": "https://www.lesswrong.com/posts/8mizBCm3dyc432nK8/residual-stream-norms-grow-exponentially-over-the-forward",
+          "status": "web-extract-ok",
+          "title": "Residual stream norms grow exponentially over the forward pass — LessWrong",
+          "url": "https://www.lesswrong.com/posts/8mizBCm3dyc432nK8/residual-stream-norms-grow-exponentially-over-the-forward"
+        }
+      ]
+    },
+    {
+      "canonical_note": null,
+      "disposition": "typed_resource_in_synthesis",
+      "entry_id": "L07",
+      "kind": "research-post",
+      "row_sha256": "c07257fa12998c4af9846249a730f109fb0717fc6c93e9ca816c997132da55ac",
+      "section": "LessWrong posts: useful adjacent work, not pseudospectrum claims",
+      "source_urls": [
+        "https://www.lesswrong.com/posts/oRKemL989qyQ6KZTB/ambiguous-grokking-of-groups"
+      ],
+      "verification": [
+        {
+          "resolved_url": "https://www.lesswrong.com/posts/oRKemL989qyQ6KZTB/ambiguous-grokking-of-groups",
+          "status": "web-extract-ok",
+          "title": "Ambiguous out-of-distribution generalization on an algorithmic task — LessWrong",
+          "url": "https://www.lesswrong.com/posts/oRKemL989qyQ6KZTB/ambiguous-grokking-of-groups"
+        }
+      ]
+    },
+    {
+      "arxiv": null,
+      "candidate_registry": {
+        "hit": false
+      },
+      "canonical_note": "papers/PPR-DOI-F91FC5F3826FB11D.md",
+      "crossref_json_sha256": "ae7c903cc8c01466f339d72ea9ac3c23a044389fbc4aecd893d3d8946ebdc917",
+      "disposition": "canonical_note_create",
+      "doi": "10.1017/s0962492900002932",
+      "entry_id": "T01",
+      "kind": "paper",
+      "metadata_source": "crossref",
+      "note_sha256": "6b44a6d22dc95dcb1dd1d08555c59d0ffc01892f60606f96e8ed8e0f9eca9339",
+      "paper_id": "PPR-DOI-F91FC5F3826FB11D",
+      "row_sha256": "83ad639005f6c0f11b41e994f2306d87647d9a281b8cd1037c2887bdc655bb98",
+      "section": "Algorithms, software, and an accessible research blog",
+      "source_urls": [
+        "https://www.cambridge.org/core/journals/acta-numerica/article/computation-of-pseudospectra/2749EE6CE8257502928AF6BDD233C038"
+      ],
+      "title": "Computation of pseudospectra"
+    },
+    {
+      "canonical_note": null,
+      "disposition": "typed_resource_in_synthesis",
+      "entry_id": "T02",
+      "kind": "software",
+      "row_sha256": "a50b18a362b11886ee362e9458573a9fe464ce3ba2a228f43a9519264512508b",
+      "section": "Algorithms, software, and an accessible research blog",
+      "source_urls": [
+        "https://github.com/eigtool/eigtool",
+        "https://www.cs.ox.ac.uk/pseudospectra/eigtool/documentation/menus/transients.html"
+      ],
+      "verification": [
+        {
+          "resolved_url": "https://github.com/eigtool/eigtool",
+          "status": "web-extract-ok",
+          "title": "GitHub - eigtool/eigtool: EigTool is open MATLAB software for analyzing eigenvalues, pseudospectra, and related spectral properties of matrices. · GitHub",
+          "url": "https://github.com/eigtool/eigtool"
+        },
+        {
+          "resolved_url": "https://www.cs.ox.ac.uk/pseudospectra/eigtool/documentation/menus/transients.html",
+          "status": "web-extract-ok",
+          "title": "EigTool Transients Menu",
+          "url": "https://www.cs.ox.ac.uk/pseudospectra/eigtool/documentation/menus/transients.html"
+        }
+      ]
+    },
+    {
+      "canonical_note": null,
+      "disposition": "typed_resource_in_synthesis",
+      "entry_id": "T03",
+      "kind": "software",
+      "row_sha256": "48d66e7d9d16e49da4f164612f1e6701c49b9d3c373761c818d4890ae4e540b1",
+      "section": "Algorithms, software, and an accessible research blog",
+      "source_urls": [
+        "https://github.com/gdetor/pygpsa"
+      ],
+      "verification": [
+        {
+          "resolved_url": "https://github.com/gdetor/pygpsa",
+          "status": "web-extract-ok",
+          "title": "GitHub - gdetor/pygpsa: Pseudospectra for non-square matrices",
+          "url": "https://github.com/gdetor/pygpsa"
+        }
+      ]
+    },
+    {
+      "arxiv": "2602.01721v2",
+      "arxiv_abs_html_sha256": "1d1a915e7a25b5a8aa0829865e4d1240e556383b50530782d392ad0e94539935",
+      "candidate_registry": {
+        "hit": false
+      },
+      "canonical_note": "papers/PPR-DOI-F2C82577E4039352.md",
+      "datacite_json_sha256": "9559eb9d947c407e47c7f216e4429fd2439ef552c7d6aff933e616d86393b256",
+      "disposition": "canonical_note_create",
+      "doi": "10.48550/arxiv.2602.01721",
+      "entry_id": "T04",
+      "kind": "paper",
+      "metadata_source": "official-arxiv+datacite",
+      "note_sha256": "ace0c298d8cf8b05c63848376bf52e5e00a2eec86d8e27238f4f4fb972725761",
+      "paper_id": "PPR-DOI-F2C82577E4039352",
+      "row_sha256": "3c196b23b195410c9663006ec613b88d4fd0920eae103b2294feeacd468c7474",
+      "section": "Algorithms, software, and an accessible research blog",
+      "source_urls": [
+        "https://arxiv.org/pdf/2602.01721"
+      ],
+      "title": "Scalable Pseudospectral Analysis via Low-Rank Approximations of Dynamical Systems"
+    },
+    {
+      "arxiv": "2605.04550v1",
+      "arxiv_abs_html_sha256": "61b39809a47f310699d744ac6e1eccbd8d5721b67763e9b0b65187b3d18b2928",
+      "candidate_registry": {
+        "hit": false
+      },
+      "canonical_note": "papers/PPR-DOI-D3A73E9D64797EDD.md",
+      "datacite_json_sha256": "ef60fa362069418d8fadaa08084861274965ef6294cb63ad4cfa74f413a1b345",
+      "disposition": "canonical_note_create",
+      "doi": "10.48550/arxiv.2605.04550",
+      "entry_id": "T05",
+      "kind": "paper",
+      "metadata_source": "official-arxiv+datacite",
+      "note_sha256": "560408571d2c50a888c661fb36e973d09675f44748121797e75c60863dfbbd11",
+      "paper_id": "PPR-DOI-D3A73E9D64797EDD",
+      "row_sha256": "1a3c172a95c3c249780943bd4b943a9ca6290913a8e7dca4a64a802773e73ca2",
+      "section": "Algorithms, software, and an accessible research blog",
+      "source_urls": [
+        "https://arxiv.org/html/2605.04550v1"
+      ],
+      "title": "Neural-Guided Domain Restriction to Accelerate Pseudospectra Computation for Structured Non-normal Banded Matrices"
+    },
+    {
+      "canonical_note": null,
+      "disposition": "duplicate_exposition",
+      "entry_id": "T06",
+      "kind": "duplicate-research-blog",
+      "row_sha256": "454e06576ba139882866134e94e5d7d8d94867adaa993b691c68f695a3e0c957",
+      "section": "Algorithms, software, and an accessible research blog",
+      "source_urls": [
+        "https://oftwominds.substack.com/p/the-non-normal-squeeze-through-a"
+      ],
+      "verification": [
+        {
+          "resolved_url": "https://oftwominds.substack.com/p/the-non-normal-squeeze-through-a",
+          "status": "web-extract-ok",
+          "title": "The Non-Normal Squeeze Through a Transformer",
+          "url": "https://oftwominds.substack.com/p/the-non-normal-squeeze-through-a"
+        }
+      ]
+    }
+  ],
+  "identity_collision_count": 0,
+  "identity_collisions": [],
+  "metadata_verification": {
+    "arxiv_datacite_records": 19,
+    "crossref_records": 18,
+    "resource_urls": 17
+  },
+  "schema": "pseudospectra-reading-map-coverage-v1",
+  "source_artifact_sha256": "597733ff51e640956fe54f2f38cb4ab27e1372794906a5b12fc500e8ed1f3b3f",
+  "source_entry_count": 53,
+  "synthesis_path": "syntheses/SYN-PSEUDOSPECTRA-NONNORMAL-HIDDEN-AMPLIFICATION-20260920.md",
+  "synthesis_sha256": "8b64a90c15ae38a33a2a08cf1b36658e9213ff9727054ef44c7114183047c6db",
+  "typed_resource_count": 16
+}

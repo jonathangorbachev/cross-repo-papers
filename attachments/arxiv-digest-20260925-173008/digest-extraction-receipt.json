@@ -1,0 +1,69 @@
+{
+ "corrected_prep_gaps": [
+  "prep identity_status labels ignored; DOI identity re-derived from retrieved bytes",
+  "prep tautological verify-stage claim count not reused",
+  "active metadata is not scientific eligibility; withdrawn is positive-evidence ineligible",
+  "initial preparation brief and parent correction preserved as provenance"
+ ],
+ "digest": {
+  "bytes": 53303,
+  "normalization_applied": "none (UTF-8 bytes verbatim)",
+  "path": "attachments/arxiv-digest-20260925-173008/digest.md",
+  "sha256": "9d33408f85d3495777f619c71ec5109b15bcc19b356e78724b9e1aa36f72c9bc"
+ },
+ "digest_date": "2026-09-25",
+ "extraction": {
+  "byte_offsets": [
+   14749,
+   68052
+  ],
+  "char_offsets": [
+   14741,
+   67931
+  ],
+  "digest_bytes": 53303,
+  "offset_units": "character offsets converted to UTF-8 byte offsets",
+  "slice_equals_digest": true,
+  "slice_sha256": "9d33408f85d3495777f619c71ec5109b15bcc19b356e78724b9e1aa36f72c9bc",
+  "slice_sha256_equals_digest_sha256": true,
+  "source_message_chars": 67931,
+  "source_message_path_hashed_only": "/Users/jonathangorbachev/dev/cross-repo-papers/.cache/arxiv-digest-20260925-173008/prep/source-message.txt",
+  "source_message_sha256": "213b74dc2311a3ce978e1d1cf020b7ffff6442c2acaf5b1cae62b380fe345220",
+  "source_message_sha256_expected": "213b74dc2311a3ce978e1d1cf020b7ffff6442c2acaf5b1cae62b380fe345220",
+  "source_message_sha256_matches_receipt": true
+ },
+ "generated_at_utc": "2026-09-26T02:31:36.840575+00:00",
+ "identities": {
+  "independent_scan_ids": 68,
+  "invalid_tokens": [],
+  "ledger_rows": 65,
+  "unique_ids": 68,
+  "withdrawn_rows": 3
+ },
+ "official_response_http_status_counts": {
+  "abs_200": 68,
+  "api_200": 4,
+  "datacite_200": 68
+ },
+ "operation_id": "arxiv-digest-20260925-173008",
+ "prep_retrieval_counts_are_not_identity_verification": true,
+ "raw_evidence_counts": {
+  "abs_pages_failed": 0,
+  "abs_pages_ok": 68,
+  "api_batches": 4,
+  "atom_entries_parsed": 68,
+  "datacite_404": 0,
+  "datacite_ok": 68,
+  "datacite_other": 0
+ },
+ "receipt_type": "digest-extraction-and-identity-receipt",
+ "source_identity": {
+  "message_id": 449098,
+  "note": "The private complete source message is never copied into public attachments; only its hash and the contiguous extracted digest are published.",
+  "session_id": "20260925_173704_9080dc",
+  "source_message_chars": 67931,
+  "source_message_published": false,
+  "source_message_sha256": "213b74dc2311a3ce978e1d1cf020b7ffff6442c2acaf5b1cae62b380fe345220",
+  "timestamp_utc": "2026-09-26T00:28:01.605001+00:00"
+ }
+}

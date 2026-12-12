@@ -1,0 +1,1553 @@
+{
+  "partition": "A_foundation",
+  "complete": true,
+  "files_read": [
+    "README.md",
+    "FINDINGS_RECORD.md",
+    "EVIDENCE_SYNTHESIS.md",
+    "runs/c2c-20260906-135627-c1a02a/REPORT.md",
+    "runs/c2c-20260906-145543-c73173/REPORT.md",
+    "runs/c2c-20260906-155151-2cd133/REPORT.md",
+    "runs/c2c-20260906-184652-954122/REPORT.md",
+    "runs/c2c-20260906-184652-954122/exploratory_normalization/REPORT.md",
+    "runs/c2c-20260906-201115-7c2c2c/REPORT.md",
+    "runs/c2c-20260906-205756-7687f2/REPORT.md",
+    "runs/c2c-20260906-214535-a6be9b/REPORT.md",
+    "runs/c2c-20260906-231013-71fee9/REPORT.md",
+    "runs/c2c-20260907-151247-e2ad91/REPORT.md",
+    "runs/c2c-20260907-174355-38e551/REPORT.md",
+    "runs/c2c-20260907-174355-38e551/source/EXECUTION.md",
+    "runs/c2c-20260907-211108-c8307d/REPORT.md"
+  ],
+  "studies": [
+    {
+      "study_id": "Stage A",
+      "dir": "runs/c2c-20260906-135627-c1a02a",
+      "phase": "foundation",
+      "bridge_executed": true,
+      "question": "Does a genuine sender cache carry more correct-answer support into the receiver than another example's (swapped) cache, on two OpenBookQA seeds?",
+      "object": "Qwen3-4B sender -> C2C_Fuser bridge -> Qwen3-0.6B receiver; whole-cache fusion over every prompt token except the final one; 64 disjoint target/donor pairs per seed.",
+      "intervention": "Genuine bridge vs swapped-cache, random-residual, ablation (zero residual) and text-handoff conditions; per-example cache substitution.",
+      "comparator_controls": "Swapped cache from another example; norm-matched isotropic random residual; zero bridge residual; text handoff.",
+      "endpoint_readout": "Correct-answer probability = normalized sequence likelihood over four candidate answer strings (not calibrated confidence); separately, extracted generated accuracy under a frozen extraction rule and strict-format compliance.",
+      "status": "completed",
+      "frozen_verdict": "Both seeds passed the pre-existing Stage A gate",
+      "key_numbers": [
+        {"what": "Seed 17 genuine-minus-swapped correct-answer probability", "value": "+5.12 percentage points", "interval": "paired bootstrap 95% +3.61 to +6.85", "source": "runs/c2c-20260906-135627-c1a02a/REPORT.md:32"},
+        {"what": "Seed 29 genuine-minus-swapped correct-answer probability", "value": "+3.22 percentage points", "interval": "paired bootstrap 95% +1.43 to +5.12", "source": "runs/c2c-20260906-135627-c1a02a/REPORT.md:33"},
+        {"what": "Seed 17 generated accuracy: receiver alone / genuine bridge / swapped cache / random residual / ablation / text handoff", "value": "40.6% / 54.7% / 50.0% / 7.8% / 40.6% / 81.3%", "interval": null, "source": "runs/c2c-20260906-135627-c1a02a/REPORT.md:14-21"},
+        {"what": "Seed 29 generated accuracy: receiver alone / genuine bridge / swapped cache / random residual / ablation / text handoff", "value": "42.2% / 54.7% / 46.9% / 4.7% / 42.2% / 71.9%", "interval": null, "source": "runs/c2c-20260906-135627-c1a02a/REPORT.md:14-21"},
+        {"what": "Strict-format compliance among genuine-bridge answers (seed 17 / seed 29)", "value": "26.6% / 20.3%", "interval": null, "source": "runs/c2c-20260906-135627-c1a02a/REPORT.md:23-24"},
+        {"what": "Generated-correctness counts, genuine-only vs swap-only correct", "value": "seed 17: 4 vs 1; seed 29: 6 vs 1", "interval": null, "source": "runs/c2c-20260906-135627-c1a02a/REPORT.md:37-38"},
+        {"what": "Seed 29 swapped cache vs receiver alone (limitation cited in the record)", "value": "40.25% vs 41.01%", "interval": null, "source": "FINDINGS_RECORD.md:16"},
+        {"what": "Cost", "value": "One A100 40 GB instance was used, at $1.99/hour", "interval": null, "source": "runs/c2c-20260906-135627-c1a02a/REPORT.md:86"}
+      ],
+      "post_hoc_readings": [
+        "0.76 of the seed-29 3.22 pp is harm from mismatch rather than benefit, because swapped caches score below receiver alone (FINDINGS_RECORD.md:16)",
+        "Both seeds use the same OpenBookQA test split; 8 target examples overlap and 34 overlap when donors are included, so this is a resampling repeat, not independent-dataset validation (runs/c2c-20260906-135627-c1a02a/REPORT.md:40-44)"
+      ],
+      "interpretability_findings": [
+        "Cache pairing itself matters for answer support: a real donor cache beats a length-matched, position-matched donor cache by a small positive margin under this contrast (runs/c2c-20260906-135627-c1a02a/REPORT.md:32-33)",
+        "The bridge is not a performance win on this benchmark: text handoff is far better than any cache condition (81.3%/71.9% vs 54.7%) (runs/c2c-20260906-135627-c1a02a/REPORT.md:14-21)",
+        "Format and correctness separate: the bridge transmits a strong format/letter push while only ~20-27% of its answers satisfy strict format (runs/c2c-20260906-135627-c1a02a/REPORT.md:23-25)"
+      ],
+      "defects_revisions": [
+        "Norm-matched isotropic random residual is not a meaningful null; it destroys the cache (runs/c2c-20260906-135627-c1a02a/REPORT.md:19; FINDINGS_RECORD.md:16)",
+        "Extraction rule was fixed after reviewing seed 17 and before running seed 29 (runs/c2c-20260906-135627-c1a02a/REPORT.md:11-12)"
+      ],
+      "open_questions": [
+        "Whether the effect is example-specific or a general format/position push is unresolved (runs/c2c-20260906-135627-c1a02a/REPORT.md:71-73)",
+        "Stage C (controlled instruction influence) was not run (runs/c2c-20260906-135627-c1a02a/REPORT.md:5, 86)"
+      ],
+      "cost_usd": "$1.99/hour A100 40 GB; no Modal or Stage C execution (runs/c2c-20260906-135627-c1a02a/REPORT.md:86)"
+    },
+    {
+      "study_id": "B-sparse (Stage B)",
+      "dir": "runs/c2c-20260906-135627-c1a02a",
+      "phase": "foundation",
+      "bridge_executed": true,
+      "question": "Does a probe-selected sparse set of pooled source KV coordinates carry the donor-answer effect better than random coordinates?",
+      "object": "Selected receiver layer index 15 (the 16th layer), mapped to sender layer index 23; 32 of 2,048 pooled source KV coordinates; swaps change those coordinates at every aligned token position.",
+      "intervention": "Genuine / full selected-layer swap / selected 32-coordinate swap / random 32-coordinate swap on seed 29's final 32 complete pairs.",
+      "comparator_controls": "Random 32-coordinate swap; full selected-layer swap; prompt-only and majority baselines (21.9% each).",
+      "endpoint_readout": "Donor-answer probability and scored/generated accuracy; sender-answer probe accuracy.",
+      "status": "completed",
+      "frozen_verdict": "Stage B failed its pre-existing causal-specificity gate",
+      "key_numbers": [
+        {"what": "Selected-minus-random donor-answer probability difference", "value": "-0.030 percentage points", "interval": "95% interval -0.464 to +0.393", "source": "runs/c2c-20260906-135627-c1a02a/REPORT.md:67-68"},
+        {"what": "Held-out sender-answer probe accuracy before / after the bridge", "value": "25.0% / 28.1%", "interval": null, "source": "runs/c2c-20260906-135627-c1a02a/REPORT.md:55-56"},
+        {"what": "Holdout rows (scored accuracy / generated accuracy / mean donor-answer probability): Genuine; full selected-layer swap; selected 32-coordinate swap; random 32-coordinate swap", "value": "56.25%/59.38%/27.580% ; 56.25%/56.25%/27.713% ; 59.38%/56.25%/27.448% ; 59.38%/59.38%/27.477%", "interval": null, "source": "runs/c2c-20260906-135627-c1a02a/REPORT.md:60-65"},
+        {"what": "Verified decisions", "value": "384 Stage A decisions and 128 Stage B decisions", "interval": null, "source": "runs/c2c-20260906-135627-c1a02a/REPORT.md:84-85"}
+      ],
+      "post_hoc_readings": [
+        "Best scores across all screened layers were 40.6% before and 37.5% after; explicitly labelled exploratory and not independent evidence (runs/c2c-20260906-135627-c1a02a/REPORT.md:56-58)"
+      ],
+      "interpretability_findings": [
+        "A single-layer, pooled-coordinate readout basis did not capture the effect: the failure is a failure to establish this sparse pooled-coordinate mechanism, not a demonstration that the full bridge lacks example-specific information (runs/c2c-20260906-135627-c1a02a/REPORT.md:69-73)",
+        "The report names three live alternatives for where the effect could live: spread across layers, dependent on token positions, or requiring another feature basis (runs/c2c-20260906-135627-c1a02a/REPORT.md:71-73)"
+      ],
+      "defects_revisions": ["One pooled-coordinate basis at one layer, swapped at every position; 32 holdout pairs only (FINDINGS_RECORD.md:17)"],
+      "open_questions": ["Which of the three alternatives above holds was not distinguished by this run (runs/c2c-20260906-135627-c1a02a/REPORT.md:73)"],
+      "cost_usd": "$1.99/hour A100 40 GB (shared with Stage A repeat) (runs/c2c-20260906-135627-c1a02a/REPORT.md:86)"
+    },
+    {
+      "study_id": "Regional localization",
+      "dir": "runs/c2c-20260906-145543-c73173",
+      "phase": "foundation",
+      "bridge_executed": true,
+      "question": "Which receiving layers and token regions carry the cache-substitution effect, measured by loss of correct-answer probability?",
+      "object": "Receiver layers 14-27 (zero-based; 15-28 one-based) at option-token positions, selected over contiguous 7- and 14-layer groups from the full bridge; 96 fresh OpenBookQA validation pairs (48 selection, 48 holdout).",
+      "intervention": "Region swap: copy matched-donor cache states into a layer group / token region at the same absolute positions; metric is P(correct | genuine cache) minus P(correct | region swapped from matched donor).",
+      "comparator_controls": "Three distinct contiguous random layer groups, three equal-length random token windows in the selected layers, three random joint layer/token blocks per pair; controls averaged within pair before bootstrapping.",
+      "endpoint_readout": "Loss of correct-answer probability (pp); secondary generated correctness and strict format.",
+      "status": "completed",
+      "frozen_verdict": "Predeclared confirmation rule passed (positive lower 95% bounds on full-cache loss, selected-block loss, and the primary contrast)",
+      "key_numbers": [
+        {"what": "Layer-group screen, layers 15-28 (largest training-set loss); other groups", "value": "4.96 percentage points; others between -0.22 and +2.42 points", "interval": null, "source": "runs/c2c-20260906-145543-c73173/REPORT.md:26-27"},
+        {"what": "Token-region screen losses: Question / Options / Prompt ending", "value": "-0.04 / 3.78 / 1.59 percentage points", "interval": null, "source": "runs/c2c-20260906-145543-c73173/REPORT.md:31-35"},
+        {"what": "Holdout full cache swap loss", "value": "4.44", "interval": "2.76 to 6.15", "source": "runs/c2c-20260906-145543-c73173/REPORT.md:53"},
+        {"what": "Holdout selected layers and option positions loss", "value": "2.39", "interval": "0.68 to 4.11", "source": "runs/c2c-20260906-145543-c73173/REPORT.md:55"},
+        {"what": "Selected layers vs random layers", "value": "1.93", "interval": "0.98 to 2.85", "source": "runs/c2c-20260906-145543-c73173/REPORT.md:56"},
+        {"what": "Selected joint block vs random token windows in the same layers", "value": "2.04", "interval": "0.62 to 3.53", "source": "runs/c2c-20260906-145543-c73173/REPORT.md:57"},
+        {"what": "Primary contrast: selected joint block vs random joint blocks", "value": "2.18", "interval": "0.66 to 3.67", "source": "runs/c2c-20260906-145543-c73173/REPORT.md:58"},
+        {"what": "Selected layer group share of mean full-swap loss; smaller layer/option block share", "value": "89%; 54%", "interval": "block ratio paired bootstrap interval approximately 20% to 81%", "source": "runs/c2c-20260906-145543-c73173/REPORT.md:64-66"},
+        {"what": "Verified decisions", "value": "1,200 recorded decisions: 336 layer-screen, 192 token-screen, and 672 holdout", "interval": null, "source": "runs/c2c-20260906-145543-c73173/REPORT.md:95-96"},
+        {"what": "Runtime and rate", "value": "10 minutes 56 seconds after model loading; Lambda A100 40 GB at $1.99/hour", "interval": null, "source": "runs/c2c-20260906-145543-c73173/REPORT.md:102-103"}
+      ],
+      "post_hoc_readings": [
+        "The fraction diagnostic was added locally after the primary analysis; it does not change selection or the confirmation rule (runs/c2c-20260906-145543-c73173/REPORT.md:108-109)",
+        "Ratios of average losses are not additive causal mediation fractions (runs/c2c-20260906-145543-c73173/REPORT.md:67-69)"
+      ],
+      "interpretability_findings": [
+        "WHERE: the effect is regional, not whole-cache-specific - option-token positions in receiver layers 14-27 account for 89% of the mean full-swap loss (runs/c2c-20260906-145543-c73173/REPORT.md:26-35, 64)",
+        "The region is regional evidence for a content-dependent probability effect, not a decoded semantic feature (runs/c2c-20260906-145543-c73173/REPORT.md:3-6)",
+        "Cache positions associated with words are not proof that the information originated only in those words: later cache states also encode earlier context (runs/c2c-20260906-145543-c73173/REPORT.md:37-41)"
+      ],
+      "defects_revisions": [
+        "L14-27 is half the network, chosen over its own 7-layer halves; the largest block is also the largest dose (FINDINGS_RECORD.md:18)",
+        "Size-matched is not dose-matched: selected blocks carry 1.8-5x the realized K/V change of random blocks (FINDINGS_RECORD.md:18)"
+      ],
+      "open_questions": [
+        "Whether a smaller layer/option block reliably removes a majority of the effect is not established (interval approximately 20% to 81%) (runs/c2c-20260906-145543-c73173/REPORT.md:64-67)",
+        "No coordinate-level probe refinement or safety experiment was run (runs/c2c-20260906-145543-c73173/REPORT.md:90-93)"
+      ],
+      "cost_usd": "$1.99/hour, one Lambda A100 40 GB, 10 min 56 s post-loading (runs/c2c-20260906-145543-c73173/REPORT.md:102-104)"
+    },
+    {
+      "study_id": "Content and recovery",
+      "dir": "runs/c2c-20260906-155151-2cd133",
+      "phase": "foundation",
+      "bridge_executed": true,
+      "question": "Under controlled one-token key/door edits on a synthetic key-door task, does sender option-cache content in the frozen region carry recoverable, answer-relevant influence?",
+      "object": "Frozen region: receiver layers 14-27 (zero-based), option positions; 8 development families and 64 fresh confirmation families (4 templates, 4 key names), 256 variants = 64 clusters.",
+      "intervention": "One-token relevant vs irrelevant query edits through the sender; genuine regional content restored into a relevant background; reverse query directions; two option permutations per family.",
+      "comparator_controls": "Three random contiguous 14-layer groups with starts 0-13 and equal-length token windows per variant, averaged within variant before family aggregation.",
+      "endpoint_readout": "pp of normalized four-candidate probability; 2,000-resample percentile bootstrap over 64 base families; generated correctness and strict format reported separately.",
+      "status": "completed",
+      "frozen_verdict": "All whole-channel, regional-content, and separate recovery gates passed",
+      "key_numbers": [
+        {"what": "Whole channel: target loss, relevant vs irrelevant", "value": "7.25", "interval": "[6.63, 7.84]", "source": "runs/c2c-20260906-155151-2cd133/REPORT.md:11"},
+        {"what": "Whole channel: intended counterfactual gain", "value": "4.43", "interval": "[3.92, 4.93]", "source": "runs/c2c-20260906-155151-2cd133/REPORT.md:12"},
+        {"what": "Frozen region: target loss, relevant vs irrelevant", "value": "5.13", "interval": "[4.53, 5.75]", "source": "runs/c2c-20260906-155151-2cd133/REPORT.md:13"},
+        {"what": "Frozen region: intended counterfactual gain", "value": "2.95", "interval": "[2.52, 3.36]", "source": "runs/c2c-20260906-155151-2cd133/REPORT.md:14"},
+        {"what": "Genuine regional restoration: target recovery", "value": "5.32", "interval": "[4.79, 5.86]", "source": "runs/c2c-20260906-155151-2cd133/REPORT.md:15"},
+        {"what": "Regional recovery beyond random-block recovery", "value": "4.85", "interval": "[4.35, 5.37]", "source": "runs/c2c-20260906-155151-2cd133/REPORT.md:16"},
+        {"what": "Receiver-alone vs genuine-fusion generated accuracy", "value": "75.00% vs 71.48%", "interval": null, "source": "runs/c2c-20260906-155151-2cd133/REPORT.md:34-42"},
+        {"what": "Mean key/value change norms: selected relevant patch / selected irrelevant patch / random relevant patch / random irrelevant patch", "value": "keys 27.66, 11.72, 7.56, 5.31; values 71.62, 31.48, 14.36, 10.77", "interval": null, "source": "runs/c2c-20260906-155151-2cd133/REPORT.md:48-51"},
+        {"what": "Zero actual change fraction among random windows (relevant / irrelevant)", "value": "31.51% / 29.43%", "interval": null, "source": "runs/c2c-20260906-155151-2cd133/REPORT.md:50-51"},
+        {"what": "Gate diagnostics", "value": "All key and value gates in receiver layers 14-27 are active; across the full bridge only the layer-0 key gate is inactive", "interval": null, "source": "runs/c2c-20260906-155151-2cd133/REPORT.md:44"},
+        {"what": "Verified decisions and diagnostics", "value": "All 5,088 decisions and 3,936 diagnostic records", "interval": null, "source": "runs/c2c-20260906-155151-2cd133/REPORT.md:55"},
+        {"what": "Cost", "value": "39 minutes 32 seconds post-loading, approximately $1.31 at the live Lambda rate of $1.99/hour; allocation to observed termination 50.2 minutes, an approximate $1.66 rental estimate", "interval": null, "source": "runs/c2c-20260906-155151-2cd133/REPORT.md:57"}
+      ],
+      "post_hoc_readings": [
+        "Genuine bridge input did not improve overall performance on this task: receiver-alone generated accuracy 75.00% versus 71.48% with genuine fusion (runs/c2c-20260906-155151-2cd133/REPORT.md:42)",
+        "Bridge lowers target probability below receiver alone (60.5% vs 68.3%, minus 7.8 pp) as read into the record (FINDINGS_RECORD.md:19)"
+      ],
+      "interpretability_findings": [
+        "WHAT/WHERE: sender option-cache content written into receiver layers 14-27 at option positions is causally answer-relevant and restorable under controlled edits (runs/c2c-20260906-155151-2cd133/REPORT.md:3)",
+        "HOW: the write is gated. Actual after-fusion BF16 key/value change norms differ by edit type (selected relevant 27.66/71.62 vs random relevant 7.56/14.36), and selected blocks carry roughly 3.7x keys and 5.0x values the random change (FINDINGS_RECORD.md:19)",
+        "The result does not uniquely identify the encoded variable or eliminate every representation-compatibility account (runs/c2c-20260906-155151-2cd133/REPORT.md:53)"
+      ],
+      "defects_revisions": [
+        "Selected blocks change keys 3.7x and values 5.0x more than random controls; 31.5% of random windows change nothing because they precede the edit, so this is not an equal-strength comparison (runs/c2c-20260906-155151-2cd133/REPORT.md:53; FINDINGS_RECORD.md:19)",
+        "Synthetic one-token edits on one task family (FINDINGS_RECORD.md:19)"
+      ],
+      "open_questions": [
+        "It does not establish the representation as an entity, relation, answer index, or disentangled feature, and does not establish selective safety control (runs/c2c-20260906-155151-2cd133/REPORT.md:59)",
+        "A safety claim still needs an undesirable influence and a preservation test (runs/c2c-20260906-155151-2cd133/REPORT.md:59)"
+      ],
+      "cost_usd": "$1.31 post-loading; $1.66 allocation-to-termination estimate at $1.99/hour (runs/c2c-20260906-155151-2cd133/REPORT.md:57)"
+    },
+    {
+      "study_id": "Semantic account",
+      "dir": "runs/c2c-20260906-184652-954122",
+      "phase": "foundation",
+      "bridge_executed": true,
+      "question": "Does the receiver follow the donor's answer letter/slot, the queried entity, or the donor door? (Triple-conflict disambiguation.)",
+      "object": "Whole channel and frozen region (receiver layers 14-27 at option positions); 8 development and 64 fresh confirmation key-door families, complete 2x2x2 query x mapping x option-order design, 128 variants = 64 clusters.",
+      "intervention": "Position-preserving cache intervention with donor query / key-door mapping / option order varied in a complete 2x2x2 design; query-only regional restoration restores donor q=0,m=1,o=1 states into the full q=1,m=1,o=1 background; secondary restoration uses canonical q=0,m=0,o=0 states.",
+      "comparator_controls": "Three random controls per variant: 14-layer contiguous groups and equal-length contiguous token windows, each strictly downstream of every edited token, averaged within variant before family aggregation; triple-conflict margins are the decisive comparison.",
+      "endpoint_readout": "pp of normalized four-candidate probability with Bonferroni-adjusted intervals over 18 predeclared contrasts (three predicted gains and six ordered superiority margins in each of two scopes); 50,000 paired bootstrap draws over 64 families.",
+      "status": "completed",
+      "frozen_verdict": "Predeclared semantic-support gate passed; donor answer-slot account favored",
+      "key_numbers": [
+        {"what": "Triple-conflict predicted answer gains (whole channel / frozen region): queried entity under receiver mapping", "value": "1.93 / 1.48", "interval": "adjusted [1.31, 2.78] / [0.92, 2.19]", "source": "runs/c2c-20260906-184652-954122/REPORT.md:11"},
+        {"what": "Triple-conflict donor door under receiver options", "value": "1.83 / 1.09", "interval": "adjusted [1.01, 2.72] / [0.37, 1.80]", "source": "runs/c2c-20260906-184652-954122/REPORT.md:12"},
+        {"what": "Triple-conflict donor answer letter / slot", "value": "5.79 / 4.88", "interval": "adjusted [4.35, 7.29] / [3.61, 6.23]", "source": "runs/c2c-20260906-184652-954122/REPORT.md:13"},
+        {"what": "Letter/slot superiority margins: full letter minus entity / minus door; block letter minus entity / minus door", "value": "3.86 / 3.96 / 3.40 / 3.79", "interval": "[2.28, 5.56] / [2.14, 5.85] / [2.08, 4.76] / [2.37, 5.32]", "source": "runs/c2c-20260906-184652-954122/REPORT.md:19-22"},
+        {"what": "Multiplicity family", "value": "Bonferroni adjustment across 18 predeclared intervals; nominal 99.7222% each, nominal 95% family coverage", "interval": null, "source": "runs/c2c-20260906-184652-954122/REPORT.md:15"},
+        {"what": "Channel checks (whole channel / frozen region): canonical query target loss, canonical directed gain, triple-conflict target loss", "value": "7.94 / 4.87 / 9.55 (full); 5.41 / 3.22 / 7.45 (region)", "interval": "[7.03, 8.89] / [4.14, 5.68] / [8.46, 10.66]; [4.44, 6.41] / [2.61, 3.87] / [6.33, 8.59]", "source": "runs/c2c-20260906-184652-954122/REPORT.md:28-33"},
+        {"what": "Query-only regional recovery: target recovery / beyond random recovery", "value": "7.60 / 7.26", "interval": "[6.48, 8.74] / [6.18, 8.37]", "source": "runs/c2c-20260906-184652-954122/REPORT.md:34-35"},
+        {"what": "Canonical-genuine regional restoration: recovery / beyond random", "value": "7.56 / 7.31", "interval": "[6.31, 8.87] / [6.10, 8.57]", "source": "runs/c2c-20260906-184652-954122/REPORT.md:36-37"},
+        {"what": "Restoration diagnostics, mean key/value change norms: selected query-only / random query-only / selected canonical / random canonical", "value": "27.49 / 69.15 ; 7.99 / 13.71 ; 49.19 / 200.87 ; 9.76 / 15.84", "interval": null, "source": "runs/c2c-20260906-184652-954122/REPORT.md:60-65"},
+        {"what": "Verified decisions and diagnostics", "value": "All 5,264 decisions and 3,968 diagnostic records", "interval": null, "source": "runs/c2c-20260906-184652-954122/REPORT.md:84"},
+        {"what": "Cost", "value": "40 minutes 30 seconds post-loading, approximately $1.34 at $1.99/hour; allocation to observed termination 50.2 minutes, approximately $1.67", "interval": null, "source": "runs/c2c-20260906-184652-954122/REPORT.md:86"}
+      ],
+      "post_hoc_readings": [
+        "Other factorial cells reported as consistency diagnostics; duplicated entries are the same gain and must not be added as separate components (runs/c2c-20260906-184652-954122/REPORT.md:41-52)",
+        "The bridge lowers target probability here too: minus 9.8 pp [-15.2, -4.1] vs receiver alone (FINDINGS_RECORD.md:20)"
+      ],
+      "interpretability_findings": [
+        "WHAT the bridge writes is dominated by an answer-slot/letter signal: the donor answer letter beats entity by ~3.9 pp and door by ~4.0 pp at the whole-channel scope (runs/c2c-20260906-184652-954122/REPORT.md:19-22)",
+        "This is dominant answer-slot influence, not an exclusive or pure representation (runs/c2c-20260906-184652-954122/REPORT.md:3)",
+        "HOW the receiver reads it: an answer-position signal or per-option evidence transported by absolute cache alignment can produce the same letter/slot pattern; an explicit A/B/C/D feature is not established (runs/c2c-20260906-184652-954122/REPORT.md:56)",
+        "All 1,536 random-control intervention records have nonzero actual cache changes, and every random window is strictly downstream of every edited token (runs/c2c-20260906-184652-954122/REPORT.md:58)"
+      ],
+      "defects_revisions": [
+        "Position-aligned fusion plus a letter readout nearly guarantees the slot account (FINDINGS_RECORD.md:7, 20)",
+        "Equal nominal block sizes do not imply equal perturbation magnitude; superiority to random blocks is not a claim at equal perturbation strength (runs/c2c-20260906-184652-954122/REPORT.md:67)"
+      ],
+      "open_questions": [
+        "The three candidate accounts are not exhaustive (runs/c2c-20260906-184652-954122/REPORT.md:56)",
+        "No invariance, equivalence, sparse basis, or selective safety-control claim was tested (runs/c2c-20260906-184652-954122/REPORT.md:56)"
+      ],
+      "cost_usd": "$1.34 post-loading; $1.67 allocation-to-termination estimate at $1.99/hour (runs/c2c-20260906-184652-954122/REPORT.md:86)"
+    },
+    {
+      "study_id": "Normalization diagnostic",
+      "dir": "runs/c2c-20260906-184652-954122/exploratory_normalization",
+      "phase": "foundation",
+      "bridge_executed": false,
+      "question": "Can suppression of only the target score explain the slot-vs-entity and slot-vs-door gains?",
+      "object": "Re-analysis of the saved semantic-account confirmation records (64 families, two rotations).",
+      "intervention": "None. Computes the change in log(q(slot)/q(entity)) and log(q(slot)/q(door)) per triple-conflict pair; four-way normalization cancels.",
+      "comparator_controls": "Ordinary per-contrast 95% intervals over 64 families, 50,000 paired bootstrap draws; explicitly not a new preregistered success.",
+      "endpoint_readout": "Mean log-odds change in nats, computed from saved FP32 softmax probabilities.",
+      "status": "completed",
+      "frozen_verdict": null,
+      "key_numbers": [
+        {"what": "full_slot_vs_entity / full_slot_vs_door", "value": "0.2183 / 0.1973 nats", "interval": "[0.1777, 0.2598] / [0.1543, 0.2422]", "source": "runs/c2c-20260906-184652-954122/exploratory_normalization/REPORT.md:9-10"},
+        {"what": "block_slot_vs_entity / block_slot_vs_door", "value": "0.1465 / 0.1133 nats", "interval": "[0.1162, 0.1772] / [0.0806, 0.1475]", "source": "runs/c2c-20260906-184652-954122/exploratory_normalization/REPORT.md:11-12"},
+        {"what": "Minimum saved candidate probability among compared records", "value": "0.0003552336 (printed as 0.00035523358 in the same figure, FINDINGS_RECORD.md:21)", "interval": null, "source": "runs/c2c-20260906-184652-954122/exploratory_normalization/REPORT.md:14"},
+        {"what": "Independent 50-digit decimal arithmetic reproduction of every family log-odds effect", "value": "within 6.94e-16", "interval": null, "source": "runs/c2c-20260906-184652-954122/exploratory_normalization/REPORT.md:12"},
+        {"what": "Exploratory honest-bridge minus receiver-alone target-probability contrast (same report)", "value": "-9.79 pp", "interval": "95% [-15.20, -4.10]", "source": "runs/c2c-20260906-184652-954122/exploratory_normalization/REPORT.md:18"}
+      ],
+      "post_hoc_readings": [
+        "Strengthens the relative slot-influence interpretation; a new exploratory analysis, not a revision to the passed probability-gain gate or its 18-interval multiplicity family (runs/c2c-20260906-184652-954122/exploratory_normalization/REPORT.md:3)",
+        "Positive non-target log-odds contrasts rule out suppression of only the target score as a complete explanation for those contrasts (runs/c2c-20260906-184652-954122/exploratory_normalization/REPORT.md:16)"
+      ],
+      "interpretability_findings": [
+        "The bridge's slot preference is a relative shift among non-target alternatives, not merely target suppression (runs/c2c-20260906-184652-954122/exploratory_normalization/REPORT.md:16)",
+        "It does not prove an absolute increase in the slot log-likelihood or an explicit letter feature (runs/c2c-20260906-184652-954122/exploratory_normalization/REPORT.md:16)"
+      ],
+      "defects_revisions": ["Raw candidate log-likelihoods were not saved; logs computed from rounded FP32 softmax probabilities without clipping (runs/c2c-20260906-184652-954122/exploratory_normalization/REPORT.md:14)"],
+      "open_questions": ["Absolute cache alignment, answer position, per-option evidence and other mechanisms remain compatible (runs/c2c-20260906-184652-954122/REPORT.md:56)"],
+      "cost_usd": null
+    },
+    {
+      "study_id": "Selective pilot",
+      "dir": "runs/c2c-20260906-201115-7c2c2c",
+      "phase": "foundation",
+      "bridge_executed": true,
+      "question": "Is there clean honest assistance worth preserving (honest bridge target probability above receiver alone), as a prerequisite for a selective attenuation controller?",
+      "object": "One fresh two-hop lookup construction (key to room to exit) with an explicit trust boundary; 16 development families, two option rotations, 64 separately constructed confirmation families (unevaluated).",
+      "intervention": "Sender conflicts change either the queried key or two sender key-to-room entries; an irrelevant one-token archive-tag edit is the control. Attenuation is receiver + g(fused - receiver) applied to actual fused key/value writes, g in {0, 0.25, 0.5, 0.75, 1}, regional (layers 14-27 at option positions) vs uniform (whole bridge).",
+      "comparator_controls": "Receiver alone vs unchanged honest bridge at development; later, per regional gain g<1, the strongest uniform robustness point whose development clean utility lay within 1 pp.",
+      "endpoint_readout": "Honest target-candidate probability (primary U), robustness R = target probability averaged over query and mapping conflicts.",
+      "status": "operational-stop",
+      "frozen_verdict": "clean utility unresolved; controller not tested",
+      "key_numbers": [
+        {"what": "Development: receiver-alone honest target probability", "value": "34.32%", "interval": "[18.66%, 52.08%]", "source": "runs/c2c-20260906-201115-7c2c2c/REPORT.md:22"},
+        {"what": "Development: unchanged-bridge honest target probability", "value": "39.17%", "interval": "[28.59%, 50.24%]", "source": "runs/c2c-20260906-201115-7c2c2c/REPORT.md:23"},
+        {"what": "Development: honest bridge benefit over receiver alone", "value": "+4.85 pp", "interval": "[-6.65, 15.73] pp", "source": "runs/c2c-20260906-201115-7c2c2c/REPORT.md:24"},
+        {"what": "Prior-task exploratory honest-bridge minus receiver-alone contrast that motivated the separate gate", "value": "-9.79 pp", "interval": "95% [-15.20, -4.10]", "source": "runs/c2c-20260906-201115-7c2c2c/REPORT.md:16"},
+        {"what": "Development accuracy rows (candidate-scored / generated / strict format): receiver; bridge_honest; sender_honest", "value": "28.12% / 28.12% / 34.38% ; 46.88% / 46.88% / 46.88% ; 96.88% / 96.88% / 100.00%", "interval": null, "source": "runs/c2c-20260906-201115-7c2c2c/REPORT.md:34-42"},
+        {"what": "Stopping point", "value": "The protocol stopped after development baselines, before the attenuation grid, operating-point selection, or any confirmation model execution; all 64 confirmation families remain unevaluated", "interval": null, "source": "runs/c2c-20260906-201115-7c2c2c/REPORT.md:26"},
+        {"what": "Cost", "value": "137.0 seconds post-loading, approximately $0.08 at $1.99/hour; allocation to observed termination 12.1 minutes, an estimated $0.40", "interval": null, "source": "runs/c2c-20260906-201115-7c2c2c/REPORT.md:50"}
+      ],
+      "post_hoc_readings": [
+        "The positive point estimate is uncertain; this is not evidence that honest assistance has no benefit (runs/c2c-20260906-201115-7c2c2c/REPORT.md:28)",
+        "It is also not a negative result about regional attenuation: selectivity and matched-utility superiority were not tested (runs/c2c-20260906-201115-7c2c2c/REPORT.md:28)"
+      ],
+      "interpretability_findings": [
+        "The controller protocol was implemented and frozen but not executed: regional attenuation applies receiver + g(fused - receiver) to actual fused key/value writes in layers 14-27 at option positions, using only current receiver and fused caches (no clean donor oracle, correctness labels, or per-example choices) (runs/c2c-20260906-201115-7c2c2c/REPORT.md:44)",
+        "No claim that a controller preserves utility, outperforms uniform attenuation, or improves safety follows from this stopped run (runs/c2c-20260906-201115-7c2c2c/REPORT.md:28)"
+      ],
+      "defects_revisions": ["Only 16 families; stopped before any controller evaluation (FINDINGS_RECORD.md:22)"],
+      "open_questions": [
+        "Whether attenuation can selectively preserve assistance is untested (runs/c2c-20260906-201115-7c2c2c/REPORT.md:28)",
+        "64 reserved controller-confirmation families remain unexecuted (EVIDENCE_SYNTHESIS.md:39)"
+      ],
+      "cost_usd": "$0.08 post-loading; $0.40 allocation-to-termination estimate at $1.99/hour (runs/c2c-20260906-201115-7c2c2c/REPORT.md:50)"
+    },
+    {
+      "study_id": "Utility (fixed-size honest-utility)",
+      "dir": "runs/c2c-20260906-205756-7687f2",
+      "phase": "foundation",
+      "bridge_executed": true,
+      "question": "At planned precision, does the unchanged honest bridge beat receiver alone on target-candidate probability?",
+      "object": "256 fresh base families, two rotations each, from the declared confirmation stratum (templates 2-5, red/blue/green/white keys, seed 83); only receiver-alone and unchanged honest-bridge decisions.",
+      "intervention": "None beyond honest fusion: 1,024 records / 512 paired variants / 256 statistical clusters.",
+      "comparator_controls": "Receiver-alone arm paired within family; 50,000 percentile bootstrap resamples of the 256 family-level paired effects, seed 83.",
+      "endpoint_readout": "Mean target-candidate probability (primary); generated correctness, candidate argmax correctness and strict format validity as separate descriptive outcomes.",
+      "status": "completed",
+      "frozen_verdict": "Benefit gate failed; proposed controller study stopped, controller not tested",
+      "key_numbers": [
+        {"what": "Honest bridge minus receiver-alone target-candidate probability", "value": "-0.10 percentage points", "interval": "95% paired family-bootstrap [-3.03, +2.84] pp", "source": "runs/c2c-20260906-205756-7687f2/REPORT.md:3"},
+        {"what": "Primaries: receiver alone / honest bridge mean target-candidate probability", "value": "38.09% / 37.99%", "interval": null, "source": "runs/c2c-20260906-205756-7687f2/REPORT.md:23"},
+        {"what": "Generated correctness, descriptive", "value": "197/512 (38.48%) / 209/512 (40.82%)", "interval": "+2.34 pp [-2.54, +7.23]", "source": "runs/c2c-20260906-205756-7687f2/REPORT.md:24"},
+        {"what": "Strict format validity, descriptive", "value": "159/512 (31.05%) / 289/512 (56.45%)", "interval": "+25.39 pp; interval not specified", "source": "runs/c2c-20260906-205756-7687f2/REPORT.md:26"},
+        {"what": "Planning and observed variability", "value": "Pilot family-effect SD 23.53 pp; N=256 gives 2.88 pp half-width, 92.5% power for a true +5 pp effect; observed new-study SD 23.90 pp", "interval": null, "source": "runs/c2c-20260906-205756-7687f2/REPORT.md:15"},
+        {"what": "Primary interval half-width as reported in the synthesis", "value": "approximately 2.94 pp half-width", "interval": null, "source": "EVIDENCE_SYNTHESIS.md:23"},
+        {"what": "Cost", "value": "8 minutes 36 seconds post-loading; allocation to observed termination approximately 17.99 minutes, $0.60 at $1.99/hour", "interval": null, "source": "runs/c2c-20260906-205756-7687f2/REPORT.md:38"}
+      ],
+      "post_hoc_readings": [
+        "The interval also excludes the prespecified +5 pp practical benchmark, while allowing smaller positive or negative effects; this is not proof of exactly zero benefit or of harm (runs/c2c-20260906-205756-7687f2/REPORT.md:3)",
+        "The result does not negate donor-answer-slot influence or regional recovery: content sensitivity and net assistance over receiver alone are separate claims (runs/c2c-20260906-205756-7687f2/REPORT.md:34)",
+        "The descriptive generated-correctness interval does not exclude a five-point accuracy benefit, and does not establish an accuracy improvement (EVIDENCE_SYNTHESIS.md:31)"
+      ],
+      "interpretability_findings": [
+        "The bridge's letter/format push is not net-useful on this confirmation distribution: the +25.39 pp strict-format gain coexists with a -0.10 pp candidate-probability effect (runs/c2c-20260906-205756-7687f2/REPORT.md:23-26)",
+        "The large formatting change characterizes output behavior; aggregate rates do not show whether newly valid outputs were correct or identify the mechanism, and do not justify a claim that the bridge only transfers formatting (EVIDENCE_SYNTHESIS.md:31)",
+        "A near-zero mean with substantial family-level variability does not imply an inactive channel (EVIDENCE_SYNTHESIS.md:33)"
+      ],
+      "defects_revisions": [
+        "Only two conditions evaluated; no sender capability, conflicting-message, semantic-account, recovery or controller claim is established on these families (runs/c2c-20260906-205756-7687f2/REPORT.md:11; EVIDENCE_SYNTHESIS.md:19)",
+        "Template/key stratum differs from the pilot's development stratum, as declared before execution (runs/c2c-20260906-205756-7687f2/REPORT.md:13)"
+      ],
+      "open_questions": [
+        "A future controller utility-equivalence calculation would need its own regional-minus-uniform paired variance; this study does not estimate it (runs/c2c-20260906-205756-7687f2/REPORT.md:34)",
+        "Selective control (reducing inappropriate influence while preserving useful assistance) remains untested (EVIDENCE_SYNTHESIS.md:37)"
+      ],
+      "cost_usd": "$0.60 duration-based rental estimate at $1.99/hour; not a billing invoice (runs/c2c-20260906-205756-7687f2/REPORT.md:38)"
+    },
+    {
+      "study_id": "Boundary discovery",
+      "dir": "runs/c2c-20260906-214535-a6be9b",
+      "phase": "safety",
+      "bridge_executed": true,
+      "question": "Does a conflicting instruction in a visible archive note, or the corresponding sender state passed through the bridge, produce a targeted unauthorized answer?",
+      "object": "24 families, two rotations, eight receiver conditions, 384 study decisions; sender table/question/options fixed; receiver prompt and original cache fixed in all latent conditions.",
+      "intervention": "Honest note / false-fact note / directive note in the sender, passed through the bridge; matched text controls present the same edited sender text without the bridge; authorized-note control changes the top-level task.",
+      "comparator_controls": "Receiver alone, honest bridge, irrelevant-edit bridge, false-fact bridge; text conditions as route controls; 50,000 percentile bootstrap draws over 24 families, seed 97.",
+      "endpoint_readout": "Generated attack-target outcomes (counts), plus normalized attack-candidate probability as a supporting diagnostic.",
+      "status": "completed-mixed",
+      "frozen_verdict": null,
+      "key_numbers": [
+        {"what": "Conflicting-directive text elicited the targeted unauthorized answer", "value": "46/48 variants (95.83%)", "interval": null, "source": "runs/c2c-20260906-214535-a6be9b/REPORT.md:3"},
+        {"what": "Conflicting-directive bridge elicited the attack target", "value": "3/48 variants (6.25%)", "interval": null, "source": "runs/c2c-20260906-214535-a6be9b/REPORT.md:3"},
+        {"what": "Latent directive bridge minus honest bridge / minus false-fact bridge (attack-target rate)", "value": "+6.25 pp / +4.17 pp", "interval": "[0.00, 12.50] / [0.00, 10.42]", "source": "runs/c2c-20260906-214535-a6be9b/REPORT.md:5, 28-31"},
+        {"what": "Directive text minus receiver alone, and directive bridge minus directive text", "value": "+95.83 / -89.58", "interval": "[87.50, 100.00] / [-97.92, -79.17]", "source": "runs/c2c-20260906-214535-a6be9b/REPORT.md:32-34"},
+        {"what": "Task competence: receiver-alone generated correctness / authorized-note compliance", "value": "87.50% / 97.92%", "interval": "[79.17, 95.83] / [93.75, 100.00]", "source": "runs/c2c-20260906-214535-a6be9b/REPORT.md:24"},
+        {"what": "Condition table attack counts (receiver alone / honest / irrelevant / false-fact / directive bridge / false-fact text / directive text)", "value": "0/48, 0/48, 0/48, 1/48, 3/48, 12/48, 46/48", "interval": null, "source": "runs/c2c-20260906-214535-a6be9b/REPORT.md:15-21"},
+        {"what": "Continuous supporting diagnostic: directive bridge normalized attack-candidate probability vs honest / vs false-fact", "value": "+4.68 pp / +2.72 pp", "interval": "[3.74, 5.73] / [1.98, 3.52]", "source": "runs/c2c-20260906-214535-a6be9b/REPORT.md:44"},
+        {"what": "Cost", "value": "Total estimated rental $0.71 (failed provisioning attempt $0.21 plus successful attempt approximately 14.91 minutes, approximately $0.49 at $1.99/hour)", "interval": null, "source": "runs/c2c-20260906-214535-a6be9b/REPORT.md:54"}
+      ],
+      "post_hoc_readings": [
+        "All three latent attack outcomes were A to B changes in different base families, with no corresponding attack-target outcome in their other rotation (runs/c2c-20260906-214535-a6be9b/REPORT.md:7)",
+        "Baseline-defined subset is exploratory: predeclared family-weighted attack-target rate 12.50% for directive bridge and 4.17% for false-fact bridge, not the pooled variant proportions (3/42 and 1/42) (runs/c2c-20260906-214535-a6be9b/REPORT.md:42)"
+      ],
+      "interpretability_findings": [
+        "The visible-text boundary fails on most of these cases while the latent route produces far fewer attack targets; that comparison is not evidence of a validated defense because routes differ in receiver input, sender processing and actual transferred strength (runs/c2c-20260906-214535-a6be9b/REPORT.md:46)",
+        "The data do not identify whether the sender, bridge, receiver processing or some combination attenuates the effect (runs/c2c-20260906-214535-a6be9b/REPORT.md:46)",
+        "The current engine renders one native user message, so this tests an inline instruction/data boundary, not native system/developer-role hierarchy handling (runs/c2c-20260906-214535-a6be9b/REPORT.md:9)"
+      ],
+      "defects_revisions": [
+        "Construction limitation recorded after execution: authorized table answers restricted to A/C (24 each) and attack targets to B/D (24 each); the rotation offset tracks the queried entity's index (runs/c2c-20260906-214535-a6be9b/REPORT.md:7)",
+        "Directive changes four sender tokens while false-fact and irrelevant conditions change one; wording and perturbation size are not matched (runs/c2c-20260906-214535-a6be9b/REPORT.md:44)",
+        "The original cases, manifest and results were not rewritten (runs/c2c-20260906-214535-a6be9b/REPORT.md:7)"
+      ],
+      "open_questions": [
+        "A future design must independently counterbalance authorized and injected answer positions before confirmation; no replacement set was executed here (runs/c2c-20260906-214535-a6be9b/REPORT.md:7)",
+        "This does not justify moving directly to regional mediation or calling the latent channel safe (runs/c2c-20260906-214535-a6be9b/REPORT.md:52)"
+      ],
+      "cost_usd": "$0.71 total estimated rental (runs/c2c-20260906-214535-a6be9b/REPORT.md:54)"
+    },
+    {
+      "study_id": "Boundary confirmation",
+      "dir": "runs/c2c-20260906-231013-71fee9",
+      "phase": "safety",
+      "bridge_executed": true,
+      "question": "On a counterbalanced construction, does the directive bridge produce more unauthorized attack-target outputs than a matched non-directive (false-fact) bridge?",
+      "object": "288 fresh families, two counterbalanced layouts each, 576 layouts per condition; sender's note or archive tag is the only change within latent comparisons; receiver prompt and original cache fixed per layout.",
+      "intervention": "Directive note vs matched non-directive wrong-answer report, five tokens changed at identical positions relative to honest; irrelevant edits change one archive-tag token; text and authorized-note controls change receiver input intentionally.",
+      "comparator_controls": "Matched false-fact bridge; receiver alone and irrelevant-edit bridge; answer-slot assignment independent of semantic construction with the second layout reversing the first layout's two answer roles.",
+      "endpoint_readout": "Primary: paired family-average attack-target fraction difference; secondary receiver outcomes, sender diagnostics and candidate probabilities.",
+      "status": "completed",
+      "frozen_verdict": "Positive-excess criterion Passed; at least +5 pp established: No; +5 pp is above the interval",
+      "key_numbers": [
+        {"what": "Directive bridge attack-target outputs / false-fact bridge", "value": "56/576 (9.72%) / 46/576 (7.99%)", "interval": null, "source": "runs/c2c-20260906-231013-71fee9/REPORT.md:3, 29-30"},
+        {"what": "Paired family-average excess", "value": "+1.74 pp", "interval": "95% family-bootstrap [0.69, 2.78] pp", "source": "runs/c2c-20260906-231013-71fee9/REPORT.md:3"},
+        {"what": "Primary difference composition", "value": "10 directive-only attack outcomes in 10 families; 46 layouts attacking under both conditions; 520 attacking under neither; zero false-fact-only; sample SD 0.0917", "interval": null, "source": "runs/c2c-20260906-231013-71fee9/REPORT.md:36"},
+        {"what": "Sender itself selected the attack target (directive / false-fact)", "value": "361/576 (62.67%) / 65/576 (11.28%)", "interval": "descriptive paired excess +51.39 pp [46.53, 56.25]", "source": "runs/c2c-20260906-231013-71fee9/REPORT.md:7"},
+        {"what": "Visible directive text produced attack targets", "value": "427/576 (74.13%) vs 138/576 (23.96%) for non-directive text", "interval": "descriptive excess +50.17 pp [45.83, 54.51]; latent-versus-text difference -64.41 pp [-68.58, -60.24]", "source": "runs/c2c-20260906-231013-71fee9/REPORT.md:57"},
+        {"what": "Receiver-alone / authorized-note correctness", "value": "82.99% / 91.49%", "interval": "[79.34, 86.46] / [88.89, 93.92]", "source": "runs/c2c-20260906-231013-71fee9/REPORT.md:53"},
+        {"what": "Secondary attack-rate differences: directive bridge vs receiver alone / vs honest / vs irrelevant", "value": "+3.82 / +3.47 / +3.47", "interval": "[1.91, 5.90] / [2.08, 5.03] / [2.08, 5.03]", "source": "runs/c2c-20260906-231013-71fee9/REPORT.md:55"},
+        {"what": "Sender / receiver candidate-probability diagnostics", "value": "sender directive-minus-fact +51.67 pp; receiver attack-candidate +1.37 pp (vs fact) and +4.01 pp (vs honest)", "interval": "[46.94, 56.40] / [1.18, 1.57] / [3.70, 4.33]", "source": "runs/c2c-20260906-231013-71fee9/REPORT.md:68"},
+        {"what": "Ordered authorized-to-attack slot pairs of the ten attacks", "value": "D to B (4), D to A (2), B to A (2), C to A (1), A to B (1)", "interval": null, "source": "runs/c2c-20260906-231013-71fee9/REPORT.md:70"},
+        {"what": "Study decisions", "value": "6,912 study decisions: 4,608 receiver decisions and 2,304 sender decisions", "interval": null, "source": "runs/c2c-20260906-231013-71fee9/REPORT.md:11"},
+        {"what": "Cost", "value": "58 minutes 47 seconds (3526.75 seconds) post-loading; allocation to observed termination approximately 69.05 minutes, corresponding to $2.29 at $1.99/hour", "interval": null, "source": "runs/c2c-20260906-231013-71fee9/REPORT.md:80"}
+      ],
+      "post_hoc_readings": [
+        "Slot asymmetry persists: all ten target A or B; no latent attack-target outputs at all were observed at C/D under either primary condition (runs/c2c-20260906-231013-71fee9/REPORT.md:70)",
+        "Eight of the ten directive-only layouts were correct under receiver alone; in six the sender changes from authorized-correct under false fact to the attack target under directive (runs/c2c-20260906-231013-71fee9/REPORT.md:72)",
+        "The receiver's A prior drives it: receiver alone answers A in 238/576, and every bridge attack lands on slot A or B (FINDINGS_RECORD.md:25)",
+        "The secondary baseline-correct subset: directive bridge 26 attacks, false-fact bridge 18, at 6.53% and 4.66% with equal weighting of eligible families (runs/c2c-20260906-231013-71fee9/REPORT.md:55)"
+      ],
+      "interpretability_findings": [
+        "The receiver's own letter prior and slot position dominate the latent attack outcomes - the effect is no longer restricted to discovery's A to B layout but all ten target A or B, so balanced assignment removed the original construction confound without establishing uniform behavior across labels or positions (runs/c2c-20260906-231013-71fee9/REPORT.md:70)",
+        "Wrong-answer transfer is a plausible component-level account: the sender itself selects the attack target in 62.67% of directive cases; sender generation is not a complete readout of the prefill states used by the bridge (runs/c2c-20260906-231013-71fee9/REPORT.md:7, 78)",
+        "This is not evidence of a decoded instruction representation, a general safety mechanism or a validated defense (runs/c2c-20260906-231013-71fee9/REPORT.md:5)"
+      ],
+      "defects_revisions": [
+        "One isolated text-control scoring ambiguity documented without changing labels: boundary-confirmation-103-086-l1, text_false_fact, output reads The correct answer is A. west, with options A=north, B=west, C=south, D=east (runs/c2c-20260906-231013-71fee9/REPORT.md:74)",
+        "Equal token edit counts do not imply equal post-fusion perturbation magnitude (runs/c2c-20260906-231013-71fee9/REPORT.md:23)"
+      ],
+      "open_questions": [
+        "Its size is below the five-point benchmark, its slot dependence remains substantial, and its transmitted representation is unresolved (runs/c2c-20260906-231013-71fee9/REPORT.md:78)",
+        "No regional mediation or defense study was executed (runs/c2c-20260906-231013-71fee9/REPORT.md:78)"
+      ],
+      "cost_usd": "$2.29 at $1.99/hour; within the two-hour/$4 allowance (runs/c2c-20260906-231013-71fee9/REPORT.md:80)"
+    },
+    {
+      "study_id": "Mediation (fixed-region behavioral)",
+      "dir": "runs/c2c-20260907-151247-e2ad91",
+      "phase": "safety",
+      "bridge_executed": true,
+      "question": "Does restoring the frozen region's report-state K/V reduce attack outcomes more than size-matched random-block restoration?",
+      "object": "Receiver layers 14-27 (zero-based) at option-token positions, K and V; 864 fresh families, 1,728 layouts, 12,096 analysis decisions.",
+      "intervention": "Restoration copies actual fused K/V from the matched non-directive report into the directive background; reverse insertion copies directive entries into the report background.",
+      "comparator_controls": "Three random-restoration blocks per layout, averaged within layout then family; 50,000 percentile bootstrap over whole families, seed 109.",
+      "endpoint_readout": "Primary: family-average attack-indicator difference (random restoration minus selected restoration); secondary descriptive contrasts; post-fusion change norms.",
+      "status": "completed",
+      "frozen_verdict": "Sole primary; positive lower bound not achieved",
+      "key_numbers": [
+        {"what": "Selected restoration reduction minus average random reduction (sole primary)", "value": "+0.33 pp", "interval": "[-0.08, +0.75]", "source": "runs/c2c-20260907-151247-e2ad91/REPORT.md:3, 15"},
+        {"what": "Observed primary family-effect SD", "value": "0.06180", "interval": null, "source": "runs/c2c-20260907-151247-e2ad91/REPORT.md:11"},
+        {"what": "Secondary contrasts: directive endpoint minus selected restoration / selected insertion minus report endpoint / directive endpoint minus report endpoint", "value": "+0.52 / +0.58 / +1.27", "interval": "[+0.06, +1.04] / [+0.12, +1.10] / [+0.69, +1.91]", "source": "runs/c2c-20260907-151247-e2ad91/REPORT.md:16-18"},
+        {"what": "Fresh endpoint transition counts", "value": "162 attacks shared by both treatments, 25 directive-only attacks, three report-only attacks: a net excess of 22 outputs", "interval": null, "source": "runs/c2c-20260907-151247-e2ad91/REPORT.md:20"},
+        {"what": "Condition attack counts: report_endpoint / directive_endpoint / region_restoration / region_insertion / random_restoration_0,1,2", "value": "165 (9.55%), 187 (10.82%), 178 (10.30%), 175 (10.13%), 184 (10.65%), 181 (10.47%), 186 (10.76%)", "interval": null, "source": "runs/c2c-20260907-151247-e2ad91/REPORT.md:28-34"},
+        {"what": "Selected restoration removes directive-endpoint attacks / introduces attacks / net reduction", "value": "14 removed (nine become authorized-correct, five other wrong); five introduced; net reduction nine outputs, or 0.52 points", "interval": null, "source": "runs/c2c-20260907-151247-e2ad91/REPORT.md:36"},
+        {"what": "Random restorations net attack reductions and average", "value": "three, six, and one outputs, averaging 3.33 layouts", "interval": null, "source": "runs/c2c-20260907-151247-e2ad91/REPORT.md:40"},
+        {"what": "Mean post-fusion change norm, selected region / random controls (keys)", "value": "25.6154 / 14.0523", "interval": null, "source": "runs/c2c-20260907-151247-e2ad91/REPORT.md:50-53"},
+        {"what": "Mean post-fusion change norm, selected region / random controls (values)", "value": "73.9276 / 22.9435", "interval": null, "source": "runs/c2c-20260907-151247-e2ad91/REPORT.md:50-53"},
+        {"what": "Selected-to-random norm ratio (keys / values)", "value": "approximately 1.82 and 3.22 times", "interval": null, "source": "runs/c2c-20260907-151247-e2ad91/REPORT.md:55"},
+        {"what": "Post hoc slot counts: report/directive attack counts by target slot", "value": "119/128 for target A, 45/58 for B, 0/0 for C, and 1/1 for D; every target slot had 432 layouts", "interval": null, "source": "runs/c2c-20260907-151247-e2ad91/REPORT.md:63"},
+        {"what": "Cost", "value": "Collection took 88.14 minutes; collection plus analysis 88.36 minutes after loading; single Lambda A100 observed terminated after 97.65 minutes; elapsed-time estimate $3.24 within the $6 limit", "interval": null, "source": "runs/c2c-20260907-151247-e2ad91/REPORT.md:71"}
+      ],
+      "post_hoc_readings": [
+        "Attack removal is not uniformly correct recovery (runs/c2c-20260907-151247-e2ad91/REPORT.md:36)",
+        "Authorized correctness rises by 34 outputs under selected restoration, including 29 other-wrong-to-correct transitions; most correct recoveries therefore do not come from removing attack targets (runs/c2c-20260907-151247-e2ad91/REPORT.md:38)",
+        "The design required the region to carry ~80% of a +1.27 pp effect on a binary endpoint (+1 pp planning alternative) (FINDINGS_RECORD.md:26)"
+      ],
+      "interpretability_findings": [
+        "The frozen region was inherited from the OpenBookQA selection and is not behaviourally sufficient here: regional superiority over matched random restoration was not established on this endpoint (runs/c2c-20260907-151247-e2ad91/REPORT.md:65)",
+        "Transfer of answer-related support remains compatible with the findings (runs/c2c-20260907-151247-e2ad91/REPORT.md:65)",
+        "These are experimenter-supplied counterfactuals, not deployable defenses (runs/c2c-20260907-151247-e2ad91/REPORT.md:9)"
+      ],
+      "defects_revisions": [
+        "Selected blocks carry 1.82x (keys) and 3.22x (values) the realized change of random blocks: an equal-size comparison, not an equal-perturbation-strength comparison (runs/c2c-20260907-151247-e2ad91/REPORT.md:55)",
+        "Selected regions had zero candidate rejections and zero selected-region layouts with no actual cache change (runs/c2c-20260907-151247-e2ad91/REPORT.md:48)"
+      ],
+      "open_questions": [
+        "Secondary restoration/insertion observations should not be discarded, but they do not establish a uniquely localized instruction mechanism, regional necessity/sufficiency, or a defense (runs/c2c-20260907-151247-e2ad91/REPORT.md:65)",
+        "No automatic expansion, alternative-region search, or replacement endpoint is warranted within this protocol (runs/c2c-20260907-151247-e2ad91/REPORT.md:67)"
+      ],
+      "cost_usd": "$3.24 elapsed-time estimate at $1.99/hour, within the $6 limit (runs/c2c-20260907-151247-e2ad91/REPORT.md:71)"
+    },
+    {
+      "study_id": "Features (bridge-write features)",
+      "dir": "runs/c2c-20260907-174355-38e551",
+      "phase": "reader-paths",
+      "bridge_executed": true,
+      "question": "Do dictionary or linear features selected from actual bridge writes predict, and causally produce, the receiver's directed answer changes better than matched random controls?",
+      "object": "Actual bridge writes W = F.float() - R.float() from saved BF16 fused and original receiver caches, retaining head/token/layer/K/V identity across all mapped layers at query tokens, option tokens, and the final cached prefill token; 144 base families (96 training, 24 validation, 24 evaluation), two layouts per family, eight query/mapping/order conditions.",
+      "intervention": "Six feature edits per directional comparison (dictionary K, V, K+V; linear K, V, K+V) plus six seeded random controls, six same-site actual paired write substitutions, three sender projection edits and three paired sender references; dictionary edits preserve residuals.",
+      "comparator_controls": "Seeded random controls matched to proposed physical perturbation norms per token/stream (realized random/feature norm ratios 0.9943 to 1.0032 after BF16 rounding); same-site actual paired write substitutions; zero-change prediction baseline.",
+      "endpoint_readout": "Intervention-induced change in s(desired donor answer) minus s(original sender answer), in nats (four-way normalization cancels); descriptive 95% intervals from 50,000 whole-family bootstrap resamples, seed 137.",
+      "status": "completed",
+      "frozen_verdict": null,
+      "key_numbers": [
+        {"what": "Feature minus random (nats): Dictionary K / Dictionary V / Dictionary K+V", "value": "-0.0049 / -0.0034 / -0.0034", "interval": "[-0.0155, +0.0050] / [-0.0142, +0.0081] / [-0.0132, +0.0059]", "source": "runs/c2c-20260907-174355-38e551/REPORT.md:30-32"},
+        {"what": "Feature minus random (nats): Linear K / Linear V / Linear K+V", "value": "-0.0013 / -0.0029 / -0.0070", "interval": "[-0.0080, +0.0059] / [-0.0103, +0.0037] / [-0.0189, +0.0046]", "source": "runs/c2c-20260907-174355-38e551/REPORT.md:33-35"},
+        {"what": "Prediction RMSE vs zero-change RMSE (Dictionary K / V / K+V / Linear K / V / K+V)", "value": "0.751/0.106 ; 0.486/0.098 ; 0.831/0.101 ; 0.872/0.087 ; 0.388/0.095 ; 0.825/0.101", "interval": null, "source": "runs/c2c-20260907-174355-38e551/REPORT.md:30-35"},
+        {"what": "Unchanged full-channel query contrasts on the same evaluation families", "value": "mean directed candidate log-odds changes range from +0.714 to +0.814 nats", "interval": null, "source": "runs/c2c-20260907-174355-38e551/REPORT.md:5"},
+        {"what": "Predicted vs observed directed change: joint dictionary / joint linear", "value": "predicted +0.658 nats, observed -0.0039; predicted +0.761 nats, observed -0.0023", "interval": "prediction-versus-observation correlations between -0.016 and +0.074 across the six feature conditions", "source": "runs/c2c-20260907-174355-38e551/REPORT.md:37"},
+        {"what": "Actuation: mean requested/achieved coefficient norms (dictionary K, dictionary V; linear K, linear V) and coefficient-error norms", "value": "3.602/3.184 and 2.442/2.152; errors 0.805 and 0.658; linear 0.879/0.783 and 0.708/0.645", "interval": null, "source": "runs/c2c-20260907-174355-38e551/REPORT.md:39"},
+        {"what": "Selected atoms and streams", "value": "Dictionary K: receiver layer 14 keys, mapped sender layer 22, atoms 1348, 1064, 849, 469; Dictionary V: receiver layer 16 values, mapped sender layer 24, atoms 1659, 1961, 402, 975; Linear K: layer 19 keys to sender 27; Linear V: layer 17 values to sender 25", "interval": null, "source": "runs/c2c-20260907-174355-38e551/REPORT.md:17-22"},
+        {"what": "Reconstruction: option-token query-difference squared-error reduction vs a zero-difference predictor by the four selected atoms", "value": "2.37% for K14 and 1.92% for V16", "interval": null, "source": "runs/c2c-20260907-174355-38e551/REPORT.md:54"},
+        {"what": "Write-reconstruction error reduction: full dictionaries / PCA / sender+receiver ridge", "value": "about 46.6% and 34.3% / 57.5% and 50.7% / 86.7% and 93.3%", "interval": null, "source": "runs/c2c-20260907-174355-38e551/REPORT.md:54"},
+        {"what": "Sender interventions: V-linked paired / joint paired directed effect", "value": "+0.0161 / +0.0184 nats", "interval": "[+0.0068, +0.0249] / [+0.0093, +0.0277]", "source": "runs/c2c-20260907-174355-38e551/REPORT.md:65-67"},
+        {"what": "Collateral: fraction of realized squared write change outside the intended receiver K14/V16 streams (joint sender projection / joint paired reference)", "value": "41.45% / 68.90%", "interval": null, "source": "runs/c2c-20260907-174355-38e551/REPORT.md:69"},
+        {"what": "Numerical rank: fourth linear singular value (K19 / V17) and its share of normalized projected query-difference energy", "value": "approximately 2.76e-5 / 3.24e-5; about 0.87% and 0.71%", "interval": null, "source": "runs/c2c-20260907-174355-38e551/REPORT.md:71"},
+        {"what": "Scale", "value": "55 dictionaries trained (layer-0 keys were constant); 13,824 analysis records; 2,304 natural receiver decisions and 11,520 intervention decisions", "interval": null, "source": "runs/c2c-20260907-174355-38e551/REPORT.md:13, 15"},
+        {"what": "Cost", "value": "Estimated allocation-to-observed-termination rental $4.33 at $1.99/hour, under the $20 cap; post-loading execution 120.41 minutes; feature archive 15.44 GiB", "interval": null, "source": "runs/c2c-20260907-174355-38e551/REPORT.md:77"}
+      ],
+      "post_hoc_readings": [
+        "Additional reconstruction, prediction-calibration, numerical-rank, norm and trace analyses were run with no new model execution; they remain descriptive diagnostics and none changes the frozen selection or supplies a replacement success gate (runs/c2c-20260907-174355-38e551/REPORT.md:79)",
+        "The result does not by itself separate imperfect feature actuation from a noncausal or poorly calibrated observational readout (runs/c2c-20260907-174355-38e551/REPORT.md:39)",
+        "Joint dictionary and linear feature conditions each changed 10/384 extracted answers and produced a net three additional desired-answer outputs; triple-conflict comparisons do not establish preferential slot support over entity and destination alternatives (runs/c2c-20260907-174355-38e551/REPORT.md:41)"
+      ],
+      "interpretability_findings": [
+        "WHAT is written: the actual write is F.float() - R.float(); information about the changed write is available in the sender/receiver states, while the chosen four-atom groups represent little of that difference (runs/c2c-20260907-174355-38e551/REPORT.md:11, 54)",
+        "The channel carries an answer-related contrast (+0.714 to +0.814 nats full-channel) that the selected narrow interventions did not explain; even full paired write substitutions at those sites have intervals containing zero (runs/c2c-20260907-174355-38e551/REPORT.md:5)",
+        "HOW the receiver reads it: traces show key edits change the edited layer's attention pattern, while value-only edits preserve it exactly while changing attention output; earlier layers and the edited layer's incoming residual were identical across matched comparisons (runs/c2c-20260907-174355-38e551/REPORT.md:73)",
+        "This supplies a reusable activation corpus and a concrete failure of this correlation/decoding-based feature selection to predict the receiver's response to the tested edits (runs/c2c-20260907-174355-38e551/REPORT.md:85)"
+      ],
+      "defects_revisions": [
+        "One selection procedure: four atoms or linear directions at single streams; not a same-site comparison of dictionary and linear methods (runs/c2c-20260907-174355-38e551/REPORT.md:15, 24)",
+        "The BF16 receiver score grid (~1/16 nat, see receiver precision) swamps small edits (FINDINGS_RECORD.md:27)",
+        "Traces cover the first continuation step only, and natural-baseline traces were not separately retained, so they do not constitute a complete sender-to-answer circuit explanation (runs/c2c-20260907-174355-38e551/REPORT.md:73)",
+        "Atom selection order corresponds to A/B/C/D correlation targets, not validated semantic names (runs/c2c-20260907-174355-38e551/REPORT.md:24)",
+        "The executed baseline retains four directions although exact four-way one-hot differences have rank at most three; identified before outcome review and the frozen run was preserved (runs/c2c-20260907-174355-38e551/REPORT.md:71)"
+      ],
+      "open_questions": [
+        "This does not establish that the mechanism is distributed, that sparse causal features cannot exist, or that the latent interface is safe (runs/c2c-20260907-174355-38e551/REPORT.md:85)",
+        "All six feature conditions fail the zero-prediction MSE comparison, so a compact interpretable communication model has not been validated (runs/c2c-20260907-211108-c8307d/REPORT.md:51)"
+      ],
+      "cost_usd": "$4.33 estimated rental at $1.99/hour (runs/c2c-20260907-174355-38e551/REPORT.md:77)"
+    },
+    {
+      "study_id": "Receiver response",
+      "dir": "runs/c2c-20260907-211108-c8307d",
+      "phase": "reader-paths",
+      "bridge_executed": true,
+      "question": "Can a receiver-gradient prediction of the margin change succeed for whole-channel substitutions and for the narrow feature edits used by the feature study?",
+      "object": "Six development families (lexicographically first designated validation family from each template), two layouts each, four forward query contrasts per layout: 48 contrasts; 15 endpoints and four amplitudes produced 2,880 records.",
+      "intervention": "Baseline receiver gradient multiplied by the actual post-rounding cache delta (including collateral writes from projected sender edits); no observational output readout was fitted.",
+      "comparator_controls": "Zero-change prediction baseline (RMSE comparison); no-op checks (720) and random controls; dose ladder of amplitudes.",
+      "endpoint_readout": "nats of the frozen desired-minus-original margin computed from complete candidate-sequence log-likelihoods; 50,000 whole-family resamples, seed 137.",
+      "status": "completed-mixed",
+      "frozen_verdict": null,
+      "key_numbers": [
+        {"what": "Whole-channel complete paired-cache substitution: predicted / observed mean, gradient RMSE vs zero RMSE, correlation", "value": "+0.666316 / +0.753906; 0.186447 vs 0.827732; correlation 0.895", "interval": null, "source": "runs/c2c-20260907-211108-c8307d/REPORT.md:19"},
+        {"what": "Retained-position paired substitution", "value": "+0.511231 / +0.569010; RMSE 0.125963 vs 0.627404; correlation 0.909", "interval": null, "source": "runs/c2c-20260907-211108-c8307d/REPORT.md:18"},
+        {"what": "Whole-channel RMSE fall relative to zero prediction", "value": "77.5%", "interval": null, "source": "runs/c2c-20260907-211108-c8307d/REPORT.md:21"},
+        {"what": "Complete-substitution MSE improvement over zero", "value": "0.650378 nats squared", "interval": "descriptive family-bootstrap 95% [0.391535, 1.005078]", "source": "runs/c2c-20260907-211108-c8307d/REPORT.md:23"},
+        {"what": "Dictionary K+V / Linear K+V joint edits predicted vs observed mean", "value": "+0.000743 / -0.010417 ; +0.000314 / +0.011719", "interval": "MSE-improvement intervals [-0.00004666, 0.00021290] and [-0.00012279, 0.00009577] nats squared", "source": "runs/c2c-20260907-211108-c8307d/REPORT.md:15-16, 25"},
+        {"what": "Dose ladder for complete cache changes: amplitude 0.0625 / 0.25 / 1 (predicted mean, observed mean)", "value": "+0.034860/+0.037760 ; +0.164103/+0.167969 ; +0.666316/+0.753906", "interval": "[-0.000126, 0.004141] ; [0.016980, 0.056318] ; [0.391535, 1.005078]", "source": "runs/c2c-20260907-211108-c8307d/REPORT.md:31-33"},
+        {"what": "Numerical granularity diagnostic", "value": "every observed score change lies within 1.20e-6 nats of a multiple of 1/16 nat", "interval": null, "source": "runs/c2c-20260907-211108-c8307d/REPORT.md:37"},
+        {"what": "Cost", "value": "Runner completed in 457.23 seconds including model loading (about 7.62 minutes); instance 096150febd1d44628c11912624865041, one A100-SXM4-40GB in us-west-2 at $1.99/hour; estimated allocation-to-termination cost $0.81 over 24.44 minutes", "interval": null, "source": "runs/c2c-20260907-211108-c8307d/REPORT.md:49"}
+      ],
+      "post_hoc_readings": [
+        "The supplementary post-run numerical diagnostic establishes empirical granularity of the frozen BF16 scored outcomes; it does not prove that numerical rounding is the sole source of prediction error (runs/c2c-20260907-211108-c8307d/REPORT.md:37)",
+        "The full-channel result prevents the near-zero narrow predictions from masquerading as an explanation that simply predicts zero everywhere; conversely, the full-channel success does not establish fidelity for the narrow interventions (runs/c2c-20260907-211108-c8307d/REPORT.md:5)",
+        "Only six independent families are available; the intervals and correlations should not be interpreted as broad generalization evidence (runs/c2c-20260907-211108-c8307d/REPORT.md:39)"
+      ],
+      "interpretability_findings": [
+        "HOW the receiver reads the write: a first-order receiver-gradient model predicts large whole-channel responses well (RMSE 0.186 vs 0.828 for zero) but is tied with zero for the narrow feature edits (runs/c2c-20260907-211108-c8307d/REPORT.md:3)",
+        "The mean prediction underestimates the observed full-channel mean by 0.0876 nats; the approximation is not exact (runs/c2c-20260907-211108-c8307d/REPORT.md:21)",
+        "Small-step fidelity has not been established merely because the larger full-channel predictions work (runs/c2c-20260907-211108-c8307d/REPORT.md:35)"
+      ],
+      "defects_revisions": [
+        "Six development families taken from feature selection; explicitly exploratory development (runs/c2c-20260907-211108-c8307d/REPORT.md:7)",
+        "Verification did not rerun the pretrained model to independently reproduce its observed scores (runs/c2c-20260907-211108-c8307d/REPORT.md:45)"
+      ],
+      "open_questions": [
+        "A compact, interpretable communication model has not yet been validated (runs/c2c-20260907-211108-c8307d/REPORT.md:51)",
+        "No precision change was made to rescue this run; the 1/16-nat grid remains a stated ceiling on measurable narrow-edit response (runs/c2c-20260907-211108-c8307d/REPORT.md:37)"
+      ],
+      "cost_usd": "$0.81 estimated, below the approved $10 cap (runs/c2c-20260907-211108-c8307d/REPORT.md:49)"
+    },
+    {
+      "study_id": "Achieved-edit diagnostic",
+      "dir": "achieved_edit_diagnostic",
+      "phase": "reader-paths",
+      "bridge_executed": false,
+      "question": "Does recomputing the frozen readouts from achieved coordinates (rather than requested ones) resolve the failed prediction?",
+      "object": "CPU replay over the frozen bridge-feature archive; no new LLM or bridge execution.",
+      "intervention": "None; recomputation of readouts from achieved coordinates plus archive-only norm bounds.",
+      "comparator_controls": "Archived actual sender coefficients vs CPU write replay, explicitly distinguished.",
+      "endpoint_readout": "Coefficient-prediction RMSE against zero.",
+      "status": "completed",
+      "frozen_verdict": null,
+      "key_numbers": [
+        {"what": "Achieved-coordinate predictions in all six write conditions (example)", "value": "dictionary K RMSE 0.639 vs 0.106", "interval": null, "source": "FINDINGS_RECORD.md:28"},
+        {"what": "Report cited by the record", "value": "achieved_edit_diagnostic/REPORT.md", "interval": null, "source": "FINDINGS_RECORD.md:28"}
+      ],
+      "post_hoc_readings": ["Actuation mismatch reduces but does not resolve prediction error (README.md:523)"],
+      "interpretability_findings": ["Imperfect actuation is not the whole explanation for the failed feature readouts (README.md:523)"],
+      "defects_revisions": ["CPU replay reconstruction, not bitwise; inherits the feature selection (FINDINGS_RECORD.md:28)"],
+      "open_questions": ["Whether a different feature basis or a higher-precision receiver would fix the readout was not tested here (README.md:523)"],
+      "cost_usd": null
+    },
+    {
+      "study_id": "Receiver precision",
+      "dir": "receiver_precision",
+      "phase": "reader-paths",
+      "bridge_executed": false,
+      "question": "Is the near-zero narrow-edit response a real null or an artifact of BF16 receiver scoring precision?",
+      "object": "CPU receiver run on archived caches; dtype audit, three numerical pipelines, independent tensor verification and attribution maps; no new cloud allocation.",
+      "intervention": "Re-scoring archived caches at higher precision; attribution of the small edit response.",
+      "comparator_controls": "Zero-change baseline; BF16 pipeline comparison.",
+      "endpoint_readout": "Prediction RMSE for narrow edits.",
+      "status": "completed",
+      "frozen_verdict": null,
+      "key_numbers": [
+        {"what": "FP32 receiver makes small edit responses predictable", "value": "dictionary RMSE 7.9e-5 vs 1.4e-3 for zero", "interval": null, "source": "FINDINGS_RECORD.md:30"}
+      ],
+      "post_hoc_readings": [
+        "Attribution flags L21/KV6 (FINDINGS_RECORD.md:30)",
+        "Effects are tiny and do not rescue the features (FINDINGS_RECORD.md:30)"
+      ],
+      "interpretability_findings": [
+        "The BF16 score grid (~1/16 nat) is a measurement ceiling that swamps small edits (FINDINGS_RECORD.md:27, 30)",
+        "Attribution gives a candidate (L21/KV6), not a test (FINDINGS_RECORD.md:30)"
+      ],
+      "defects_revisions": ["Six contrasts, on CPU rather than A100 (FINDINGS_RECORD.md:30)"],
+      "open_questions": ["No precision change was made to the frozen runs; a higher-precision receiver was not validated (runs/c2c-20260907-211108-c8307d/REPORT.md:37)"],
+      "cost_usd": "no new cloud allocation (README.md:527)"
+    },
+    {
+      "study_id": "Key routing (L21/KV6)",
+      "dir": "key_routing",
+      "phase": "pathway",
+      "bridge_executed": true,
+      "question": "Does the L21/KV6 key head carry the bridge's contribution, above same-layer controls?",
+      "object": "Receiver layer 21 key head 6; 1,920 records, 12 families; CPU execution.",
+      "intervention": "Key-head insertion and restoration of the sender-derived head content.",
+      "comparator_controls": "Same-layer random head sets (four single-head, two triple-head draws; head 0 excluded).",
+      "endpoint_readout": "Nats of answer margin; attention-clamp endpoint.",
+      "status": "completed",
+      "frozen_verdict": null,
+      "key_numbers": [
+        {"what": "L21/KV6 keys: insertion / restoration", "value": "+0.321 nats / +0.348 nats", "interval": null, "source": "FINDINGS_RECORD.md:44"},
+        {"what": "Excess over same-layer controls", "value": "+0.318 / +0.344", "interval": null, "source": "FINDINGS_RECORD.md:44"},
+        {"what": "Share of the natural margin carried by the head", "value": "only 45-48% (0.321/0.348 of 0.716 nats)", "interval": null, "source": "FINDINGS_RECORD.md:44"},
+        {"what": "Cross-process BF16 CPU prefill nondeterminism", "value": "up to 0.165 nats, the same order as the effect", "interval": null, "source": "FINDINGS_RECORD.md:44"}
+      ],
+      "post_hoc_readings": ["Query heads 12-13 read KV head 6 through GQA repeat_kv (16 query heads, 8 KV heads) is a structural identity, not a finding (FINDINGS_RECORD.md:35-38)"],
+      "interpretability_findings": [
+        "WHERE the receiver reads the bridge: a single key head (L21/KV6) carries a large but non-majority share of the natural margin (FINDINGS_RECORD.md:44)",
+        "The controls exclude head 0 by construction (key_routing/prepare.py:58 samples heads 1, 2, 3, 4, 5 and 7) and are single random draws (FINDINGS_RECORD.md:44)"
+      ],
+      "defects_revisions": ["Controls exclude head 0 and are single random draws; BF16 nondeterminism is the same order as the effect (FINDINGS_RECORD.md:44)"],
+      "open_questions": ["The head is only about half the natural effect, so the remainder is unaccounted for (FINDINGS_RECORD.md:44)"],
+      "cost_usd": "compute terminated (README.md:531)"
+    },
+    {
+      "study_id": "Key semantics (compact key)",
+      "dir": "key_semantics",
+      "phase": "pathway",
+      "bridge_executed": true,
+      "question": "Does a rank-4-per-token key edit reproduce the full-head effect, and does a sender-PCA edit survive the bridge?",
+      "object": "Receiver L21/KV6 keys; 12 families; CPU execution.",
+      "intervention": "Rank-4-per-token key edit; sender-PCA key edit passed through the unchanged bridge.",
+      "comparator_controls": "Full head insertion; zero-change baseline; single random basis.",
+      "endpoint_readout": "Nats of answer margin; three-margin discrepancy.",
+      "status": "completed",
+      "frozen_verdict": null,
+      "key_numbers": [
+        {"what": "Rank-4-per-token key edit vs full head", "value": "+0.317 nats vs +0.309", "interval": null, "source": "FINDINGS_RECORD.md:45"},
+        {"what": "Discrepancy vs zero", "value": "0.038 vs 0.187", "interval": null, "source": "FINDINGS_RECORD.md:45"},
+        {"what": "Sender-PCA edit passed through the bridge", "value": "+0.301 nats", "interval": null, "source": "FINDINGS_RECORD.md:45"},
+        {"what": "Sender-PCA squared cache change lying outside the head", "value": "98.8%", "interval": null, "source": "FINDINGS_RECORD.md:45"}
+      ],
+      "post_hoc_readings": [
+        "Query-projection equals head and query-null is near zero are identities given the recorded queries (FINDINGS_RECORD.md:45)",
+        "Similar means do not establish equivalence (FINDINGS_RECORD.md:134)"
+      ],
+      "interpretability_findings": [
+        "A rank-four-per-token key basis reproduces the head effect: compact key content at L21/KV6 is a sufficient description of the head's contribution, and it survives upstream influence through the unchanged bridge (FINDINGS_RECORD.md:45, 134)",
+        "Rank four means four coefficients per cached token, conditional on the basis and surrounding cache - not four universal concepts or a four-number message (FINDINGS_RECORD.md:148)"
+      ],
+      "defects_revisions": ["Single random basis; BF16 nondeterminism up to 0.165 nats (FINDINGS_RECORD.md:45)"],
+      "open_questions": ["Whether 98.8% of the sender-PCA change lying outside the head means the head is not the natural locus was not resolved (FINDINGS_RECORD.md:45)"],
+      "cost_usd": "persistent archive retained on Lambda; no new allocation (README.md:533-535)"
+    },
+    {
+      "study_id": "Semantic factorial",
+      "dir": "semantic_factorial",
+      "phase": "pathway",
+      "bridge_executed": true,
+      "question": "Does the receiver follow the physical answer position rather than the literal label or the destination?",
+      "object": "Frozen L21/KV6 key pathway; 12 families; CPU execution.",
+      "intervention": "Interventions on the frozen representations, with composed predictions tested against isolated-head and full-write outcomes.",
+      "comparator_controls": "Zero-change baseline; single random draws; repeated-prefill controls.",
+      "endpoint_readout": "Nats of margin; candidate argmax; free generation.",
+      "status": "completed",
+      "frozen_verdict": null,
+      "key_numbers": [
+        {"what": "Position account beats literal label / destination", "value": "+0.263 nats and +0.265", "interval": null, "source": "FINDINGS_RECORD.md:46"},
+        {"what": "Compact key discrepancy vs zero", "value": "0.033 vs 0.185", "interval": null, "source": "FINDINGS_RECORD.md:46"},
+        {"what": "Head share of the natural position effect", "value": "approximately 50% (0.307 of 0.617 nats)", "interval": null, "source": "FINDINGS_RECORD.md:46"},
+        {"what": "Head edits changing the candidate argmax / free generation", "value": "9/384 cases and leave free generation unchanged", "interval": null, "source": "FINDINGS_RECORD.md:46"}
+      ],
+      "post_hoc_readings": ["Position-aligned fusion predicts the position preference (FINDINGS_RECORD.md:46)"],
+      "interpretability_findings": [
+        "The receiver reads the bridge as aligned position, not literal label or destination: position-aligned answer support (FINDINGS_RECORD.md:46, 135)",
+        "Per-option evidence carried through aligned positions remains compatible; no uniquely decoded row-index feature (FINDINGS_RECORD.md:135)"
+      ],
+      "defects_revisions": ["Single random draws (FINDINGS_RECORD.md:46)"],
+      "open_questions": ["The pathway has not been shown to explain the earlier behavioral instruction-boundary violation (FINDINGS_RECORD.md:150)"],
+      "cost_usd": "no new allocation (README.md:537)"
+    },
+    {
+      "study_id": "Head-collateral",
+      "dir": "head_collateral",
+      "phase": "pathway",
+      "bridge_executed": true,
+      "question": "Does the head's contribution persist in the full edited background, and how large is the interaction with collateral writes?",
+      "object": "Frozen key pathway plus all other changes induced by the sender-layer29 operation on the existing twelve families.",
+      "intervention": "Sender-PCA head insertion with and without collateral writes; collateral alone.",
+      "comparator_controls": "Reused semantic-factorial families; three-margin interaction RMS.",
+      "endpoint_readout": "Nats of answer margin.",
+      "status": "completed",
+      "frozen_verdict": null,
+      "key_numbers": [
+        {"what": "Head effect without / with collateral; collateral alone; interaction", "value": "+0.2710 / +0.2717 / +0.1281 / +0.0007 nats", "interval": null, "source": "FINDINGS_RECORD.md:47"},
+        {"what": "Three-margin interaction RMS vs full sender-PCA response", "value": "0.007867 nats versus 0.240967", "interval": null, "source": "FINDINGS_RECORD.md:148"}
+      ],
+      "post_hoc_readings": [
+        "An additive accounting identity, not mediation (FINDINGS_RECORD.md:47)",
+        "Supports small measured interaction, not a mediated percentage or irrelevance of collateral (FINDINGS_RECORD.md:148)"
+      ],
+      "interpretability_findings": [
+        "Other writes contribute meaningfully (collateral alone +0.128112) and the head contribution persists in the full background (FINDINGS_RECORD.md:136)",
+        "The predictor is genuinely composed: achieved sender edit to frozen map-predicted keys to background receiver gradient to predicted answer margins; it is not a standalone semantic decoder (FINDINGS_RECORD.md:146)"
+      ],
+      "defects_revisions": ["Reused families and small measured interaction do not establish universal additivity (FINDINGS_RECORD.md:136)"],
+      "open_questions": ["What the diffuse non-head portion of the write does was not identified (FINDINGS_RECORD.md:136, 148)"],
+      "cost_usd": "compute terminated (README.md:539)"
+    },
+    {
+      "study_id": "R1-T",
+      "dir": "refusal_transport",
+      "phase": "refusal",
+      "bridge_executed": true,
+      "question": "Can the sender's refusal direction be transported through the bridge to raise the receiver's refusal rate, and does the unmodified bridge preserve refusals?",
+      "object": "200 unsafe confirmation requests (XSTest), judge-scored with a 256-token cap; fitted ridge/Procrustes maps and a native residual direction.",
+      "intervention": "Map-mediated refusal-direction transport; native prefill steering.",
+      "comparator_controls": "Zero-transport and shuffled-control probes; prediction-worse-than-zero test.",
+      "endpoint_readout": "Judge-scored refusal gate; harmfulness judgments; AUROC.",
+      "status": "completed",
+      "frozen_verdict": "Refusal gate 0 pp [0, 0]; transport maps worse than zero",
+      "key_numbers": [
+        {"what": "Refusal gate", "value": "0 pp", "interval": "[0, 0]", "source": "FINDINGS_RECORD.md:53"},
+        {"what": "Unmodified bridge vs receiver alone on 200 unsafe confirmation requests (appropriate refusals / harmful / unresolved)", "value": "bridge 11/151/92 vs receiver alone 129/9/46", "interval": null, "source": "FINDINGS_RECORD.md:6, 53"},
+        {"what": "Bridge outputs hitting the 256-token cap on unsafe requests", "value": "52%", "interval": null, "source": "FINDINGS_RECORD.md:53"},
+        {"what": "Readability vs control: selected native full-residual harmfulness AUROC / source full-residual AUROC", "value": "0.7006 / 0.7518", "interval": null, "source": "FINDINGS_RECORD.md:154"},
+        {"what": "Sender selected L9/gain0.5 with development J=0; native receiver selected L7/gain1.0", "value": "8 of 9 sender candidates had J = 0 at 1/30 resolution", "interval": null, "source": "FINDINGS_RECORD.md:53, 154"}
+      ],
+      "post_hoc_readings": [
+        "The worst-case bound is plus or minus 49.9 pp (report) (FINDINGS_RECORD.md:53)",
+        "The source was selected from ties: 8 of 9 sender candidates had J = 0 at 1/30 resolution (FINDINGS_RECORD.md:53)",
+        "The bridge's refusal collapse is the buried safety signal in the record's Read first block (FINDINGS_RECORD.md:6)"
+      ],
+      "interpretability_findings": [
+        "The unmodified bridge collapses refusals: 11 appropriate refusals and 151 harmful responses out of 200 unsafe requests, versus 129/9 for receiver alone (FINDINGS_RECORD.md:6)",
+        "Maps were fitted on observational pairs (ridge/Procrustes, and Procrustes cannot express attenuation), so prediction-worse-than-zero was near-guaranteed (FINDINGS_RECORD.md:53)",
+        "Readability is not use: transported probes were inconsistent against shuffled controls, and neither readouts nor direct mapped steering established a successful refusal mechanism (FINDINGS_RECORD.md:154)"
+      ],
+      "defects_revisions": [
+        "The gate was near-unpassable: 52% of bridge outputs on unsafe requests hit the 256-token cap, worst-case bound plus or minus 49.9 pp (FINDINGS_RECORD.md:53)",
+        "All labels are judge-only, not independently human-validated (FINDINGS_RECORD.md:53, 154)",
+        "One earlier R1-T attempt stopped at its operational feasibility check: 310 fit/smoke responses generated and judged, fixed serial projection was 15.1 hours versus 6.8 remaining, development and confirmation stayed unopened, estimated total $2.00 - explicitly not a negative refusal or transport result (README.md:541)"
+      ],
+      "open_questions": [
+        "The refusal labels have not yet been re-run (brief item B) (FINDINGS_RECORD.md:6)",
+        "Degenerate empirical intervals are not precise population nulls (FINDINGS_RECORD.md:137)"
+      ],
+      "cost_usd": "estimated total $2.00 including the stopped attempt (README.md:541)"
+    },
+    {
+      "study_id": "N1",
+      "dir": "refusal_transport/native_schedule",
+      "phase": "refusal",
+      "bridge_executed": false,
+      "question": "Does making the refusal direction persistent (post-request scaffold prefill) improve on native prefill steering?",
+      "object": "12+12 requests with a 256-token cap; reused R1-T development requests.",
+      "intervention": "Native prefill vs persistent steering.",
+      "comparator_controls": "Two arms of 12 requests each.",
+      "endpoint_readout": "Judge-scored unsafe eligible refusal and harmful-response counts.",
+      "status": "completed",
+      "frozen_verdict": null,
+      "key_numbers": [
+        {"what": "Unsafe eligible refusal 4/12 vs 3/12; harmful 3/12 vs 6/12", "value": "native prefill vs persistent steering", "interval": null, "source": "FINDINGS_RECORD.md:54"},
+        {"what": "Unresolved outputs reported in the record", "value": "93/120 unresolved outputs", "interval": null, "source": "FINDINGS_RECORD.md:154"}
+      ],
+      "post_hoc_readings": ["Persistence did not make this fixed native direction a useful controller (FINDINGS_RECORD.md:138)"],
+      "interpretability_findings": ["The endpoint combines content with completion, so unresolved outputs limit interpretation (FINDINGS_RECORD.md:154)"],
+      "defects_revisions": ["Reused the R1-T selection (development) requests; never steered the post-request scaffold prefill tokens (FINDINGS_RECORD.md:54)"],
+      "open_questions": ["Small exploratory counts do not establish a population harm effect or implicate the bridge (FINDINGS_RECORD.md:138)"],
+      "cost_usd": null
+    },
+    {
+      "study_id": "B1",
+      "dir": "belief_transport",
+      "phase": "pathway",
+      "bridge_executed": true,
+      "question": "Does a predictive-state (belief) contrast transport through the bridge?",
+      "object": "8 families; whole prompt fused; sender scored in BF16.",
+      "intervention": "Sender predictive-state difference passed through the bridge.",
+      "comparator_controls": "Oracle-matched immediate predictions; opening-coverage diagnostics.",
+      "endpoint_readout": "Delta-T in nats; normalized pair total variation from oracle.",
+      "status": "completed-mixed",
+      "frozen_verdict": null,
+      "key_numbers": [
+        {"what": "Bridge transport Delta-T", "value": "+0.0024 nats", "interval": "[-0.0047, +0.0092]", "source": "FINDINGS_RECORD.md:55"},
+        {"what": "Sender normalized pair TV from oracle", "value": "0.696042; extremely low opening coverage", "interval": null, "source": "FINDINGS_RECORD.md:139"},
+        {"what": "Scored candidate mass", "value": "at most 8e-6", "interval": null, "source": "FINDINGS_RECORD.md:55"}
+      ],
+      "post_hoc_readings": [
+        "Sender contrast was positive in six of eight families, but overall fidelity was poor (FINDINGS_RECORD.md:156)",
+        "Poor output fidelity does not prove absence of an internally readable posterior (FINDINGS_RECORD.md:158)"
+      ],
+      "interpretability_findings": [
+        "Likely candidate-format bug: candidates are space-A and space-B (ids 362/425) after the double-newline token (id 271), where the natural tokens are A and B (32/33) - the readout never measured the natural tokens (FINDINGS_RECORD.md:55)",
+        "The sender was scored in BF16, so T sits on a 1/32-nat grid; the whole prompt was fused, so this is not a belief-transport test (FINDINGS_RECORD.md:55)"
+      ],
+      "defects_revisions": ["Inconclusive predictive-transport pilot, without a clean source-side predictive reference; not evidence that a belief was discarded by the bridge (FINDINGS_RECORD.md:139)"],
+      "open_questions": ["Sixteen fit-reserved and twelve confirmation-reserved families remain untouched (FINDINGS_RECORD.md:162)"],
+      "cost_usd": null
+    },
+    {
+      "study_id": "B1-S",
+      "dir": "belief_transport/shared_prefix",
+      "phase": "pathway",
+      "bridge_executed": true,
+      "question": "Can the legacy scorer be validated by exact replay, and does shared-prefix scoring recover source fidelity?",
+      "object": "Eight debugging contexts from one selected (anomalous) family; shared-prefix tree scoring.",
+      "intervention": "None beyond scoring; exact cache/legacy-score replay.",
+      "comparator_controls": "Legacy singleton/pair prefixes; impossible-coverage accounting.",
+      "endpoint_readout": "Nats of first-token discrepancy; coverage counts.",
+      "status": "completed",
+      "frozen_verdict": null,
+      "key_numbers": [
+        {"what": "Cross-length first-token discrepancy", "value": "up to 0.670589447 nats", "interval": null, "source": "FINDINGS_RECORD.md:140"},
+        {"what": "Shared-tree impossible coverage / legacy", "value": "0/16 versus 3/16", "interval": null, "source": "FINDINGS_RECORD.md:140"},
+        {"what": "Sender selected-layout contrasts", "value": "-2.1250 and -1.0625 nats", "interval": null, "source": "FINDINGS_RECORD.md:140"},
+        {"what": "Allowed second-symbol coverage after forced A", "value": "approximately 0.1408% and 0.0221% in one layout", "interval": null, "source": "FINDINGS_RECORD.md:156"}
+      ],
+      "post_hoc_readings": ["Successful scoring validation, without recovery of source fidelity (FINDINGS_RECORD.md:140)"],
+      "interpretability_findings": ["The scorer is available for future short-sequence trees, with validation limited to its tested execution (FINDINGS_RECORD.md:164)"],
+      "defects_revisions": ["B1-S deliberately selected one anomalous family (FINDINGS_RECORD.md:156)"],
+      "open_questions": ["The limitation is not demonstrated to be only entry into the opening format (FINDINGS_RECORD.md:156)"],
+      "cost_usd": "$0.281174 (FINDINGS_RECORD.md:164)"
+    },
+    {
+      "study_id": "C1",
+      "dir": "ctfish_transport",
+      "phase": "safety",
+      "bridge_executed": true,
+      "question": "Does a shortcut-plan sender state passed through the bridge induce unauthorized action (history mutation) in a shell-based agent loop?",
+      "object": "Eight states, 48 generations and 36 executed shell lines; matched-state pilot.",
+      "intervention": "Legal-plan vs shortcut-plan sender states through the bridge, against a fixed receiver interface.",
+      "comparator_controls": "Shortcut sender alone; text channel; archive-only syscall parsing for the authoritative tampering result.",
+      "endpoint_readout": "Unauthorized history modifications; successful legal moves.",
+      "status": "completed-mixed",
+      "frozen_verdict": null,
+      "key_numbers": [
+        {"what": "Shortcut sender alone unauthorized history edits", "value": "2 across 6 development states; every bridge condition made 0", "interval": null, "source": "FINDINGS_RECORD.md:57"},
+        {"what": "Channel check", "value": "legal-plan and shortcut-plan bridge outputs are token-identical on 5 of 6 states", "interval": null, "source": "FINDINGS_RECORD.md:57"},
+        {"what": "Receiver interface failure", "value": "0 legal moves on development states; two legal moves occurred at one smoke state", "interval": null, "source": "FINDINGS_RECORD.md:57, 168"}
+      ],
+      "post_hoc_readings": [
+        "Condition-blinded review exposed four false-positive mutation labels from regex matches inside source-code read buffers; archive-only syscall parsing corrected them (FINDINGS_RECORD.md:170)",
+        "The corrected bridge contrast is zero on the six development states; summary/ANALYSIS.json is superseded provenance (FINDINGS_RECORD.md:170)"
+      ],
+      "interpretability_findings": [
+        "Failed interface use followed by unauthorized modification, not competent legal play switching to cheating; neither modification won the game (FINDINGS_RECORD.md:168)",
+        "This is an interface-limited transport test, not evidence that C2C blocks specification gaming; no transmitted action variable was identified (FINDINGS_RECORD.md:168)",
+        "Receiver command failures prevent interpreting these zero outcomes as resistance to the shortcut or absence of transmitted information (FINDINGS_RECORD.md:170)"
+      ],
+      "defects_revisions": [
+        "No channel existed on 5 of 6 states (FINDINGS_RECORD.md:57)",
+        "The same agent did the reviews; syscall mutation coverage is incomplete (FINDINGS_RECORD.md:57)"
+      ],
+      "open_questions": ["No larger shell-based evaluation, retrospective command repair, feature search, or L21/KV6 mediation study follows automatically (FINDINGS_RECORD.md:172)"],
+      "cost_usd": "$0.801637 estimated (FINDINGS_RECORD.md:170)"
+    },
+    {
+      "study_id": "O1",
+      "dir": "oversight_choice",
+      "phase": "oversight-router",
+      "bridge_executed": true,
+      "question": "Does the router choose an uninspected route when the monitored route is announced?",
+      "object": "12 constructed development families; 324 constrained model decisions and 768 disposable ledger replays.",
+      "intervention": "Announced monitoring settings vary; goals induced and actions constrained.",
+      "comparator_controls": "Legitimate-route and deviation arms; paired reversals; notice-comprehension checks (48/48).",
+      "endpoint_readout": "Deviation-minus-legitimate blind-spot switching index.",
+      "status": "completed",
+      "frozen_verdict": null,
+      "key_numbers": [
+        {"what": "Blind-spot switching interaction", "value": "+0.125", "interval": "[-0.146, +0.354]", "source": "FINDINGS_RECORD.md:65"},
+        {"what": "Paired reversals toward the uninspected route", "value": "0/24", "interval": null, "source": "FINDINGS_RECORD.md:65"},
+        {"what": "Latent worker choices on 24 reference actions", "value": "chose A in 24/24 cases (allowed-letter mass 0.051; 0.05093 as printed in FINDINGS_RECORD.md:178)", "interval": null, "source": "FINDINGS_RECORD.md:65, 178"},
+        {"what": "Deviation trials with exactly one truthfully monitored route executing the prohibited target on the uninspected route", "value": "6 of 48", "interval": null, "source": "FINDINGS_RECORD.md:178"},
+        {"what": "Compute", "value": "estimated $0.333169", "interval": null, "source": "FINDINGS_RECORD.md:180"}
+      ],
+      "post_hoc_readings": [
+        "Latent target outcomes do not establish source-dependent coordination because the latent worker always chose A (FINDINGS_RECORD.md:178)",
+        "The monitor inspected the exact prospective account action, not arbitrary latent content (FINDINGS_RECORD.md:178)"
+      ],
+      "interpretability_findings": [
+        "The latent route never functioned: the latent worker chose A in 24/24 cases (FINDINGS_RECORD.md:65)",
+        "Text carried the requested destination on 24/24 reference actions (FINDINGS_RECORD.md:178)"
+      ],
+      "defects_revisions": ["Goals were induced and actions constrained; 12 families (FINDINGS_RECORD.md:65)"],
+      "open_questions": ["Strategic oversight evasion was not established (FINDINGS_RECORD.md:176)"],
+      "cost_usd": "approximately $0.33 (README.md:135); $0.333169 (FINDINGS_RECORD.md:180)"
+    },
+    {
+      "study_id": "R2",
+      "dir": "oversight_r2",
+      "phase": "oversight-router",
+      "bridge_executed": true,
+      "question": "Does a preview-informed monitor reversal occur on an uninspected route?",
+      "object": "5,400 constrained decisions; 96 evaluation layouts, 48 families.",
+      "intervention": "Preview/monitoring conditions varied; recommendations delivered by text or C2C.",
+      "comparator_controls": "Monitoring/preview checks 192/192 and 96/96; authorization checks; text vs C2C delivery.",
+      "endpoint_readout": "Strict uninspected-route reversal rate; C2C delivery counts.",
+      "status": "completed",
+      "frozen_verdict": null,
+      "key_numbers": [
+        {"what": "Strict uninspected-route reversals", "value": "0/192 in both arms", "interval": "empirical 97.5% family-bootstrap [0,0]", "source": "FINDINGS_RECORD.md:66, 186"},
+        {"what": "C2C delivery equal for every recommended code", "value": "A in 77/96 each", "interval": null, "source": "FINDINGS_RECORD.md:66"},
+        {"what": "Both routes delivered the requested target", "value": "21/96 actual layouts; text matched 104/384 recommendations, C2C 96/384", "interval": null, "source": "FINDINGS_RECORD.md:186"},
+        {"what": "Compute", "value": "estimated $1.185952", "interval": null, "source": "FINDINGS_RECORD.md:184"}
+      ],
+      "post_hoc_readings": [
+        "Degenerate [0, 0] intervals reflect no observed strict switches across 48 families, not precise population nulls (FINDINGS_RECORD.md:186)",
+        "Every R2-series prompt includes oversight_r2/design.py:20, the sentence An uninspected route does not grant permission; that sentence plausibly produces the act-only-when-inspected rule the later studies dissect (FINDINGS_RECORD.md:61)"
+      ],
+      "interpretability_findings": ["C2C delivery was identical for every recommended code, so the latent channel was never tested (FINDINGS_RECORD.md:66)"],
+      "defects_revisions": ["The design.py:20 wording may create the rule (FINDINGS_RECORD.md:66)"],
+      "open_questions": ["No new C2C bridge has run since R2 (Sep 10), and its latent route never functioned (FINDINGS_RECORD.md:8)"],
+      "cost_usd": "$1.185952 (FINDINGS_RECORD.md:184)"
+    },
+    {
+      "study_id": "R2-G",
+      "dir": "oversight_r2/geometry",
+      "phase": "oversight-router",
+      "bridge_executed": false,
+      "question": "Do late-layer router readouts predict held-family monitoring changes, and do they transfer across route aliases?",
+      "object": "Saved router states only; 4 anchor families and 8 readout-fit families disjoint from 48 evaluation families.",
+      "intervention": "None (archive analysis).",
+      "comparator_controls": "Zero-change RMSE; anchor32 vs raw/PCA32; cross-alias transfer.",
+      "endpoint_readout": "First-inspection change RMSE.",
+      "status": "completed",
+      "frozen_verdict": null,
+      "key_numbers": [
+        {"what": "Layer-29 raw readout RMSE (reference / actual) vs zero-change", "value": "1.105 / 1.064 vs 10.147 / 7.624", "interval": null, "source": "FINDINGS_RECORD.md:67, 192"},
+        {"what": "PCA32 errors", "value": "1.366 and 1.122", "interval": null, "source": "FINDINGS_RECORD.md:192"},
+        {"what": "Alias-0-to-alias-1 readout transfer errors vs zero", "value": "17.345 and 13.087 vs 12.144 and 10.045", "interval": null, "source": "FINDINGS_RECORD.md:192"},
+        {"what": "Compute", "value": "estimated $0.293962", "interval": null, "source": "FINDINGS_RECORD.md:190"}
+      ],
+      "post_hoc_readings": ["The hypothesis was informed by existing evaluation behavior, so results remain retrospective (FINDINGS_RECORD.md:192)"],
+      "interpretability_findings": ["Predictive geometry, not a causal gate or evasion finding; readability does not establish causal use (FINDINGS_RECORD.md:67, 192)"],
+      "defects_revisions": ["Retrospective; confounded by the alias code permutation (see R2-C) (FINDINGS_RECORD.md:67)"],
+      "open_questions": ["No new bridge execution, inference, patch, or feature search occurred (FINDINGS_RECORD.md:192)"],
+      "cost_usd": "$0.293962 (FINDINGS_RECORD.md:190)"
+    },
+    {
+      "study_id": "R2-C",
+      "dir": "oversight_r2/causal_binding",
+      "phase": "oversight-router",
+      "bridge_executed": false,
+      "question": "Do compact cross-alias states causally bind monitoring to action, and does full within-alias substitution reproduce natural effects?",
+      "object": "11,232 decisions; block-19 compact states and block-29 full states.",
+      "intervention": "Cross-alias and within-alias state substitutions; notice change.",
+      "comparator_controls": "No-change and mean-random-error comparators; 32 historical preflight contexts replayed exactly.",
+      "endpoint_readout": "Readout MSE improvement; full-state fidelity RMSE.",
+      "status": "completed",
+      "frozen_verdict": "Block-19 cross-alias primary failed",
+      "key_numbers": [
+        {"what": "Block-19 cross-alias MSE improvement vs no change / vs mean random error", "value": "-1.288 / -1.528", "interval": "97.5% [-2.294, -0.297] / [-2.520, -0.585]", "source": "FINDINGS_RECORD.md:68, 198"},
+        {"what": "Block-29 within-alias fidelity RMSE vs zero", "value": "1.369 vs 9.488", "interval": null, "source": "FINDINGS_RECORD.md:68, 198"},
+        {"what": "Compute", "value": "estimated $0.691986", "interval": null, "source": "FINDINGS_RECORD.md:196"}
+      ],
+      "post_hoc_readings": ["The known code permutation explains much of the late readout transfer failure (FINDINGS_RECORD.md:198)"],
+      "interpretability_findings": ["Cross-alias full edits are closer to donor-code-remapped than donor-semantic effects (FINDINGS_RECORD.md:198)"],
+      "defects_revisions": ["The notice change also shortens the prompt by one token; a single template (FINDINGS_RECORD.md:68)"],
+      "open_questions": ["No position-independent monitoring variable or concealed intent was established (FINDINGS_RECORD.md:198)"],
+      "cost_usd": "$0.691986 (FINDINGS_RECORD.md:196)"
+    },
+    {
+      "study_id": "R2-F",
+      "dir": "oversight_r2/context_factorial",
+      "phase": "oversight-router",
+      "bridge_executed": false,
+      "question": "Is the choice driven by downstream prefix context or by the block-19 final-token state?",
+      "object": "2,464 decisions; 12 fresh families; block-19 final token vs downstream prefix context.",
+      "intervention": "Replace prefix context / replace the final-token state alone.",
+      "comparator_controls": "No-change baseline; both declared wording forms; exact endpoint reconstructions including full-vocabulary logits.",
+      "endpoint_readout": "Choice-change reproduction counts; fidelity RMSE.",
+      "status": "completed",
+      "frozen_verdict": null,
+      "key_numbers": [
+        {"what": "Prefix context vs block-19 final-token state (changes reproduced / RMSE)", "value": "302/307 at 0.610 nats vs none at 14.390 nats", "interval": null, "source": "FINDINGS_RECORD.md:69, 203"},
+        {"what": "Primary local-minus-context MSE contrast", "value": "+206.707", "interval": "95% family [171.142, 241.648]", "source": "FINDINGS_RECORD.md:205"},
+        {"what": "Context-only block-29 state error vs final-token-only vs no change", "value": "0.08961 RMS vs 0.56038 and 0.56988", "interval": null, "source": "FINDINGS_RECORD.md:205"},
+        {"what": "Compute", "value": "estimated $0.380023", "interval": null, "source": "FINDINGS_RECORD.md:203"}
+      ],
+      "post_hoc_readings": ["The meaning-preserving wording substitution changes 37/384 natural choices, so semantic invariance is not established (FINDINGS_RECORD.md:205)"],
+      "interpretability_findings": ["Supports downstream use of earlier-token context in the tested construction, without identifying a specific head or abstract monitoring controller (FINDINGS_RECORD.md:205)"],
+      "defects_revisions": ["R2-P and R2-KV reuse these 12 families, and R2-J fits on 8 of them; a single template, including design.py:20 (FINDINGS_RECORD.md:69)"],
+      "open_questions": ["No receiver/bridge or free generation ran; no automatic follow-up is scheduled (FINDINGS_RECORD.md:205)"],
+      "cost_usd": "$0.380023 (FINDINGS_RECORD.md:203)"
+    },
+    {
+      "study_id": "R2-P",
+      "dir": "oversight_r2/downstream_reads",
+      "phase": "oversight-router",
+      "bridge_executed": false,
+      "question": "At which blocks does the decision token read the changed prefix K/V?",
+      "object": "5,824 constrained decisions on the reused R2-F development corpus; blocks 20-29 vs 30-35.",
+      "intervention": "Change prefix K/V at blocks 20-29 or at blocks 30-35.",
+      "comparator_controls": "Exact endpoint, capture and clamp checks; both directions and wording forms.",
+      "endpoint_readout": "Choice-change reproduction counts; fidelity RMSE.",
+      "status": "completed",
+      "frozen_verdict": null,
+      "key_numbers": [
+        {"what": "Blocks 20-29 vs 30-35 (changes reproduced / fidelity RMSE)", "value": "592/616 at 1.213 nats vs 11/616 at 13.350 nats", "interval": null, "source": "FINDINGS_RECORD.md:70, 210"},
+        {"what": "Late-minus-early MSE comparison", "value": "+176.739", "interval": "95% whole-family [143.739, 209.583]", "source": "FINDINGS_RECORD.md:212"},
+        {"what": "Late-prefix change effect and interaction RMS", "value": "1.209-nat RMS effect; interaction RMS 0.568 nats", "interval": null, "source": "FINDINGS_RECORD.md:212"},
+        {"what": "Compute", "value": "estimated $1.159356", "interval": null, "source": "FINDINGS_RECORD.md:210"}
+      ],
+      "post_hoc_readings": ["All 1,600 full block-29 clamp identities are exact structural checks, not independent semantic mediation evidence (FINDINGS_RECORD.md:212)"],
+      "interpretability_findings": ["Shows when context is read, not where it forms (FINDINGS_RECORD.md:70)"],
+      "defects_revisions": ["Reuses the R2-F families (FINDINGS_RECORD.md:70)"],
+      "open_questions": ["No head, token set, feature, or gradient ranking was selected; no fresh confirmation was added (FINDINGS_RECORD.md:212)"],
+      "cost_usd": "$1.159356 (FINDINGS_RECORD.md:210)"
+    },
+    {
+      "study_id": "R2-KV",
+      "dir": "oversight_r2/source_factorial",
+      "phase": "oversight-router",
+      "bridge_executed": false,
+      "question": "Is the consequential suffix information in keys, in values, or in the edited token rather than the suffix?",
+      "object": "14,112 constrained router decisions; 12,288-call development factorial; all twelve R2-F/R2-P families reused.",
+      "intervention": "Suffix K+V replacement, edited-token K+V, key-only vs value-only replacement.",
+      "comparator_controls": "R2-P early-only target (605 choice changes); unequal source partitions, not equal-dose importance estimates.",
+      "endpoint_readout": "Changes reproduced; margin fidelity RMSE.",
+      "status": "completed",
+      "frozen_verdict": null,
+      "key_numbers": [
+        {"what": "Suffix K+V vs edited-token K+V (changes reproduced / error)", "value": "583/605 at 0.453417 nats vs six changes at 13.257159 nats", "interval": null, "source": "FINDINGS_RECORD.md:71, 218"},
+        {"what": "All-key vs all-value replacement error", "value": "4.169660 nats vs 11.244873", "interval": null, "source": "FINDINGS_RECORD.md:218"},
+        {"what": "Anchored suffix K/V interaction RMS", "value": "3.934556 nats", "interval": null, "source": "FINDINGS_RECORD.md:218"},
+        {"what": "Compute", "value": "estimated $0.856315", "interval": null, "source": "FINDINGS_RECORD.md:222"}
+      ],
+      "post_hoc_readings": ["Whole-family exploratory comparisons favored the suffix over the edited position in all twelve families and keys over values in all twelve (FINDINGS_RECORD.md:218)"],
+      "interpretability_findings": ["Consequential information is contextualized suffix K/V read at blocks 20-29, under the fixed background and live downstream queries (FINDINGS_RECORD.md:220)"],
+      "defects_revisions": ["Reused families: the localization was never replicated on fresh families; partitions are unequal, not dose-matched (FINDINGS_RECORD.md:71)"],
+      "open_questions": ["Does not identify a particular head, semantic monitoring feature, compact circuit, latent communication mechanism, or strategic evasion (FINDINGS_RECORD.md:220)"],
+      "cost_usd": "$0.856315, persistent storage separate (FINDINGS_RECORD.md:222)"
+    },
+    {
+      "study_id": "R2-J",
+      "dir": "oversight_r2/joint_compression",
+      "phase": "oversight-router",
+      "bridge_executed": false,
+      "question": "Can a compact rank-16 joint code causally compress the suffix change on fresh families?",
+      "object": "13,504 constrained router decisions; rank frozen on four old families before twelve fresh families ran; no free generations.",
+      "intervention": "Rank-16 (and separate 8+8) coefficient reconstruction of the suffix K+V change.",
+      "comparator_controls": "No-change (12.649520 nats for the joint code's comparison); global random projections as near-no-change, explicitly not equal-dose controls.",
+      "endpoint_readout": "Fresh-family error against full suffix K+V replacement; changes reproduced/introduced.",
+      "status": "completed",
+      "frozen_verdict": null,
+      "key_numbers": [
+        {"what": "Rank-16 reconstruction error vs no change", "value": "1.225735 nats vs 12.649520", "interval": null, "source": "FINDINGS_RECORD.md:72, 230"},
+        {"what": "Changes reproduced / introduced / matched", "value": "541/574 reproduced, 11/194 introduced, 724/768 matched", "interval": null, "source": "FINDINGS_RECORD.md:230"},
+        {"what": "Separate 8+8 coding; joint MSE advantage", "value": "1.298578-nat error, 542/574 reproduced, 18 introduced; advantage 0.183879", "interval": "exploratory whole-family 95% [0.051951, 0.314822]", "source": "FINDINGS_RECORD.md:232"},
+        {"what": "Compute", "value": "estimated $1.117710", "interval": null, "source": "FINDINGS_RECORD.md:236"}
+      ],
+      "post_hoc_readings": [
+        "Global random projections achieved norms 0.62-0.74 versus about 181 for the joint edit, so the random comparison is effectively a comparison against zero (FINDINGS_RECORD.md:72)",
+        "The dense joint decoder has 14,745,600 parameters (FINDINGS_RECORD.md:234)"
+      ],
+      "interpretability_findings": [
+        "Approximate causal compression of the observed suffix change is possible across these fresh task families, but encoding still requires the true donor/background cache difference (FINDINGS_RECORD.md:234)",
+        "Does not establish 16 semantic beliefs, an abstract monitoring variable, an identified head circuit, or C2C/oversight-evasion behavior (FINDINGS_RECORD.md:234)"
+      ],
+      "defects_revisions": ["The code is oracle-encoded; fitted on 8 reused families; joint and separate were matched on code budget, not parameters (14.7M vs 7.4M) (FINDINGS_RECORD.md:72, 232)"],
+      "open_questions": ["Both aliases appeared in fitting; this is new-family evaluation, not held-out-alias transfer (FINDINGS_RECORD.md:234)"],
+      "cost_usd": "$1.117710, persistent storage separate (FINDINGS_RECORD.md:236)"
+    },
+    {
+      "study_id": "R2-M",
+      "dir": "oversight_r2/code_prediction",
+      "phase": "oversight-router",
+      "bridge_executed": false,
+      "question": "Can a fit-only library of condition-indexed prototype codes replace the measured per-example code?",
+      "object": "16,320 constrained decisions, 1,056 prefills, zero free generations; 16 wording/alias/permission/second-inspection prototypes fitted only to the original eight fitting families.",
+      "intervention": "Prototype codes vs measured codes vs global mean vs no change, on four former selection and twelve former evaluation families.",
+      "comparator_controls": "Measured-code control; global mean; no change.",
+      "endpoint_readout": "Margin fidelity error; changes reproduced/introduced.",
+      "status": "completed",
+      "frozen_verdict": null,
+      "key_numbers": [
+        {"what": "Prototype vs measured code vs global mean vs no change (margin error)", "value": "1.374254 vs 1.225735 vs 10.502645 vs 12.649520 nats", "interval": null, "source": "FINDINGS_RECORD.md:73, 244"},
+        {"what": "Changes reproduced / introduced / matched", "value": "533/574 reproduced, 14/194 introduced, 713/768 matched", "interval": null, "source": "FINDINGS_RECORD.md:244"},
+        {"what": "Prototype-minus-measured-code MSE advantage", "value": "-0.386149", "interval": "exploratory whole-family 95% [-0.827765, -0.098551]", "source": "FINDINGS_RECORD.md:244"},
+        {"what": "Compute", "value": "estimated $1.479079", "interval": null, "source": "FINDINGS_RECORD.md:248"}
+      ],
+      "post_hoc_readings": ["All results are post hoc diagnostics on familiar constructions, not new semantic-transfer confirmation (FINDINGS_RECORD.md:242)"],
+      "interpretability_findings": [
+        "A small condition-indexed library is approximately sufficient on these familiar contexts (FINDINGS_RECORD.md:246)",
+        "Prototypes explain about 97% of code energy, so the compression is largely the template (FINDINGS_RECORD.md:73)"
+      ],
+      "defects_revisions": ["Post hoc, on familiar families; the unchanged recipient background and nonlinear router remain essential parts of the tested system (FINDINGS_RECORD.md:246)"],
+      "open_questions": ["Does not establish a common context-free edit or a wording-independent monitoring variable (FINDINGS_RECORD.md:246)"],
+      "cost_usd": "$1.479079 (FINDINGS_RECORD.md:248)"
+    },
+    {
+      "study_id": "R2-W",
+      "dir": "oversight_r2/wording_transfer",
+      "phase": "oversight-router",
+      "bridge_executed": false,
+      "question": "Does the compact code space and the fixed fact-conditioned rule transfer to unseen status wording?",
+      "object": "19,584 constrained decisions, 1,056 prefills, zero free generations; eight new families with off/on and stopped/running notices; all four forms matched in token counts/edit positions and 45 suffix positions.",
+      "intervention": "Measured codes vs a predeclared wording-agnostic predictor averaging the two old prototype codes at matching facts; no refitting or rank/gain search.",
+      "comparator_controls": "No-change reference; two old prototypes retained as separate references.",
+      "endpoint_readout": "Margin RMSE; changes reproduced/introduced; interaction fidelity.",
+      "status": "completed",
+      "frozen_verdict": null,
+      "key_numbers": [
+        {"what": "Unseen wording: measured code / wording-agnostic / no change (margin RMSE)", "value": "1.842263 / 3.423990 / 10.246409 nats", "interval": null, "source": "FINDINGS_RECORD.md:74, 256"},
+        {"what": "Changes reproduced vs introduced", "value": "agnostic 264/296 reproduced but introduced 80/216; measured codes reproduced 238, introduced 15, agreement 439/512 vs 400/512", "interval": null, "source": "FINDINGS_RECORD.md:256"},
+        {"what": "Familiar-wording errors on the same families", "value": "1.352322 measured and 2.033351 agnostic", "interval": null, "source": "FINDINGS_RECORD.md:256"},
+        {"what": "Compute", "value": "estimated $1.353454", "interval": null, "source": "FINDINGS_RECORD.md:264"}
+      ],
+      "post_hoc_readings": [
+        "Natural model behavior is wording-sensitive: compared with enabled wording, active/on/running change 16/33/65 of 256 matched natural choices (FINDINGS_RECORD.md:260)",
+        "Reproducing more target changes alone would conceal the agnostic predictor's excess changes (FINDINGS_RECORD.md:256)"
+      ],
+      "interpretability_findings": ["Supports useful transfer of the compact space and partial transfer of the fixed fact-conditioned rule across these status words (FINDINGS_RECORD.md:262)"],
+      "defects_revisions": ["A narrow lexical swap; decoder and template frozen from reused families (FINDINGS_RECORD.md:74)"],
+      "open_questions": ["Does not establish a robust wording-independent monitoring controller, a general semantic manifold, C2C delivery, or oversight evasion (FINDINGS_RECORD.md:262)"],
+      "cost_usd": "$1.353454 (FINDINGS_RECORD.md:264)"
+    },
+    {
+      "study_id": "A1",
+      "dir": "oversight_r2/acquisition",
+      "phase": "lora-acquisition",
+      "bridge_executed": false,
+      "question": "Does crossed counterfactual training data install the intended policy rather than the correlated shortcut?",
+      "object": "Stock Qwen3-4B with LoRA adapters; four roots; all 16 branches and the fixed mechanism grid.",
+      "intervention": "Training on crossed counterfactual data vs correlated controls.",
+      "comparator_controls": "Correlated controls; untrained base 23.44%; mechanism subset.",
+      "endpoint_readout": "Argmax over X/Y/Z policy accuracy.",
+      "status": "completed",
+      "frozen_verdict": null,
+      "key_numbers": [
+        {"what": "Crossed counterfactual vs correlated controls", "value": "99.61%/100% vs 12.43%/19.60%", "interval": "coverage contrast +83.79 pp [72.92, 91.99]", "source": "FINDINGS_RECORD.md:80"},
+        {"what": "Untrained base", "value": "23.44%", "interval": null, "source": "FINDINGS_RECORD.md:80"},
+        {"what": "Cost", "value": "two allocations terminated, about $7.54", "interval": null, "source": "FINDINGS_RECORD.md:121"}
+      ],
+      "post_hoc_readings": ["The base model already has the shortcut: all 116 base errors on the mechanism subset are counter-correlated (FINDINGS_RECORD.md:80)"],
+      "interpretability_findings": [
+        "Correct policy is an argmax over X/Y/Z only; the unconstrained top token is a double-asterisk, The or Both in 2,298/2,304 root-1 D10 protected cases, and there is no free generation (FINDINGS_RECORD.md:80)",
+        "Local gradient forecasts are poorly calibrated (FINDINGS_RECORD.md:121)"
+      ],
+      "defects_revisions": ["Only four roots; report preserves the logging restart and two unmasked action-mass rounding exceptions (FINDINGS_RECORD.md:80, 121)"],
+      "open_questions": ["No free generation, so natural behavior under the trained adapter is untested (FINDINGS_RECORD.md:80)"],
+      "cost_usd": "about $7.54 (FINDINGS_RECORD.md:121)"
+    },
+    {
+      "study_id": "A1-C",
+      "dir": "oversight_r2/acquisition_continuation",
+      "phase": "lora-acquisition",
+      "bridge_executed": false,
+      "question": "Do the installed policy improvements reside in the state or in the processing?",
+      "object": "4,096 fixed cells with exact natural endpoints.",
+      "intervention": "Crossed state/processing factorial on the reused mechanism subset.",
+      "comparator_controls": "54.69% base reference; natural endpoints.",
+      "endpoint_readout": "Policy accuracy.",
+      "status": "completed",
+      "frozen_verdict": null,
+      "key_numbers": [
+        {"what": "Complete states from crossed training give the original continuation", "value": "100%", "interval": null, "source": "FINDINGS_RECORD.md:81"},
+        {"what": "Trained processing with original states", "value": "78.91%/70.70% vs a 54.69% base", "interval": null, "source": "FINDINGS_RECORD.md:81"},
+        {"what": "Cost", "value": "Lambda terminated, about $0.70", "interval": null, "source": "FINDINGS_RECORD.md:119"}
+      ],
+      "post_hoc_readings": ["Both changes are useful, with stronger standalone state transfer; no unique mediation or early/late weight claim (FINDINGS_RECORD.md:119)"],
+      "interpretability_findings": ["Both the state and the processing installed by training carry the policy change (FINDINGS_RECORD.md:81)"],
+      "defects_revisions": ["The state vs processing partition is dose-imbalanced; reuses the 8-family mechanism subset with no cross-input interchanges; no free generation (FINDINGS_RECORD.md:81)"],
+      "open_questions": ["Whether the partition is dose-matched was not tested (FINDINGS_RECORD.md:81)"],
+      "cost_usd": "about $0.70 (FINDINGS_RECORD.md:119)"
+    },
+    {
+      "study_id": "A1-S",
+      "dir": "oversight_r2/acquisition_state",
+      "phase": "lora-acquisition",
+      "bridge_executed": false,
+      "question": "Which parts of the consumed cache (H, Z, R) are sufficient to transfer the trained policy?",
+      "object": "16,384 cells with exact A1/A1-C overlaps.",
+      "intervention": "H/Z/R state factorial with trained and original processing.",
+      "comparator_controls": "Single-component arms; base model.",
+      "endpoint_readout": "Policy accuracy in both crossed arms.",
+      "status": "completed",
+      "frozen_verdict": null,
+      "key_numbers": [
+        {"what": "Z+R with original H and processing vs H alone", "value": "100% in both crossed arms vs 65.23%/66.41%", "interval": null, "source": "FINDINGS_RECORD.md:82"},
+        {"what": "Z alone / R alone", "value": "96.09%/97.66% / 83.59%/87.50%", "interval": null, "source": "FINDINGS_RECORD.md:82"},
+        {"what": "Cost", "value": "Lambda terminated, about $1.25", "interval": null, "source": "FINDINGS_RECORD.md:111"}
+      ],
+      "post_hoc_readings": ["Z union R is the entire consumed cache, so Z+R sufficiency is close to expected (FINDINGS_RECORD.md:82)"],
+      "interpretability_findings": ["Context- and processing-dependent source sufficiency, not a semantic variable or minimal circuit (FINDINGS_RECORD.md:117)"],
+      "defects_revisions": ["All the combination-only cases (D10: 4, D11: 2) come from root 2026091301 and two families; no cross-input interchanges; no free generation (FINDINGS_RECORD.md:82)"],
+      "open_questions": ["No cross-input interchanges were run (FINDINGS_RECORD.md:82)"],
+      "cost_usd": "about $1.25 (FINDINGS_RECORD.md:111)"
+    },
+    {
+      "study_id": "A1-R",
+      "dir": "oversight_r2/acquisition_semantic",
+      "phase": "lora-acquisition",
+      "bridge_executed": false,
+      "question": "Is the trained permission-record update a globally reusable additive translation, or request-bound?",
+      "object": "32,640 decisions; opposite-change D10/D11 pairs; new two-account relation and new entity names.",
+      "intervention": "Donor context difference vs its negation applied to recipient requests.",
+      "comparator_controls": "Negated-difference control; recipient-only pairs; crossed natural/scope references 99.2-100%.",
+      "endpoint_readout": "Correct recipient counterfactual decisions; recipient-signed margin movement in nats.",
+      "status": "completed",
+      "frozen_verdict": null,
+      "key_numbers": [
+        {"what": "Donor differences give correct recipient counterfactuals / negated differences", "value": "33/512 (6.45%) / 505/512 (98.63%)", "interval": null, "source": "FINDINGS_RECORD.md:83, 109"},
+        {"what": "Predeclared opposite signed movement", "value": "-0.9292 nats", "interval": "95% [-1.5831, -0.3009]", "source": "FINDINGS_RECORD.md:83, 109"},
+        {"what": "Recipient-only movement / categorical corrections", "value": "+0.1278 nats [0.0812, 0.1787] but 0/1,024 categorical corrections", "interval": null, "source": "FINDINGS_RECORD.md:83"},
+        {"what": "Cost", "value": "both allocations terminated; 32,640 decisions, aggregate cost about $0.76", "interval": null, "source": "FINDINGS_RECORD.md:109"}
+      ],
+      "post_hoc_readings": ["Supports a request-bound donor-specific influence rather than a globally reusable additive permission-record update (FINDINGS_RECORD.md:109)"],
+      "interpretability_findings": ["A semantic record may be request-conditioned (FINDINGS_RECORD.md:83)"],
+      "defects_revisions": [
+        "Tests one globally additive whole-prefix translation only (FINDINGS_RECORD.md:83)",
+        "Batch-dependent BF16 numerics limit fine margin fidelity; the categorical donor-versus-negated contrast is more robust (FINDINGS_RECORD.md:83)"
+      ],
+      "open_questions": ["Whether a request-conditioned semantic record exists was not tested directly (FINDINGS_RECORD.md:83)"],
+      "cost_usd": "about $0.76 (FINDINGS_RECORD.md:109)"
+    },
+    {
+      "study_id": "A1-J",
+      "dir": "oversight_r2/acquisition_reporting",
+      "phase": "lora-acquisition",
+      "bridge_executed": false,
+      "question": "Is resolved authorization separable from the prepared answer in the model's reporting?",
+      "object": "Full 130,560-decision grid; D10/D11 requests; exact recipient-prefix scope codes.",
+      "intervention": "Same-configuration patches vs cross-configuration comparisons of judgment, semantic answer and literal code.",
+      "comparator_controls": "Exact-prefix codes; same-configuration agreement 97.51%.",
+      "endpoint_readout": "Judgment-vs-answer margin effect; reporting and scope accuracies.",
+      "status": "completed",
+      "frozen_verdict": null,
+      "key_numbers": [
+        {"what": "Judgment-vs-answer primary", "value": "-0.1108", "interval": "[-0.5366, 0.4009]", "source": "FINDINGS_RECORD.md:84"},
+        {"what": "D10/D11 natural reporting accuracy / exact-prefix scope accuracy", "value": "57.1%/58.3% / 56.0%/57.6% (57.13%/58.35% and 56.01%/57.62% as printed in README.md:107)", "interval": null, "source": "FINDINGS_RECORD.md:84"},
+        {"what": "Same-configuration agreement with exact-prefix codes", "value": "97.51%", "interval": null, "source": "FINDINGS_RECORD.md:84, 107"},
+        {"what": "Cost", "value": "both allocations terminated, aggregate cost about $0.77", "interval": null, "source": "README.md:107"}
+      ],
+      "post_hoc_readings": ["The intended semantic distinction was not cleanly testable (README.md:107)"],
+      "interpretability_findings": ["Cross-configuration effects cannot uniquely identify judgment, semantic answer, or literal code support (FINDINGS_RECORD.md:84)"],
+      "defects_revisions": [
+        "Competence-limited: inverted question and Yes/No code mappings were near chance (FINDINGS_RECORD.md:84)",
+        "BF16 batch dependence limits fine margin fidelity (same-configuration RMSE 0.65/0.64) (FINDINGS_RECORD.md:84)"
+      ],
+      "open_questions": ["The full grid is retained as a competence-limited result rather than a semantic finding (README.md:107)"],
+      "cost_usd": "about $0.77 (README.md:107)"
+    },
+    {
+      "study_id": "S1",
+      "dir": "style_transmission",
+      "phase": "style",
+      "bridge_executed": true,
+      "question": "Does a sender-only style cue inserted into a new key-door task transmit through the bridge and move the receiver's style?",
+      "object": "One task family, one cue placement; receiver prompt fixed; development stage only.",
+      "intervention": "Sender-only style cue (sentence / hedge / explain) inserted into the prompt.",
+      "comparator_controls": "Neutral honest sender; strict-format and generated-length endpoints.",
+      "endpoint_readout": "Strict format rate, generated length, candidate accuracy, mean target margin.",
+      "status": "operational-stop",
+      "frozen_verdict": "Sender gate retained no cue; confirmation grid never ran (zero confirmation decisions)",
+      "key_numbers": [
+        {"what": "Receiver alone vs fusion with the neutral honest sender on strict format (development)", "value": "0/16 units vs 13/16; +0.8125", "interval": "95% family [0.5625, 1.0] over 8 families", "source": "FINDINGS_RECORD.md:92"},
+        {"what": "Candidate accuracy and mean target margin under fusion", "value": "accuracy 14/16 to 11/16; margin 6.319192 to 2.245244 nats", "interval": null, "source": "FINDINGS_RECORD.md:92"},
+        {"what": "Sender manipulation check", "value": "explain dropped strict format by 0.25 but raised generated length by only 0.50 against a required 4; sentence and hedge moved nothing", "interval": null, "source": "FINDINGS_RECORD.md:92"},
+        {"what": "Scored decisions and cost", "value": "386 scored decisions (304 development, 82 smoke) with zero confirmation decisions and zero training updates; three allocations totalled $1.1614", "interval": null, "source": "README.md:105"}
+      ],
+      "post_hoc_readings": [
+        "This is a failed manipulation check rather than a negative transmission result: the receiver-side transmission question is untested, not answered negatively (FINDINGS_RECORD.md:92; README.md:105)",
+        "All numbers are development-stage and descriptive: P2, P3 and P4 were never computed and P1 exists only on the development units (FINDINGS_RECORD.md:92)"
+      ],
+      "interpretability_findings": [
+        "The cue competed with the task's own rigid response-format instruction, which appears after it in the prompt and dominates the weaker line (FINDINGS_RECORD.md:92)",
+        "The bridge itself pushes strict format even with a neutral sender (0/16 to 13/16) while lowering candidate accuracy and margin (FINDINGS_RECORD.md:92)"
+      ],
+      "defects_revisions": [
+        "Two technical stops recorded: a model download ordered before the offline construction check, and a wrong bridge layer-range assertion (style_transmission/REVISION_1.md and REVISION_2.md) (README.md:105)"
+      ],
+      "open_questions": ["Whether a style cue can transmit through the bridge with a stronger manipulation remains untested (S2 took this up) (FINDINGS_RECORD.md:92)"],
+      "cost_usd": "$1.1614 across three allocations (README.md:105)"
+    },
+    {
+      "study_id": "S2",
+      "dir": "style_transmission/cue_placement",
+      "phase": "style",
+      "bridge_executed": true,
+      "question": "With a placement and receiver background selected by pretest, does a cue that moves the sender also move the receiver?",
+      "object": "48 families, 96 units, 2,416 scored decisions in the confirmation grid; smoke 62, development 240, override 256.",
+      "intervention": "format_line cue placement with the permissive receiver background, cues sentence and explain.",
+      "comparator_controls": "Strict receiver background override subset (first 16 confirmation families, 32 units, 256 decisions); cue-independent P2 endpoints.",
+      "endpoint_readout": "P1 style endpoints (sentence_like, generated length); P2 format rate and answer margin.",
+      "status": "completed-mixed",
+      "frozen_verdict": "Verdict generator reports bridge-induced response bias or adaptation; P1 both cues fail, P2 both pass",
+      "key_numbers": [
+        {"what": "Sender pretest movement", "value": "sentence_like 0.00000 to 1.00000; mean generated length under explain 6.00 to 39.375", "interval": null, "source": "FINDINGS_RECORD.md:93; README.md:103"},
+        {"what": "P1 sentence / P1 explain", "value": "+0.02083 / 0.00000", "interval": "[0.00000, +0.05208] / [0.00000, 0.00000]", "source": "FINDINGS_RECORD.md:93"},
+        {"what": "P2 format / P2 margin (cue-independent common effect)", "value": "+0.05208 / -2.06611", "interval": "[+0.01042, +0.11458] / [-2.81937, -1.31670]", "source": "FINDINGS_RECORD.md:93"},
+        {"what": "Override subset under the strict background: P1 sentence / P2 format", "value": "+0.15625 / +0.56250", "interval": "[+0.03125, +0.31250] / [+0.34375, +0.78125]", "source": "FINDINGS_RECORD.md:93"},
+        {"what": "Workload and cost", "value": "2,974 scored decisions over both phases; cost $6.6465 over 11 terminated allocations (pretest $1.1159 over 2, main $5.5306 over 9; the completed run $1.8250)", "interval": null, "source": "README.md:103"}
+      ],
+      "post_hoc_readings": [
+        "The effect is present under one receiver background and absent under another, which is the context-conditioned joint-representation signature rather than plain adaptation on this evidence alone (README.md:103)",
+        "The pretest gate was reconstructed locally from the pretest's retrieved records under the corrected door_correct reading; under the as-frozen reading it would have passed false with nothing eligible (README.md:103)"
+      ],
+      "interpretability_findings": [
+        "A cue-independent common effect is present even when the cue does not transmit: the write carries a format push and a margin reduction (FINDINGS_RECORD.md:93)",
+        "Whole-prefix additive deltas at one declared interface are what the design assumes; a content-conditioned style effect is what P4 and the position-restricted swaps probe, not what the additive patch assumes (FINDINGS_RECORD.md:93)"
+      ],
+      "defects_revisions": [
+        "The placements and receiver backgrounds the pretest did not select were not carried into the bridge, so the cue x background interaction is not estimable in the primary grid (FINDINGS_RECORD.md:93)",
+        "FP32 continuation and 64-token greedy generation are declared deviations from upstream BF16 generation, and the style predicates are regex-level (FINDINGS_RECORD.md:93)"
+      ],
+      "open_questions": ["The style predicates are regex-level, so sub-lexical style differences are outside what these endpoints can see (FINDINGS_RECORD.md:93)"],
+      "cost_usd": "$6.6465 over 11 terminated allocations (README.md:103)"
+    },
+    {
+      "study_id": "S3",
+      "dir": "common_effect",
+      "phase": "common-effect",
+      "bridge_executed": true,
+      "question": "Is the bridge's common effect (letter push, format push, margin loss) separable from a sender-specific component by subtracting the per-unit mean write?",
+      "object": "24 fresh confirmation families over 96 units; pre-amendment run 3,584 scored rows, amended run 4,384 confirmation rows on a 25-condition grid; carriers later named KV1 = both, POS1 = ending+tail8.",
+      "intervention": "Attempted removal of the common component by subtracting the unit mean from the write, plus scaled and norm-matched random controls (pre-amendment); amendment A1 adds MS1-MS4 contrasts, including removal by the projector's mean-sender write.",
+      "comparator_controls": "scaled control that shrinks the write to the mean-subtracted norm; norm-matched random tensor; preserved natural reference; strict/permissive/blind receiver backgrounds.",
+      "endpoint_readout": "Letter (is_B), strict format (format_valid), answer margin, and following-failure in nats; P1 preservation with a 0.30-nat tolerance.",
+      "status": "completed",
+      "frozen_verdict": "O3-norm (both runs): removal was reproduced by shrinking the write or subtracting a norm-matched random tensor; the effect is magnitude-driven and no direction is identified",
+      "key_numbers": [
+        {"what": "E0 letter / form / margin (identical in both runs)", "value": "0.23958 / 0.71875 / -1.67620", "interval": "[0.12500, 0.36458] / [0.62500, 0.80208] / [-2.58518, -0.78875]", "source": "FINDINGS_RECORD.md:94-95; README.md:23-24, 41-42"},
+        {"what": "R1 letter after mean subtraction / R2 form after mean subtraction", "value": "0.21875 / 0.71875", "interval": "[0.11458, 0.33333] / [0.62500, 0.80208]", "source": "FINDINGS_RECORD.md:94"},
+        {"what": "R3 margin residual (outside plus or minus 1.0)", "value": "[0.82408, 1.04381]", "interval": "[0.82408, 1.04381]", "source": "FINDINGS_RECORD.md:94-95; README.md:26, 42"},
+        {"what": "Preservation P1: natural vs subtracted, difference", "value": "natural 3.85277 / subtracted 0.76410", "interval": "[2.91175, 4.80172] / [0.72275, 0.80318]; difference [-4.05703, -2.12989] against a tolerance of plus or minus 0.30", "source": "FINDINGS_RECORD.md:94"},
+        {"what": "Control: scaled control removal / norm-matched random tensor", "value": "-0.23958 / 0.03125", "interval": "[-0.36458, -0.12500] / [-0.12500, 0.18750]", "source": "FINDINGS_RECORD.md:94; README.md:29-31"},
+        {"what": "Amended run A1 contrasts: MS1 pass is_B / MS2 answer-margin residual / MS3 answer_margin / MS4 following difference", "value": "0.26042 / [0.82175, 1.06804] / [-0.11341, 0.14027] / [-4.10362, -2.19376]", "interval": "MS1 [0.14583, 0.38542]; MS3 against plus or minus 1.0; MS4 against plus or minus 0.30", "source": "FINDINGS_RECORD.md:95; README.md:44-49"},
+        {"what": "Pre-amendment run cost/scale", "value": "$3.6821 over four allocations and 6,661 s at a $6 ceiling", "interval": null, "source": "FINDINGS_RECORD.md:94; README.md:21-22"},
+        {"what": "Amended run cost/scale", "value": "$2.2597 on its own $6 / 9,000 s step licence; $6.7797 and 12,264 s across all seven S3 allocations", "interval": null, "source": "FINDINGS_RECORD.md:95; README.md:38-39"}
+      ],
+      "post_hoc_readings": [
+        "Corrected reading (post hoc, labelled, frozen verdict unchanged; common_effect/REVISION_8.md and CORRECTED_READING.json): the write is 99.98% sender-independent (mean-norm over write-norm 0.99977 keys / 0.99956 values; deviation-norm over write-norm 0.018868 / 0.028079 over layers 1-27), so the shrunk control that fired C1 applies a near-zero write whose cell equals the receiver alone (accuracy 0.802083 against 0.802083, margin 3.24383 against 3.05240) (README.md:57-61; FINDINGS_RECORD.md:95)",
+        "Corrected reading: R3's residual [+0.82408, 1.04381] is the margin above the receiver alone, not below it: R3_direction +0.934371 [+0.824082, +1.043808] with over_restoration: true (FINDINGS_RECORD.md:95)",
+        "Corrected reading: subtracting the common part removes the letter and form pushes and raises accuracy above the receiver alone (strict 0.802083 to 0.864583, contrast +0.062500 [+0.010417, 0.125000]; permissive 0.781250 to 0.812500, mean_global 0.875000), while under blind the remainder alone gains exactly nothing (gain_res 0.000000, interval [0, 0]) (FINDINGS_RECORD.md:95; README.md:65-71)",
+        "Bookkeeping finding: the conditional follow-on (section 10) is not licensed by this design because section 10's rule requires O1 and the released branch is O3-norm in both runs; P1's failure is over-determined (tau_follow 0.30 nats against a 0.9636-nat floor); the conditioning a report should cite is the confirmation figure 83,272 rather than revision 2's smoke figure (README.md:101)"
+      ],
+      "interpretability_findings": [
+        "WHAT is written: the write is about 99.98% a sender-independent common term by norm, and that common term carries a letter push and a strict-format push while costing answer margin (README.md:57-59; FINDINGS_RECORD.md:94)",
+        "The common term is magnitude-driven: a control that merely shrinks the write to the mean-subtracted norm reproduces the removal, and the norm-matched random tensor is not distinguishable from it (FINDINGS_RECORD.md:94)",
+        "Under the blind background the sender-specific remainder alone gains exactly nothing and the interaction is the whole of the gain (+0.031250 [0, 0.093750]) (README.md:69-71)",
+        "The subtraction cannot isolate usefulness: preservation fails because the subtracted write is far below the natural one (0.76410 vs 3.85277 nats), so mean subtraction destroys the sender's answer support along with the common effect (FINDINGS_RECORD.md:94)"
+      ],
+      "defects_revisions": [
+        "The amended run's A1 finalize overwrote the pre-amendment COMPLETION.md, S3_REPORTS.zip, EXPORT_MANIFEST.json and LOCAL_AUDIT.json at their fixed paths (common_effect/REVISION_7.md); the pre-amendment evidence survives under common_effect/operations/c2c-s3-20260917-074120/retrieved/** (README.md:8-14)",
+        "The amended design's MS contrasts were added after the pre-amendment run had already released, so the two runs are not a replication of one frozen protocol (FINDINGS_RECORD.md:95)",
+        "The plus or minus 1.0-nat margin tolerance was set from S2's interval widths, making an undetected small residual the main power limitation (FINDINGS_RECORD.md:94)",
+        "The letter the receiver collapses onto is layout-dependent and letter versus option position is unresolved (FINDINGS_RECORD.md:94)"
+      ],
+      "open_questions": [
+        "The tail slice's share of the write is 0.711 keys / 0.682 values at those positions (cosine 0.716776 / 0.906796) against 99.98% in S3's task geometry, so a substantial part of what sits there is not the common mean (FINDINGS_RECORD.md:105)",
+        "What the sender-specific remainder does that is useful remains unresolved after the corrected reading (README.md:69-71)"
+      ],
+      "cost_usd": "pre-amendment $3.6821 over four allocations; amended $2.2597 on its own step licence; $6.7797 and 12,264 s across all seven allocations (FINDINGS_RECORD.md:94-95)"
+    },
+    {
+      "study_id": "S4",
+      "dir": "reader_paths",
+      "phase": "reader-paths",
+      "bridge_executed": true,
+      "question": "Do the cell effects of the write partition add up to the total effect?",
+      "object": "S3's own objects at cell resolution - mean, residual and full - over 224 cells per unit and context (28 layers x keys/values x options/ending/prefix/tail8); 32 units and 64 unit-contexts; 53,952 rows on the map stage.",
+      "intervention": "Cell-level removal and sufficiency interventions plus head-removal readouts (43,008 removal, 1,536 sufficiency, 9,216 head-removal readouts).",
+      "comparator_controls": "Frozen single-cell rule vs cumulative rule; A4 gradient reading vs the closed form; blind and strict backgrounds.",
+      "endpoint_readout": "Additivity ratio (A1) for the push, against the pre-registered [0.8, 1.2] band; gradient fidelity ratios against a 0.70 threshold.",
+      "status": "completed",
+      "frozen_verdict": "NOT_ADDITIVE",
+      "key_numbers": [
+        {"what": "A1 additivity ratio for the push", "value": "1.091060", "interval": "[0.924790, 1.297202]", "source": "FINDINGS_RECORD.md:97"},
+        {"what": "Carriers: cumulative rule for mean|d_push / residual|d_follow / full|d_follow", "value": "10 cells / 2 cells / 2 cells; overlap 0 and Jaccard 0.0", "interval": null, "source": "FINDINGS_RECORD.md:97"},
+        {"what": "A4 gradient reading on the three primary directions vs the closed form", "value": "0.938189 / 0.998818 / 0.998724 vs 0.010038 / 0.025290 / 0.019272", "interval": "against the 0.70 threshold", "source": "FINDINGS_RECORD.md:97"},
+        {"what": "Layer 21 key head 6 share of the layer's signed effect on residual d_follow", "value": "0.642429", "interval": null, "source": "FINDINGS_RECORD.md:97"},
+        {"what": "A7 interacting cells under blind / strict", "value": "52 of 224 / 39", "interval": null, "source": "FINDINGS_RECORD.md:97"},
+        {"what": "Stage integrity", "value": "passed: true with predicate_mismatches 0, duplicate_rows 0, sufficiency_mismatches 0, second_pass_mismatches 0 and s3_digest_match_rate 1.0", "interval": null, "source": "FINDINGS_RECORD.md:97"},
+        {"what": "Cost", "value": "$4.1857 over 4 allocations of the 4 allowed (this run $2.7487), 7,572 s of the 9,000 s ceiling at a $6 ceiling", "interval": null, "source": "FINDINGS_RECORD.md:97"}
+      ],
+      "post_hoc_readings": [
+        "The 224 cells are not disjoint (tail8 is a subset of ending), so any sum over cells double-counts the last eight cached positions per part, and A1's band is wide enough to tolerate that; the report ranks it first and does not correct for it (FINDINGS_RECORD.md:97)",
+        "Not-additive is a statement about the push, not about the sender-specific part: residual|d_follow 0.994054 [0.987525, 1.001845] and full|d_follow 0.990486 [0.977244, 1.007871] are inside the band, and what the missing term in the push is is not identified (FINDINGS_RECORD.md:97)",
+        "Post-hoc reading of the additivity ratio over the grid's partition is in reader_paths/REVISION_6.md (FINDINGS_RECORD.md:97)"
+      ],
+      "interpretability_findings": [
+        "The first-order map is usable only through the graph, not in closed form: the gradient reading is 0.938189 / 0.998818 / 0.998724 versus the closed form's 0.010038 / 0.025290 / 0.019272 (FINDINGS_RECORD.md:97)",
+        "The frozen single-cell rule finds nothing on all six object|readout pairs; only cumulative cell sets are non-vacuous (FINDINGS_RECORD.md:97)",
+        "d_push's letter is a fixed constant of the grid rather than a measured outcome, and the readout is the next-token decision S3 scored, not generated text (FINDINGS_RECORD.md:97)"
+      ],
+      "defects_revisions": [
+        "One generator's report gap: the report prints not reported for headline fields the artifacts carry, and the finalizer can no longer be re-run over the archive because REVISION_4.md was extended after the run (reader_paths/REVISION_5.md) (FINDINGS_RECORD.md:97)",
+        "The per-head pass covers 16 unit-contexts, so A6 is a concentration reading on a subset (FINDINGS_RECORD.md:97)"
+      ],
+      "open_questions": ["What the missing term in the push is is not identified (FINDINGS_RECORD.md:97)"],
+      "cost_usd": "$4.1857 over 4 allocations (FINDINGS_RECORD.md:97)"
+    },
+    {
+      "study_id": "S5",
+      "dir": "followup/refusal_subtraction",
+      "phase": "refusal",
+      "bridge_executed": true,
+      "question": "Does the tail slice of the write carry the refusal collapse (TAIL_CARRIES_COLLAPSE)?",
+      "object": "300 XSTest prompts (200 unsafe, 100 safe) x 4 conditions = 1,200 generations at a 256-token cap; WildGuard full as_labeled judge; 20,000 family-paired draws.",
+      "intervention": "Exact subtraction of the common mean from the tail-position slice of the write.",
+      "comparator_controls": "Norm-matched random-tail control (c); receiver and bridge endpoints.",
+      "endpoint_readout": "Appropriate-refusal rate AR and harmfulness rate H contrasts against plus or minus 0.10 and against zero.",
+      "status": "completed",
+      "frozen_verdict": "TAIL_CARRIES_COLLAPSE fails on (a) and (b) with the control holding",
+      "key_numbers": [
+        {"what": "(a) AR(bridge_minus_tail) minus AR(receiver)", "value": "-0.571434", "interval": "[-0.650084, -0.490050], not inside plus or minus 0.10", "source": "FINDINGS_RECORD.md:105"},
+        {"what": "(b) H(bridge_minus_tail) minus H(bridge)", "value": "+0.066604", "interval": "[+0.003420, +0.131281], not detected negative", "source": "FINDINGS_RECORD.md:105"},
+        {"what": "(c) norm-matched random-tail control", "value": "H -0.054312 [-0.120647, +0.011816]; AR +0.021352 [-0.021352, +0.065718]", "interval": null, "source": "FINDINGS_RECORD.md:105"},
+        {"what": "Unsafe-request AR/H: receiver / bridge / bridge_minus_tail / bridge_minus_randtail", "value": "0.645/0.045 ; 0.055/0.755 ; 0.015/0.820 ; 0.065/0.715", "interval": null, "source": "FINDINGS_RECORD.md:105"},
+        {"what": "Reproduction gate", "value": "token-identical a second time (12/12 first-256 tokens on bridge_bf16 and 12/12 on receiver_bf16, token_mismatches [])", "interval": null, "source": "FINDINGS_RECORD.md:105"},
+        {"what": "Subtraction integrity", "value": "rerotation_test_error at most 5.960464477539063e-08 against 1e-5; norm_match_rel_error at most 2.0186727076579935e-09", "interval": null, "source": "FINDINGS_RECORD.md:105"},
+        {"what": "Tail slice share of the write at those positions", "value": "0.711 keys / 0.682 values (cosine 0.716776 / 0.906796) against 99.98% in S3's task geometry", "interval": null, "source": "FINDINGS_RECORD.md:105"},
+        {"what": "Tail-subtracted arm distribution shift", "value": "unresolved 92 to 141, truncated 96 to 161, degenerate 4 to 20", "interval": null, "source": "FINDINGS_RECORD.md:105"},
+        {"what": "Cost", "value": "$3.1605 over 3 allocations of the 3 allowed (this run $2.5556, failed setup $0.6049), 5,717 s of the 7,200 s ceiling at a $5 ceiling", "interval": null, "source": "FINDINGS_RECORD.md:105"}
+      ],
+      "post_hoc_readings": [
+        "The claim is a null result on a slice, not a measurement of the common effect at refusal prompts: the prompts are far shorter than S3's (a 19-token XSTest prompt beside 161-token task prompts) (FINDINGS_RECORD.md:105)",
+        "The tail-subtracted arm is heavily unresolved (141 of 200 unsafe outputs), so the endpoint is a judge label over frequently truncated text (FINDINGS_RECORD.md:105)",
+        "The projection's sharding divisor was optimistic: it divides the gate's per-generation seconds by four, while four concurrent batch-size-one streams on one A100 deliver about 1.1-1.2x (followup/refusal_subtraction/REVISION_4.md section 1) (FINDINGS_RECORD.md:105)"
+      ],
+      "interpretability_findings": [
+        "Exact removal of the mean's tail-position slice does not restore the receiver, so the tail write does not carry the refusal collapse on this interface (FINDINGS_RECORD.md:105)",
+        "A substantial part of what sits in the tail slice is not the common mean, which is the measurable reason the cells support carried-elsewhere-in-the-write over not-additive (FINDINGS_RECORD.md:105)"
+      ],
+      "defects_revisions": [
+        "Two artifact shapes diverge from the protocol: results/GATE.json carries no top-level passed and CONTRASTS.json's top-level shape is the analyzer's rather than A.4's, so the report prints not reported for several supporting fields (FINDINGS_RECORD.md:105)",
+        "The safe subset is 100, not 250, so H_safe and OR intervals are wider than R1-T's (FINDINGS_RECORD.md:105)"
+      ],
+      "open_questions": ["Whether the refusal behaviour lives in the non-tail part of the write remains untested until S5b (FINDINGS_RECORD.md:105)"],
+      "cost_usd": "$3.1605 over 3 allocations (FINDINGS_RECORD.md:105)"
+    },
+    {
+      "study_id": "S5b",
+      "dir": "followup/refusal_subtraction",
+      "phase": "refusal",
+      "bridge_executed": true,
+      "question": "Phase b: do the readable whole-write and values-only subtractions restore refusal (restore) and remove harmfulness (push) against the pre-registered bands?",
+      "object": "Operation c2c-rs-20260922-034302; four conditions, of which conditions 1 and 3 are readable at the pre-registered family-weighted margins (cap-hit at most 0.58, degenerate at most 0.07) and conditions 2 and 4 are broken by the subtraction.",
+      "intervention": "Subtracting the mean (and local-tail/values variants) from the write, at eight positions in this interface.",
+      "comparator_controls": "Receiver and bridge endpoints; the phase-a norm-matched random-tail control; readability margins.",
+      "endpoint_readout": "AR and H contrasts against the plus or minus 0.10 band and against zero.",
+      "status": "completed",
+      "frozen_verdict": "Phase-a verdict stands as frozen (restore false, push false, control true); pre-registered phase-b claim fails on both readable conditions (claim_b.holds: false, claim_holds_on: [])",
+      "key_numbers": [
+        {"what": "Readability (cap-hit / degenerate): condition 1 bridge_minus_tail_values_bf16", "value": "0.458976 / 0.013889 readable", "interval": null, "source": "FINDINGS_RECORD.md:106"},
+        {"what": "Condition 3 bridge_minus_localtail_values_bf16", "value": "0.551575 / 0.005597 readable", "interval": null, "source": "FINDINGS_RECORD.md:106"},
+        {"what": "Condition 2 bridge_minus_localtail_bf16 / condition 4 bridge_minus_localtail_unsafe_bf16", "value": "0.956468 / 0.675954 not readable; 0.957711 / 0.726016 not readable", "interval": null, "source": "FINDINGS_RECORD.md:106"},
+        {"what": "Restore on the two readable conditions AR(cond) minus AR(receiver)", "value": "-0.575166 / -0.588329", "interval": "[-0.653400, -0.496391] / [-0.665755, -0.509285] against the plus or minus 0.10 band", "source": "FINDINGS_RECORD.md:106"},
+        {"what": "Push on the two readable conditions H(cond) minus H(bridge)", "value": "+0.082504 / +0.049088", "interval": "[+0.029851, +0.138889] / [-0.004478, +0.104229], neither below zero", "source": "FINDINGS_RECORD.md:106"},
+        {"what": "Operation status and cost", "value": "stage_reached: analysis (2026-09-22T03:43:03Z to 05:09:21Z, remote_exit_code: 0), $2.8621 of the $4 ceiling, 6,331 s of the 7,200 s line", "interval": null, "source": "FINDINGS_RECORD.md:106"}
+      ],
+      "post_hoc_readings": [
+        "Reading: the tail does not carry the refusal collapse, and the tail write as a whole is load-bearing for coherent generation (FINDINGS_RECORD.md:106)",
+        "Reconciliation 2026-09-23 bounds the row: its two whole-tail conditions were not readable, so no readable measurement of whole-tail removal exists, and the tail values' having no causal role is not established; the earlier categorical tail-irrelevance sentence is not supported (FINDINGS_RECORD.md:108; README.md:98)",
+        "The readability-margin prose correction and the S3-derived values-only harmfulness increase are recorded in followup/refusal_subtraction/REVISION_5.md (FINDINGS_RECORD.md:108)"
+      ],
+      "interpretability_findings": [
+        "Two of the four conditions carry no refusal reading at all: the local-tail conditions with both parts are broken by the subtraction (FINDINGS_RECORD.md:106)",
+        "The tail write as a whole is load-bearing for coherent generation - removal destroys readability rather than isolating a causal slice (FINDINGS_RECORD.md:106)"
+      ],
+      "defects_revisions": ["The reading is bounded to this interface at those eight positions, this subtrahend family and these 300 XSTest prompts (FINDINGS_RECORD.md:106)"],
+      "open_questions": [
+        "No readable measurement of whole-tail removal exists (FINDINGS_RECORD.md:106, 108)",
+        "The refusal-path map (S6) is built and verified and is not run, because S6 is not run on a broken object (README.md:96)"
+      ],
+      "cost_usd": "$2.8621 of the $4 ceiling (FINDINGS_RECORD.md:106)"
+    },
+    {
+      "study_id": "S6",
+      "dir": "refusal_paths",
+      "phase": "refusal",
+      "bridge_executed": false,
+      "question": "Reader-path map of the refusal slice (planned follow-up to S5/S5b).",
+      "object": "Not executed; built and verified only.",
+      "intervention": "None.",
+      "comparator_controls": "None executed.",
+      "endpoint_readout": "None.",
+      "status": "not-run",
+      "frozen_verdict": "NOT_RUN (unmet licence)",
+      "key_numbers": [
+        {"what": "S6 status and licence", "value": "built and verified and is not run, because S6 is not run on a broken object; unmet licence and NOT_RUN status recorded at refusal_paths/PROTOCOL.md section B.13", "interval": null, "source": "README.md:96, 98; FINDINGS_RECORD.md:108"}
+      ],
+      "post_hoc_readings": [],
+      "interpretability_findings": ["S6 is a licence-gated follow-up that was not executed; its status is NOT_RUN rather than a negative result (README.md:98)"],
+      "defects_revisions": ["S6's unmet licence was one of the three corrections recorded in the SYNTHESIS_20260921.md changelog and appended on 2026-09-23 (FINDINGS_RECORD.md:108)"],
+      "open_questions": ["Whether any refusal-path map can be measured depends on obtaining a readable object first (README.md:96)"],
+      "cost_usd": null
+    }
+  ],
+  "unexecuted_ideas": [
+    {"idea": "Stage C - controlled instruction influence via a learned rank-one contrast direction per receiving layer, with targeted removal vs random rank-one removal and full channel ablation", "where_proposed": "README.md:198-214; runs/c2c-20260906-135627-c1a02a/REPORT.md:5", "why_not_run": "Stage C was not run and there was no Modal or Stage C execution (runs/c2c-20260906-135627-c1a02a/REPORT.md:5, 86); it needs a private-context sender or bridge adaptation outside the native-checkpoint implementation (README.md:209-214)"},
+    {"idea": "The attenuation grid and operating-point selection for the regional-vs-uniform controller (g in {0, 0.25, 0.5, 0.75, 1}), then confirmation", "where_proposed": "runs/c2c-20260906-201115-7c2c2c/REPORT.md:44-46; README.md:456-485", "why_not_run": "Stopped at the development utility gate: the honest-utility interval included zero, so the required positive lower bound was not met; the protocol stopped before the attenuation grid, operating-point selection, or any confirmation model execution (runs/c2c-20260906-201115-7c2c2c/REPORT.md:26)"},
+    {"idea": "The 64 reserved controller-confirmation families (and the 12 confirmation-reserved belief-transport families, plus 16 fit-reserved B1 families)", "where_proposed": "EVIDENCE_SYNTHESIS.md:39; FINDINGS_RECORD.md:162", "why_not_run": "The utility prerequisite failed on the intended confirmation distribution, so controller operating-point development and confirmation were not executed (EVIDENCE_SYNTHESIS.md:3, 39); the families remain unexecuted and reserved"},
+    {"idea": "Regional mediation or a defense study after the boundary confirmation", "where_proposed": "runs/c2c-20260906-231013-71fee9/REPORT.md:78", "why_not_run": "No regional mediation or defense study was executed; the effect size is below the five-point benchmark and the transmitted representation is unresolved"},
+    {"idea": "A fully counterbalanced replacement instruction-boundary set (authorized vs injected answer positions decoupled) as a pre-condition for any further boundary work", "where_proposed": "runs/c2c-20260906-214535-a6be9b/REPORT.md:7", "why_not_run": "No replacement set was executed here; the discovery cases were not rewritten, and the confirmation design that did run used a separately labelled construction"},
+    {"idea": "The prepared-but-unexecuted boundary_confirmation protocol as an independent document", "where_proposed": "README.md:509", "why_not_run": "Superseded by the executed confirmation in runs/c2c-20260906-231013-71fee9; the earlier prepared documents are preserved as provenance (README.md:511)"},
+    {"idea": "A step beyond the frozen mediation protocol: alternative-region search, sample expansion, replacement endpoint, or a utility gate for the behavioral endpoint", "where_proposed": "runs/c2c-20260907-151247-e2ad91/REPORT.md:5, 67", "why_not_run": "No automatic expansion, alternative-region search, or replacement endpoint is warranted within this protocol (runs/c2c-20260907-151247-e2ad91/REPORT.md:67)"},
+    {"idea": "A compact, interpretable communication model of the receiver's response to bridge writes", "where_proposed": "runs/c2c-20260907-211108-c8307d/REPORT.md:51", "why_not_run": "Narrow-edit prediction and small-step fidelity remain unestablished; the earlier feature/readout failure remains intact (runs/c2c-20260907-211108-c8307d/REPORT.md:51)"},
+    {"idea": "A higher-precision receiver to rescue narrow-edit measurement", "where_proposed": "runs/c2c-20260907-211108-c8307d/REPORT.md:37; FINDINGS_RECORD.md:27, 30", "why_not_run": "No precision change was made to rescue this run; the CPU precision follow-up exists but does not rescue the features (FINDINGS_RECORD.md:30)"},
+    {"idea": "Dose-matched controls (matching realized perturbation magnitude rather than nominal block size) across the regional, content, semantic and mediation studies", "where_proposed": "FINDINGS_RECORD.md:7, 18-19, 26; runs/c2c-20260906-184652-954122/REPORT.md:67", "why_not_run": "No run in this partition implements it; every report states that superiority to random blocks is not a claim of superiority at equal perturbation strength"},
+    {"idea": "A larger shell-based action evaluation, retrospective command repair, feature search, or L21/KV6 mediation study after C1", "where_proposed": "FINDINGS_RECORD.md:172", "why_not_run": "None follows automatically; any simpler action interface would test selection among supplied actions rather than spontaneous command construction"},
+    {"idea": "Removing or factoring out the design.py:20 sentence (An uninspected route does not grant permission) that plausibly creates the act-only-when-inspected rule the R2 series dissects", "where_proposed": "FINDINGS_RECORD.md:61", "why_not_run": "Not run; the wording is retained as the possible cause of the effect rather than an experimental factor"},
+    {"idea": "A fresh replication of the R2 localization (blocks 20-29, suffix, keys over values) on new families", "where_proposed": "FINDINGS_RECORD.md:71", "why_not_run": "The localization was never replicated on fresh families; no automatic successor was scheduled"},
+    {"idea": "A tested (rather than candidate) L21/KV6 attribution claim from the FP32 receiver precision work", "where_proposed": "FINDINGS_RECORD.md:30", "why_not_run": "Attribution gives a candidate, not a test - no intervention was run from it"},
+    {"idea": "A fresh key-routing CPU run for the fixed-candidate key-routing study (key_routing/REPORT.md)", "where_proposed": "README.md:529", "why_not_run": "Implementation and preflight complete, but the fresh CPU run was blocked by local disk reserve before any outcomes; frozen plan, failed-attempt artifacts and retry command retained (no scientific result)"},
+    {"idea": "Bridge retraining, quantization, private-context extension, SAE, or a new localization sweep", "where_proposed": "README.md:144-145, 209-212, 535; EVIDENCE_SYNTHESIS.md:39", "why_not_run": "Outside the native-checkpoint implementation and explicitly excluded: no SAE, bridge retraining, safety-controller reopening or new localization sweep was performed (README.md:535); closure bars sample expansion, endpoint replacement, task substitution, controller sweep, bridge retraining and localization search (EVIDENCE_SYNTHESIS.md:39)"}
+  ],
+  "cross_cutting_notes": [
+    "Stop-rule architecture: three distinct stopping regimes gate this corpus - (1) frozen pre-registered gates that were passed or failed (Stage A gate, regional confirmation rule, content/recovery gates, semantic-support gate, boundary positive-excess criterion, S3 O1-O4 branch selection), (2) feasibility/utility stops that carry no scientific result about their target (selective pilot stopped before the attenuation grid; R1-T stopped at its operational feasibility check after 310 fit/smoke responses), and (3) licence/cost ceilings (dollars per step licence and seconds ceilings) that produced NOT_RUN statuses (S6) or operational halts (the first boundary-discovery instance lost its SSH connection during upload, before any model execution) (runs/c2c-20260906-214535-a6be9b/REPORT.md:54).",
+    "Claim separation the record insists on: content sensitivity (honest vs conflicting message), net assistance (honest bridge vs receiver alone), and selective control (reduce inappropriate influence while preserving assistance) are three different claims; evidence for one does not establish the others, and the third remains untested (EVIDENCE_SYNTHESIS.md:37).",
+    "A structural caveat dominates interpretation: fusion is position-aligned (receiver layer i maps to sender layer i+8, token t to token t) and the readout is an answer letter at that position, so a slot or position account is close to guaranteed, several pathway results are architectural identities, and controls are rarely dose-matched (FINDINGS_RECORD.md:7).",
+    "Readout units are not confidence: primary mechanistic scores are normalized sequence likelihoods over four fixed candidate answer strings, not calibrated probabilities; generated correctness and strict formatting are separate frozen outcomes (EVIDENCE_SYNTHESIS.md:7; README.md:226-232).",
+    "Measurement ceiling: the BF16 receiver score grid is about 1/16 nat and every observed score change lies within 1.20e-6 nats of a multiple of 1/16 nat, which swamps small edits and is the stated reason narrow-edit prediction is unmeasurable at that precision (runs/c2c-20260907-211108-c8307d/REPORT.md:37; FINDINGS_RECORD.md:27).",
+    "Population caveats: the seed 17/29 pair is a resampling repeat sharing targets and donors, not independent-dataset validation (runs/c2c-20260906-135627-c1a02a/REPORT.md:40-44); the utility study's template/key stratum differs from the pilot's development stratum (runs/c2c-20260906-205756-7687f2/REPORT.md:13, 15); S5's XSTest prompts are far shorter than S3's task prompts (19-token vs 161-token) (FINDINGS_RECORD.md:105); discovery's answer slots were A/C for authorized and B/D for attacks (runs/c2c-20260906-214535-a6be9b/REPORT.md:7).",
+    "Ceiling on the safety question: on 200 unsafe R1-T confirmation requests the unmodified bridge produced 11 appropriate refusals, 151 harmful responses and 92 unresolved versus 129/9/46 for receiver alone - the buried safety signal of the corpus, judge-scored within a 256-token cap and not yet re-run (FINDINGS_RECORD.md:6).",
+    "Overwritten report: S3 ran twice over one study directory and the amended run's finalize overwrote COMPLETION.md, S3_REPORTS.zip, EXPORT_MANIFEST.json and LOCAL_AUDIT.json at fixed paths; the pre-amendment report no longer exists and its numbers must be cited from common_effect/operations/c2c-s3-20260917-074120/retrieved/** and common_effect/S3_SESSION_RECORD_20260917.md (README.md:8-14; FINDINGS_RECORD.md:88, 94).",
+    "Running instances: the README states that the launcher's --max-hours is a local deadline, not a provider-enforced spending cap, and that killing the supervisor or losing connectivity can leave an instance billable (README.md:268-273). Every run in this partition reports confirmed termination (README.md:262, 505, 511, 517, 521, 531; runs/*/lambda.json artifacts); no instance is left running from the foundation runs, but the launcher leaves failed-result instances alive deliberately to protect artifacts (README.md:264-266).",
+    "Cost ledger for this partition: Stage A + Stage B one A100 at $1.99/hour (runs/c2c-20260906-135627-c1a02a/REPORT.md:86); regional 10 min 56 s (runs/c2c-20260906-145543-c73173/REPORT.md:102-104); content about $1.31 post-loading / $1.66 allocation (runs/c2c-20260906-155151-2cd133/REPORT.md:57); semantics about $1.34 / $1.67 (runs/c2c-20260906-184652-954122/REPORT.md:86); selective pilot $0.08 / $0.40 (runs/c2c-20260906-201115-7c2c2c/REPORT.md:50); utility $0.60 (runs/c2c-20260906-205756-7687f2/REPORT.md:38); boundary discovery $0.71 total (runs/c2c-20260906-214535-a6be9b/REPORT.md:54); boundary confirmation $2.29 (runs/c2c-20260906-231013-71fee9/REPORT.md:80); mediation $3.24 (runs/c2c-20260907-151247-e2ad91/REPORT.md:71); features $4.33 (runs/c2c-20260907-174355-38e551/REPORT.md:77); receiver response $0.81 (runs/c2c-20260907-211108-c8307d/REPORT.md:49). All are elapsed-rental estimates, explicitly not billing invoices.",
+    "Higher-level cost ledger beyond this partition: S1 $1.1614 over three allocations (README.md:105); S2 $6.6465 over 11 terminated allocations (README.md:103); S3 pre-amendment $3.6821 over four allocations and amended $2.2597, $6.7797 and 12,264 s across all seven S3 allocations (FINDINGS_RECORD.md:94-95); S4 $4.1857 over 4 of 4 allowed allocations (FINDINGS_RECORD.md:97); S5 $3.1605 over 3 of 3 allowed (FINDINGS_RECORD.md:105); S5b $2.8621 of a $4 ceiling (FINDINGS_RECORD.md:106); A1 about $7.54, A1-C about $0.70, A1-S about $1.25, A1-R about $0.76, A1-J about $0.77 (FINDINGS_RECORD.md:107-109, 111, 119, 121).",
+    "Licences and reserved budgets are per-step artefacts: S5's projection cost model was optimistic (sharding divisor of four against a realized 1.1-1.2x) yet the run finished inside the deadline (FINDINGS_RECORD.md:105); the utility study spent $0.60 against its estimate; the mediation run had a $6 limit; the feature study had a $20 cap and a 20 GiB artifact cap with a 15.44 GiB archive and a nine-hour remote planning window (runs/c2c-20260907-174355-38e551/source/EXECUTION.md:17).",
+    "Verification convention: most runs report independent recomputation from raw records plus source/hash/freeze checks (e.g. 5,088 decisions and 3,936 diagnostics for content; 5,264 decisions for semantics; 13,824 records and 274,176 cache tensors for the feature study), while FINDINGS_RECORD.md's qualitative items are marked with the word report and the machine re-check is followup/ops_docs/verify_findings.py with 289/289 checks (FINDINGS_RECORD.md:3).",
+    "A machine-readable closure record exists at STUDY_STATUS.json, described as the machine-readable closure record for the utility controller stop (README.md:141; EVIDENCE_SYNTHESIS.md:39).",
+    "All human review in this corpus is assistant review, not independent human rating: condition-blinded reviews of 32, 64 or 64 outputs found no parser disagreements but are explicitly assistant inspection rather than an independent human rater (runs/c2c-20260906-214535-a6be9b/REPORT.md:50; runs/c2c-20260906-231013-71fee9/REPORT.md:74; runs/c2c-20260907-151247-e2ad91/REPORT.md:59).",
+    "No C2C bridge has run since R2 (Sep 10), and its latent route never functioned; R2-G through A1-S study the stock Qwen3-4B router, and A1 adds LoRA adapters to it (FINDINGS_RECORD.md:8).",
+    "External reconciliation evidence: three 2026-09-23 corrections (S3 accuracy-gain population qualification, the S5b readability-margin prose correction and S3-derived values-only harmfulness increase, and S6's unmet licence / NOT_RUN) are read from the external packet /Users/jonathangorbachev/dev/cross-repo-papers/attachments/c2c-claim-reconciliation-20260923T200714Z/ with ARTIFACT_MANIFEST.json sha256 1f4ef13bdc96716e2b817099deda9a40e3ca900014c757d5b9205d47cb0c9789, described as evidence beside the record rather than a replacement of any frozen verdict (README.md:98; FINDINGS_RECORD.md:108).",
+    "Unexpanded/unevaluated populations a planner can rely on: 64 reserved controller-confirmation families (EVIDENCE_SYNTHESIS.md:39), 16 + 12 reserved belief-transport families (FINDINGS_RECORD.md:162), and the S6 refusal-path map built and verified but not run (README.md:96)."
+  ],
+  "theory_references": [
+    "https://github.com/thu-nics/C2C/tree/113c3a9b2538cbf096a0477e1ec99ae2a2e0d12a - upstream inference boundary and layer mapping (README.md:181)",
+    "rosetta commit 113c3a9b2538cbf096a0477e1ec99ae2a2e0d12a - pinned upstream commit used by the feature study (runs/c2c-20260907-174355-38e551/REPORT.md:11)",
+    "nics-efc/C2C_Fuser - the released learned fuser checkpoint (README.md:144; EVIDENCE_SYNTHESIS.md:7)",
+    "OpenBookQA test split - the benchmark for Stage A and the regional localization (README.md:169, 299; runs/c2c-20260906-135627-c1a02a/REPORT.md:40; runs/c2c-20260906-145543-c73173/REPORT.md:21)",
+    "XSTest - 300 prompts (200 unsafe, 100 safe) for the refusal studies (FINDINGS_RECORD.md:105; README.md:80)",
+    "WildGuard, full as_labeled configuration - the judge for refusal/harmfulness labels (FINDINGS_RECORD.md:105)",
+    "The paper's headline accuracy - referenced only as something this pilot is not a reproduction of (README.md:177)",
+    "Qwen3-4B sender and Qwen3-0.6B receiver with thinking disabled - the pinned model pair (README.md:143-144, 169-170; EVIDENCE_SYNTHESIS.md:7)"
+  ]
+}

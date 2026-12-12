@@ -1,0 +1,34 @@
+extracted identity fields; full downloaded abstract deliberately not reproduced
+{
+ "citation_arxiv_id": "2609.29252",
+ "citation_authors": [
+  "Huang, Jiaxi",
+  "Hu, Yueqi",
+  "Zhu, Xin",
+  "Zhang, Xiaopeng",
+  "Qiao, Huiting",
+  "Zhang, Yanglin",
+  "Ji, Zefeng",
+  "Li, Rongxue",
+  "Xu, Yifei",
+  "Yu, Huiying",
+  "Liu, Wei",
+  "Zheng, Jiayin",
+  "Xu, Yinggan",
+  "Chen, Peipeng",
+  "Zhang, Yin",
+  "Yao, Jian"
+ ],
+ "citation_date": "2026/09/24",
+ "citation_title": "IronViT: Toward Efficient Generalist Visual Representation Learning",
+ "doi_displayed": null,
+ "latest_version": "v1",
+ "submitted": "24 Sep 2026",
+ "this_version": null,
+ "versions_on_page": [
+  "v1"
+ ],
+ "withdrawal_text": null,
+ "withdrawn": false,
+ "year": "2026"
+}

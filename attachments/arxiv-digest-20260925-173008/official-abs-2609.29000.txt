@@ -1,0 +1,27 @@
+extracted identity fields; full downloaded abstract deliberately not reproduced
+{
+ "citation_arxiv_id": "2609.29000",
+ "citation_authors": [
+  "Ren, Yangang",
+  "Yan, Yujie",
+  "Li, Zirui",
+  "Guo, Jiaming",
+  "Zeng, Di",
+  "Tao, Ji",
+  "Yu, Lan",
+  "Tian, Xuesong",
+  "Lv, Chen"
+ ],
+ "citation_date": "2026/09/24",
+ "citation_title": "Learning from Mixed-Quality Deployment Experience for Robot Manipulation",
+ "doi_displayed": null,
+ "latest_version": "v1",
+ "submitted": "24 Sep 2026",
+ "this_version": null,
+ "versions_on_page": [
+  "v1"
+ ],
+ "withdrawal_text": null,
+ "withdrawn": false,
+ "year": "2026"
+}

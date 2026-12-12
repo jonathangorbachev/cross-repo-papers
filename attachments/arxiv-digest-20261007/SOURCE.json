@@ -1,0 +1,38 @@
+{
+ "artifact": "digest.md",
+ "files": {
+  "annotations.jsonl": {
+   "sha256": "d70bf897cecac9e8add1445d64ca6feb20e6275de65fdb9b5fb38ff1982210fe",
+   "bytes": 1358354
+  },
+  "appendix-shortlist.md": {
+   "sha256": "99210cb864025b47c6192fb7119b60d59d82247f5176cf140ba85dfb6f05df05",
+   "bytes": 95023
+  },
+  "digest-receipt.md": {
+   "sha256": "c6d95649424f19bd17d28d8fc5e834805f1dab8d6fa7bae0e358c3b64fa79f54",
+   "bytes": 6122
+  },
+  "digest.md": {
+   "sha256": "bcb3387a3ba3c716e3c9e3a397ae7c80b7c290edb0a5496cd77f69c195d9f4f3",
+   "bytes": 250568
+  }
+ },
+ "copied_from": {
+  "digest.md": "/Users/jonathangorbachev/.hermes/evidence/lit-search-20261007/stageB/DIGEST.md",
+  "appendix-shortlist.md": "/Users/jonathangorbachev/.hermes/evidence/lit-search-20261007/stageB/APPENDIX-SHORTLIST.md",
+  "digest-receipt.md": "/Users/jonathangorbachev/.hermes/evidence/lit-search-20261007/stageB/DIGEST-RECEIPT.md",
+  "annotations.jsonl": "/Users/jonathangorbachev/.hermes/evidence/lit-search-20261007/stageB/ANNOTATIONS.jsonl"
+ },
+ "producer": "Hermes literature-window-digests pipeline (parent claude-opus-5-5; screening/annotation by deepseek-flash children); first-party search artifact, not external literature",
+ "run_directory": "/Users/jonathangorbachev/.hermes/evidence/lit-search-20261007/",
+ "listing": "Wed, 7 Oct 2026 (arXiv /new listing, announced 2026-10-06 20:00 EDT)",
+ "user_window": "2026-10-06 00:00 to 2026-10-07 14:09 PDT",
+ "screened_records": 2024,
+ "shortlist": 528,
+ "annotated": 172,
+ "full_text_reads": 38,
+ "note": "annotations.jsonl carries the agent-drafted annotations behind every ledger row; full-text key-result quotes were mechanically verified verbatim against version-pinned arXiv PDF text by the parent. Copied byte-exact; nothing appended, removed or normalized.",
+ "frozen_at_utc": "2026-10-09T17:03:59+00:00",
+ "frozen_by": "parent agent (Hermes, claude-opus-5-5); vault branch curate/arxiv-digest-20261007-20261008"
+}

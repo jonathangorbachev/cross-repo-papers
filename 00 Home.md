@@ -19,6 +19,8 @@ This vault keeps five things separate: what outside papers report, what our theo
 - [[External Identifier Registry]] — DOI/arXiv discovery candidates, not verified studies
 - [[Theory Map]] — first-party mathematical and architectural documents
 - [[Evidence Map]] — protocols, experiments, results, audits, and claim boundaries
+- [[SYN-LEARNABILITY-PRIOR-WORK-REGISTRY-20260903|Learnability prior-work registry and duplication chronology]] — denominator-bound recall gate with exact dispositions, primary-byte provenance, and terminalized task-start work; it does not itself authorize another experiment
+- [[SYN-LEARNABILITY-ABSOLUTE-EVIDENCE-AGGREGATE-20260903|Historical provisional learnability evidence aggregate]] — source-specific facts and the original `RECALL_GATE_BLOCKED` failure record; not the current denominator authority
 - [[Corpus Semantics]] — provenance, comparability, deduplication, and consensus rules
 - [[Vault Architecture]] — source → cache → curated evidence → synthesis layers
 - [[Cross-Reference Workflow]] — exact retrieval-to-synthesis procedure

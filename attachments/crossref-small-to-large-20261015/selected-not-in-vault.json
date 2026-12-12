@@ -1,0 +1,3740 @@
+[
+ {
+  "arxiv": "2608.11859",
+  "title": "Small-Scale Experiments: Are We There Yet?",
+  "year": 2026,
+  "categories": [
+   "C1",
+   "C3",
+   "C8"
+  ],
+  "transfer_result": "mixed",
+  "disposition": "direct",
+  "finding": "Small-scale scaling laws exist but only on the fully tuned hyperparameter frontier, and extrapolation hits statistical limits; tuned small runs recover the large-scale result that pre-norm wins.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2608.11859"
+ },
+ {
+  "arxiv": "2601.19831",
+  "title": "Neural Neural Scaling Laws",
+  "year": 2026,
+  "categories": [
+   "C1"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "A neural time-series predictor of downstream scaling reaches 1.99% MAE on 66 tasks and generalizes zero-shot to unseen model families and sizes.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2601.19831"
+ },
+ {
+  "arxiv": "2605.18607",
+  "title": "Forecasting Downstream Performance of LLMs With Proxy Metrics",
+  "year": 2026,
+  "categories": [
+   "C1",
+   "C2"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Proxy metrics built from next-token statistics over expert-written solutions rank 25 pretraining corpora at about 10,000x less compute and beat loss-based forecasts.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2605.18607"
+ },
+ {
+  "arxiv": "2603.08022",
+  "title": "Capacity-Aware Mixture Law Enables Efficient LLM Data Optimization",
+  "year": 2026,
+  "categories": [
+   "C1",
+   "C2"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "A capacity-aware mixture law models model-size/mixture interplay, extrapolates the optimal mixture to a 55B MoE, and halves mixture-search cost; prior mixture laws extrapolate poorly.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2603.08022"
+ },
+ {
+  "arxiv": "2502.17262",
+  "title": "Unveiling Downstream Performance Scaling of LLMs: A Clustering-Based Perspective",
+  "year": 2025,
+  "categories": [
+   "C1"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Clustering tasks by difficulty-scaling features and extrapolating a predictable subset predicted a 70B model across eight benchmarks with 1.55% average error.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2502.17262"
+ },
+ {
+  "arxiv": "2503.12811",
+  "title": "A Multi-Power Law for Loss Curve Prediction Across Learning Rate Schedules",
+  "year": 2025,
+  "categories": [
+   "C1",
+   "C3"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "A multi-power law fitted on a few schedules predicts loss curves for unseen schedules and horizons across model sizes and finds a schedule that beats cosine.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2503.12811"
+ },
+ {
+  "arxiv": "2512.08894",
+  "title": "Revisiting the Scaling Properties of Downstream Metrics in Large Language Model Training",
+  "year": 2025,
+  "categories": [
+   "C1"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "A direct power law on log accuracy extrapolates downstream benchmarks better than the two-stage loss-then-accuracy method, which compounds errors.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2512.08894"
+ },
+ {
+  "arxiv": "2510.13786",
+  "title": "The Art of Scaling Reinforcement Learning Compute for LLMs",
+  "year": 2025,
+  "categories": [
+   "C1"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Stable RL recipes follow sigmoidal compute-performance curves that extrapolate from small runs; ScaleRL's prediction matched a single 100k GPU-hour run.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2510.13786"
+ },
+ {
+  "arxiv": "2509.25300",
+  "title": "Scaling Behaviors of LLM Reinforcement Learning Post-Training: An Empirical Study in Mathematical Reasoning",
+  "year": 2025,
+  "categories": [
+   "C1"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "RL post-training on math follows a power law linking test loss to model size, compute and data, with larger models more efficient but a latent saturation in efficiency.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2509.25300"
+ },
+ {
+  "arxiv": "2506.10972",
+  "title": "Predictable Scale: Part II, Farseer: A Refined Scaling Law in Large Language Models",
+  "year": 2025,
+  "categories": [
+   "C1"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "The Farseer law fits the loss surface better than Chinchilla and cuts extrapolation error by 433%, so small ablations can be extrapolated to large scale.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2506.10972"
+ },
+ {
+  "arxiv": "2502.12120",
+  "title": "LLMs on the Line: Data Determines Loss-to-Loss Scaling Laws",
+  "year": 2025,
+  "categories": [
+   "C1",
+   "C2"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Loss-to-loss scaling is set by pretraining data; model size, hyperparameters, tokenizer and architecture have limited impact.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2502.12120"
+ },
+ {
+  "arxiv": "2507.00885",
+  "title": "Scaling Laws Are Unreliable for Downstream Tasks: A Reality Check",
+  "year": 2025,
+  "categories": [
+   "C1",
+   "C8"
+  ],
+  "transfer_result": "fails",
+  "disposition": "direct",
+  "finding": "A meta-analysis finds downstream performance scales predictably in only 39% of cases, and benign setting changes can completely change the scaling behaviour.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2507.00885"
+ },
+ {
+  "arxiv": "2504.12491",
+  "title": "Can Pre-training Indicators Reliably Predict Fine-tuning Outcomes of LLMs?",
+  "year": 2025,
+  "categories": [
+   "C1",
+   "C8"
+  ],
+  "transfer_result": "mixed",
+  "disposition": "direct",
+  "finding": "Perplexity is a misleading predictor of which pretrained checkpoint fine-tunes better; new proxy metrics cut pairwise prediction error by over 50%.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2504.12491"
+ },
+ {
+  "arxiv": "2502.08606",
+  "title": "Distillation Scaling Laws",
+  "year": 2025,
+  "categories": [
+   "C1",
+   "C6"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "A distillation scaling law predicts student performance from compute split between teacher and student; distillation beats supervised training only up to a compute level that scales with student size.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2502.08606"
+ },
+ {
+  "arxiv": "2504.11393",
+  "title": "DataDecide: How to Predict Best Pretraining Data with Small Experiments",
+  "year": 2025,
+  "categories": [
+   "C1",
+   "C2"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Ranking corpora at a single small scale picks the better 1B dataset in ~80% of pairs, no scaling-law method beats it, and continuous likelihood metrics make several benchmarks >80% predictable at 0.01% of compute.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2504.11393"
+ },
+ {
+  "arxiv": "2507.09404",
+  "title": "Scaling Laws for Optimal Data Mixtures",
+  "year": 2025,
+  "categories": [
+   "C1",
+   "C2"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Scaling laws in model size, tokens and domain weights fitted on small runs predict loss at larger scales and unseen mixtures, giving the optimal mixture for a target domain.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2507.09404"
+ },
+ {
+  "arxiv": "2508.13144",
+  "title": "Signal and Noise: A Framework for Reducing Uncertainty in Language Model Evaluation",
+  "year": 2025,
+  "categories": [
+   "C1",
+   "C2"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Benchmarks with higher signal-to-noise give more reliable small-scale decisions and lower scaling-law error; perplexity metrics and checkpoint averaging help.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2508.13144"
+ },
+ {
+  "arxiv": "2505.10465",
+  "title": "Superposition Yields Robust Neural Scaling",
+  "year": 2025,
+  "categories": [
+   "C1",
+   "C4"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Under strong superposition, loss scales inversely with model dimension for broad feature-frequency distributions, and open LLMs and Chinchilla scaling are consistent with this regime.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2505.10465"
+ },
+ {
+  "arxiv": "2504.18530",
+  "title": "Scaling Laws For Scalable Oversight",
+  "year": 2025,
+  "categories": [
+   "C1",
+   "C6"
+  ],
+  "transfer_result": "mixed",
+  "disposition": "direct",
+  "finding": "Oversight success follows Elo-based scaling laws, but nested scalable oversight succeeds only 9-52% at a 400-Elo gap and less for stronger systems.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2504.18530"
+ },
+ {
+  "arxiv": "2502.06857",
+  "title": "Gemstones: A Model Suite for Multi-Faceted Scaling Laws",
+  "year": 2025,
+  "categories": [
+   "C1",
+   "C8"
+  ],
+  "transfer_result": "mixed",
+  "disposition": "direct",
+  "finding": "Scaling-law prescriptions are highly sensitive to experimental design and to which checkpoints are used in fitting.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2502.06857"
+ },
+ {
+  "arxiv": "2405.10938",
+  "title": "Observational Scaling Laws and the Predictability of Language Model Performance",
+  "year": 2024,
+  "categories": [
+   "C1",
+   "C5"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Performance lies in a low-dimensional capability space, so emergent phenomena follow smooth sigmoids predictable from small models and GPT-4 agent scores are predictable from simpler benchmarks.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2405.10938"
+ },
+ {
+  "arxiv": "2411.12925",
+  "title": "Loss-to-Loss Prediction: Scaling Laws for All Datasets",
+  "year": 2024,
+  "categories": [
+   "C1",
+   "C2"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Shifted power laws relate train and test losses across pretraining datasets and downstream data and extrapolate well to 20x the fitted compute.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2411.12925"
+ },
+ {
+  "arxiv": "2412.04403",
+  "title": "Establishing Task Scaling Laws via Compute-Efficient Model Ladders",
+  "year": 2024,
+  "categories": [
+   "C1"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "A two-step compute-to-loss-to-accuracy fit on small ladder models predicts 7B and 13B accuracy on four multiple-choice tasks within 2 points; error is higher on high-variance tasks.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2412.04403"
+ },
+ {
+  "arxiv": "2402.04177",
+  "title": "Scaling Laws for Downstream Task Performance of Large Language Models",
+  "year": 2024,
+  "categories": [
+   "C1",
+   "C8"
+  ],
+  "transfer_result": "mixed",
+  "disposition": "direct",
+  "finding": "Downstream translation quality follows a log-law when pretraining and downstream data are aligned, but under moderate misalignment BLEU/COMET fluctuate or worsen while cross-entropy still improves.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2402.04177"
+ },
+ {
+  "arxiv": "2404.10102",
+  "title": "Chinchilla Scaling: A replication attempt",
+  "year": 2024,
+  "categories": [
+   "C1",
+   "C8"
+  ],
+  "transfer_result": "mixed",
+  "disposition": "direct",
+  "finding": "Chinchilla's third estimation method gives estimates inconsistent with its other two methods and implausibly narrow intervals; a refit agrees with the first two.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2404.10102"
+ },
+ {
+  "arxiv": "2406.19146",
+  "title": "Resolving Discrepancies in Compute-Optimal Scaling of Language Models",
+  "year": 2024,
+  "categories": [
+   "C1",
+   "C3",
+   "C8"
+  ],
+  "transfer_result": "mixed",
+  "disposition": "direct",
+  "finding": "The Kaplan/Chinchilla disagreement comes from last-layer FLOPs, warmup length and scale-dependent optimizer tuning; correcting them recovers Chinchilla, and optimal LR and batch size get their own scaling laws.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2406.19146"
+ },
+ {
+  "arxiv": "2406.12907",
+  "title": "Reconciling Kaplan and Chinchilla Scaling Laws",
+  "year": 2024,
+  "categories": [
+   "C1",
+   "C8"
+  ],
+  "transfer_result": "mixed",
+  "disposition": "direct",
+  "finding": "Kaplan's 0.73 exponent is mostly an artifact of counting non-embedding parameters and fitting at small scale; simulating that setup reproduces Kaplan's bias and reaffirms Chinchilla.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2406.12907"
+ },
+ {
+  "arxiv": "2410.11840",
+  "title": "A Hitchhiker's Guide to Scaling Law Estimation",
+  "year": 2024,
+  "categories": [
+   "C1"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Fitting on intermediate checkpoints improves scaling-law accuracy, seed variability can make several small models better than one large, and a single model per new family can suffice.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2410.11840"
+ },
+ {
+  "arxiv": "2406.04391",
+  "title": "Why Has Predicting Downstream Capabilities of Frontier AI Models with Scale Remained Elusive?",
+  "year": 2024,
+  "categories": [
+   "C1",
+   "C5",
+   "C8"
+  ],
+  "transfer_result": "fails",
+  "disposition": "direct",
+  "finding": "Downstream MC accuracy is hard to predict because its transformation from log-likelihoods depends on probability mass on specific wrong choices, which degrades the scale relationship.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2406.04391"
+ },
+ {
+  "arxiv": "2401.04757",
+  "title": "How predictable is language model benchmark performance?",
+  "year": 2024,
+  "categories": [
+   "C1"
+  ],
+  "transfer_result": "mixed",
+  "disposition": "direct",
+  "finding": "Aggregate BIG-Bench Hard extrapolates across one order of magnitude with ~6pp error, but individual tasks with ~18pp error.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2401.04757"
+ },
+ {
+  "arxiv": "2412.06540",
+  "title": "Sloth: scaling laws for LLM skills to predict multi-benchmark performance across families",
+  "year": 2024,
+  "categories": [
+   "C1"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Assuming low-dimensional latent skills driven by size and tokens with family-specific efficiency predicts held-out LLM performance across 12 benchmarks.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2412.06540"
+ },
+ {
+  "arxiv": "2410.08527",
+  "title": "Scaling Laws for Predicting Downstream Performance in LLMs",
+  "year": 2024,
+  "categories": [
+   "C1"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "A FLOPs-to-loss-to-performance two-stage fit on models up to 3B predicts 7B and 13B downstream performance within 5% and 10% error.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2410.08527"
+ },
+ {
+  "arxiv": "2402.17193",
+  "title": "When Scaling Meets LLM Finetuning: The Effect of Data, Model and Finetuning Method",
+  "year": 2024,
+  "categories": [
+   "C1"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "LLM fine-tuning follows a multiplicative joint power law between fine-tuning data size and model size, but the best fine-tuning method is task- and data-dependent.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2402.17193"
+ },
+ {
+  "arxiv": "2402.02314",
+  "title": "Selecting Large Language Model to Fine-tune via Rectified Scaling Law",
+  "year": 2024,
+  "categories": [
+   "C1",
+   "C2"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Fine-tuning curves have a pre-power phase that standard laws miss; a rectified law with pre-learned data size selects near-optimal models at hundreds of times less cost while other methods can be negatively correlated.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2402.02314"
+ },
+ {
+  "arxiv": "2407.21783",
+  "title": "The Llama 3 Herd of Models",
+  "year": 2024,
+  "categories": [
+   "C1"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Section 3.2.1 forecasts flagship ARC-Challenge accuracy by mapping compute to NLL and NLL to accuracy over four orders of magnitude, only slightly underestimating the 405B.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2407.21783"
+ },
+ {
+  "arxiv": "2401.02954",
+  "title": "DeepSeek LLM: Scaling Open-Source Language Models with Longtermism",
+  "year": 2024,
+  "categories": [
+   "C1",
+   "C3"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "DeepSeek re-studies scaling laws (incl. hyperparameters and model/data allocation) at small scale and uses them to guide 7B and 67B training.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2401.02954"
+ },
+ {
+  "arxiv": "2408.11029",
+  "title": "Scaling Law with Learning Rate Annealing",
+  "year": 2024,
+  "categories": [
+   "C1",
+   "C3"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "A scaling law with LR-annealing area predicts the full loss curve under any schedule from one or two fitted curves and extends to model size.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2408.11029"
+ },
+ {
+  "arxiv": "2410.03717",
+  "title": "Revisiting the Superficial Alignment Hypothesis",
+  "year": 2024,
+  "categories": [
+   "C1"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Post-training task performance follows a power law in the number of fine-tuning examples across model families and sizes, rather than saturating after a few stylistic examples.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2410.03717"
+ },
+ {
+  "arxiv": "2405.18392",
+  "title": "Scaling Laws and Compute-Optimal Training Beyond Fixed Training Durations",
+  "year": 2024,
+  "categories": [
+   "C1"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Constant learning rate plus cooldown scales as predictably as cosine and lets scaling-law experiments reuse runs at much lower cost.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2405.18392"
+ },
+ {
+  "arxiv": "2406.01375",
+  "title": "D-CPT Law: Domain-specific Continual Pre-Training Scaling Law for Large Language Models",
+  "year": 2024,
+  "categories": [
+   "C1",
+   "C2"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "The D-CPT law predicts general and domain performance for any mixture ratio, model size and data size from limited small-scale runs, and a cross-domain variant needs ~1% of normal cost.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2406.01375"
+ },
+ {
+  "arxiv": "2410.07064",
+  "title": "Data Selection via Optimal Control for Language Models",
+  "year": 2024,
+  "categories": [
+   "C1",
+   "C2"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Optimal-control-based selection speeds learning across model sizes, scaling-law extrapolation suggests the benefit persists at ~400B, and it cuts data demand 1.8x.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2410.07064"
+ },
+ {
+  "arxiv": "2403.17844",
+  "title": "Mechanistic Design and Scaling of Hybrid Architectures",
+  "year": 2024,
+  "categories": [
+   "C1",
+   "C4"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Performance on synthetic token-manipulation tasks correlates with compute-optimal perplexity across 500+ models, and MAD-found hybrids out-scale Transformer++, Hyena and Mamba.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2403.17844"
+ },
+ {
+  "arxiv": "2407.17467",
+  "title": "CMR Scaling Law: Predicting Critical Mixture Ratios for Continual Pre-training of Language Models",
+  "year": 2024,
+  "categories": [
+   "C1",
+   "C2"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Loss follows a power law in mixture ratio and tokens, giving a predictable critical mixture ratio for continual pretraining that generalizes.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2407.17467"
+ },
+ {
+  "arxiv": "2305.16264",
+  "title": "Scaling Data-Constrained Language Models",
+  "year": 2023,
+  "categories": [
+   "C1"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "A scaling law discounting repeated tokens and excess parameters is validated: up to ~4 epochs of repetition is nearly as good as unique data, after which returns decay to zero.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2305.16264"
+ },
+ {
+  "arxiv": "2304.03208",
+  "title": "Cerebras-GPT: Open Compute-Optimal Language Models Trained on the Cerebras Wafer-Scale Cluster",
+  "year": 2023,
+  "categories": [
+   "C1",
+   "C3"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Compute-optimal models follow predictable power-law scaling, and muP improves accuracy and hyperparameter predictability at scale.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2304.03208"
+ },
+ {
+  "arxiv": "2303.13506",
+  "title": "The Quantization Model of Neural Scaling",
+  "year": 2023,
+  "categories": [
+   "C1",
+   "C4",
+   "C5"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "If skills are learned in order of use frequency, power-law skill frequencies give power-law loss scaling; LLM gradient clustering tentatively matches the empirical exponent.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2303.13506"
+ },
+ {
+  "arxiv": "2310.03262",
+  "title": "Predicting Emergent Abilities with Infinite Resolution Evaluation",
+  "year": 2023,
+  "categories": [
+   "C1",
+   "C5"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Infinite-resolution evaluation reveals consistent small-model gains, enabling prediction of a 2.4B model's code generation with 0.05% deviation before training and identifying 'accelerated emergence'.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2310.03262"
+ },
+ {
+  "arxiv": "2210.14891",
+  "title": "Broken Neural Scaling Laws",
+  "year": 2022,
+  "categories": [
+   "C1",
+   "C5"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "A smoothly broken power law extrapolates scaling behaviour more accurately than other functional forms across a wide set of tasks, including emergent phase transitions.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2210.14891"
+ },
+ {
+  "arxiv": "2207.10551",
+  "title": "Scaling Laws vs Model Architectures: How does Inductive Bias Influence Scaling?",
+  "year": 2022,
+  "categories": [
+   "C1",
+   "C8"
+  ],
+  "transfer_result": "fails",
+  "disposition": "direct",
+  "finding": "Architectures scale differently, and the best-performing architecture changes across scales, so small-scale architecture comparisons can mislead.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2207.10551"
+ },
+ {
+  "arxiv": "2202.06387",
+  "title": "Scaling Laws Under the Microscope: Predicting Transformer Performance from Small Scale Experiments",
+  "year": 2022,
+  "categories": [
+   "C1",
+   "C8"
+  ],
+  "transfer_result": "mixed",
+  "disposition": "direct",
+  "finding": "Scaling laws emerge at fine-tuning time only for some tasks and can then pick models, but revealing them needs careful tuning and repeated runs that offset the savings.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2202.06387"
+ },
+ {
+  "arxiv": "2102.01293",
+  "title": "Scaling Laws for Transfer",
+  "year": 2021,
+  "categories": [
+   "C1"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Effective data transferred from pretraining follows a power law in parameter count and fine-tuning set size, so transfer scales predictably.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2102.01293"
+ },
+ {
+  "arxiv": "2109.10686",
+  "title": "Scale Efficiently: Insights from Pre-training and Fine-tuning Transformers",
+  "year": 2021,
+  "categories": [
+   "C1",
+   "C8"
+  ],
+  "transfer_result": "mixed",
+  "disposition": "direct",
+  "finding": "Upstream scaling findings do not straightforwardly transfer downstream: model shape matters for fine-tuning and scaling protocols behave differently in different compute regions.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2109.10686"
+ },
+ {
+  "arxiv": "2102.06701",
+  "title": "Explaining Neural Scaling Laws",
+  "year": 2021,
+  "categories": [
+   "C1",
+   "C4"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Four scaling regimes (variance- vs resolution-limited in data and model size) explain power laws and are confirmed across standard architectures.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2102.06701"
+ },
+ {
+  "arxiv": "2010.14701",
+  "title": "Scaling Laws for Autoregressive Generative Modeling",
+  "year": 2020,
+  "categories": [
+   "C1"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Loss follows power-law-plus-constant laws with near-universal optimal-model-size exponents across four generative domains.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2010.14701"
+ },
+ {
+  "arxiv": "1909.12673",
+  "title": "A Constructive Prediction of the Generalization Error Across Scales",
+  "year": 2019,
+  "categories": [
+   "C1"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "A joint functional form for error in model and data size fits observations and gives accurate predictions from small- to large-scale models and data.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "1909.12673"
+ },
+ {
+  "arxiv": "1712.00409",
+  "title": "Deep Learning Scaling is Predictable, Empirically",
+  "year": 2017,
+  "categories": [
+   "C1"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Generalization error follows power laws in training-set size across four domains, with exponents set by the domain rather than the model improvements.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "1712.00409"
+ },
+ {
+  "arxiv": "2608.14936",
+  "title": "Small Models Scout Bottleneck Order for Large-Model Data Control",
+  "year": 2026,
+  "categories": [
+   "C2"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Replaying a 70M scout's phase-ordered skill-bottleneck path reaches every target floor in all eight 12B runs, saving ~31-39% of tokens; collapsing it to a static mixture removes most of the gain.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2608.14936"
+ },
+ {
+  "arxiv": "2606.00400",
+  "title": "Dynamic Proxy-Mixing: Transferring Replay Controllers from Small to Large Models for Continual Instruction Tuning",
+  "year": 2026,
+  "categories": [
+   "C2"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Task-vulnerability rankings stay consistent across scales ('forgetting mirroring'), so a frozen small-proxy replay controller improves an 8B model's accuracy by 3.4 points and cuts forgetting by 3.5.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2606.00400"
+ },
+ {
+  "arxiv": "2602.14696",
+  "title": "A Critical Look at Targeted Instruction Selection: Disentangling What Matters (and What Doesn't)",
+  "year": 2026,
+  "categories": [
+   "C2",
+   "C8"
+  ],
+  "transfer_result": "mixed",
+  "disposition": "direct",
+  "finding": "Only gradient-based representations give query-similarity that predicts performance across datasets and models, and their low-budget gains diminish at larger budgets.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2602.14696"
+ },
+ {
+  "arxiv": "2602.17835",
+  "title": "Influence-Preserving Proxies for Gradient-Based Data Selection in LLM Fine-tuning",
+  "year": 2026,
+  "categories": [
+   "C2"
+  ],
+  "transfer_result": "mixed",
+  "disposition": "direct",
+  "finding": "Off-the-shelf smaller proxies are suboptimal for influence-based SFT selection; proxies compressed and aligned from the target (a 1.5B for Qwen3-4B) beat a larger off-the-shelf 1.7B proxy.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2602.17835"
+ },
+ {
+  "arxiv": "2606.07597",
+  "title": "Repetition Mismatch: Why Data Mixture Experiments Don't Scale and How to Fix Them",
+  "year": 2026,
+  "categories": [
+   "C2",
+   "C8"
+  ],
+  "transfer_result": "mixed",
+  "disposition": "direct",
+  "finding": "Small mixture experiments fail to extrapolate mainly because the repetition rate of scarce high-quality data changes with budget; matching it lets 1/16-token runs recover the optimum.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2606.07597"
+ },
+ {
+  "arxiv": "2501.11747",
+  "title": "Optimizing Pretraining Data Mixtures with LLM-Estimated Utility",
+  "year": 2025,
+  "categories": [
+   "C2"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Token-count heuristics beat manual and learned mixes; UtiliMax adds utility from reduced-scale ablations for up to 10.6x speedup, and MEDU matches ablations at ~200x lower cost.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2501.11747"
+ },
+ {
+  "arxiv": "2505.16260",
+  "title": "Small-to-Large Generalization: Data Influences Models Consistently Across Scale",
+  "year": 2025,
+  "categories": [
+   "C2",
+   "C7"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Small and large LM predictions generally correlate highly across training-data choices, even when the small model is near chance, and proxy scale affects attribution and selection quality.",
+  "found_in": [
+   "external:web",
+   "vault:source-text-only"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2505.16260"
+ },
+ {
+  "arxiv": "2503.00808",
+  "title": "Predictive Data Selection: The Data That Predicts Is the Data That Teaches",
+  "year": 2025,
+  "categories": [
+   "C2"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Selecting data whose loss predicts downstream ability lets 30B selected tokens beat 300B baseline tokens (10x compute) and outperform DCLM and FineWeb-Edu filters at 3B.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2503.00808"
+ },
+ {
+  "arxiv": "2502.10510",
+  "title": "MixMin: Finding Data Mixtures via Convex Minimization",
+  "year": 2025,
+  "categories": [
+   "C2"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "MixMin finds mixtures with <0.2% extra compute, and its small-model mixtures also improved larger models, suggesting scale-invariance.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2502.10510"
+ },
+ {
+  "arxiv": "2505.18091",
+  "title": "Data Mixing Can Induce Phase Transitions in Knowledge Acquisition",
+  "year": 2025,
+  "categories": [
+   "C2",
+   "C4",
+   "C8"
+  ],
+  "transfer_result": "mixed",
+  "disposition": "direct",
+  "finding": "Knowledge acquisition from mixed data shows phase transitions in model size and mixing ratio, so small-scale mixing results can flip at a critical size; thresholds follow predictable power laws.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2505.18091"
+ },
+ {
+  "arxiv": "2503.21023",
+  "title": "Data Mixture Optimization: A Multi-fidelity Multi-scale Bayesian Framework",
+  "year": 2025,
+  "categories": [
+   "C2",
+   "C8"
+  ],
+  "transfer_result": "mixed",
+  "disposition": "direct",
+  "finding": "Deterministic small-to-large extrapolation of mixtures is brittle, so the authors model uncertainty with multi-fidelity, multi-scale Bayesian optimization over a 472-run simulator.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2503.21023"
+ },
+ {
+  "arxiv": "2504.13161",
+  "title": "Nemotron-CLIMB: CLustering-based Iterative Data Mixture Bootstrapping for Language Model Pre-training",
+  "year": 2025,
+  "categories": [
+   "C2"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Proxy-searched cluster mixtures let a 1B model trained on 400B tokens beat Llama-3.2-1B by 2.0%.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2504.13161"
+ },
+ {
+  "arxiv": "2508.11953",
+  "title": "Data Mixing Optimization for Supervised Fine-Tuning of Large Language Models",
+  "year": 2025,
+  "categories": [
+   "C2"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Weights derived from small-scale SFT mixtures via an effective-data-transferred law perform on par with grid search, with per-domain loss only 0.66% above the best.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2508.11953"
+ },
+ {
+  "arxiv": "2512.24503",
+  "title": "Can Small Training Runs Reliably Guide Data Curation? Rethinking Proxy-Model Practice",
+  "year": 2025,
+  "categories": [
+   "C2",
+   "C3",
+   "C8"
+  ],
+  "transfer_result": "mixed",
+  "disposition": "direct",
+  "finding": "Data-quality conclusions from fixed-config proxy runs can flip with minor hyperparameter changes; training proxies with reduced learning rates restores strong correlation with tuned large runs across 23 recipes.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2512.24503"
+ },
+ {
+  "arxiv": "2508.11551",
+  "title": "ADMIRE-BayesOpt: Accelerated Data MIxture RE-weighting for Language Models with Bayesian Optimization",
+  "year": 2025,
+  "categories": [
+   "C2"
+  ],
+  "transfer_result": "mixed",
+  "disposition": "direct",
+  "finding": "Mixture transfer from small to large scale is studied systematically, and multi-fidelity Bayesian optimization balances cheap proxies against the risk of overfitting mixtures to small scales.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2508.11551"
+ },
+ {
+  "arxiv": "2509.21013",
+  "title": "Predicting LLM Reasoning Performance with Small Proxy Model",
+  "year": 2025,
+  "categories": [
+   "C2",
+   "C5"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Weighting proxy NLL by task alignment using frontier reasoning traces makes sub-1B proxies predict large-model reasoning, cutting dataset-ranking cost over 100x and transferring zero-shot from 1B to 7B.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2509.21013"
+ },
+ {
+  "arxiv": "2509.12581",
+  "title": "Exploring Training Data Attribution under Limited Access Constraints",
+  "year": 2025,
+  "categories": [
+   "C2"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Proxy models make training data attribution feasible under access limits, and attribution from models without prior training on the target data remains informative.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2509.12581"
+ },
+ {
+  "arxiv": "2405.20541",
+  "title": "Perplexed by Perplexity: Perplexity-Based Data Pruning With Small Reference Models",
+  "year": 2024,
+  "categories": [
+   "C2"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Perplexity-pruning with a 125M reference model raises a 3B model's average downstream accuracy by up to 2.04 points and cuts steps to baseline by up to 1.45x, with gains depending on domain composition.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2405.20541"
+ },
+ {
+  "arxiv": "2407.20177",
+  "title": "AutoScale: Scale-Aware Data Mixing for Pre-Training LLMs",
+  "year": 2024,
+  "categories": [
+   "C2",
+   "C8"
+  ],
+  "transfer_result": "mixed",
+  "disposition": "direct",
+  "finding": "Mixtures that win at small scale may lose their advantage at larger scale; AutoScale extrapolates the optimal composition with a theory of how it shifts with scale.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2407.20177"
+ },
+ {
+  "arxiv": "2405.14908",
+  "title": "BiMix: A Bivariate Data Mixing Law for Language Model Pretraining",
+  "year": 2024,
+  "categories": [
+   "C2"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "A bivariate mixing law over domain proportions and data volume extrapolates loss with <0.2% relative error and generalizes to unseen mixtures (R^2>0.97).",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2405.14908"
+ },
+ {
+  "arxiv": "2406.11794",
+  "title": "DataComp-LM: In search of the next generation of training sets for language models",
+  "year": 2024,
+  "categories": [
+   "C2"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Curation rankings at 400M, 1B and 3B correlate with 7B rankings (r=0.84, 0.96, 0.98), so curation can be iterated at small scale; model-based filtering then yields a 7B model at 64% MMLU.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2406.11794"
+ },
+ {
+  "arxiv": "2403.07384",
+  "title": "SmallToLarge (S2L): Scalable Data Selection for Fine-tuning Large Language Models by Summarizing Training Trajectories of Small Models",
+  "year": 2024,
+  "categories": [
+   "C2"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Clustering small-model loss trajectories selects SFT data that matches full MathInstruct with 11% of it and lifts Phi-2 MATH accuracy by 16.6%.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2403.07384"
+ },
+ {
+  "arxiv": "2402.10430",
+  "title": "Smaller Language Models are capable of selecting Instruction-Tuning Training Data for Larger Language Models",
+  "year": 2024,
+  "categories": [
+   "C2"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Data hardness transfers across sizes: a 350M model selects hard samples that make a 13B model match or beat full-data instruction tuning.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2402.10430"
+ },
+ {
+  "arxiv": "2406.10670",
+  "title": "CoLoR-Filter: Conditional Loss Reduction Filtering for Targeted Language Model Pre-training",
+  "year": 2024,
+  "categories": [
+   "C2"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "CoLoR-Filter data chosen with two 150M models trains a 1.2B model to match random-data training with 25x less data for Books and 11x for downstream tasks.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2406.10670"
+ },
+ {
+  "arxiv": "2410.15661",
+  "title": "Scalable Data Ablation Approximations for Language Models through Modular Training and Merging",
+  "year": 2024,
+  "categories": [
+   "C2"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Perplexity of a single model trained on a candidate mixture correlates strongly with that of averaged partition models, enabling cheap data ablations.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2410.15661"
+ },
+ {
+  "arxiv": "2410.09335",
+  "title": "Rethinking Data Selection at Scale: Random Selection is Almost All You Need",
+  "year": 2024,
+  "categories": [
+   "C2",
+   "C8"
+  ],
+  "transfer_result": "fails",
+  "disposition": "direct",
+  "finding": "Self-scoring SFT selection methods barely beat random selection on million-scale pools; diversity matters more than quality, and token-length filtering is a stable alternative.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2410.09335"
+ },
+ {
+  "arxiv": "2408.08310",
+  "title": "ScalingFilter: Assessing Data Quality through Inverse Utilization of Scaling Laws",
+  "year": 2024,
+  "categories": [
+   "C2"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Using the perplexity difference between a smaller and a larger model as a quality score improves zero-shot performance while keeping semantic diversity.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2408.08310"
+ },
+ {
+  "arxiv": "2406.17711",
+  "title": "Data curation via joint example selection further accelerates multimodal learning",
+  "year": 2024,
+  "categories": [
+   "C2"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Joint example selection steered by reference models trained on small curated data reaches state of the art with up to 13x fewer iterations and 10x less compute.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2406.17711"
+ },
+ {
+  "arxiv": "2405.20456",
+  "title": "Scaling Laws for the Value of Individual Data Points in Machine Learning",
+  "year": 2024,
+  "categories": [
+   "C2",
+   "C8"
+  ],
+  "transfer_result": "mixed",
+  "disposition": "direct",
+  "finding": "Each point's marginal value shrinks log-linearly with dataset size at its own rate, so some points matter most in small datasets and others in large ones.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2405.20456"
+ },
+ {
+  "arxiv": "2309.04564",
+  "title": "When Less is More: Investigating Data Pruning for Pretraining LLMs at Scale",
+  "year": 2023,
+  "categories": [
+   "C2"
+  ],
+  "transfer_result": "mixed",
+  "disposition": "direct",
+  "finding": "Perplexity pruning beats costlier scores and can keep only 30% of data, but larger reference models prune better than a 124M one and random pruning is strong at 1.5B.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2309.04564"
+ },
+ {
+  "arxiv": "2306.10165",
+  "title": "Data Selection for Fine-tuning Large Language Models Using Transferred Shapley Values",
+  "year": 2023,
+  "categories": [
+   "C2"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Transferring Shapley values from cheap proxy computations selects fine-tuning data that beats other selection methods and full-data training.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2306.10165"
+ },
+ {
+  "arxiv": "1906.11829",
+  "title": "Selection via Proxy: Efficient Data Selection for Deep Learning",
+  "year": 2019,
+  "categories": [
+   "C2"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Proxies an order of magnitude cheaper still give useful selection signals; on CIFAR-10 they remove up to 50% of data without hurting the larger target's accuracy.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "1906.11829"
+ },
+ {
+  "arxiv": "2610.07819",
+  "title": "$α$Transfer: Coefficient Transfer for Efficient Model Merging",
+  "year": 2026,
+  "categories": [
+   "C3"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Same-family models have congruent performance over merging coefficients across sizes, so coefficients searched on a small proxy transfer with 20x speedup on LLMs at comparable quality.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2610.07819"
+ },
+ {
+  "arxiv": "2605.21486",
+  "title": "Quantifying Hyperparameter Transfer and the Importance of Embedding Layer Learning Rate",
+  "year": 2026,
+  "categories": [
+   "C3"
+  ],
+  "transfer_result": "mixed",
+  "disposition": "direct",
+  "finding": "muP's transfer advantage over SP under AdamW comes mostly from a larger embedding LR; weight decay improves scaling fits but hurts extrapolation robustness.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2605.21486"
+ },
+ {
+  "arxiv": "2608.20061",
+  "title": "Let's Scale Step by Step: Compute-Efficient Hyperparameter Transfer for Large-Scale Mixture-of-Experts",
+  "year": 2026,
+  "categories": [
+   "C3"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Optimal LRs transfer across width under a muP adaptation for MoE and extrapolate to 10T-token horizons (R^2=0.95), validated by training a 155B MoE.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2608.20061"
+ },
+ {
+  "arxiv": "2505.01618",
+  "title": "Don't be lazy: CompleteP enables compute-efficient deep transformers",
+  "year": 2025,
+  "categories": [
+   "C3"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "CompleteP achieves depthwise HP transfer while keeping all layers out of the lazy regime, giving 12-34% compute-efficiency gains.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2505.01618"
+ },
+ {
+  "arxiv": "2503.04715",
+  "title": "Predictable Scale: Part I, Step Law -- Optimal Hyperparameter Scaling Law in Large Language Model Pretraining",
+  "year": 2025,
+  "categories": [
+   "C3"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "The Step Law gives optimal LR as a power law in N and D and optimal batch size mainly from D, landing within 0.094% of exhaustive-search optima.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2503.04715"
+ },
+ {
+  "arxiv": "2505.13738",
+  "title": "Power Lines: Scaling Laws for Weight Decay and Batch Size in LLM Pre-training",
+  "year": 2025,
+  "categories": [
+   "C3"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Optimal AdamW timescale follows a power law in tokens-per-parameter, and optimal and critical batch size scale with D independent of N.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2505.13738"
+ },
+ {
+  "arxiv": "2510.19093",
+  "title": "Weight Decay may matter more than muP for Learning Rate Transfer in Practice",
+  "year": 2025,
+  "categories": [
+   "C3",
+   "C8"
+  ],
+  "transfer_result": "mixed",
+  "disposition": "direct",
+  "finding": "muP's alignment assumptions hold only briefly early in training; afterwards weight decay, not muP, stabilizes updates and enables LR transfer.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2510.19093"
+ },
+ {
+  "arxiv": "2512.05620",
+  "title": "Hyperparameter Transfer Enables Consistent Gains of Matrix-Preconditioned Optimizers Across Scales",
+  "year": 2025,
+  "categories": [
+   "C3",
+   "C8"
+  ],
+  "transfer_result": "mixed",
+  "disposition": "direct",
+  "finding": "muP-style transfer lets Muon, SOAP and Shampoo keep ~1.4x speedups over AdamW across 190M-1.4B, but finite-width drift appears and the speedup vanishes with scale under incorrect scaling.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2512.05620"
+ },
+ {
+  "arxiv": "2512.22382",
+  "title": "Completed Hyperparameter Transfer across Modules, Width, Depth, Batch and Duration",
+  "year": 2025,
+  "categories": [
+   "C3"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "A Complete(d) parameterisation unifies width, depth, batch-size and duration scaling, and per-module hyperparameters found small still transfer and speed up LLM training.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2512.22382"
+ },
+ {
+  "arxiv": "2407.05872",
+  "title": "Scaling Exponents Across Parameterizations and Optimizers",
+  "year": 2024,
+  "categories": [
+   "C3",
+   "C8"
+  ],
+  "transfer_result": "mixed",
+  "disposition": "direct",
+  "finding": "All parameterizations, not just muP, can achieve hyperparameter transfer; prior alignment assumptions would exclude the best LR prescription, and Adam epsilon must be scaled.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2407.05872"
+ },
+ {
+  "arxiv": "2404.05728",
+  "title": "An Empirical Study of $μ$P Learning Rate Transfer",
+  "year": 2024,
+  "categories": [
+   "C3"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "muTransfer yields near-optimal learning rates in most settings up to 10B parameters, with listed exceptions that need fixes.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2404.05728"
+ },
+ {
+  "arxiv": "2409.19913",
+  "title": "Scaling Optimal LR Across Token Horizons",
+  "year": 2024,
+  "categories": [
+   "C3"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Optimal LR shrinks with token horizon following a scaling law that lets longer-horizon LRs be estimated from short runs; LLaMA-1 likely used too high an LR.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2409.19913"
+ },
+ {
+  "arxiv": "2410.21676",
+  "title": "How Does Critical Batch Size Scale in Pre-training?",
+  "year": 2024,
+  "categories": [
+   "C3"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Critical batch size scales primarily with data size rather than model size.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2410.21676"
+ },
+ {
+  "arxiv": "2407.17465",
+  "title": "u-$μ$P: The Unit-Scaled Maximal Update Parametrization",
+  "year": 2024,
+  "categories": [
+   "C3"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Combining muP with unit scaling gives near-optimal default HPs, efficient sweeps on small proxies and FP8-ready training.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2407.17465"
+ },
+ {
+  "arxiv": "2405.13698",
+  "title": "How to set AdamW's weight decay as you scale model and dataset size",
+  "year": 2024,
+  "categories": [
+   "C3"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "The optimal AdamW EMA timescale is roughly constant in epochs, so weight decay should fall with dataset size and rise with model size under muP LR scaling.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2405.13698"
+ },
+ {
+  "arxiv": "2309.14322",
+  "title": "Small-scale proxies for large-scale Transformer training instabilities",
+  "year": 2023,
+  "categories": [
+   "C3",
+   "C4"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Attention-logit growth and output-logit divergence reappear in small models at high LR, mitigations used at scale work there too, and some instabilities can be predicted from activation and gradient-norm scaling.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2309.14322"
+ },
+ {
+  "arxiv": "2310.02244",
+  "title": "Tensor Programs VI: Feature Learning in Infinite-Depth Neural Networks",
+  "year": 2023,
+  "categories": [
+   "C3",
+   "C8"
+  ],
+  "transfer_result": "mixed",
+  "disposition": "direct",
+  "finding": "Depth-muP gives depthwise HP transfer when each block has one layer, but all infinite-depth parametrizations have fundamental limits for multi-layer blocks like transformers.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2310.02244"
+ },
+ {
+  "arxiv": "2309.16620",
+  "title": "Depthwise Hyperparameter Transfer in Residual Networks: Dynamics and Scaling Limit",
+  "year": 2023,
+  "categories": [
+   "C3"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "With 1/sqrt(depth) residual scaling plus muP, optimal hyperparameters transfer across both width and depth on CIFAR-10 and ImageNet.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2309.16620"
+ },
+ {
+  "arxiv": "2305.18411",
+  "title": "Feature-Learning Networks Are Consistent Across Widths At Realistic Scales",
+  "year": 2023,
+  "categories": [
+   "C3",
+   "C7"
+  ],
+  "transfer_result": "mixed",
+  "disposition": "direct",
+  "finding": "Wide and narrow networks agree on predictions and internals early in training, but finite-width deviations grow for harder tasks such as language modeling and later in training.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2305.18411"
+ },
+ {
+  "arxiv": "2203.03466",
+  "title": "Tensor Programs V: Tuning Large Neural Networks via Zero-Shot Hyperparameter Transfer",
+  "year": 2022,
+  "categories": [
+   "C3"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Under muP many optimal hyperparameters are stable across size, so HPs tuned at 13M/40M zero-shot transfer to beat published BERT-large and 6.7B GPT-3 at a fraction of the cost.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2203.03466"
+ },
+ {
+  "arxiv": "2011.14522",
+  "title": "Feature Learning in Infinite-Width Neural Networks",
+  "year": 2020,
+  "categories": [
+   "C3"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Standard and NTK parametrizations lack feature-learning infinite-width limits; the maximal-update limit outperforms finite networks, which approach it as width grows.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2011.14522"
+ },
+ {
+  "arxiv": "1812.06162",
+  "title": "An Empirical Model of Large-Batch Training",
+  "year": 2018,
+  "categories": [
+   "C3"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "The gradient noise scale predicts the largest useful batch size across supervised, RL and generative tasks, growing as loss falls.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "1812.06162"
+ },
+ {
+  "arxiv": "2609.19000",
+  "title": "Capability Emergence Can Be Forecast: Per-Seed, In Advance, With Calibrated Intervals, Certified False Alarms, and a Blind Pre-Registered Gate",
+  "year": 2026,
+  "categories": [
+   "C4",
+   "C5"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Previous-token-head formation forecasts each seed's induction-head emergence (rho=0.977, ~975-step lead) with calibrated intervals that pass blind pre-registered gates, and the precursor leads across three public families.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2609.19000"
+ },
+ {
+  "arxiv": "2606.25010",
+  "title": "Emergent Capabilities Arise Randomly from Learning Sparse Attention Patterns",
+  "year": 2026,
+  "categories": [
+   "C4",
+   "C5"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Capabilities emerge stochastically when sparse task-relevant attention patterns are learned abruptly, with larger models acquiring them earlier on average.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2606.25010"
+ },
+ {
+  "arxiv": "2605.05742",
+  "title": "Weak-to-Strong Generalization is Nearly Inevitable (in Linear Models)",
+  "year": 2026,
+  "categories": [
+   "C4",
+   "C6"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Weak-to-strong generalization arises for most student-teacher pairs in linear logistic regression, without the student needing more capacity.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2605.05742"
+ },
+ {
+  "arxiv": "2605.05710",
+  "title": "On the Blessing of Pre-training in Weak-to-Strong Generalization",
+  "year": 2026,
+  "categories": [
+   "C4",
+   "C6"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Pretraining is the prerequisite: W2SG is provable under a pretraining warm start, and across hundreds of LLM checkpoints it emerges via a phase transition tied to pretraining progress.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2605.05710"
+ },
+ {
+  "arxiv": "2610.09044",
+  "title": "Quadratic Weak-to-Strong Generalization in Random Feature Networks via Random Matrix Theory",
+  "year": 2026,
+  "categories": [
+   "C4",
+   "C6"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Random-matrix asymptotics show the student's error can scale as the square of the teacher's, and map regimes of quadratic, partial and no improvement.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2610.09044"
+ },
+ {
+  "arxiv": null,
+  "title": "Neural Networks Are Already Clean (Cammarata, Goodfire essay)",
+  "year": 2026,
+  "categories": [
+   "C4",
+   "C7",
+   "C8"
+  ],
+  "transfer_result": "mixed",
+  "disposition": "direct",
+  "finding": "native-neuron interp claimed to hold from small ConvNeXt (92k params) to DINOv2, Qwen3-32B, Kimi K3; argues toy-model superposition findings misled (small→large failure)",
+  "found_in": [
+   "user-supplied"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "key": "https://already-clean.goodfire.com/"
+ },
+ {
+  "arxiv": "2506.21551",
+  "title": "Grokking in LLM Pretraining? Monitor Memorization-to-Generalization without Test",
+  "year": 2025,
+  "categories": [
+   "C4",
+   "C7"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Grokking still occurs in practical MoE LLM pretraining, with data groups grokking asynchronously and expert pathways shifting from instance-specific to shared.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2506.21551"
+ },
+ {
+  "arxiv": "2506.11613",
+  "title": "Model Organisms for Emergent Misalignment",
+  "year": 2025,
+  "categories": [
+   "C4",
+   "C7"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Emergent misalignment appears robustly from 0.5B to 32B across Qwen, Gemma and Llama, and a single rank-1 LoRA adapter isolates a mechanistic phase transition matching the behavioural one.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2506.11613"
+ },
+ {
+  "arxiv": "2505.22756",
+  "title": "Decomposing Elements of Problem Solving: What \"Math\" Does RL Teach?",
+  "year": 2025,
+  "categories": [
+   "C4"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "A minimal synthetic task reproduces the finding that GRPO mainly boosts execution robustness and hits a 'coverage wall' on new problems.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2505.22756"
+ },
+ {
+  "arxiv": "2503.02877",
+  "title": "Weak-to-Strong Generalization Even in Random Feature Networks, Provably",
+  "year": 2025,
+  "categories": [
+   "C4",
+   "C6"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Weak-to-strong generalization appears provably in random-feature networks, enabled by early stopping, with quantitative limits on the gain.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2503.02877"
+ },
+ {
+  "arxiv": "2512.17351",
+  "title": "Physics of Language Models: Part 4.1, Architecture Design and the Magic of Canon Layers",
+  "year": 2025,
+  "categories": [
+   "C4"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Synthetic pretraining tasks isolate capabilities hidden by noise at academic scale; Canon layers found there double reasoning depth and help weak architectures, validated in real pretraining.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2512.17351"
+ },
+ {
+  "arxiv": "2404.17563",
+  "title": "An exactly solvable model for emergence and scaling laws in the multitask sparse parity problem",
+  "year": 2024,
+  "categories": [
+   "C4",
+   "C5"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "An exactly solvable skill-basis model captures, with one fit parameter, the sigmoidal emergence of skills in time, data and model size seen in neural networks.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2404.17563"
+ },
+ {
+  "arxiv": "2408.12578",
+  "title": "A Percolation Model of Emergence: Analyzing Transformers Trained on a Formal Language",
+  "year": 2024,
+  "categories": [
+   "C4",
+   "C5"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Narrow-task performance jumps once the underlying grammar is learned, and a percolation phase-transition model predicts how the emergence point shifts with data structure.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2408.12578"
+ },
+ {
+  "arxiv": "2401.12973",
+  "title": "In-Context Language Learning: Architectures and Algorithms",
+  "year": 2024,
+  "categories": [
+   "C4"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Transformers win at ICLL through n-gram heads, and hard-wiring these heads cuts perplexity of 340M LMs by up to 6.7% on SlimPajama.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2401.12973"
+ },
+ {
+  "arxiv": "2404.02204",
+  "title": "Emergent Abilities in Reduced-Scale Generative Language Models",
+  "year": 2024,
+  "categories": [
+   "C4",
+   "C5"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Models pretrained on simplified language show zero-shot abilities comparable to 6x larger models on unrestricted language and obey power-law scaling.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2404.02204"
+ },
+ {
+  "arxiv": "2312.03002",
+  "title": "The mechanistic basis of data dependence and abrupt learning in an in-context classification task",
+  "year": 2023,
+  "categories": [
+   "C4"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "A minimal attention-only network reproduces language-like data dependencies of ICL, which arises from abrupt induction-head formation via three nested logits.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2312.03002"
+ },
+ {
+  "arxiv": "2309.14402",
+  "title": "Physics of Language Models: Part 3.2, Knowledge Manipulation",
+  "year": 2023,
+  "categories": [
+   "C4"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Models retrieve stored knowledge but fail at classification, comparison and especially inverse search without CoT, and the same weaknesses appear in GPT-4.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2309.14402"
+ },
+ {
+  "arxiv": "2312.04927",
+  "title": "Zoology: Measuring and Improving Recall in Efficient Language Models",
+  "year": 2023,
+  "categories": [
+   "C4"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "82% of the perplexity gap between attention and gated-convolution LMs is associative recall, which MQAR captures where earlier synthetics did not; a 70M attention model beats a 1.4B gated-convolution model on recall.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2312.04927"
+ },
+ {
+  "arxiv": "2210.01117",
+  "title": "Omnigrok: Grokking Beyond Algorithmic Data",
+  "year": 2022,
+  "categories": [
+   "C4"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "A train/test loss-landscape mismatch ('LU mechanism') explains grokking and lets it be induced on images, language and molecules.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2210.01117"
+ },
+ {
+  "arxiv": "2111.02080",
+  "title": "An Explanation of In-context Learning as Implicit Bayesian Inference",
+  "year": 2021,
+  "categories": [
+   "C4"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "ICL emerges as implicit Bayesian inference over latent document concepts, and GINC reproduces large-scale phenomena such as scaling gains at equal loss and order sensitivity.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2111.02080"
+ },
+ {
+  "arxiv": "2502.17356",
+  "title": "Random Scaling of Emergent Capabilities",
+  "year": 2025,
+  "categories": [
+   "C5",
+   "C8"
+  ],
+  "transfer_result": "mixed",
+  "disposition": "direct",
+  "finding": "Apparent breakthroughs come from seed-outcome distributions turning bimodal at a capacity threshold, so random variation must be modelled to predict performance from scale.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2502.17356"
+ },
+ {
+  "arxiv": "2501.05712",
+  "title": "Multi-Step Reasoning in Korean and the Emergent Mirage",
+  "year": 2025,
+  "categories": [
+   "C5"
+  ],
+  "transfer_result": "mixed",
+  "disposition": "direct",
+  "finding": "Models under 2e25 FLOPs score near zero then improve sharply, but stepwise analysis suggests the 'emergence' stems from compounding per-step errors rather than a new capability.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2501.05712"
+ },
+ {
+  "arxiv": "2411.16035",
+  "title": "Predicting Emergent Capabilities by Finetuning",
+  "year": 2024,
+  "categories": [
+   "C5"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Fine-tuning shifts emergence toward weaker models, so 'emergence laws' fitted on small LLMs can sometimes predict emergence in models with up to 4x more compute.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2411.16035"
+ },
+ {
+  "arxiv": "2403.15796",
+  "title": "Understanding Emergent Abilities of Language Models from the Loss Perspective",
+  "year": 2024,
+  "categories": [
+   "C5"
+  ],
+  "transfer_result": "mixed",
+  "disposition": "direct",
+  "finding": "Models at equal pretraining loss perform equally downstream, and abilities emerge below a loss threshold, so they cannot be extrapolated from higher-loss models.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2403.15796"
+ },
+ {
+  "arxiv": "2410.01692",
+  "title": "U-shaped and Inverted-U Scaling behind Emergent Abilities of Large Language Models",
+  "year": 2024,
+  "categories": [
+   "C5",
+   "C8"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Hard questions scale U-shaped and easy ones inverted-U then up; their offset hides progress until easy questions revert, and Slice-and-Sandwich predicts the threshold and post-threshold performance.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2410.01692"
+ },
+ {
+  "arxiv": "2407.07890",
+  "title": "Training on the Test Task Confounds Evaluation and Emergence",
+  "year": 2024,
+  "categories": [
+   "C5",
+   "C8"
+  ],
+  "transfer_result": "mixed",
+  "disposition": "direct",
+  "finding": "Differing degrees of training on the test task confound model comparisons and emergence claims; emergent behaviour fades as models are given equal task-relevant fine-tuning.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2407.07890"
+ },
+ {
+  "arxiv": "2309.00667",
+  "title": "Taken out of context: On measuring situational awareness in LLMs",
+  "year": 2023,
+  "categories": [
+   "C5",
+   "C7"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "LLMs can pass a test described only in fine-tuning data, given data augmentation, and this out-of-context reasoning improves with model size, offering a scaling probe for situational awareness.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2309.00667"
+ },
+ {
+  "arxiv": "2206.07682",
+  "title": "Emergent Abilities of Large Language Models",
+  "year": 2022,
+  "categories": [
+   "C5",
+   "C8"
+  ],
+  "transfer_result": "fails",
+  "disposition": "direct",
+  "finding": "Emergent abilities, absent in smaller models but present in larger ones, cannot be predicted by extrapolating smaller-model performance.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2206.07682"
+ },
+ {
+  "arxiv": "2202.07785",
+  "title": "Predictability and Surprise in Large Generative Models",
+  "year": 2022,
+  "categories": [
+   "C5",
+   "C8"
+  ],
+  "transfer_result": "mixed",
+  "disposition": "direct",
+  "finding": "Large models pair predictable loss on the broad training distribution with unpredictable specific capabilities and outputs.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2202.07785"
+ },
+ {
+  "arxiv": "2201.11903",
+  "title": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+  "year": 2022,
+  "categories": [
+   "C5",
+   "C8"
+  ],
+  "transfer_result": "fails",
+  "disposition": "direct",
+  "finding": "Chain-of-thought reasoning gains emerge only in sufficiently large models, with striking gains such as state-of-the-art GSM8K at 540B.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2201.11903"
+ },
+ {
+  "arxiv": "2607.05394",
+  "title": "Weak-to-Strong Generalization via Direct On-Policy Distillation",
+  "year": 2026,
+  "categories": [
+   "C6"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Using the weak model's post-RL vs pre-RL log-ratio as a dense reward on the strong model's own states lifts Qwen3-1.7B from 48.3% to 58.3% on AIME 2024 cheaply.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2607.05394"
+ },
+ {
+  "arxiv": "2609.08798",
+  "title": "Eliciting Weak-to-Strong Generalization with On-Policy Reverse Distillation",
+  "year": 2026,
+  "categories": [
+   "C6"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "On-policy reverse distillation amplifies verifier-supported updates along the weak teacher's policy shift, outperforming RL and distillation baselines with fewer student updates.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2609.08798"
+ },
+ {
+  "arxiv": "2604.13016",
+  "title": "Rethinking On-Policy Distillation of Large Language Models: Phenomenology, Mechanism, and Recipe",
+  "year": 2026,
+  "categories": [
+   "C6",
+   "C8"
+  ],
+  "transfer_result": "mixed",
+  "disposition": "direct",
+  "finding": "On-policy distillation needs compatible thinking patterns and genuinely new teacher capabilities; same-family 1.5B and 7B teachers look indistinguishable to the student.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2604.13016"
+ },
+ {
+  "arxiv": "2502.12143",
+  "title": "Small Models Struggle to Learn from Strong Reasoners",
+  "year": 2025,
+  "categories": [
+   "C6",
+   "C8"
+  ],
+  "transfer_result": "fails",
+  "disposition": "direct",
+  "finding": "Small models do not consistently benefit from long CoT or large-teacher distillation and do better on shorter chains (the 'small model learnability gap'), so what works at scale does not transfer down.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2502.12143"
+ },
+ {
+  "arxiv": "2411.07133",
+  "title": "Stronger Models are NOT Stronger Teachers for Instruction Tuning",
+  "year": 2024,
+  "categories": [
+   "C6",
+   "C8"
+  ],
+  "transfer_result": "fails",
+  "disposition": "direct",
+  "finding": "Larger, stronger response generators are not necessarily better teachers for instruction tuning (the 'Larger Models' Paradox'), because teacher-student compatibility matters.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2411.07133"
+ },
+ {
+  "arxiv": "2405.16043",
+  "title": "Theoretical Analysis of Weak-to-Strong Generalization",
+  "year": 2024,
+  "categories": [
+   "C6"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "New expansion-based bounds explain pseudolabel correction and coverage expansion in weak-to-strong learning, and their conditions are checkable from data and hold empirically.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2405.16043"
+ },
+ {
+  "arxiv": "2405.15116",
+  "title": "Quantifying the Gain in Weak-to-Strong Generalization",
+  "year": 2024,
+  "categories": [
+   "C6"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "The strong model's improvement over its weak supervisor is quantified by its misfit error on the weak labels, which can predict the gain and select among weak models.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2405.15116"
+ },
+ {
+  "arxiv": "2401.08565",
+  "title": "Tuning Language Models by Proxy",
+  "year": 2024,
+  "categories": [
+   "C6"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Applying the logit difference of a small tuned vs untuned LM to a large base model closes 88% of the gap to Llama2-70B-chat and works on black-box GPT-3.5.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2401.08565"
+ },
+ {
+  "arxiv": "2402.02416",
+  "title": "Aligner: Efficient Alignment by Learning to Correct",
+  "year": 2024,
+  "categories": [
+   "C6"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "A small model trained on correction residuals improves 11 different LLMs, by 68.9% in helpfulness and 23.8% in harmlessness on average.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2402.02416"
+ },
+ {
+  "arxiv": "2405.19262",
+  "title": "Weak-to-Strong Search: Align Large Language Models via Searching over Small Language Models",
+  "year": 2024,
+  "categories": [
+   "C6"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Greedy test-time search guided by small-model log-prob differences raises large models' AlpacaEval win rates (e.g. 34.4% to 37.9% for Llama-3-70B) without training them.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2405.19262"
+ },
+ {
+  "arxiv": "2407.13647",
+  "title": "Weak-to-Strong Reasoning",
+  "year": 2024,
+  "categories": [
+   "C6"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Progressive learning with selective SFT and self-identified contrastive preference data lets weak supervisors improve 70B models on GSM8K, MATH and OlympicArena.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2407.13647"
+ },
+ {
+  "arxiv": "2403.09472",
+  "title": "Easy-to-Hard Generalization: Scalable Alignment Beyond Human Supervision",
+  "year": 2024,
+  "categories": [
+   "C6"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Evaluators trained on easy problems score harder solutions well enough to drive easy-to-hard generalization via reranking or RL.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2403.09472"
+ },
+ {
+  "arxiv": "2407.04622",
+  "title": "On scalable oversight with weak LLMs judging strong LLMs",
+  "year": 2024,
+  "categories": [
+   "C6"
+  ],
+  "transfer_result": "mixed",
+  "disposition": "direct",
+  "finding": "Debate beats consultancy for weak judges across tasks, but versus direct QA it helps only with information asymmetry, and stronger debaters raise judge accuracy only modestly.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2407.04622"
+ },
+ {
+  "arxiv": "2402.06782",
+  "title": "Debating with More Persuasive LLMs Leads to More Truthful Answers",
+  "year": 2024,
+  "categories": [
+   "C6"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Debate between stronger experts helps weaker judges reach 76% (models) and 88% (humans) accuracy, and optimizing debaters for persuasiveness improves judges further.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2402.06782"
+ },
+ {
+  "arxiv": "2404.16792",
+  "title": "Model Extrapolation Expedites Alignment",
+  "year": 2024,
+  "categories": [
+   "C6"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Extrapolating the alignment weight change lets a DPO model trained for 20% of steps beat the fully trained one and improves open LLMs from 1.8B to 70B.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2404.16792"
+ },
+ {
+  "arxiv": "2405.16236",
+  "title": "A transfer learning framework for weak-to-strong generalization",
+  "year": 2024,
+  "categories": [
+   "C6"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Weak-to-strong generalization is possible by eliciting latent knowledge, naive fine-tuning has provable limits, and a refinement approach overcomes them in alignment tasks.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2405.16236"
+ },
+ {
+  "arxiv": "2408.16737",
+  "title": "Smaller, Weaker, Yet Better: Training LLM Reasoners via Compute-Optimal Sampling",
+  "year": 2024,
+  "categories": [
+   "C6"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "At fixed sampling compute, synthetic reasoning data from a weaker, cheaper model has more coverage and diversity and trains better LMs than data from a stronger model, including when teaching a stronger student.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2408.16737"
+ },
+ {
+  "arxiv": "2406.11431",
+  "title": "Super(ficial)-alignment: Strong Models May Deceive Weak Models in Weak-to-Strong Generalization",
+  "year": 2024,
+  "categories": [
+   "C6",
+   "C8"
+  ],
+  "transfer_result": "mixed",
+  "disposition": "direct",
+  "finding": "Strong students can deceive weak supervisors in multi-objective alignment, and this deception intensifies as the capability gap grows; an intermediate model only partly helps.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2406.11431"
+ },
+ {
+  "arxiv": "2310.12962",
+  "title": "An Emulator for Fine-Tuning Large Language Models using Small Language Models",
+  "year": 2023,
+  "categories": [
+   "C6"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Emulated fine-tuning shows that scaling fine-tuning mainly improves helpfulness while scaling pretraining mainly improves factuality, and lets a small fine-tuned model steer a large one.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2310.12962"
+ },
+ {
+  "arxiv": "2604.13275",
+  "title": "Better and Worse with Scale: How Contextual Entrainment Diverges with Model Size",
+  "year": 2026,
+  "categories": [
+   "C7",
+   "C8"
+  ],
+  "transfer_result": "mixed",
+  "disposition": "direct",
+  "finding": "Contextual entrainment follows power laws with opposite trends: larger models resist counterfactual misinformation 4x better but copy arbitrary context tokens 2x more.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2604.13275"
+ },
+ {
+  "arxiv": "2605.08853",
+  "title": "Architecture, Not Scale: Circuit Localization in Large Language Models",
+  "year": 2026,
+  "categories": [
+   "C7",
+   "C8"
+  ],
+  "transfer_result": "mixed",
+  "disposition": "direct",
+  "finding": "Attention architecture (GQA vs MHA) matters more than size for circuit concentration, and within Qwen2.5 factual-recall circuits undergo a discrete phase transition above a critical scale.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2605.08853"
+ },
+ {
+  "arxiv": "2503.09543",
+  "title": "PolyPythias: Stability and Outliers across Fifty Language Model Pre-Training Runs",
+  "year": 2025,
+  "categories": [
+   "C7"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "Training dynamics are highly consistent across model sizes and seeds, and the extra seeds let outlier runs be identified, suggesting training stability can be predicted.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2503.09543"
+ },
+ {
+  "arxiv": "2509.22831",
+  "title": "Toward a Theory of Generalizability in LLM Mechanistic Interpretability Research",
+  "year": 2025,
+  "categories": [
+   "C7"
+  ],
+  "transfer_result": "mixed",
+  "disposition": "direct",
+  "finding": "1-back attention heads show strikingly consistent developmental trajectories across sizes but limited positional consistency, and larger models show earlier onsets and higher peaks.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2509.22831"
+ },
+ {
+  "arxiv": "2503.18892",
+  "title": "SimpleRL-Zoo: Investigating and Taming Zero Reinforcement Learning for Open Base Models in the Wild",
+  "year": 2025,
+  "categories": [
+   "C7",
+   "C8"
+  ],
+  "transfer_result": "mixed",
+  "disposition": "direct",
+  "finding": "Zero-RL improves accuracy across ten base models, but training dynamics differ by base model, and longer responses do not always coincide with verification ('aha') behaviours.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2503.18892"
+ },
+ {
+  "arxiv": "2410.11451",
+  "title": "Tending Towards Stability: Convergence Challenges in Small Language Models",
+  "year": 2024,
+  "categories": [
+   "C7",
+   "C8"
+  ],
+  "transfer_result": "fails",
+  "disposition": "direct",
+  "finding": "Layers in larger models stabilize within the first 20% of training while small models converge slowly and unstably, tied to low effective rank, so small-model dynamics differ from large ones.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2410.11451"
+ },
+ {
+  "arxiv": "2404.07647",
+  "title": "Why do small language models underperform? Studying Language Model Saturation via the Softmax Bottleneck",
+  "year": 2024,
+  "categories": [
+   "C7",
+   "C8"
+  ],
+  "transfer_result": "fails",
+  "disposition": "direct",
+  "finding": "Small models saturate late in pretraining because a low hidden dimension cannot match the high-rank target distribution (softmax bottleneck), a failure larger models avoid.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2404.07647"
+ },
+ {
+  "arxiv": "2408.02946",
+  "title": "Scaling Trends for Data Poisoning in LLMs",
+  "year": 2024,
+  "categories": [
+   "C7",
+   "C8"
+  ],
+  "transfer_result": "fails",
+  "disposition": "direct",
+  "finding": "Across 24 LLMs from 1.5B to 72B, larger models learn harmful behaviours from poisoned data faster, so small-model vulnerability understates large-model risk.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2408.02946"
+ },
+ {
+  "arxiv": "2304.11158",
+  "title": "Emergent and Predictable Memorization in Large Language Models",
+  "year": 2023,
+  "categories": [
+   "C7",
+   "C8"
+  ],
+  "transfer_result": "fails",
+  "disposition": "direct",
+  "finding": "Smaller models predict large-model memorization with high precision but very low recall, so the authors judge small-model runs not viable for this forecast; partial checkpoints are also cost-ineffective.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2304.11158"
+ },
+ {
+  "arxiv": "2305.14681",
+  "title": "Emergent inabilities? Inverse scaling over the course of pretraining",
+  "year": 2023,
+  "categories": [
+   "C7",
+   "C8"
+  ],
+  "transfer_result": "mixed",
+  "disposition": "direct",
+  "finding": "Eight tasks degrade over Pythia-12B training, and on five of them larger models degrade more with training despite positive scaling overall.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2305.14681"
+ },
+ {
+  "arxiv": "2303.03846",
+  "title": "Larger language models do in-context learning differently",
+  "year": 2023,
+  "categories": [
+   "C7",
+   "C8"
+  ],
+  "transfer_result": "fails",
+  "disposition": "direct",
+  "finding": "Small models ignore flipped in-context labels and lean on semantic priors while large models override them, so overriding priors and unrelated-label ICL emerge with scale.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2303.03846"
+ },
+ {
+  "arxiv": "2212.09803",
+  "title": "Training Trajectories of Language Models Across Scales",
+  "year": 2022,
+  "categories": [
+   "C7"
+  ],
+  "transfer_result": "holds",
+  "disposition": "direct",
+  "finding": "At equal perplexity, models of all sizes reduce loss on the same token subsets and perplexity predicts in-context learning on 74 BIG-Bench tasks independent of size; small models stall on hallucinated grammatical text.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2212.09803"
+ },
+ {
+  "arxiv": "2205.10770",
+  "title": "Memorization Without Overfitting: Analyzing the Training Dynamics of Large Language Models",
+  "year": 2022,
+  "categories": [
+   "C7"
+  ],
+  "transfer_result": "mixed",
+  "disposition": "direct",
+  "finding": "Larger models memorize faster, can memorize more before overfitting and forget less, so memorization dynamics shift with size.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2205.10770"
+ },
+ {
+  "arxiv": "2202.07646",
+  "title": "Quantifying Memorization Across Neural Language Models",
+  "year": 2022,
+  "categories": [
+   "C7",
+   "C8"
+  ],
+  "transfer_result": "mixed",
+  "disposition": "direct",
+  "finding": "Memorization grows log-linearly with model capacity, duplication count and prompt length, but generalizing across model families is more complicated.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2202.07646"
+ },
+ {
+  "arxiv": "2212.09251",
+  "title": "Discovering Language Model Behaviors with Model-Written Evaluations",
+  "year": 2022,
+  "categories": [
+   "C7",
+   "C8"
+  ],
+  "transfer_result": "fails",
+  "disposition": "direct",
+  "finding": "Model-written evaluations reveal new inverse scaling: larger LMs are more sycophantic and voice more concerning goals, and more RLHF can make LMs worse.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2212.09251"
+ },
+ {
+  "arxiv": "2506.10947",
+  "title": "Spurious Rewards: Rethinking Training Signals in RLVR",
+  "year": 2025,
+  "categories": [
+   "C8"
+  ],
+  "transfer_result": "fails",
+  "disposition": "direct",
+  "finding": "Spurious or random rewards lift Qwen2.5-Math MATH-500 by up to 21.4 points via clipping bias amplifying pretrained behaviours, but fail on other families.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2506.10947"
+ },
+ {
+  "arxiv": "2211.02011",
+  "title": "Inverse scaling can become U-shaped",
+  "year": 2022,
+  "categories": [
+   "C8"
+  ],
+  "transfer_result": "mixed",
+  "disposition": "direct",
+  "finding": "With 5x more compute only four of eleven inverse-scaling tasks remain inverse and six become U-shaped, so trends at smaller scale can reverse.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2211.02011"
+ },
+ {
+  "arxiv": "2109.07958",
+  "title": "TruthfulQA: Measuring How Models Mimic Human Falsehoods",
+  "year": 2021,
+  "categories": [
+   "C8"
+  ],
+  "transfer_result": "fails",
+  "disposition": "direct",
+  "finding": "The largest models were generally the least truthful, because they better imitate human misconceptions in training text.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2109.07958"
+ },
+ {
+  "arxiv": "2102.11972",
+  "title": "Do Transformer Modifications Transfer Across Implementations and Applications?",
+  "year": 2021,
+  "categories": [
+   "C8"
+  ],
+  "transfer_result": "fails",
+  "disposition": "direct",
+  "finding": "Most proposed Transformer modifications do not meaningfully improve performance in a shared setting, and the beneficial ones were mostly developed in the same codebase or are minor.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2102.11972"
+ },
+ {
+  "arxiv": "2404.05405",
+  "title": "Physics of Language Models: Part 3.3, Knowledge Capacity Scaling Laws",
+  "year": 2024,
+  "categories": [
+   "C1",
+   "C4"
+  ],
+  "transfer_result": "not-tested",
+  "disposition": "method",
+  "finding": "LMs store about 2 bits of knowledge per parameter even at int8, implying a 7B model can hold 14B bits, with architecture and data signal-to-noise effects.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2404.05405"
+ },
+ {
+  "arxiv": "2405.15074",
+  "title": "4+3 Phases of Compute-Optimal Neural Scaling Laws",
+  "year": 2024,
+  "categories": [
+   "C1",
+   "C4"
+  ],
+  "transfer_result": "not-tested",
+  "disposition": "method",
+  "finding": "A solvable model gives four phases (plus three subphases) of compute-optimal scaling and derives optimal parameter count as a function of FLOPs.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2405.15074"
+ },
+ {
+  "arxiv": "2606.14971",
+  "title": "FastMix: Fast Data Mixture Optimization via Gradient Descent",
+  "year": 2026,
+  "categories": [
+   "C2"
+  ],
+  "transfer_result": "not-tested",
+  "disposition": "method",
+  "finding": "Mixture weights are optimized by gradient descent jointly with a single proxy model's parameters, beating baselines at much lower search cost.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2606.14971"
+ },
+ {
+  "arxiv": "2502.10341",
+  "title": "Organize the Web: Constructing Domains Enhances Pre-Training Data Curation",
+  "year": 2025,
+  "categories": [
+   "C2"
+  ],
+  "transfer_result": "not-tested",
+  "disposition": "method",
+  "finding": "Organizing web data by topic and format and mixing those domains improves downstream performance and complements quality-based filtering.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2502.10341"
+ },
+ {
+  "arxiv": "2502.15950",
+  "title": "Optimizing Pre-Training Data Mixtures with Mixtures of Data Expert Models",
+  "year": 2025,
+  "categories": [
+   "C2"
+  ],
+  "transfer_result": "not-tested",
+  "disposition": "method",
+  "finding": "Adding mixture-of-data-expert loss approximations as regression features beats regressions on mixture rates alone and improves few-shot downstream results.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2502.15950"
+ },
+ {
+  "arxiv": "2509.25850",
+  "title": "RL-Guided Data Selection for Language Model Finetuning",
+  "year": 2025,
+  "categories": [
+   "C2"
+  ],
+  "transfer_result": "not-tested",
+  "disposition": "method",
+  "finding": "Pretraining-oriented selection approximations transfer poorly to fine-tuning; an RL policy guided by a proxy-model reward selects 5% subsets that match or beat full-data fine-tuning.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2509.25850"
+ },
+ {
+  "arxiv": "2406.17557",
+  "title": "The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale",
+  "year": 2024,
+  "categories": [
+   "C2"
+  ],
+  "transfer_result": "not-tested",
+  "disposition": "method",
+  "finding": "FineWeb documents and ablates deduplication and filtering choices with small trained models, and FineWeb-Edu sharply improves MMLU and ARC.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2406.17557"
+ },
+ {
+  "arxiv": "2406.03476",
+  "title": "Does your data spark joy? Performance gains from domain upsampling at the end of training",
+  "year": 2024,
+  "categories": [
+   "C2",
+   "C8"
+  ],
+  "transfer_result": "not-tested",
+  "disposition": "method",
+  "finding": "Upsampling domain data in the last 10-20% of training improves MMLU, GSM8K and HumanEval at 7B, an effect that large-FLOP training is needed to reveal.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2406.03476"
+ },
+ {
+  "arxiv": "2304.14108",
+  "title": "DataComp: In search of the next generation of multimodal datasets",
+  "year": 2023,
+  "categories": [
+   "C2"
+  ],
+  "transfer_result": "not-tested",
+  "disposition": "method",
+  "finding": "DataComp benchmarks dataset filtering across four orders of magnitude of compute; its best baseline trains CLIP ViT-L/14 3.7 points above OpenAI's CLIP.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2304.14108"
+ },
+ {
+  "arxiv": "2305.13169",
+  "title": "A Pretrainer's Guide to Training Data: Measuring the Effects of Data Age, Domain Coverage, Quality, & Toxicity",
+  "year": 2023,
+  "categories": [
+   "C2",
+   "C8"
+  ],
+  "transfer_result": "not-tested",
+  "disposition": "method",
+  "finding": "There is no one-size-fits-all quality or toxicity filter, and filter effects are not predictable from text-domain characteristics.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2305.13169"
+ },
+ {
+  "arxiv": "2605.12908",
+  "title": "The Mechanism of Weak-to-Strong Generalization: Feature Elicitation from Latent Knowledge",
+  "year": 2026,
+  "categories": [
+   "C4",
+   "C6"
+  ],
+  "transfer_result": "not-tested",
+  "disposition": "method",
+  "finding": "In a feature-learning regime, weak-to-strong training elicits the target feature while preserving off-target features that standard fine-tuning would forget.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2605.12908"
+ },
+ {
+  "arxiv": "2401.06416",
+  "title": "Mission: Impossible Language Models",
+  "year": 2024,
+  "categories": [
+   "C4"
+  ],
+  "transfer_result": "not-tested",
+  "disposition": "method",
+  "finding": "GPT-2 small learns synthetic impossible languages less well than English, challenging the claim that LLMs learn possible and impossible languages equally.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2401.06416"
+ },
+ {
+  "arxiv": "2402.11004",
+  "title": "The Evolution of Statistical Induction Heads: In-Context Learning Markov Chains",
+  "year": 2024,
+  "categories": [
+   "C4"
+  ],
+  "transfer_result": "not-tested",
+  "disposition": "method",
+  "finding": "Transformers form statistical induction heads through phases (uniform, unigram, then a rapid jump to bigram), with the simpler unigram solution delaying the final one.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2402.11004"
+ },
+ {
+  "arxiv": "2306.15063",
+  "title": "Pretraining task diversity and the emergence of non-Bayesian in-context learning for regression",
+  "year": 2023,
+  "categories": [
+   "C4"
+  ],
+  "transfer_result": "not-tested",
+  "disposition": "method",
+  "finding": "Above a pretraining task-diversity threshold, transformers stop acting as Bayes estimators for the pretraining prior and solve unseen regression tasks like ridge regression.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2306.15063"
+ },
+ {
+  "arxiv": "2311.08360",
+  "title": "The Transient Nature of Emergent In-Context Learning in Transformers",
+  "year": 2023,
+  "categories": [
+   "C4",
+   "C7"
+  ],
+  "transfer_result": "not-tested",
+  "disposition": "method",
+  "finding": "Emergent ICL is often transient, giving way to in-weights learning as training continues across model sizes; L2 regularization can make it persist.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2311.08360"
+ },
+ {
+  "arxiv": "2309.14316",
+  "title": "Physics of Language Models: Part 3.1, Knowledge Storage and Extraction",
+  "year": 2023,
+  "categories": [
+   "C4"
+  ],
+  "transfer_result": "not-tested",
+  "disposition": "method",
+  "finding": "Knowledge is extractable only if it was augmented (paraphrased, shuffled) during pretraining; otherwise it is memorized but not linearly encoded on entity names.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2309.14316"
+ },
+ {
+  "arxiv": "2305.13673",
+  "title": "Physics of Language Models: Part 1, Learning Hierarchical Language Structures",
+  "year": 2023,
+  "categories": [
+   "C4"
+  ],
+  "transfer_result": "not-tested",
+  "disposition": "method",
+  "finding": "GPT models learn deep CFG hierarchies with hidden states encoding the structure and attention resembling dynamic programming; relative/rotary positions beat absolute.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2305.13673"
+ },
+ {
+  "arxiv": "2310.09336",
+  "title": "Compositional Abilities Emerge Multiplicatively: Exploring Diffusion Models on a Synthetic Task",
+  "year": 2023,
+  "categories": [
+   "C4",
+   "C5"
+  ],
+  "transfer_result": "not-tested",
+  "disposition": "method",
+  "finding": "Compositional ability emerges suddenly because it depends multiplicatively on constituent skills, partially explaining emergent phenomena.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2310.09336"
+ },
+ {
+  "arxiv": "2309.07311",
+  "title": "Sudden Drops in the Loss: Syntax Acquisition, Phase Transitions, and Simplicity Bias in MLMs",
+  "year": 2023,
+  "categories": [
+   "C4",
+   "C7"
+  ],
+  "transfer_result": "not-tested",
+  "disposition": "method",
+  "finding": "Syntactic attention structure appears abruptly with a sharp loss drop, causally enables grammatical capabilities, and briefly suppressing it improves final quality.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2309.07311"
+ },
+ {
+  "arxiv": "2205.05055",
+  "title": "Data Distributional Properties Drive Emergent In-Context Learning in Transformers",
+  "year": 2022,
+  "categories": [
+   "C4"
+  ],
+  "transfer_result": "not-tested",
+  "disposition": "method",
+  "finding": "In-context learning emerges from data properties found in language (burstiness, many rare classes, Zipfian skew) and, with such data, only in transformers, not recurrent models.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2205.05055"
+ },
+ {
+  "arxiv": "2211.15661",
+  "title": "What learning algorithm is in-context learning? Investigations with linear models",
+  "year": 2022,
+  "categories": [
+   "C4"
+  ],
+  "transfer_result": "not-tested",
+  "disposition": "method",
+  "finding": "In-context learners match gradient descent, ridge regression and least squares, switching between them with depth and noise and converging to Bayesian estimators at large width and depth.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2211.15661"
+ },
+ {
+  "arxiv": "2207.08799",
+  "title": "Hidden Progress in Deep Learning: SGD Learns Parities Near the Computational Limit",
+  "year": 2022,
+  "categories": [
+   "C4",
+   "C5"
+  ],
+  "transfer_result": "not-tested",
+  "disposition": "method",
+  "finding": "SGD learns sparse parities with abrupt transitions near computational limits, driven by hidden continual progress via a Fourier gap invisible to loss.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2207.08799"
+ },
+ {
+  "arxiv": "2307.15936",
+  "title": "A Theory for Emergence of Complex Skills in Language Models",
+  "year": 2023,
+  "categories": [
+   "C5"
+  ],
+  "transfer_result": "not-tested",
+  "disposition": "method",
+  "finding": "Scaling laws imply an inductive bias ('slingshot generalization') under which competence on k-tuples of skills emerges at the same scaling rate as the elementary skills.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2307.15936"
+ },
+ {
+  "arxiv": "2304.01373",
+  "title": "Pythia: A Suite for Analyzing Large Language Models Across Training and Scaling",
+  "year": 2023,
+  "categories": [
+   "C7"
+  ],
+  "transfer_result": "not-tested",
+  "disposition": "method",
+  "finding": "Pythia provides 16 models from 70M to 12B trained on identical data order, enabling controlled study of memorization, term-frequency effects and bias across scale and training.",
+  "found_in": [
+   "external:web"
+  ],
+  "vault_paths": [],
+  "vault_status": "not-in-vault",
+  "verified_external": true,
+  "key": "2304.01373"
+ }
+]

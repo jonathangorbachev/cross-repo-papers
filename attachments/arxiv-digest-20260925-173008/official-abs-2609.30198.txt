@@ -1,0 +1,26 @@
+extracted identity fields; full downloaded abstract deliberately not reproduced
+{
+ "citation_arxiv_id": "2609.30198",
+ "citation_authors": [
+  "Robertson, Andreas E.",
+  "Lenau, Ashley T.",
+  "Shimanek, John D.",
+  "Jasperson, Benjamin A.",
+  "Oommen, Vivek",
+  "Damm, David L.",
+  "Garikipati, Krishna",
+  "Dingreville, Remi"
+ ],
+ "citation_date": "2026/09/24",
+ "citation_title": "Beyond Compression: Training Latent Representations for Stable Long-Horizon Rollout in Neural Surrogate Solvers",
+ "doi_displayed": null,
+ "latest_version": "v1",
+ "submitted": "24 Sep 2026",
+ "this_version": null,
+ "versions_on_page": [
+  "v1"
+ ],
+ "withdrawal_text": null,
+ "withdrawn": false,
+ "year": "2026"
+}

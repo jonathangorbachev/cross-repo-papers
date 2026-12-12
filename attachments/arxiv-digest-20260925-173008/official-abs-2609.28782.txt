@@ -1,0 +1,22 @@
+extracted identity fields; full downloaded abstract deliberately not reproduced
+{
+ "citation_arxiv_id": "2609.28782",
+ "citation_authors": [
+  "Gameel, Kareem M.",
+  "Neporozhnii, Ihor",
+  "Hoogland, Sjoerd",
+  "Voznyy, Oleksandr"
+ ],
+ "citation_date": "2026/09/23",
+ "citation_title": "The Mechanics of Delta Learning: Target Design for Generalizable Scientific Machine Learning",
+ "doi_displayed": null,
+ "latest_version": "v1",
+ "submitted": "23 Sep 2026",
+ "this_version": null,
+ "versions_on_page": [
+  "v1"
+ ],
+ "withdrawal_text": null,
+ "withdrawn": false,
+ "year": "2026"
+}

@@ -1,0 +1,18 @@
+{
+  "review": "query-scoped reading-map editorial review",
+  "delegation_id": "deleg_3b21cc03",
+  "verdict": "PASS",
+  "material_corrections": [],
+  "reviewed_scope": ["FROZEN_QUESTION.md", "RELEVANCE_DRAFT.md", "current replication CONTRACT.md and REQUEST_DIAGNOSTICS.txt", "ten Read-now primary abstracts", "three official withdrawal notices", "selected FROST v1 full-text passages"],
+  "accepted_boundaries": [
+    "Reading triage fits the current Qwen2.5-0.5B/Tulu PDF reconstruction and three-model diagnostic contrast.",
+    "FROST remains a changed model/data/gradient-block comparison, not a directly matching replication or automatic ninth method.",
+    "Continuation, decodability, causal use, spectral importance and actual task outcomes remain distinct.",
+    "Roughness and MPC connections are cross-domain analogies, not established SFT data-value methods.",
+    "Administrative withdrawals are ineligible supporting evidence, not mathematical refutations.",
+    "The existing September24 companion remains outside the new digest denominator."
+  ],
+  "not_established": ["full-paper validity or proof audit", "independent tier-count verification", "fresh network status check by reviewer", "experiment launch authority"],
+  "writes_or_execution_by_reviewer": "none reported",
+  "parent_use": "Accepted as a bounded source-only editorial review; publication and machine-readable coverage/link/hash checks remain separate requirements."
+}

@@ -1,0 +1,20 @@
+extracted identity fields; full downloaded abstract deliberately not reproduced
+{
+ "citation_arxiv_id": "2609.28682",
+ "citation_authors": [
+  "Liu, Zehao",
+  "Honavar, Vasant G."
+ ],
+ "citation_date": "2026/09/23",
+ "citation_title": "Thinking Leakage: A Causal Audit of NoThink Post-Training in Hybrid Reasoning Models",
+ "doi_displayed": null,
+ "latest_version": "v1",
+ "submitted": "23 Sep 2026",
+ "this_version": null,
+ "versions_on_page": [
+  "v1"
+ ],
+ "withdrawal_text": null,
+ "withdrawn": false,
+ "year": "2026"
+}

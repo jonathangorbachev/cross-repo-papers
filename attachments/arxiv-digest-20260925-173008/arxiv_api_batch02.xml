@@ -1,0 +1,520 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/9H8UGfMVa7jtF5efcnAedJdVH2s</id>
+  <title>arXiv Query: search_query=&amp;id_list=2609.29350,2609.29252,2609.29555,2609.28865,2609.29505,2609.28561,2609.29437,2609.27735,2609.21102,2609.29735,2609.28798,2609.29875,2609.29045,2603.27188,2609.28575,2609.29268,2609.29812,2609.29137,2609.28726,2609.29756&amp;start=0&amp;max_results=20</title>
+  <updated>2026-09-26T00:59:09Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=&amp;start=0&amp;max_results=20&amp;id_list=2609.29350,2609.29252,2609.29555,2609.28865,2609.29505,2609.28561,2609.29437,2609.27735,2609.21102,2609.29735,2609.28798,2609.29875,2609.29045,2603.27188,2609.28575,2609.29268,2609.29812,2609.29137,2609.28726,2609.29756" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>20</opensearch:itemsPerPage>
+  <opensearch:totalResults>20</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2609.29252v1</id>
+    <title>IronViT: Toward Efficient Generalist Visual Representation Learning</title>
+    <updated>2026-09-24T08:56:23Z</updated>
+    <link href="https://arxiv.org/abs/2609.29252v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.29252v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A generalist vision encoder must capture semantic, spatial, language-aligned, and action-relevant cues within a unified representation, yet softmax attention underlying today's most capable visual backbones becomes prohibitively expensive at high resolution. A natural attempt to address both challenges is to distill multiple specialist teachers directly into an efficient architecture. We find that directly coupling these objectives degrades representation quality, as the student must simultaneously reconcile heterogeneous capabilities and adapt them to a different token-mixing architecture. We introduce IronViT, built on a simple principle: consolidate capabilities before constraining computation. IronViT first distills complementary specialists into a softmax attention capability bridge, then progressively transfers the consolidated representation to a hybrid softmax-linear attention encoder. A purpose-built data pipeline further curates the distillation corpus for higher information density and broader domain coverage. Across recognition, retrieval, dense prediction, multimodal understanding, and robotic learning, IronViT is competitive with leading specialist and generalist vision encoders. The softmax bridge achieves the strongest aggregate performance in multimodal understanding and robotic learning among the evaluated backbones, while the hybrid encoder retains broad transfer performance with an efficiency advantage that grows with input resolution. Together, these results show that consolidating capabilities before architectural conversion can yield a generalist visual encoder without inheriting the prohibitive high-resolution cost of conventional softmax attention.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-24T08:56:23Z</published>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Jiaxi Huang</name>
+    </author>
+    <author>
+      <name>Yueqi Hu</name>
+    </author>
+    <author>
+      <name>Xin Zhu</name>
+    </author>
+    <author>
+      <name>Xiaopeng Zhang</name>
+    </author>
+    <author>
+      <name>Huiting Qiao</name>
+    </author>
+    <author>
+      <name>Yanglin Zhang</name>
+    </author>
+    <author>
+      <name>Zefeng Ji</name>
+    </author>
+    <author>
+      <name>Rongxue Li</name>
+    </author>
+    <author>
+      <name>Yifei Xu</name>
+    </author>
+    <author>
+      <name>Huiying Yu</name>
+    </author>
+    <author>
+      <name>Wei Liu</name>
+    </author>
+    <author>
+      <name>Jiayin Zheng</name>
+    </author>
+    <author>
+      <name>Yinggan Xu</name>
+    </author>
+    <author>
+      <name>Peipeng Chen</name>
+    </author>
+    <author>
+      <name>Yin Zhang</name>
+    </author>
+    <author>
+      <name>Jian Yao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.27735v2</id>
+    <title>NS-ATTENTION: Newton-Schulz Transformations of Attention Outputs in Vision Transformers</title>
+    <updated>2026-09-24T16:36:06Z</updated>
+    <link href="https://arxiv.org/abs/2609.27735v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.27735v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Newton-Schulz (NS) iteration has recently been used in the Muon optimizer to transform update matrices during the training of large language models. Motivated by its spectral effect, we investigate applying NS directly to Transformer attention representations. We introduce Newton-Schulz Attention (NS-Attn.), a parameter-free transformation applied to the output of each attention head. Each head output is arranged as a feature-by-token matrix and normalized by its Frobenius norm. We then apply a finite NS polynomial step and restore the original norm. The objective is to reduce spectral concentration and increase effective rank before standard head merging and output projection. Across ViT and Swin on CIFAR-10 and CIFAR-100, NS-Attn. improves final-epoch accuracy in all 12 matched-seed comparisons, with mean gains of 0.25--0.83 percentage points. ViT ablations show higher mean accuracy with one iteration than with two. Spectral analysis further shows reduced leading-eigenvalue concentration and increased effective rank. These gains incur additional inference latency.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-23T11:48:22Z</published>
+    <arxiv:comment>5 pages, 2 figures. Submitted to IEEE ICASSP 2027. Code: https://github.com/039-B/NS-Attention</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Xiaohe Jiang</name>
+      <arxiv:affiliation>University of Exeter</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Guoqiang Zhang</name>
+      <arxiv:affiliation>University of Exeter</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Tianjin Huang</name>
+      <arxiv:affiliation>University of Exeter</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Ronghui Mu</name>
+      <arxiv:affiliation>University of Exeter</arxiv:affiliation>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.29505v1</id>
+    <title>Spectral-Guided Diffusion: Accelerating Inference via Static Spectral Layer Scheduling</title>
+    <updated>2026-08-24T17:43:01Z</updated>
+    <link href="https://arxiv.org/abs/2609.29505v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.29505v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Diffusion inference repeatedly evaluates the same large network. We ask whether pretrained weights alone can identify residual branches that need not be recomputed throughout the trajectory. Our \textbf{Spectral Concentration Ratio (SCR)} measures leading-versus-tail singular-value energy. Combined with Frobenius magnitude, it yields an offline sensitivity proxy and a deterministic lifetime for each scheduled unit. A frozen unit reuses its cached residual-branch update while the current residual stream and all external conditioning continue to propagate. The method needs no router, calibration prompts, or input-dependent search. At matched layer-step budgets, SCR/Frobenius preserves quality better than random, depth, norm, stable-rank, and Frobenius--stable-rank schedules on LLaDA-8B, DiT-XL/2, U-ViT-L, and SDXL. Broader LLaDA tests cover retrieval, reasoning, code, summarization, and open-ended generation; matched-horizon controls retain the ranking down to ten denoising steps. The complete captured-graph system reaches $2.8\times$--$3.0\times$ wall-clock speedup over eager inference. This is a systems-level number: on LLaDA, padded graph execution already gives $2.7\times$, while eliminating inactive branch work raises it to $3.0\times$. The perturbation analysis motivates pre-norm attention and MLP components under explicit local assumptions; results on AdaLN, U-shaped, convolutional, and cross-attention blocks are empirical transfer, not certified guarantees.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-08-24T17:43:01Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Ibne Farabi Shihab</name>
+    </author>
+    <author>
+      <name>Abu Sa-Adat Mohamed Moon-Im Al Ahsan</name>
+    </author>
+    <author>
+      <name>Anuj Sharma</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.29045v1</id>
+    <title>The Tokens Remember: When Tokenization Bypasses Knowledge Editing and Unlearning</title>
+    <updated>2026-09-24T05:24:30Z</updated>
+    <link href="https://arxiv.org/abs/2609.29045v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.29045v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Open-weight LLMs give downstream users control over the inference stack, but this flexibility can undermine post-release guarantees that sensitive knowledge has been modified or removed. Model editing and machine unlearning are used to modify or remove targeted knowledge without retraining models from scratch. However, existing security evaluations of these techniques face two critical limitations. First, they typically require access to either the original pre-edit/unlearning model or auxiliary classifiers to detect modifications or reconstruct pre-edit behavior. Second, they evaluate modifications under the canonical tokenization of an input, implicitly treating tokenization as a benign preprocessing step. We show that this assumption creates a security gap: the same input string can be represented by alternative valid tokenizations that induce different computational trajectories, allowing an adversary to bypass localized modifications and recover information intended to be suppressed.
+  We introduce Toketive, a simple yet powerful reference-free attack that exploits the tokenization-based side channel to (i) detect modified knowledge and (ii) reconstruct the corresponding pre-edit response. It operates solely on the released model and requires neither the pre-edit model, training data, shadow models, nor auxiliary classifiers. Across five LLMs, six datasets, and six editing and unlearning techniques, we find that 38.6% of alternative tokenizations bypass the modification and recover the pre-edit response. Toketive detects modified facts with an F1 score of 84.2%, a 26.2% relative gain over the strongest baseline, and reconstructs pre-edit responses with 74.5% top-5 accuracy, 21.7% higher than the best baseline. Our results show that localized modifications should not be treated as robust knowledge-control boundaries without adversarial evaluation over alternative representations.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-24T05:24:30Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Manit Baser</name>
+    </author>
+    <author>
+      <name>Aditya Nawal</name>
+    </author>
+    <author>
+      <name>Dinil Mon Divakaran</name>
+    </author>
+    <author>
+      <name>Mohan Gurusamy</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.29756v1</id>
+    <title>Boolean threshold functions, neuron capacity, and memory retrieval</title>
+    <updated>2026-09-24T13:06:03Z</updated>
+    <link href="https://arxiv.org/abs/2609.29756v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.29756v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>How much information can a single neuron remember? How many memories can neural networks retrieve without creating false memories? These questions are related to a basic question: how many Boolean threshold functions $f(x)=\operatorname{sgn}(a_0+\langle a,x\rangle)$, $x\in\{-1,1\}^n$, are there? In this paper, we show that the number $T_n$ of distinct Boolean threshold functions is \[ T_n=2\binom{2^n-1}{n}\bigl(1+O(n^{-99})\bigr). \] Equivalently, the capacity of a single threshold neuron is $n^2-\log_2(n!)+1+O(n^{-99})$ bits, improving the $O(n)$ error term in the result of Kahn--Komlós--Szemerédi to $O(n^{-99})$. To prove this, we show that, for $1\le r\le n-1$, and $v_1,\ldots,v_r$ are chosen at random from $\{-1,1\}^n$, \[ \mathbb P\!\left\{ \langle v_1,\ldots,v_r\rangle\cap\{-1,1\}^n =\{\pm v_1,\ldots,\pm v_r\} \right\} =1-O(n^{-99}). \] In the context of the Kanter--Sompolinsky Hamiltonian for memory retrieval, this identifies $r=n-1$ as a sharp threshold, at which, for almost every collection of $r$ memories, the only ground states are these memories and their negatives, confirming a weaker form of the Kalai--Linial--Odlyzko conjecture. It also settles a recent open problem posed by M. Anthony on the specification number of Boolean threshold functions. In addition, we show that, for every $1\le r\le n-1$, \[ \mathbb P\{v_1,\ldots,v_r\text{ are linearly dependent}\} =2\binom r2\,2^{-n}+O\!\left(2^{-n}e^{-cn}\right), \] confirming a conjecture of Kahn--Komlós--Szemerédi.</summary>
+    <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.NE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-24T13:06:03Z</published>
+    <arxiv:primary_category term="math.PR"/>
+    <author>
+      <name>Xinyuan Xie</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.29137v1</id>
+    <title>Amplified Memory and Finite-Time Regularity in Driven Non-Hermitian Systems</title>
+    <updated>2026-09-24T07:13:38Z</updated>
+    <link href="https://arxiv.org/abs/2609.29137v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.29137v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study the roles of broken spectra and exceptional points in finite-time driven non-Hermitian fermionic dynamics. We compute the Nambu biorthogonal correlation matrix for this purpose. The imbalanced-pairing Kitaev chain serves as our concrete realization. Transient passage through a broken-spectrum region amplifies preparation memory. The effect survives when the final Hamiltonian returns to a real-spectrum regime. Negative imbalance forces spectral nonpositivity in the static endpoint state. We isolate the genuine drive history by subtracting out this baseline, leaving an excess that is strictly controlled by the accumulated imaginary-energy action and persists over the entire post-ramp time window. A connected longitudinal correlation mirrors this physics. Its slow-ramp growth tracks the corresponding doubled action. Unstable sectors instead continue amplifying post-ramp if the drive halts inside the broken-spectrum region. Exceptional points yield distinct physics. The finite-time propagator and subsystem correlation matrix remain entirely regular near an exceptional endpoint, even as the quasiparticle gap exhibits its characteristic square-root closing. This finite-time regularity reflects the analyticity of the matrix evolution in the endpoint parameter; a diagonalizable endpoint is strictly not required. A diverging long-time crossover eventually reveals the exceptional scale. We halt the drive exactly at the exceptional point to find that the correlation projector and the connected longitudinal correlation share an identical ballisti front. The subsystem saturation length establishes a distinct but comparable spatial scale. Memory and exceptional-endpoint scalings show no divergence across the tested negative-imbalance range. Memory scaling is fixed by the drive and remains insensitive to the specific choice of real-spectrum final endpoint.</summary>
+    <category term="cond-mat.stat-mech" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="hep-th" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-24T07:13:38Z</published>
+    <arxiv:primary_category term="cond-mat.stat-mech"/>
+    <author>
+      <name>H. Yavartanoo</name>
+    </author>
+    <author>
+      <name>R. Jafari</name>
+    </author>
+    <author>
+      <name>Alireza Akbari</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.21102v2</id>
+    <title>Spectral Deflation for Factorization-Free Matrix Filtering in Muon and Semidefinite Programming</title>
+    <updated>2026-09-23T18:15:45Z</updated>
+    <link href="https://arxiv.org/abs/2609.21102v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.21102v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>GPU implementations of the Muon optimizer and of first-order semidefinite programming (SDP) solvers share one computational pattern: a matrix factorization is replaced by a fixed-depth polynomial filter applied after normalization. When a few dominant spectral components carry most of the input's scale, normalization pushes the remaining spectrum toward zero, where the filter is least accurate. We propose spectral deflation: estimate the dominant components, remove them, filter the normalized residual with the unchanged filter, and restore them. Deflation preserves the target matrix function, and we prove that it strictly reduces the finite-step error of the classical Newton--Schulz family. Implemented with batched randomized SVD for Muon and warm-started subspace tracking for ADMM, deflation consistently improves GPT-2 pretraining over the corresponding Muon baselines with both the Newton--Schulz and Polar Express mappings, also in wall-clock time, and lowers the KKT residuals of factorization-free ADMM on large-scale SDPs within a similar projection time.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-17T21:23:10Z</published>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Haoran Sun</name>
+    </author>
+    <author>
+      <name>Shucheng Kang</name>
+    </author>
+    <author>
+      <name>Heng Yang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.28575v1</id>
+    <title>TWIST: A Proposed Benchmark for Intervention Quality in Conversational Memory, with a Human-Validated Draft-Alignment</title>
+    <updated>2026-09-23T12:25:28Z</updated>
+    <link href="https://arxiv.org/abs/2609.28575v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.28575v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Long-conversation memory benchmarks increasingly test recall and prompted knowledge updates, and recent work studies evolving user beliefs and memory state. TWIST is a proposed benchmark suite for a complementary, unmeasured property: intervention quality -- whether a deployed memory system, exercised through its own ingest/recall/vet surface, acts correctly at belief change points. Four tracks cover unprompted tension detection, vetting outgoing drafts against the record, answering with current beliefs while preserving supersession history, and governing sensitive recall. The suite extends LoCoMo's corpora and harness, pairing every detect/block metric with a matched do-not-over-detect control: surface-matched hard negatives price false intervention, so no track can be gamed by flagging everything. The benchmark itself is validated first: independent, gold-blind double annotation with adjudication, judge decoy calibration, and a separability audit. On the human-validated Track B v1.0 key (161 items, post-adjudication kappa = 0.85), no tested configuration simultaneously achieves high contradiction recall, high hard-negative specificity, and high attribution: flat-RAG baselines detect 0.76-0.97 of true contradictions but falsely flag 16-43% of surface-matched safe drafts depending on backend, while a deployed coherence-oriented system almost never over-flags (0.98-1.00 specificity) yet catches 42% of true contradictions -- a trade-off no recall-only score can see. A 13-configuration baseline ladder localizes causes: every gold contradiction is detectable from its evidence alone (recall 1.000), calibrated models nearly solve the track given the full transcript -- consistent with substantial retrieval-coverage gaps -- and draft-only floors reveal model-dependent style priors. A system's TWIST profile, beside its recall score, measures whether memory knows when to intervene and when not to.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-23T12:25:28Z</published>
+    <arxiv:comment>conversational memory, LLM agents, agent memory systems, benchmark, contradiction detection, belief revision, supersession, intervention quality, hard negatives, retrieval-augmented generation, evaluation methodology, memory governance, long-term memory, human annotation</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Subrat Panda</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.29555v1</id>
+    <title>Visual Representation and History Modeling for Navigation World Models</title>
+    <updated>2026-08-26T06:17:52Z</updated>
+    <link href="https://arxiv.org/abs/2609.29555v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.29555v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Navigation World Models (NWMs) predict action-conditioned visual futures for planning. Two practical challenges are central to their design: selecting a suitable visual representation and efficiently modeling observation history for repeated candidate queries. Standard Global-Softmax attention provides flexible interactions but repeatedly processes the same history, leading to increasing computation and memory costs for long contexts and multi-query planning. We study both problems within a unified conditional flow-transformer framework. We first compare five frozen visual representations under the same dynamics model and evaluation. To reduce redundant history computation, we design Cached-Linear, a hybrid architecture that combines local and shifted-window attention for target mixing with linear attention for reusable history access. We further develop Balanced Gated Delta Network (GDN), which augments this design with frame-wise recurrent memory for temporal history modeling. Experiments on RECON, SACSoN, and SCAND show that representation choice depends on the prediction objective: PAE-L performs best for reconstruction, RAE-B for direct prediction, and V-JEPA for long-horizon rollout. Under shared-history workloads, Cached-Linear substantially reduces computation and memory compared with Global-Softmax, while Balanced GDN improves selected direct-prediction endpoints with efficient context reuse. Overall, we systematically study visual representation and history modeling for NWMs and develop hybrid reusable-history architectures for efficient long-context and multi-query prediction.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-08-26T06:17:52Z</published>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Guangfu Guo</name>
+    </author>
+    <author>
+      <name>Xiaoqian Lu</name>
+    </author>
+    <author>
+      <name>Rui Liu</name>
+    </author>
+    <author>
+      <name>Yutong Chen</name>
+    </author>
+    <author>
+      <name>Kunpeng Liu</name>
+    </author>
+    <author>
+      <name>Long Cheng</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.29350v1</id>
+    <title>Learning a Flow to Self-Supervised Representations</title>
+    <updated>2026-09-24T10:24:53Z</updated>
+    <link href="https://arxiv.org/abs/2609.29350v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.29350v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Explicit geometric references offer a direct way to structure self-supervised representations. Existing adversarial distribution-matching formulations, however, require costly encoder-critic optimization. We introduce Flow-Based Distribution Matching (FBDM), a non-adversarial framework that learns this reference-directed geometry through spherical conditional velocity regression. An ETF-inspired reference allows its number of components K' to exceed the auxiliary flow dimension d* while retaining structured geometric separation. We assign both augmented views of each image to the same target, while limiting how many images each reference center can receive. An explicit alignment loss further pulls the two views' representations closer together. Experiments across benchmarks ranging from CIFAR to ImageNet show that FBDM achieves performance nearly on par with DM and remains competitive with existing SSL methods. Matched training-cost comparisons show a 1.48- to 1.83-fold speedup over DM with a negligible increase in GPU memory usage. We also provide a theoretical explanation for the usefulness of the learned representations: under stated conditions, we bound the downstream misclassification rate in terms of the FBDM pretraining loss.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-24T10:24:53Z</published>
+    <arxiv:comment>33 pages, 2 figures, including appendix</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Yuling Jiao</name>
+    </author>
+    <author>
+      <name>Wensen Ma</name>
+    </author>
+    <author>
+      <name>Houduo Qi</name>
+    </author>
+    <author>
+      <name>Defeng Sun</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2603.27188v3</id>
+    <title>Persistent Memory Through Triple-Loop Consolidation Under Stochastic Unit Turnover</title>
+    <updated>2026-09-24T08:25:15Z</updated>
+    <link href="https://arxiv.org/abs/2603.27188v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.27188v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Dissipative cognitive architectures maintain computation through continuous energy expenditure, where units that exhaust their energy are stochastically replaced with fresh random state. This creates a fundamental challenge: how can persistent, context-specific memory survive when all learnable state is periodically destroyed? Existing memory mechanisms -- including elastic weight consolidation, synaptic intelligence, and surprise-driven gating -- rely on gradient computation and are inapplicable to systems that do not perform it. We introduce Deep Memory (DM), a backpropagation-free persistent memory mechanism operating through a triple-loop consolidation cycle: (1) recording of expert-specific content centroids, (2) seeding of replaced units with stored representations, and (3) stabilization through continuous re-entry. Discrete expert routing via Mixture-of-Experts (MoE) gating is required, in the regimes tested, to prevent the centroid convergence that would render stored memories identical. We derive a Foster-Lyapunov drift bound for the full triple loop, showing that seeding rescales the turnover noise floor. Across $1{,}007$ simulation runs over thirteen blocks: (i) removing stable context-expert binding removes specialization ($\mathrm{MI}=1.10$ vs. $0.001$; $n=91$); (ii) DM achieves $R=0.984$ vs. $0.385$ without memory ($n=16$); (iii) continuous seeding reconstructs representations after interference ($R_\mathrm{recon}=0.978$; one-shot fails; $n=30$); (iv) the mechanism operates within a characterized $(K,p)$ envelope ($n=350$); (v) recording $\times$ seeding is the minimal critical dyad ($n=40$); (vi) associative and reservoir baselines (Hopfield, ESN) are compared under matched turnover ($n=370$). DM is thus a falsifiable, bounded mechanism for persistent memory in backpropagation-free cognitive systems, with functional parallels to hippocampal consolidation.</summary>
+    <category term="cs.NE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.NC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-03-28T08:29:48Z</published>
+    <arxiv:comment>27 pages, 7 figures, 6 tables. v2 (revised after peer review): title changed; "non-gradient" replaced with "backpropagation-free" (an EMA update is gradient-equivalent, so the earlier classification was wrong); new Foster-Lyapunov drift bound (Prop. 5); bootstrap 95% CIs added; "phase diagram" corrected to "regime map"; run count corrected to 1,007</arxiv:comment>
+    <arxiv:primary_category term="cs.NE"/>
+    <author>
+      <name>Jianwei Lou</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.29268v1</id>
+    <title>BridgeMem: Causal Dyadic Transition Residuals for Temporal Knowledge Graph Forecasting</title>
+    <updated>2026-09-24T09:05:43Z</updated>
+    <link href="https://arxiv.org/abs/2609.29268v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.29268v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Temporal knowledge graph forecasting aims to infer future relational facts from the temporal structure of observed events. Existing forecasters mainly summarize history through entity states, relation states, paths, or exact recurrence. These views often miss pair-specific transition evidence, that is, the way prior relations between the query actor and a candidate change the odds of the target relation. We introduce BridgeMem, which estimates this quantity as a residual added to the log scores of a frozen full-vocabulary forecaster. For each candidate, BridgeMem retrieves the pair's events that strictly precede t, encodes their relations, directions, and lags, and converts them into a likelihood-ratio correction. A support-adaptive empirical-Bayes reader trusts exact transition counts where they are abundant and backs off to a learned attention estimator where they are sparse. The backbone's own uncertainty gates the correction, so confident queries and candidates without dyadic history are left unchanged. On five benchmarks, BridgeMem improves on the strongest of nine baselines from 2021--2026 in all 20 filtered MRR and Hits@{1,3,10} comparisons, with MRR gains of 0.0213, 0.0164, 0.0216, 0.0112, and 0.0028 over the best prior result. These results show the value of explicit dyadic transition modeling.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-24T09:05:43Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Zeyan Li</name>
+    </author>
+    <author>
+      <name>Libing Chen</name>
+    </author>
+    <author>
+      <name>Shengda Zhuo</name>
+    </author>
+    <author>
+      <name>Yin Tang</name>
+    </author>
+    <author>
+      <name>Jianfeng Xu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.29875v1</id>
+    <title>When Can Agents Forget Their Reasoning? ICLR for Long-Horizon Agent Context Compression</title>
+    <updated>2026-09-24T14:28:43Z</updated>
+    <link href="https://arxiv.org/abs/2609.29875v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.29875v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Long horizon language model agents continually accumulate reasoning history, increasing context length and inference cost even after earlier decisions have been executed and observed. Unlike static Chain of Thought compression, removing historical reasoning can change future actions and the resulting interaction trajectory. We study when such reasoning can be safely forgotten. We propose Interaction Aware Compression for Long Horizon Reasoning (ICLR), a training free online method that ranks reasoning blocks using frozen proxy entropy while preserving actions, tool calls, and observations. On 260 WorkBuddyBench tasks, ICLR improves average reward from 0.699 to 0.718, while reducing input, output, and cache read tokens by 25.5%, 14.4%, and 33.3%, respectively. Ablations reveal trajectory amplification, where local reasoning deletion produces nonlinear changes in total computation by altering subsequent interaction. Representation probing, activation patching, and controlled trajectory analyses further suggest that historical reasoning becomes more replaceable once task relevant derived state has been reliably externalized into code, files, tool outputs, or environmental feedback. These results characterize agent reasoning as dynamic working state rather than permanent interaction history.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-24T14:28:43Z</published>
+    <arxiv:comment>30 pages</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Mingxuan Wang</name>
+    </author>
+    <author>
+      <name>Fei Luo</name>
+    </author>
+    <author>
+      <name>Bo Wang</name>
+    </author>
+    <author>
+      <name>Guorun Yao</name>
+    </author>
+    <author>
+      <name>Yinglong Guo</name>
+    </author>
+    <author>
+      <name>Chao Ning</name>
+    </author>
+    <author>
+      <name>Hongyue Chen</name>
+    </author>
+    <author>
+      <name>Yanbiao Ma</name>
+    </author>
+    <author>
+      <name>Jungong Han</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.29735v1</id>
+    <title>C3M: Cross-Session Multimodal Memory Maintenance for Long-Horizon Tasks</title>
+    <updated>2026-09-24T12:52:27Z</updated>
+    <link href="https://arxiv.org/abs/2609.29735v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.29735v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Long-horizon tasks require preserving and later recovering cross-session evidence under a bounded, query-blind memory budget. Existing compression can discard fine-grained visual cues or conflate semantically similar but incompatible observations. We present C3M, a cross-session multimodal memory organization that maintains a bounded active index over persistent source text-image evidence. Relation-aware updates consolidate safe redundancy while preserving complementary and incompatible records. At query time, budgeted routing selects useful index pages and expands their associated source evidence under a fixed reader budget. Together, these mechanisms establish a compact, provenance-preserving multimodal memory organization for cross-session long-horizon tasks, retaining temporal distinctions and source links required for reliable downstream reasoning. Code is available at https://github.com/HuzhouNLP/C3M.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-24T12:52:27Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Xueshu Chen</name>
+    </author>
+    <author>
+      <name>Yan Wang</name>
+    </author>
+    <author>
+      <name>Zihao Xue</name>
+    </author>
+    <author>
+      <name>Jiefu Li</name>
+    </author>
+    <author>
+      <name>Zhenfang Liu</name>
+    </author>
+    <author>
+      <name>Jayden Chen</name>
+    </author>
+    <author>
+      <name>Zhen Bi</name>
+    </author>
+    <author>
+      <name>Jungang Lou</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.28561v1</id>
+    <title>CARE: Condition-Aware Representation Regularization for Diffusion Models</title>
+    <updated>2026-09-23T09:21:06Z</updated>
+    <link href="https://arxiv.org/abs/2609.28561v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.28561v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recent advances in diffusion models highlight the importance of representation regularization for improving sample quality and training efficiency. However, commonly used regularization methods often overlook the built-in conditions (such as labels or texts) which directly determine the generation target. In this work, we demonstrate how conditioning signals affect the feature distribution and introduce the CARE (Condition-Aware REpresentation regularization). CARE is a lightweight plug-and-play regularization framework that dynamically modulates feature distribution based on condition similarity. CARE leverages built-in conditioning signals to judiciously guide the representation space, promoting tighter feature clusters for similar conditions without relying on explicit alignment losses or external supervision. Empirically, CARE consistently improves both visual fidelity and convergence stability across both class-to-image and text-to-image tasks. On ImageNet, CARE achieves a 19.08\% reduction in FID in 400k training steps, leading to a 3.5$\times$ speed-up. When applied to text-to-image generation, CARE lowers FID by 16.61\% in 200k iterations and improves semantic alignment between generated samples and text prompts. Moreover, CARE can be seamlessly integrated with existing regularization methods, yielding additional performance gains.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-23T09:21:06Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Fengjia Guo</name>
+    </author>
+    <author>
+      <name>Zhuoyi Yang</name>
+    </author>
+    <author>
+      <name>Jie Tang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.28798v1</id>
+    <title>OCC4M: Object-Centric 4D Memory for Spatiotemporal Reasoning in Long-Horizon Manipulation</title>
+    <updated>2026-09-23T21:23:31Z</updated>
+    <link href="https://arxiv.org/abs/2609.28798v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.28798v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Long-horizon manipulation often requires reasoning about state absent from the current view, such as a vanished object's location, temporal identity, or the contents of a shuffled container. We present OCC4M ("Occam"), an object-centric 4D memory that maintains persistent tracks in a shared world frame and explicitly represents temporal, motion, and containment relations. A vision-language model (VLM) queries this structured memory to select actionable targets for history-free low-level execution. Across seven simulation conditions and 350 episodes, OCC4M achieves 96.6% memory success and 88.9% end-to-end success, versus 54.6% and 57.7% for FrameSamp, a raw-history VLM baseline using Gemini 3.7 Flash with the complete observation history and the same executor. In a controlled viewpoint-transfer test, OCC4M maintains 100% memory and 98% end-to-end success after a viewpoint change, while full-history FrameSamp falls to near-zero success. On 20 fixed-camera Franka episodes, OCC4M reaches 85% joint memory accuracy, versus at most 30% for FrameSamp across context sizes from $K=16$ to the complete history, and completes 45% of full two-stage tasks. These results support explicit object-centric memory for persistent spatiotemporal reasoning in long-horizon manipulation. Qualitative videos are available at https://occ4m-sup.github.io/occ4m-supplementary/.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-23T21:23:31Z</published>
+    <arxiv:comment>13 pages, 11 figures, 6 tables. Supplementary videos: https://occ4m-sup.github.io/occ4m-supplementary/</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Jack B. Jedlicki</name>
+    </author>
+    <author>
+      <name>Tanguy Dieudonné</name>
+    </author>
+    <author>
+      <name>Heng Yang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.28865v1</id>
+    <title>Direction-Scale Decomposition in Action Representation: Rethinking What to Tokenize for Vision-Language-Action Models</title>
+    <updated>2026-09-24T00:09:08Z</updated>
+    <link href="https://arxiv.org/abs/2609.28865v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.28865v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Action representation plays a central role in discrete-token vision-language-action (VLA) learning but remains underexamined. Under conventional pose-increment representations, action tokens are sensitive to execution speed and dataset-specific normalization, potentially obscuring geometric structure shared across demonstrations and datasets. We introduce Direction-Scale Decomposition (DSD), an action representation that decomposes translation and rotation increments into direction and scale components before tokenization. DSD isolates motion direction while retaining magnitudes in separate scale channels. We evaluate DSD with uniform binning (BIN) and BEAST, a B-spline-based tokenizer, in simulation and real-world manipulation under both single-dataset and mixed-dataset training. On LIBERO, DSD improves average success rates with both tokenizers. On SimplerEnv, DSD-BIN outperforms BIN by 10.3 percentage points in overall success rate under mixed-dataset training. Real-robot experiments further show gains both with and without robotics pretraining. These results support DSD as an effective action representation for discrete-token VLA models and suggest its potential to mitigate performance degradation when training on large and diverse dataset mixtures. Our project page with additional resources is available at https://vla-dsd.github.io/</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-24T00:09:08Z</published>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Yufei Duan</name>
+    </author>
+    <author>
+      <name>Hang Yin</name>
+    </author>
+    <author>
+      <name>Alberta Longhini</name>
+    </author>
+    <author>
+      <name>Chao Tang</name>
+    </author>
+    <author>
+      <name>Danica Kragic</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.29812v1</id>
+    <title>FlashLoop: Fast and Memory-Efficient Looped Transformers via Lazy Updates</title>
+    <updated>2026-09-24T13:47:03Z</updated>
+    <link href="https://arxiv.org/abs/2609.29812v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.29812v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Looped Transformers have attracted substantial attention as a parameter-efficient approach to increasing computational depth through repeated application of shared Transformer blocks. However, their practical advantages over conventional Transformers remain under debate: each additional loop incurs another Transformer pass and requires caching another set of KV states, causing inference FLOPs and KV-cache memory to grow continuously with loop depth. This overhead becomes particularly severe at large loop counts and long context, preventing the parameter efficiency of Looped Transformers from translating into practical inference efficiency. In this paper, we find that much of the additional computation and storage introduced by looping is redundant. As recurrence proceeds, state changes become increasingly concentrated on a small subset of tokens; attention-output differences are dominated by a sparse and stable subset of key columns; and KV residuals between adjacent loops become progressively more amenable to low-bit quantization. Building on these observations, we introduce FlashLoop, a training-free inference framework that reduces cross-loop redundancy through token-sparse updates, sparse attention, and KV-residual quantization. Across several Looped Transformers models, \textsc{FlashLoop} delivers lossless accuracy while achieving up to 1.64$\times$ end-to-end speedup and up to 6$\times$ KV-cache memory reduction, substantially improving the practicality of scaling Looped Transformers to greater computational depths and longer context.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-24T13:47:03Z</published>
+    <arxiv:comment>16 pages, 9 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Wanqi Yang</name>
+    </author>
+    <author>
+      <name>Shiwei Liu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.29437v1</id>
+    <title>Learning Operators of Geometry with an Interface Autoencoder</title>
+    <updated>2026-09-24T11:56:08Z</updated>
+    <link href="https://arxiv.org/abs/2609.29437v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.29437v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Geometry-dependent PDEs define operators whose inputs and outputs may each consist of an oriented interface and a function on that interface, whereas most existing neural operators are formulated on fixed domains. In this paper, we first establish an approximation theorem for continuous operators between general state sets. We then instantiate the theorem with the Interface Autoencoder (IAE), which represents interface-function states in a fixed box using finite projection codes and decodes them by zero-set extraction and restriction. For tensor cosine codes, we prove a uniform $C^0$ reconstruction rate and tube-local gradient convergence. These estimates yield Hausdorff and graph-Hausdorff error bounds, together with a reference-based topology certificate. The IAE accommodates both cross-space geometric operators, mapping domain geometries to the associated PDE solution fields, and within-space geometric operators, mapping between interface-function states. Its effectiveness is demonstrated through numerical experiments on the Poisson equation, interface merging in Hele-Shaw flow, and two-phase Stokes flow with surfactant.</summary>
+    <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-24T11:56:08Z</published>
+    <arxiv:primary_category term="math.NA"/>
+    <author>
+      <name>Aiqing Zhu</name>
+    </author>
+    <author>
+      <name>Pengzhan Jin</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.28726v1</id>
+    <title>Associative Memory for Quantum Entangled States</title>
+    <updated>2026-09-23T19:08:24Z</updated>
+    <link href="https://arxiv.org/abs/2609.28726v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.28726v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We generalize the canonical Hopfield model of associative memory, which stores classical states of individual spins, to store entangled quantum states. The construction is based on truncated projector-sum Hamiltonian, and we explicitly consider a special case that stores dimer singlet coverings of a spin-1/2 system. We analyze the stability of the stored memories and find that the capacity -- the number of stable patterns -- scales faster with the system size than one would expect from a naive analogy with the standard Hopfield model, suggesting a possible quantum advantage.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cond-mat.stat-mech" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-23T19:08:24Z</published>
+    <arxiv:comment>15 pages, 6 figures</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Qiyuan Hu</name>
+    </author>
+    <author>
+      <name>Kartiek Agarwal</name>
+    </author>
+    <author>
+      <name>Ivar Martin</name>
+    </author>
+  </entry>
+</feed>

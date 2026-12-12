@@ -1,0 +1,281 @@
+{
+  "rows": [
+    {
+      "assessment": "Avoidable invalid rerun. It does not invalidate the later PCA-20 descendant, which changed the selector identity.",
+      "chronology_id": "DUP-001-RAW-LEVERAGE-SATURATION",
+      "counterfactual_gate": "Require selector score-resolution qualification before any fine-tune. Raw leverage fails; only a new projected/otherwise non-degenerate score identity may proceed.",
+      "duplicated_or_preventable_question": "Can raw, unprojected p>n feature leverage rank useful RoboTwin subsets?",
+      "exact_incremental_unknown": "Whether changing to the working full-VLM training recipe while retaining the already non-discriminating raw ranking could yield a closed-loop arm split. This is not a scientifically admissible curation test because the ranking precondition had already failed.",
+      "failure_class": "avoidable-invalid-rerun",
+      "later_work": {
+        "cost_attribution": {
+          "dollars": 42.409875,
+          "gpu_hours": 16.9748,
+          "statement": "$42.409875 and 16.9748 GPU-hours are recoverable from the three training status receipts. This is training spend only; no additional evaluation amount is attributed without a complete receipt sum.",
+          "status": "receipt-backed",
+          "unique_spend_event_id": "RAW-POLARITY-TRAINING-20260902-SEED9137"
+        },
+        "date_basis": "earliest receipt-backed training status timestamp",
+        "identity": "label_free_curator_v1_working_recipe_polarity_v1, seed 9137, raw unprojected leverage",
+        "primary_receipts": [
+          {
+            "locator": "modal://nined-rmbench-pi05-memory/rmbench_pi05_memory/robotwin_group_truth_v1/training/label_free_curator_v1_working_recipe_polarity_v1/curator_feat_leverage_low_within_task_150/seed_9137/status.json",
+            "sha256": "681bf3fafb81f9d7e3e58ea658a4d7528b257c9a520fbc3a18ea6c6eccff1c5e"
+          },
+          {
+            "locator": "modal://nined-rmbench-pi05-memory/rmbench_pi05_memory/robotwin_group_truth_v1/training/label_free_curator_v1_working_recipe_polarity_v1/curator_feat_leverage_high_within_task_150/seed_9137/status.json",
+            "sha256": "1e3778bfa8cecc31b3d52eb2f9845510787366af61becdc9209e874b8aec3acd"
+          },
+          {
+            "locator": "modal://nined-rmbench-pi05-memory/rmbench_pi05_memory/robotwin_group_truth_v1/training/label_free_curator_v1_working_recipe_polarity_v1/curator_random_150_seed_9137/seed_9137/status.json",
+            "sha256": "e379c0c8ff09860d52c2d4e9173d79cd7eb0cb1adac603003428c9f92356b519"
+          }
+        ],
+        "proceeded_at": "2026-09-02T23:49:07-07:00",
+        "reconstructed_task_outcomes": {
+          "high": "25/80",
+          "low": "27/80",
+          "random": "28/80",
+          "task_signs": "inconsistent"
+        },
+        "reconstruction_manifest": {
+          "bytes": 3462,
+          "locator": "/tmp/robotwin-curator-raw-evals-manifest.tsv",
+          "sha256": "8e4d39d1800621378acbab731e17a92be0709df19d754b035babc899da74dff5"
+        },
+        "recorded_training_dollars_at_list_rate": 42.409875,
+        "recorded_training_gpu_hours": 16.9748,
+        "reused_parent_selector_binding": {
+          "interpretation": "The second run explicitly reused the original saturated parent scores rather than wiring the already named top-20 projection. The source warning describes the old split as fourth-decimal numerical separation; the retained pane audit later describes rf_flev_lo ranking on the fifth decimal.",
+          "parent_phase": "label_free_curator_v1",
+          "score": "retained outcome-blind within-task feature leverage",
+          "scores_sha256": "4df580f0d0fd36e00a5c64c81024a0d10ce5a9ffc42b5b8df4aea786c19aca1c",
+          "source_revision_line_range": "pi05_closed_loop_modal.py:760-794 at the scanned repository cut"
+        },
+        "started_or_written_at": "2026-09-02T23:49:07-07:00"
+      },
+      "prior_available_artifact": {
+        "availability_basis": "Git commit author time and immutable blob",
+        "availability_commit": "0caf76e350200e518e48ffeea4ae5a5211e36a12",
+        "availability_commit_repo": "/Users/jonathangorbachev/dev/9d-learnability-robotwin",
+        "available_at": "2026-09-01T16:23:06-07:00",
+        "bytes": 1510148,
+        "decision_relevant_content": "Raw feature leverage occupied 0.9955234031-0.9966229485 with std 0.0001942158 for 300 rows and 1022 live dimensions; p>n drove the hat matrix toward identity. It explicitly called the prior matched-random outcome a selector null, not a curation null, and named top-20 projection before leverage as the first rerun option.",
+        "local_audit_copy": "/tmp/learnability-registry/pi05_closed_loop_modal.0caf76e.py",
+        "locator": "git:///Users/jonathangorbachev/dev/9d-learnability-robotwin@0caf76e350200e518e48ffeea4ae5a5211e36a12:tools/toolkit/backends/pi05_closed_loop_modal.py",
+        "sha256": "6dbf25f2ae17fa4d55046319a8218c2e0116ae2b3ee2b2dcd72297e734dfdfbd",
+        "source_revision_line_range": "pi05_closed_loop_modal.py:1138-1149 in immutable commit 0caf76e350200e518e48ffeea4ae5a5211e36a12; the same block is at lines 1607-1618 in the final scanned working-tree cut"
+      }
+    },
+    {
+      "assessment": "Avoidable priority/process failure, not a literal experimental duplicate. The later outcomes remain usable for their bounded closed-loop estimand.",
+      "chronology_id": "DUP-002-CLEAN-LAST-LAYER-PRIORITY",
+      "counterfactual_gate": "Recover and acknowledge the August 28 stop/prioritization rule; require a written override showing why the new closed-loop group estimand outranks the prescribed alternatives before spend.",
+      "duplicated_or_preventable_question": "Should additional clean-stack acquisition/group-value work be prioritized before changing evaluator, checkpoint/data regime, or moving to messy/natural data?",
+      "exact_incremental_unknown": "Closed-loop full-VLM task-group deletion on RoboTwin was not answered by the frozen-last-layer loss assay. It was a different learner, unit, intervention, endpoint, and evaluator, but it required an explicit priority override that was not located.",
+      "failure_class": "priority-gate-violation-not-literal-duplicate",
+      "later_work": {
+        "cost_attribution": {
+          "statement": "No exact primary-receipt total was recovered. The authorized cl pane reports eleven fine-tunes and approximately $275 for the broader programme; this remains a secondary estimate and is not promoted to an exact amount.",
+          "status": "not-receipt-complete"
+        },
+        "date_basis": "Git completion commit 615f733c684f8114b9ef55cb283bbd74a4cf1a8e; Layer-1 and Layer-2 result receipts completed later on 2026-09-02",
+        "executed_source_receipts": "nine instrument/seed-gate receipts plus twenty LOTO evaluation receipts",
+        "identity": "RoboTwin group-truth Layer 3 and downstream Layer 1/2 clean-stack program",
+        "primary_receipts": [
+          {
+            "bytes": 481278,
+            "completed_at": "2026-09-02T12:14:24-07:00",
+            "locator": "/Users/jonathangorbachev/dev/9d-learnability-robotwin/benchmarks/robotwin_group_truth_layer1_v1/RESULT.json",
+            "sha256": "3a97a9c3e4312d362c48ab0a31d6835ae76fcf64ba4eb493b4ef3026097138f6"
+          },
+          {
+            "bytes": 115450,
+            "completed_at": "2026-09-02T13:59:27-07:00",
+            "locator": "/Users/jonathangorbachev/dev/9d-learnability-robotwin/benchmarks/robotwin_group_truth_layer2_v1/RESULT.json",
+            "sha256": "1e13fd1a0c4d31df6d6cff6391999c422f40e1d2cd7c6358ffd656ef88ba156f"
+          }
+        ],
+        "proceeded_at": "2026-09-02T11:28:49-07:00",
+        "proceeded_commit": "615f733c684f8114b9ef55cb283bbd74a4cf1a8e",
+        "proceeded_commit_repo": "/Users/jonathangorbachev/dev/9d-learnability-robotwin",
+        "secondary_spend_claim": "The authorized cl pane later summarized eleven fine-tunes and approximately $275; a complete primary cost sum was not recovered in this audit cut."
+      },
+      "prior_available_artifact": {
+        "availability_basis": "Git introduction commit 7b211e9e97cf2ef32d6cc0dfebe13ddd8cd6f5cd",
+        "availability_commit": "7b211e9e97cf2ef32d6cc0dfebe13ddd8cd6f5cd",
+        "availability_commit_repo": "/Users/jonathangorbachev/dev/9d-learnability-research",
+        "available_at": "2026-08-28T21:51:30-07:00",
+        "bytes": 15887,
+        "decision_relevant_content": "The clean pi0.5/RMBench frozen-last-layer assay had already swept 40x data, measured oracle SNR about 0.421, pinned residual rank around 2.25, found cheap-vs-exact Spearman -0.064, and ranked group-level value on the clean stack last if needed at all.",
+        "locator": "/Users/jonathangorbachev/dev/9d-learnability-research/workspaces/towa/plans/pi05_rmbench/pi05_rmbench.md",
+        "sha256": "c635c16d25eead031049276f4f708997d15482b61635fe4deeaedc1e8a4dab64"
+      }
+    },
+    {
+      "assessment": "Not an exact duplicate; preventable underpowered transfer analysis. Its abstention result is valid and should not be rerun unchanged.",
+      "chronology_id": "DUP-003-DATAMODEL-TO-N21-SELECTOR",
+      "counterfactual_gate": "Before fitting, require an independent-unit power/qualification calculation justified against the prior 5,200-unit null. Do not spend on a 21-row table with six source clusters unless it can meet the frozen permutation rule.",
+      "duplicated_or_preventable_question": "Do model-free representation/geometric features predict signed finite group value?",
+      "exact_incremental_unknown": "Whether query conditioning transfers the relationship to pi0.5/RoboTwin closed-loop group deletion. That substrate/query change was new, but six independent source groups could not qualify the predictor.",
+      "failure_class": "partially-new-underpowered-rerun",
+      "later_work": {
+        "bytes": 1687385,
+        "cost_attribution": {
+          "statement": "No distinct monetary or GPU receipt was recovered for this retrospective analysis over the existing 21-cell table, so no spend amount is attributed.",
+          "status": "no-distinct-receipt"
+        },
+        "date_basis": "terminal retrospective result write time",
+        "identity": "robotwin_query_conditioned_selector_v1 retrospective result",
+        "locator": "/Users/jonathangorbachev/dev/9d-learnability-robotwin/benchmarks/robotwin_query_conditioned_selector_v1/RETROSPECTIVE_RESULT.json",
+        "outcome": "21/21 abstentions; effective source groups 6; best primary source-group permutation p=0.223611; terminal retrospective status.",
+        "proceeded_at": "2026-09-02T17:04:27-07:00",
+        "sha256": "c685fea336c7f649be86e214f1975ddf1cc587e8db20f2f4ac6c75f957b404b2",
+        "written_at": "2026-09-02T17:04:27-07:00"
+      },
+      "prior_available_artifact": {
+        "availability_basis": "Git introduction commit 810a7c6ceb81822f2717cd9664c1300dc8f03d16",
+        "availability_commit": "810a7c6ceb81822f2717cd9664c1300dc8f03d16",
+        "availability_commit_repo": "/Users/jonathangorbachev/dev/9d-learnability-research",
+        "available_at": "2026-08-30T13:10:15-07:00",
+        "bytes": 7632,
+        "decision_relevant_content": "Across 5,200 subset units, the 20 model-free geometric/information measures had near-zero relationship to group value; label-bearing accuracy probes were predictive, so the bounded null applied to model-free measures rather than all features.",
+        "locator": "/Users/jonathangorbachev/dev/9d-learnability-research/workspaces/towa/plans/proof_of_life/results/vision/datamodel_gates.json",
+        "sha256": "54517c570ce2fff2f748dd59bad46f8afa7e614ef335b476c073d3ed5a0e417b"
+      }
+    },
+    {
+      "assessment": "The statement 'never run' is false. The first run completed technically but was scientifically non-diagnostic; it should be classified invalid for curator efficacy, not absent.",
+      "chronology_id": "DUP-004-FIRST-CURATOR-FORGOTTEN",
+      "counterfactual_gate": "Cloud artifact recall must answer run-existence and prior failure mode before recommendations. A rerun must change both the failed evaluator precondition and the failed score-resolution precondition.",
+      "duplicated_or_preventable_question": "Had the label-free curator been executed, and did raw feature leverage receive a technically valid screen?",
+      "exact_incremental_unknown": "Whether a competent working-recipe learner could make a non-degenerate selector test possible. Changing learner/evaluator headroom was new, but retaining saturated raw leverage was not.",
+      "failure_class": "completed-but-nondiagnostic-run-forgotten",
+      "later_work": {
+        "assertion_source": {
+          "bytes": 5462,
+          "reported_by": "/private/tmp/claude-501/-Users-jonathangorbachev-dev-9d-learnability/6864b8a0-e53d-41ac-8b2b-a859a912ef8b/scratchpad/herms_registry.txt",
+          "sha256": "712eb16058af51dbf8927042b7713bacbc0b8285c37f2a8a7920fec8a3790f90",
+          "status": "primary historical assertion transcript not located at fixed session/pane cut"
+        },
+        "cost_attribution": {
+          "shared_with": "DUP-001-RAW-LEVERAGE-SATURATION",
+          "statement": "The later run is the same $42.409875 training event counted in DUP-001; do not add it again. The earlier curator's $27.0165 is the cost of the forgotten prior run, not an additional later duplication charge.",
+          "status": "shared-nonadditive",
+          "unique_spend_event_id": "RAW-POLARITY-TRAINING-20260902-SEED9137"
+        },
+        "date_basis": "same receipt-backed working-recipe training event as DUP-001; the later 'never run' assertion is documented in the 2026-09-03 task file but its original transcript was not located",
+        "identity": "September 2 working-recipe raw-leverage rerun plus later assertion that the curator had never run",
+        "proceeded_at": "2026-09-02T23:49:07-07:00"
+      },
+      "prior_available_artifact": {
+        "availability_basis": "Modal provider mtimes and aggregate completed_at_unix",
+        "available_interval": [
+          "2026-09-01T00:58:56-07:00",
+          "2026-09-01T02:56:34-07:00"
+        ],
+        "decision_relevant_content": "The run technically completed. Feature leverage was saturated; arm success was 1/10 low, 0/10 random, 1/10 high; the frozen-VLM evaluator floor made the screen non-diagnostic. Recorded total cost was $27.0165 ($21.0114 training, $6.0046 evaluation).",
+        "identity": "label_free_curator_v1 first technical screen",
+        "primary_receipts": [
+          {
+            "bytes": 11562,
+            "locator": "modal://nined-rmbench-pi05-memory/rmbench_pi05_memory/robotwin_group_truth_v1/curation/label_free_curator_v1/status.json",
+            "sha256": "2fe2dfa3e9be7e97276567c07ee3cda624574d028a317af78d9900b7b1c5b294"
+          },
+          {
+            "bytes": 8924,
+            "locator": "modal://nined-rmbench-pi05-memory/rmbench_pi05_memory/robotwin_group_truth_v1/curation/label_free_curator_v1/SCREEN_RESULT.json",
+            "sha256": "29f2a58834da9a5d12d69529e591fcad1693dcfda70d92426c3d234c1a76b87c"
+          },
+          {
+            "bytes": 223804,
+            "locator": "modal://nined-rmbench-pi05-memory/rmbench_pi05_memory/robotwin_group_truth_v1/curation/label_free_curator_v1/scores.json",
+            "sha256": "4df580f0d0fd36e00a5c64c81024a0d10ce5a9ffc42b5b8df4aea786c19aca1c"
+          }
+        ]
+      }
+    },
+    {
+      "assessment": "Process duplication caused by recall failure. The ledger is a prior decision record, not an independent replication of the results it summarizes.",
+      "chronology_id": "DUP-005-ADVISOR-LEDGER-OMISSION",
+      "counterfactual_gate": "Enumerate filesystem-visible untracked files and prior sessions before interpreting absence. A selected-source manifest cannot certify recall completeness.",
+      "duplicated_or_preventable_question": "What had already been established, bounded, invalidated, or stopped across the learnability pipeline?",
+      "exact_incremental_unknown": "Only method-field changes not covered by the ledger—especially cross-learner/substrate transfer, new evaluators, prospective authorization, and independent-task/seed robustness—remain incremental.",
+      "failure_class": "retrieval-and-decision-ledger-failure",
+      "later_work": {
+        "cost_attribution": {
+          "statement": "No experiment-spend receipt is attributable to this retrieval failure. Re-audit and human time were consumed, but no monetary or duration amount is stated because no supporting receipt was recovered.",
+          "status": "no-distinct-receipt"
+        },
+        "date_basis": "creation date of SYN-LEARNABILITY-ABSOLUTE-EVIDENCE-AGGREGATE-20260903 and the contemporaneous task record",
+        "effect": "The omission made known results and stop rules appear absent, causing re-audit and risk of repeated compute.",
+        "identity": "September evidence synthesis and experiment recommendations that omitted this ledger",
+        "proceeded_at": "2026-09-03"
+      },
+      "prior_available_artifact": {
+        "availability_basis": "Hermes message 214600 in session @session:default/20260901_152552_2c75a9 and filesystem mtimes",
+        "available_at": "2026-09-01T15:39:26-07:00",
+        "decision_relevant_content": "Already recorded rf_flev_lo 0.792 vs random 0.222 over five paired training seeds, same-task polarity calibration, no qualified second task, Can-60 robustness, and Square's evaluator floor.",
+        "first_commit": "015adcd123229153e8fb148a80bd9f4c04d5c5bf",
+        "first_commit_at": "2026-09-03T10:34:28-07:00",
+        "first_commit_repo": "/Users/jonathangorbachev/dev/9d-learnability-integration",
+        "git_visibility_at_write": "untracked until commit 015adcd123229153e8fb148a80bd9f4c04d5c5bf at 2026-09-03T10:34:28-07:00",
+        "primary_receipts": [
+          {
+            "bytes": 81589,
+            "locator": "/Users/jonathangorbachev/dev/9d-learnability-integration/research/build_advisor_pipeline_page.py",
+            "sha256": "24f3a2cb4b8e97c8d57ef9940af00a0855dffd689c7a2bcd6a0a928d12d3290c"
+          },
+          {
+            "bytes": 848655,
+            "locator": "/Users/jonathangorbachev/dev/9d-learnability-integration/research/advisor_pipeline_complete.html",
+            "sha256": "3a2e93653447c5444fa4172dff5cad63b43d733573b690b0a5e3d202c643e4ab"
+          }
+        ]
+      }
+    },
+    {
+      "assessment": "Missed preflight opportunity. The raw bytes existed, but no contemporaneous task-level calculation was located before the fine-tunes, so this is not labeled a previously answered experiment.",
+      "chronology_id": "DUP-006-MISSED-ANCHOR-ERROR-PREFLIGHT",
+      "counterfactual_gate": "Before a full deletion matrix, compute all cheap diagnostics already possible from frozen features/predictions and test the highest-risk group first under a stop rule.",
+      "duplicated_or_preventable_question": "Which task group is most mismatched to the anchor and should be tested first for harmful transfer?",
+      "exact_incremental_unknown": "Whether the task-level action-error signal causally predicts improvement when that group is removed; the NPZ preflight prioritizes a one-arm test but does not itself establish closed-loop finite deletion value.",
+      "failure_class": "missed-cheap-preflight-not-prior-verdict",
+      "later_work": {
+        "cost_attribution": {
+          "shared_with": "DUP-002-CLEAN-LAST-LAYER-PRIORITY",
+          "statement": "No exact primary-receipt total was recovered. The pane's approximately $275/eleven-fine-tune estimate covers the same broader programme discussed in DUP-002 and is not a separate or additive charge.",
+          "status": "shared-secondary-not-receipt-complete"
+        },
+        "date_basis": "Git completion commit 615f733c684f8114b9ef55cb283bbd74a4cf1a8e",
+        "identity": "Layer-3 LOTO fine-tune/evaluation matrix",
+        "outcome_relevant_to_preflight": "place_dual_shoes emerged as the highest-impact/poisoned group in the later group-deletion matrix",
+        "proceeded_at": "2026-09-02T11:28:49-07:00",
+        "proceeded_commit": "615f733c684f8114b9ef55cb283bbd74a4cf1a8e",
+        "proceeded_commit_repo": "/Users/jonathangorbachev/dev/9d-learnability-robotwin",
+        "secondary_spend_claim": "The authorized cl pane later summarized eleven fine-tunes and approximately $275; complete primary cost summation remains unresolved."
+      },
+      "prior_available_artifact": {
+        "availability_basis": "Modal provider mtime",
+        "available_at": "2026-09-01T01:04:14-07:00",
+        "bytes": 31890201,
+        "decision_relevant_content": "The frozen artifact already contained 300 task labels plus a_pred_normalized and a_gt_normalized action chunks, sufficient for a no-training task-level error preflight.",
+        "locator": "modal://nined-rmbench-pi05-memory/rmbench_pi05_memory/robotwin_group_truth_v1/curation/label_free_curator_v1/anchor_training_demo_extraction.npz",
+        "sha256": "e75b18eb2a6d8068da77f902257d31dd7d7f16b573eb0af54caa841123b5299c"
+      },
+      "retrospective_recomputation": {
+        "bytes": 2430,
+        "locator": "/tmp/learnability-registry/anchor-action-error-preflight.json",
+        "result": "place_dual_shoes normalized action MSE was 3.873x the next-highest task and 5.414x the mean of the other tasks; no training or rollout executed.",
+        "sha256": "7715e039549695fe6bb10524091613c4175b3e141296f993d371be4a7724b88f"
+      }
+    }
+  ],
+  "schema_version": "learnability_duplication_chronology_v1",
+  "status": "RECALL_GATE_PASS_ACTIVE_WORK_REGISTERED",
+  "verification": {
+    "errors": [],
+    "passed": true,
+    "row_count": 6
+  }
+}

@@ -1,0 +1,25 @@
+extracted identity fields; full downloaded abstract deliberately not reproduced
+{
+ "citation_arxiv_id": "2609.30214",
+ "citation_authors": [
+  "Yang, Yuncong",
+  "Li, Jinlong",
+  "Xue, Yulong",
+  "Wu, Feng",
+  "Zhang, Chunwen",
+  "Qiao, Lei",
+  "Wang, Xuyang"
+ ],
+ "citation_date": "2026/09/24",
+ "citation_title": "Underwater C3-JEPA: An Object-Centric Cross-View World Model for ROV Salvage",
+ "doi_displayed": null,
+ "latest_version": "v1",
+ "submitted": "24 Sep 2026",
+ "this_version": null,
+ "versions_on_page": [
+  "v1"
+ ],
+ "withdrawal_text": null,
+ "withdrawn": false,
+ "year": "2026"
+}

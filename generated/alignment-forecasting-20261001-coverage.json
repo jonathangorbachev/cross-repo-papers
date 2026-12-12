@@ -1,0 +1,74 @@
+{
+ "schema_version": 1,
+ "request": "Add https://www.john-chen.cc/alignment_forecasting/ to the vault",
+ "requested_url": "https://www.john-chen.cc/alignment_forecasting/",
+ "url_served": {
+  "content_type": "application/pdf",
+  "bytes": 1068250,
+  "sha256": "93046f927d2f6bc36a8042226c906bac0c746f4d9be2c140728e28ff83dbf1d5",
+  "note": "the URL is the author-site PDF copy, not an HTML page and not an indexing service"
+ },
+ "identity_resolution": {
+  "outcome": "resolved to an official identity",
+  "arxiv": "2609.35805v1",
+  "doi": "10.48550/arxiv.2609.35805",
+  "paper_id": "PPR-DOI-1A3EB2CD75A992E9",
+  "note_path": "papers/PPR-DOI-1A3EB2CD75A992E9.md",
+  "resolved_via": [
+   "export.arxiv.org API title query",
+   "export.arxiv.org API all-fields query",
+   "live arXiv abstract page",
+   "DataCite DOI record"
+  ],
+  "identity_verified": [
+   "title",
+   "ordered_authors",
+   "year",
+   "landing_page",
+   "version_history"
+  ],
+  "withdrawal_notice_observed": false,
+  "submitted_utc": "2026-09-19T07:23:51Z",
+  "disposition": "added-new-canonical-note; NOT curated as a URL-only item because an official identity exists"
+ },
+ "two_copies_of_one_study": {
+  "author_site_pdf_sha256": "93046f927d2f6bc36a8042226c906bac0c746f4d9be2c140728e28ff83dbf1d5",
+  "arxiv_v1_pdf_sha256": "f93a4fd29e695e1a02fb7e0a9af74e9758ba90f5455608715648385410c9808b",
+  "byte_identical": false,
+  "same_page_count": 43,
+  "sampled_numbers_agree": true,
+  "authoritative_for_claims": "arXiv v1",
+  "note": "one study, one canonical note; the copies differ in bytes so an exact-quote audit must name which copy"
+ },
+ "new_notes": {
+  "papers/PPR-DOI-1A3EB2CD75A992E9.md": "ef51dec51d72527122b0920f8af186da31385143fbf07121f5be44bf88111595",
+  "claims/CLM-DOI-1A3EB2CD75A992E9-DECOMPOSED-BEATS-BASELINES.md": "dfcdaac185c65a4d280f1ce1c773c2edb2a18e622ec0c03eab79af568209ce17",
+  "claims/CLM-DOI-1A3EB2CD75A992E9-FILTER-MCQ-VS-BEHAVIORAL.md": "2b26e9e296c97667091ab089dbe12c2c72fcb21df04b39dcb69cce6bcfc0d484"
+ },
+ "edited_notes": {
+  "syntheses/SYN-HARMFUL-TRAINING-DATA-SAFETY-20260930.md": "8f9d441fe2c97259733141a44a8115035a63c5bcd602ff41dc5313ddef695c1d",
+  "papers/README.md": "ccd1300a7681753ce9e1c714bc811614b7ed99a6d6391fb0033df6964861772f",
+  "syntheses/README.md": "7b3bf4a2a9b534152afd3244e16689e71e6870ec9f42582995e96edcc0659ee2",
+  "maps/Literature Map.md": "4b0d38ab876205e519535279de7e479bc0e75bad4e15310129da52d7c9d57412"
+ },
+ "attachment_manifest": {
+  "path": "attachments/alignment-forecasting-20261001/MANIFEST.sha256",
+  "sha256": "5622a3692b1576b938fb25a39113c24d124d95cfc1f3b21eb2defcadcf8f55a1"
+ },
+ "appendix_not_audited": [
+  "appendices beyond main text, results table and limitations",
+  "released code",
+  "the paper's own bibliography (no recursive ingestion)"
+ ],
+ "recall_gate": "RECALL_GATE_BLOCKED for new experiments; this is curation only",
+ "curated_snapshot_id": "curated-a30dd7f895d60dde424eedac",
+ "in_curated_snapshot": {
+  "papers/PPR-DOI-1A3EB2CD75A992E9.md": true,
+  "claims/CLM-DOI-1A3EB2CD75A992E9-DECOMPOSED-BEATS-BASELINES.md": true,
+  "claims/CLM-DOI-1A3EB2CD75A992E9-FILTER-MCQ-VS-BEHAVIORAL.md": true,
+  "syntheses/SYN-HARMFUL-TRAINING-DATA-SAFETY-20260930.md": true,
+  "papers/README.md": true,
+  "syntheses/README.md": true,
+  "maps/Literature Map.md": true
+ }
+}

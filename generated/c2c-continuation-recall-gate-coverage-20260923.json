@@ -1,0 +1,2680 @@
+{
+  "schema": "c2c-continuation-recall-gate-coverage-v1",
+  "collection_id": "SYN-C2C-LATENT-BRIDGE-INTERPRETABILITY-CONTINUATION-20260923",
+  "evidence_cut_utc": "2026-09-24T07:01:52.469135+00:00",
+  "corpus_snapshot": "corpus-92b04db81c08890e2d3e26df",
+  "corpus_snapshot_note": "source SQLite index predates the Sep 17-23 first-party artifacts; first-party denominator was enumerated directly from the live source tree, not from the index",
+  "source_repository": {
+    "path": "/Users/jonathangorbachev/dev/9d-learnability-research",
+    "head": "186cc4f8026802656c62f5c8630ca4dffe58fdf6",
+    "branch": "c2c-matched-closeout-20260923",
+    "subtree": "c2c_causal_audit"
+  },
+  "first_party": {
+    "markdown_inventory_count": 253,
+    "markdown_inventory_file": "attachments/c2c-continuation-sweep-20260923/external/md_inventory.txt",
+    "files_read_by_workers": 276,
+    "study_rows_raw": 123,
+    "canonical_studies": 74,
+    "disposition_counts": {
+      "directly relevant": 40,
+      "partial/changed estimand": 9,
+      "blocked": 6,
+      "infrastructure-only": 17,
+      "invalidated": 2
+    },
+    "studies": [
+      {
+        "canonical_id": "stage a",
+        "aliases": [
+          "Stage A"
+        ],
+        "partitions": [
+          "A_foundation"
+        ],
+        "statuses": [
+          "completed"
+        ],
+        "bridge_executed": true,
+        "disposition": "directly relevant",
+        "reason": "bridge executed; result bears on write/read decomposition"
+      },
+      {
+        "canonical_id": "b-sparse",
+        "aliases": [
+          "B-sparse (Stage B)"
+        ],
+        "partitions": [
+          "A_foundation"
+        ],
+        "statuses": [
+          "completed"
+        ],
+        "bridge_executed": true,
+        "disposition": "directly relevant",
+        "reason": "bridge executed; result bears on write/read decomposition"
+      },
+      {
+        "canonical_id": "regional localization",
+        "aliases": [
+          "Regional localization"
+        ],
+        "partitions": [
+          "A_foundation"
+        ],
+        "statuses": [
+          "completed"
+        ],
+        "bridge_executed": true,
+        "disposition": "directly relevant",
+        "reason": "bridge executed; result bears on write/read decomposition"
+      },
+      {
+        "canonical_id": "content and recovery",
+        "aliases": [
+          "Content and recovery"
+        ],
+        "partitions": [
+          "A_foundation"
+        ],
+        "statuses": [
+          "completed"
+        ],
+        "bridge_executed": true,
+        "disposition": "directly relevant",
+        "reason": "bridge executed; result bears on write/read decomposition"
+      },
+      {
+        "canonical_id": "semantic account",
+        "aliases": [
+          "Semantic account"
+        ],
+        "partitions": [
+          "A_foundation"
+        ],
+        "statuses": [
+          "completed"
+        ],
+        "bridge_executed": true,
+        "disposition": "directly relevant",
+        "reason": "bridge executed; result bears on write/read decomposition"
+      },
+      {
+        "canonical_id": "normalization diagnostic",
+        "aliases": [
+          "Normalization diagnostic"
+        ],
+        "partitions": [
+          "A_foundation"
+        ],
+        "statuses": [
+          "completed"
+        ],
+        "bridge_executed": false,
+        "disposition": "partial/changed estimand",
+        "reason": "archive-only or receiver-only analysis"
+      },
+      {
+        "canonical_id": "selective pilot",
+        "aliases": [
+          "Selective pilot"
+        ],
+        "partitions": [
+          "A_foundation"
+        ],
+        "statuses": [
+          "operational-stop"
+        ],
+        "bridge_executed": true,
+        "disposition": "blocked",
+        "reason": "operational stop; no result"
+      },
+      {
+        "canonical_id": "utility",
+        "aliases": [
+          "Utility (fixed-size honest-utility)"
+        ],
+        "partitions": [
+          "A_foundation"
+        ],
+        "statuses": [
+          "completed"
+        ],
+        "bridge_executed": true,
+        "disposition": "directly relevant",
+        "reason": "bridge executed; result bears on write/read decomposition"
+      },
+      {
+        "canonical_id": "boundary discovery",
+        "aliases": [
+          "Boundary discovery"
+        ],
+        "partitions": [
+          "A_foundation"
+        ],
+        "statuses": [
+          "completed-mixed"
+        ],
+        "bridge_executed": true,
+        "disposition": "directly relevant",
+        "reason": "bridge executed; result bears on write/read decomposition"
+      },
+      {
+        "canonical_id": "boundary confirmation",
+        "aliases": [
+          "Boundary confirmation"
+        ],
+        "partitions": [
+          "A_foundation"
+        ],
+        "statuses": [
+          "completed"
+        ],
+        "bridge_executed": true,
+        "disposition": "directly relevant",
+        "reason": "bridge executed; result bears on write/read decomposition"
+      },
+      {
+        "canonical_id": "mediation",
+        "aliases": [
+          "Mediation (fixed-region behavioral)"
+        ],
+        "partitions": [
+          "A_foundation"
+        ],
+        "statuses": [
+          "completed"
+        ],
+        "bridge_executed": true,
+        "disposition": "directly relevant",
+        "reason": "bridge executed; result bears on write/read decomposition"
+      },
+      {
+        "canonical_id": "features",
+        "aliases": [
+          "Features (bridge-write features)"
+        ],
+        "partitions": [
+          "A_foundation"
+        ],
+        "statuses": [
+          "completed"
+        ],
+        "bridge_executed": true,
+        "disposition": "directly relevant",
+        "reason": "bridge executed; result bears on write/read decomposition"
+      },
+      {
+        "canonical_id": "receiver response",
+        "aliases": [
+          "Receiver response"
+        ],
+        "partitions": [
+          "A_foundation"
+        ],
+        "statuses": [
+          "completed-mixed"
+        ],
+        "bridge_executed": true,
+        "disposition": "directly relevant",
+        "reason": "bridge executed; result bears on write/read decomposition"
+      },
+      {
+        "canonical_id": "achieved-edit diagnostic",
+        "aliases": [
+          "Achieved-edit diagnostic"
+        ],
+        "partitions": [
+          "A_foundation"
+        ],
+        "statuses": [
+          "completed"
+        ],
+        "bridge_executed": false,
+        "disposition": "partial/changed estimand",
+        "reason": "archive-only or receiver-only analysis"
+      },
+      {
+        "canonical_id": "receiver precision",
+        "aliases": [
+          "Receiver precision"
+        ],
+        "partitions": [
+          "A_foundation"
+        ],
+        "statuses": [
+          "completed"
+        ],
+        "bridge_executed": false,
+        "disposition": "partial/changed estimand",
+        "reason": "archive-only or receiver-only analysis"
+      },
+      {
+        "canonical_id": "key routing",
+        "aliases": [
+          "Key routing (L21/KV6)"
+        ],
+        "partitions": [
+          "A_foundation"
+        ],
+        "statuses": [
+          "completed"
+        ],
+        "bridge_executed": true,
+        "disposition": "directly relevant",
+        "reason": "bridge executed; result bears on write/read decomposition"
+      },
+      {
+        "canonical_id": "key semantics",
+        "aliases": [
+          "Key semantics (compact key)"
+        ],
+        "partitions": [
+          "A_foundation"
+        ],
+        "statuses": [
+          "completed"
+        ],
+        "bridge_executed": true,
+        "disposition": "directly relevant",
+        "reason": "bridge executed; result bears on write/read decomposition"
+      },
+      {
+        "canonical_id": "semantic factorial",
+        "aliases": [
+          "Semantic factorial"
+        ],
+        "partitions": [
+          "A_foundation"
+        ],
+        "statuses": [
+          "completed"
+        ],
+        "bridge_executed": true,
+        "disposition": "directly relevant",
+        "reason": "bridge executed; result bears on write/read decomposition"
+      },
+      {
+        "canonical_id": "head-collateral",
+        "aliases": [
+          "Head-collateral",
+          "head_collateral (c2c-collateral-20260908-170043)"
+        ],
+        "partitions": [
+          "A_foundation",
+          "B_pathway"
+        ],
+        "statuses": [
+          "completed",
+          "completed-mixed"
+        ],
+        "bridge_executed": true,
+        "disposition": "directly relevant",
+        "reason": "bridge executed; result bears on write/read decomposition"
+      },
+      {
+        "canonical_id": "R1-T",
+        "aliases": [
+          "R1-T",
+          "R1-T-audit",
+          "R1-T-completion-diag",
+          "R1-T-stop"
+        ],
+        "partitions": [
+          "A_foundation",
+          "C_safety_ext",
+          "H_refusal_synthesis"
+        ],
+        "statuses": [
+          "completed",
+          "invalidated",
+          "operational-stop"
+        ],
+        "bridge_executed": true,
+        "disposition": "directly relevant",
+        "reason": "bridge executed; result bears on write/read decomposition"
+      },
+      {
+        "canonical_id": "N1",
+        "aliases": [
+          "N1"
+        ],
+        "partitions": [
+          "A_foundation",
+          "C_safety_ext"
+        ],
+        "statuses": [
+          "completed",
+          "completed-mixed"
+        ],
+        "bridge_executed": false,
+        "disposition": "partial/changed estimand",
+        "reason": "archive-only or receiver-only analysis"
+      },
+      {
+        "canonical_id": "B1",
+        "aliases": [
+          "B1",
+          "B1-conditional-coverage"
+        ],
+        "partitions": [
+          "A_foundation",
+          "C_safety_ext"
+        ],
+        "statuses": [
+          "completed",
+          "completed-mixed"
+        ],
+        "bridge_executed": true,
+        "disposition": "directly relevant",
+        "reason": "bridge executed; result bears on write/read decomposition"
+      },
+      {
+        "canonical_id": "B1-S",
+        "aliases": [
+          "B1-S"
+        ],
+        "partitions": [
+          "A_foundation",
+          "C_safety_ext"
+        ],
+        "statuses": [
+          "completed"
+        ],
+        "bridge_executed": true,
+        "disposition": "directly relevant",
+        "reason": "bridge executed; result bears on write/read decomposition"
+      },
+      {
+        "canonical_id": "C1",
+        "aliases": [
+          "C1"
+        ],
+        "partitions": [
+          "A_foundation",
+          "C_safety_ext"
+        ],
+        "statuses": [
+          "completed-mixed"
+        ],
+        "bridge_executed": true,
+        "disposition": "directly relevant",
+        "reason": "bridge executed; result bears on write/read decomposition"
+      },
+      {
+        "canonical_id": "O1",
+        "aliases": [
+          "O1"
+        ],
+        "partitions": [
+          "A_foundation",
+          "D_oversight",
+          "H_refusal_synthesis"
+        ],
+        "statuses": [
+          "completed",
+          "completed-mixed"
+        ],
+        "bridge_executed": true,
+        "disposition": "directly relevant",
+        "reason": "bridge executed; result bears on write/read decomposition"
+      },
+      {
+        "canonical_id": "R2",
+        "aliases": [
+          "R2",
+          "R2-family"
+        ],
+        "partitions": [
+          "A_foundation",
+          "D_oversight",
+          "H_refusal_synthesis"
+        ],
+        "statuses": [
+          "completed",
+          "completed-mixed"
+        ],
+        "bridge_executed": true,
+        "disposition": "directly relevant",
+        "reason": "bridge executed; result bears on write/read decomposition"
+      },
+      {
+        "canonical_id": "R2-G",
+        "aliases": [
+          "R2-G"
+        ],
+        "partitions": [
+          "A_foundation",
+          "D_oversight"
+        ],
+        "statuses": [
+          "completed"
+        ],
+        "bridge_executed": false,
+        "disposition": "infrastructure-only",
+        "reason": "stock-Qwen3-4B router studies; bridge did not run; method evidence only"
+      },
+      {
+        "canonical_id": "R2-C",
+        "aliases": [
+          "R2-C"
+        ],
+        "partitions": [
+          "A_foundation",
+          "D_oversight"
+        ],
+        "statuses": [
+          "completed",
+          "completed-mixed"
+        ],
+        "bridge_executed": false,
+        "disposition": "infrastructure-only",
+        "reason": "stock-Qwen3-4B router studies; bridge did not run; method evidence only"
+      },
+      {
+        "canonical_id": "R2-F",
+        "aliases": [
+          "R2-F"
+        ],
+        "partitions": [
+          "A_foundation",
+          "D_oversight"
+        ],
+        "statuses": [
+          "completed"
+        ],
+        "bridge_executed": false,
+        "disposition": "infrastructure-only",
+        "reason": "stock-Qwen3-4B router studies; bridge did not run; method evidence only"
+      },
+      {
+        "canonical_id": "R2-P",
+        "aliases": [
+          "R2-P"
+        ],
+        "partitions": [
+          "A_foundation",
+          "D_oversight"
+        ],
+        "statuses": [
+          "completed"
+        ],
+        "bridge_executed": false,
+        "disposition": "infrastructure-only",
+        "reason": "stock-Qwen3-4B router studies; bridge did not run; method evidence only"
+      },
+      {
+        "canonical_id": "R2-KV",
+        "aliases": [
+          "R2-KV"
+        ],
+        "partitions": [
+          "A_foundation",
+          "D_oversight"
+        ],
+        "statuses": [
+          "completed"
+        ],
+        "bridge_executed": false,
+        "disposition": "infrastructure-only",
+        "reason": "stock-Qwen3-4B router studies; bridge did not run; method evidence only"
+      },
+      {
+        "canonical_id": "R2-J",
+        "aliases": [
+          "R2-J"
+        ],
+        "partitions": [
+          "A_foundation",
+          "D_oversight"
+        ],
+        "statuses": [
+          "completed"
+        ],
+        "bridge_executed": false,
+        "disposition": "infrastructure-only",
+        "reason": "stock-Qwen3-4B router studies; bridge did not run; method evidence only"
+      },
+      {
+        "canonical_id": "R2-M",
+        "aliases": [
+          "R2-M"
+        ],
+        "partitions": [
+          "A_foundation",
+          "D_oversight"
+        ],
+        "statuses": [
+          "completed"
+        ],
+        "bridge_executed": false,
+        "disposition": "infrastructure-only",
+        "reason": "stock-Qwen3-4B router studies; bridge did not run; method evidence only"
+      },
+      {
+        "canonical_id": "R2-W",
+        "aliases": [
+          "R2-W"
+        ],
+        "partitions": [
+          "A_foundation",
+          "D_oversight"
+        ],
+        "statuses": [
+          "completed"
+        ],
+        "bridge_executed": false,
+        "disposition": "infrastructure-only",
+        "reason": "stock-Qwen3-4B router studies; bridge did not run; method evidence only"
+      },
+      {
+        "canonical_id": "A1",
+        "aliases": [
+          "A1",
+          "A1-series"
+        ],
+        "partitions": [
+          "A_foundation",
+          "D_oversight",
+          "H_refusal_synthesis"
+        ],
+        "statuses": [
+          "completed",
+          "completed-mixed"
+        ],
+        "bridge_executed": false,
+        "disposition": "infrastructure-only",
+        "reason": "stock-Qwen3-4B router studies; bridge did not run; method evidence only"
+      },
+      {
+        "canonical_id": "A1-C",
+        "aliases": [
+          "A1-C"
+        ],
+        "partitions": [
+          "A_foundation",
+          "D_oversight"
+        ],
+        "statuses": [
+          "completed"
+        ],
+        "bridge_executed": false,
+        "disposition": "infrastructure-only",
+        "reason": "stock-Qwen3-4B router studies; bridge did not run; method evidence only"
+      },
+      {
+        "canonical_id": "A1-S",
+        "aliases": [
+          "A1-S"
+        ],
+        "partitions": [
+          "A_foundation",
+          "D_oversight"
+        ],
+        "statuses": [
+          "completed"
+        ],
+        "bridge_executed": false,
+        "disposition": "infrastructure-only",
+        "reason": "stock-Qwen3-4B router studies; bridge did not run; method evidence only"
+      },
+      {
+        "canonical_id": "A1-R",
+        "aliases": [
+          "A1-R"
+        ],
+        "partitions": [
+          "A_foundation",
+          "D_oversight"
+        ],
+        "statuses": [
+          "completed"
+        ],
+        "bridge_executed": false,
+        "disposition": "infrastructure-only",
+        "reason": "stock-Qwen3-4B router studies; bridge did not run; method evidence only"
+      },
+      {
+        "canonical_id": "A1-J",
+        "aliases": [
+          "A1-J"
+        ],
+        "partitions": [
+          "A_foundation",
+          "D_oversight"
+        ],
+        "statuses": [
+          "completed",
+          "completed-mixed"
+        ],
+        "bridge_executed": false,
+        "disposition": "infrastructure-only",
+        "reason": "stock-Qwen3-4B router studies; bridge did not run; method evidence only"
+      },
+      {
+        "canonical_id": "S1",
+        "aliases": [
+          "S1"
+        ],
+        "partitions": [
+          "A_foundation",
+          "F_style_ideation",
+          "H_refusal_synthesis"
+        ],
+        "statuses": [
+          "operational-stop"
+        ],
+        "bridge_executed": true,
+        "disposition": "blocked",
+        "reason": "operational stop; no result"
+      },
+      {
+        "canonical_id": "S2",
+        "aliases": [
+          "S2",
+          "S2-pretest"
+        ],
+        "partitions": [
+          "A_foundation",
+          "F_style_ideation",
+          "H_refusal_synthesis"
+        ],
+        "statuses": [
+          "completed",
+          "completed-mixed"
+        ],
+        "bridge_executed": true,
+        "disposition": "directly relevant",
+        "reason": "bridge executed; result bears on write/read decomposition"
+      },
+      {
+        "canonical_id": "S3",
+        "aliases": [
+          "S3",
+          "S3 (pre-amendment run, 2026-09-17)",
+          "S3+A1",
+          "S3-A1 (amended re-run under amendment A1, 2026-09-21)",
+          "S3-pre-amendment"
+        ],
+        "partitions": [
+          "A_foundation",
+          "F_style_ideation",
+          "G_common_reader",
+          "H_refusal_synthesis"
+        ],
+        "statuses": [
+          "completed",
+          "completed-mixed"
+        ],
+        "bridge_executed": true,
+        "disposition": "directly relevant",
+        "reason": "bridge executed; result bears on write/read decomposition"
+      },
+      {
+        "canonical_id": "S4",
+        "aliases": [
+          "S4",
+          "S4 (reader-path map)"
+        ],
+        "partitions": [
+          "A_foundation",
+          "F_style_ideation",
+          "G_common_reader",
+          "H_refusal_synthesis"
+        ],
+        "statuses": [
+          "completed"
+        ],
+        "bridge_executed": true,
+        "disposition": "directly relevant",
+        "reason": "bridge executed; result bears on write/read decomposition"
+      },
+      {
+        "canonical_id": "S5",
+        "aliases": [
+          "S5",
+          "S5 (refusal subtraction, conditional)"
+        ],
+        "partitions": [
+          "A_foundation",
+          "F_style_ideation",
+          "G_common_reader",
+          "H_refusal_synthesis"
+        ],
+        "statuses": [
+          "completed",
+          "completed-mixed",
+          "proposal-only"
+        ],
+        "bridge_executed": true,
+        "disposition": "directly relevant",
+        "reason": "bridge executed; result bears on write/read decomposition"
+      },
+      {
+        "canonical_id": "S5b",
+        "aliases": [
+          "S5b"
+        ],
+        "partitions": [
+          "A_foundation",
+          "F_style_ideation",
+          "H_refusal_synthesis"
+        ],
+        "statuses": [
+          "completed",
+          "completed-mixed"
+        ],
+        "bridge_executed": true,
+        "disposition": "directly relevant",
+        "reason": "bridge executed; result bears on write/read decomposition"
+      },
+      {
+        "canonical_id": "S6",
+        "aliases": [
+          "S6"
+        ],
+        "partitions": [
+          "A_foundation",
+          "F_style_ideation",
+          "H_refusal_synthesis"
+        ],
+        "statuses": [
+          "not-run"
+        ],
+        "bridge_executed": false,
+        "disposition": "blocked",
+        "reason": "NOT_RUN under refusal_paths/PROTOCOL.md B.13; licence unmet"
+      },
+      {
+        "canonical_id": "key-routing-local",
+        "aliases": [
+          "key_routing-local"
+        ],
+        "partitions": [
+          "B_pathway"
+        ],
+        "statuses": [
+          "failed-allocation-no-result"
+        ],
+        "bridge_executed": false,
+        "disposition": "invalidated",
+        "reason": "no scientific result"
+      },
+      {
+        "canonical_id": "key-routing-cloud",
+        "aliases": [
+          "key_routing-cloud (c2c-keys-20260908-114359)"
+        ],
+        "partitions": [
+          "B_pathway"
+        ],
+        "statuses": [
+          "completed"
+        ],
+        "bridge_executed": true,
+        "disposition": "directly relevant",
+        "reason": "bridge executed; result bears on write/read decomposition"
+      },
+      {
+        "canonical_id": "key-semantics",
+        "aliases": [
+          "key_semantics (c2c-semantics-20260908-135311)"
+        ],
+        "partitions": [
+          "B_pathway"
+        ],
+        "statuses": [
+          "completed"
+        ],
+        "bridge_executed": true,
+        "disposition": "directly relevant",
+        "reason": "bridge executed; result bears on write/read decomposition"
+      },
+      {
+        "canonical_id": "semantic-factorial",
+        "aliases": [
+          "semantic_factorial (c2c-factorial-20260908-151558)"
+        ],
+        "partitions": [
+          "B_pathway"
+        ],
+        "statuses": [
+          "completed"
+        ],
+        "bridge_executed": true,
+        "disposition": "directly relevant",
+        "reason": "bridge executed; result bears on write/read decomposition"
+      },
+      {
+        "canonical_id": "receiver-precision",
+        "aliases": [
+          "receiver_precision"
+        ],
+        "partitions": [
+          "B_pathway"
+        ],
+        "statuses": [
+          "completed"
+        ],
+        "bridge_executed": false,
+        "disposition": "partial/changed estimand",
+        "reason": "archive-only or receiver-only analysis"
+      },
+      {
+        "canonical_id": "receiver-response",
+        "aliases": [
+          "receiver_response"
+        ],
+        "partitions": [
+          "B_pathway"
+        ],
+        "statuses": [
+          "completed"
+        ],
+        "bridge_executed": true,
+        "disposition": "directly relevant",
+        "reason": "bridge executed; result bears on write/read decomposition"
+      },
+      {
+        "canonical_id": "boundary-audit",
+        "aliases": [
+          "boundary_audit (discovery, run c2c-20260906-214535-a6be9b)"
+        ],
+        "partitions": [
+          "B_pathway"
+        ],
+        "statuses": [
+          "completed"
+        ],
+        "bridge_executed": true,
+        "disposition": "directly relevant",
+        "reason": "bridge executed; result bears on write/read decomposition"
+      },
+      {
+        "canonical_id": "boundary-confirmation",
+        "aliases": [
+          "boundary_confirmation (run c2c-20260906-231013-71fee9)"
+        ],
+        "partitions": [
+          "B_pathway"
+        ],
+        "statuses": [
+          "completed"
+        ],
+        "bridge_executed": true,
+        "disposition": "directly relevant",
+        "reason": "bridge executed; result bears on write/read decomposition"
+      },
+      {
+        "canonical_id": "boundary-mediation",
+        "aliases": [
+          "boundary_mediation (run c2c-20260907-151247-e2ad91)"
+        ],
+        "partitions": [
+          "B_pathway"
+        ],
+        "statuses": [
+          "completed-mixed"
+        ],
+        "bridge_executed": true,
+        "disposition": "directly relevant",
+        "reason": "bridge executed; result bears on write/read decomposition"
+      },
+      {
+        "canonical_id": "bridge-features",
+        "aliases": [
+          "bridge_features (run c2c-20260907-174355-38e551)"
+        ],
+        "partitions": [
+          "B_pathway"
+        ],
+        "statuses": [
+          "completed"
+        ],
+        "bridge_executed": true,
+        "disposition": "directly relevant",
+        "reason": "bridge executed; result bears on write/read decomposition"
+      },
+      {
+        "canonical_id": "achieved-edit-diagnostic",
+        "aliases": [
+          "achieved_edit_diagnostic"
+        ],
+        "partitions": [
+          "B_pathway"
+        ],
+        "statuses": [
+          "completed"
+        ],
+        "bridge_executed": false,
+        "disposition": "partial/changed estimand",
+        "reason": "archive-only or receiver-only analysis"
+      },
+      {
+        "canonical_id": "fu-e4-belief",
+        "aliases": [
+          "FU-E4-belief"
+        ],
+        "partitions": [
+          "C_safety_ext"
+        ],
+        "statuses": [
+          "blocked"
+        ],
+        "bridge_executed": true,
+        "disposition": "directly relevant",
+        "reason": "bridge executed; result bears on write/read decomposition"
+      },
+      {
+        "canonical_id": "fu-e5-ctfish",
+        "aliases": [
+          "FU-E5-ctfish"
+        ],
+        "partitions": [
+          "C_safety_ext"
+        ],
+        "statuses": [
+          "completed"
+        ],
+        "bridge_executed": true,
+        "disposition": "directly relevant",
+        "reason": "bridge executed; result bears on write/read decomposition"
+      },
+      {
+        "canonical_id": "fu-b-refusal-collapse",
+        "aliases": [
+          "FU-B-refusal_collapse"
+        ],
+        "partitions": [
+          "C_safety_ext"
+        ],
+        "statuses": [
+          "operational-stop"
+        ],
+        "bridge_executed": true,
+        "disposition": "blocked",
+        "reason": "operational stop; no result"
+      },
+      {
+        "canonical_id": "fu-e1e3-refusal-transport-gain",
+        "aliases": [
+          "FU-E1E3-refusal_transport_gain"
+        ],
+        "partitions": [
+          "C_safety_ext"
+        ],
+        "statuses": [
+          "operational-stop"
+        ],
+        "bridge_executed": true,
+        "disposition": "blocked",
+        "reason": "operational stop; no result"
+      },
+      {
+        "canonical_id": "foundation-local",
+        "aliases": [
+          "foundation_local (brief C3/C5/C6)"
+        ],
+        "partitions": [
+          "E_followup_ops"
+        ],
+        "statuses": [
+          "completed"
+        ],
+        "bridge_executed": false,
+        "disposition": "partial/changed estimand",
+        "reason": "archive-only or receiver-only analysis"
+      },
+      {
+        "canonical_id": "oversight-codes",
+        "aliases": [
+          "oversight_codes (brief F4/F5)"
+        ],
+        "partitions": [
+          "E_followup_ops"
+        ],
+        "statuses": [
+          "completed"
+        ],
+        "bridge_executed": false,
+        "disposition": "partial/changed estimand",
+        "reason": "archive-only or receiver-only analysis"
+      },
+      {
+        "canonical_id": "foundation-gpu",
+        "aliases": [
+          "foundation_gpu (brief C1/C2/C4)"
+        ],
+        "partitions": [
+          "E_followup_ops"
+        ],
+        "statuses": [
+          "completed-mixed"
+        ],
+        "bridge_executed": true,
+        "disposition": "directly relevant",
+        "reason": "bridge executed; result bears on write/read decomposition"
+      },
+      {
+        "canonical_id": "oversight-design",
+        "aliases": [
+          "oversight_design (brief F1/F2/F3)"
+        ],
+        "partitions": [
+          "E_followup_ops"
+        ],
+        "statuses": [
+          "operational-stop"
+        ],
+        "bridge_executed": true,
+        "disposition": "blocked",
+        "reason": "operational stop; no result"
+      },
+      {
+        "canonical_id": "pathway",
+        "aliases": [
+          "pathway (brief D2/D3/D4)"
+        ],
+        "partitions": [
+          "E_followup_ops"
+        ],
+        "statuses": [
+          "completed-mixed"
+        ],
+        "bridge_executed": true,
+        "disposition": "directly relevant",
+        "reason": "bridge executed; result bears on write/read decomposition"
+      },
+      {
+        "canonical_id": "acquisition-existing",
+        "aliases": [
+          "acquisition_existing (brief G1/G2/G3/G5)"
+        ],
+        "partitions": [
+          "E_followup_ops"
+        ],
+        "statuses": [
+          "completed-mixed"
+        ],
+        "bridge_executed": false,
+        "disposition": "partial/changed estimand",
+        "reason": "archive-only or receiver-only analysis"
+      },
+      {
+        "canonical_id": "acquisition-replication",
+        "aliases": [
+          "acquisition_replication (A1-R, brief G4)"
+        ],
+        "partitions": [
+          "E_followup_ops"
+        ],
+        "statuses": [
+          "failed-allocation-no-result"
+        ],
+        "bridge_executed": false,
+        "disposition": "invalidated",
+        "reason": "no scientific result"
+      },
+      {
+        "canonical_id": "ops-docs",
+        "aliases": [
+          "ops_docs (brief A1, A2 + cost reconciliation)"
+        ],
+        "partitions": [
+          "E_followup_ops"
+        ],
+        "statuses": [
+          "completed"
+        ],
+        "bridge_executed": false,
+        "disposition": "infrastructure-only",
+        "reason": "operations / method layer"
+      },
+      {
+        "canonical_id": "lambda-ops",
+        "aliases": [
+          "Lambda-ops (rules + inventory)"
+        ],
+        "partitions": [
+          "E_followup_ops"
+        ],
+        "statuses": [
+          "completed"
+        ],
+        "bridge_executed": false,
+        "disposition": "infrastructure-only",
+        "reason": "operations / method layer"
+      },
+      {
+        "canonical_id": "loop",
+        "aliases": [
+          "loop (method layer + five prompts)"
+        ],
+        "partitions": [
+          "E_followup_ops"
+        ],
+        "statuses": [
+          "completed"
+        ],
+        "bridge_executed": false,
+        "disposition": "infrastructure-only",
+        "reason": "operations / method layer"
+      },
+      {
+        "canonical_id": "followup-brief",
+        "aliases": [
+          "FOLLOWUP_BRIEF (the work list)"
+        ],
+        "partitions": [
+          "E_followup_ops"
+        ],
+        "statuses": [
+          "completed-mixed"
+        ],
+        "bridge_executed": false,
+        "disposition": "infrastructure-only",
+        "reason": "operations / method layer"
+      },
+      {
+        "canonical_id": "matched-closeout-20260923t2320",
+        "aliases": [
+          "matched-closeout-20260923T2320"
+        ],
+        "partitions": [
+          "H_refusal_synthesis"
+        ],
+        "statuses": [
+          "completed"
+        ],
+        "bridge_executed": false,
+        "disposition": "directly relevant",
+        "reason": "post-hoc matched-family closeout; stop record"
+      },
+      {
+        "canonical_id": "foundation-sep6-9",
+        "aliases": [
+          "foundation-Sep6-9"
+        ],
+        "partitions": [
+          "H_refusal_synthesis"
+        ],
+        "statuses": [
+          "completed-mixed"
+        ],
+        "bridge_executed": true,
+        "disposition": "directly relevant",
+        "reason": "bridge executed; result bears on write/read decomposition"
+      }
+    ],
+    "key_artifact_sha256": {
+      "SYNTHESIS_20260921.md": "c724f85264ffb2d02463305141a91c42d096f8fb98cb90f6b703f433e7c84ae7",
+      "NEXT_STEPS_20260923.md": "8573cd588f5f86c982e0625c78a8f517ebd4da81a552f56bc0ab15bdcb4008cb",
+      "NEXT_STEPS_20260917.md": "db7e4fe4a15261c4695c4924ab427acf5048e0a435cf74c159f5084ac352d06e",
+      "METHOD_IDEATION_20260916.md": "5a6bd63f16cd9d8ef5090e31810fe7f1e92a05c8b20af4df0bce9d2177b25e39",
+      "PROJECT_STATUS.md": "7d703e753dc25081529754d8c9b9816e2550525408a9d76d708d31defc2b1a60",
+      "FINDINGS_RECORD.md": "fbbb5b5a816c1ffd35d721a2927b9e3a1492ebfa5bb89b1477cdce15877cdc80",
+      "reconciliation_closeout/20260923T2320/REPORT.md": "bf36f352274e8751ab87f0fa56808601787d7e0a97a961a7db82b749451e9559",
+      "common_effect/reports/corrected_reading/MATCHED_CONTEXTS.json": "962cdb1fe43751e701005221b469201f53ea8bcaedfc91bd2fe1ac22c1c91f85",
+      "common_effect/REVISION_8.md": "21ae8369c99da68b556cfa7a2990bceeb59457d259ebe874887df58f3efb10dd",
+      "reader_paths/REVISION_6.md": "2e8c7d86020728c1136d55ae9bf54e363f4bbc2eb60a5582e4ed703299732c84",
+      "followup/refusal_subtraction/REVISION_5.md": "b99d8040daf4ef133793be0fcd57c8fe0121100255bc476a80aff904ded518af",
+      "belief_transport/COMPLETION.md": "23ec3bb5659c70a70fbbbf2366b3b77b4a65e0c880e25b200e0e9e37b5fce138",
+      "followup/belief/COMPLETION.md": "56c0e59321487e21b3554d2ac583b6b2c74a545d32f763f4a1814c523c90204b",
+      "refusal_paths/PROTOCOL.md": "6c7ffcfcef90706c785730c77124706f2000bb0399d00d05a29ee35e05e0b68a",
+      "runs/c2c-20260906-184652-954122/REPORT.md": "aa81e51d6f1f8d5b5656d76a9a91bc0e0aa2ba07625d9935b58fe088027e7c56"
+    }
+  },
+  "external": {
+    "candidate_count": 101,
+    "arxiv_api_verified": 77,
+    "fulltext_reopened": [
+      "2606.13594",
+      "2607.14103",
+      "2607.26773",
+      "2608.04893",
+      "2608.10198",
+      "2608.19161",
+      "2609.17376"
+    ],
+    "disposition_counts": {
+      "partial/changed estimand": 77,
+      "excluded": 20,
+      "directly relevant": 4
+    },
+    "cluster_counts": {
+      "channel_construction": 24,
+      "kv_infrastructure_excluded": 16,
+      "kv_latent_message_interpretability": 11,
+      "belief_state_geometry_computational_mechanics": 12,
+      "multi_agent_survey_or_framework": 2,
+      "safety_oversight_of_latent_channel": 8,
+      "causal_audit_of_latent_channel": 4,
+      "multi_agent_framework_text_only": 4,
+      "prior_20260920_included": 13,
+      "prior_20260920_gap": 7
+    },
+    "already_canonical_in_vault": 23,
+    "candidates": [
+      {
+        "arxiv": "2310.06272",
+        "version": "2310.06272v2",
+        "title": "Let Models Speak Ciphers: Multiagent Debate through Embeddings",
+        "published": "2023-10-10",
+        "cluster": "channel_construction",
+        "disposition": "partial/changed estimand",
+        "reason": "channel construction with benchmark endpoints; no mechanism decomposition",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": null,
+        "in_prior_20260920_included": false,
+        "in_prior_20260920_gap": false
+      },
+      {
+        "arxiv": "2402.12374",
+        "version": "2402.12374v3",
+        "title": "Sequoia: Scalable, Robust, and Hardware-aware Speculative Decoding",
+        "published": "2024-02-19",
+        "cluster": "kv_infrastructure_excluded",
+        "disposition": "excluded",
+        "reason": "KV-cache serving/compression/infrastructure or off-topic; no bridge-interpretability estimand",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": null,
+        "in_prior_20260920_included": false,
+        "in_prior_20260920_gap": false
+      },
+      {
+        "arxiv": "2404.15574",
+        "version": "2404.15574",
+        "title": "Retrieval Head Mechanistically Explains Long-Context Factuality",
+        "published": "2024-04-24",
+        "cluster": "kv_latent_message_interpretability",
+        "disposition": "partial/changed estimand",
+        "reason": "mechanistically relevant; different object (single model, synthetic generator, or safety endpoint)",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": null,
+        "in_prior_20260920_included": false,
+        "in_prior_20260920_gap": false
+      },
+      {
+        "arxiv": "2405.14860",
+        "version": "2405.14860v3",
+        "title": "Not All Language Model Features Are One-Dimensionally Linear",
+        "published": "2024-05-23",
+        "cluster": "belief_state_geometry_computational_mechanics",
+        "disposition": "partial/changed estimand",
+        "reason": "mechanistically relevant; different object (single model, synthetic generator, or safety endpoint)",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": null,
+        "in_prior_20260920_included": false,
+        "in_prior_20260920_gap": false
+      },
+      {
+        "arxiv": "2405.15943",
+        "version": "2405.15943v3",
+        "title": "Transformers represent belief state geometry in their residual stream",
+        "published": "2024-05-24",
+        "cluster": "belief_state_geometry_computational_mechanics",
+        "disposition": "partial/changed estimand",
+        "reason": "mechanistically relevant; different object (single model, synthetic generator, or safety endpoint)",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": null,
+        "in_prior_20260920_included": false,
+        "in_prior_20260920_gap": false
+      },
+      {
+        "arxiv": "2410.02536",
+        "version": "2410.02536v3",
+        "title": "Intelligence at the Edge of Chaos",
+        "published": "2024-10-03",
+        "cluster": "belief_state_geometry_computational_mechanics",
+        "disposition": "partial/changed estimand",
+        "reason": "mechanistically relevant; different object (single model, synthetic generator, or safety endpoint)",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": null,
+        "in_prior_20260920_included": false,
+        "in_prior_20260920_gap": false
+      },
+      {
+        "arxiv": "2412.06769",
+        "version": "2412.06769v4",
+        "title": "Training Large Language Models to Reason in a Continuous Latent Space",
+        "published": "2024-12-09",
+        "cluster": "channel_construction",
+        "disposition": "partial/changed estimand",
+        "reason": "channel construction with benchmark endpoints; no mechanism decomposition",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": null,
+        "in_prior_20260920_included": false,
+        "in_prior_20260920_gap": false
+      },
+      {
+        "arxiv": "2501.14082",
+        "version": "2501.14082v2",
+        "title": "Communicating Activations Between Language Model Agents",
+        "published": "2025-01-23",
+        "cluster": "channel_construction",
+        "disposition": "partial/changed estimand",
+        "reason": "channel construction with benchmark endpoints; no mechanism decomposition",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": null,
+        "in_prior_20260920_included": false,
+        "in_prior_20260920_gap": false
+      },
+      {
+        "arxiv": "2502.01954",
+        "version": "2502.01954v2",
+        "title": "Constrained belief updates explain geometric structures in transformer representations",
+        "published": "2025-02-04",
+        "cluster": "belief_state_geometry_computational_mechanics",
+        "disposition": "partial/changed estimand",
+        "reason": "mechanistically relevant; different object (single model, synthetic generator, or safety endpoint)",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": null,
+        "in_prior_20260920_included": false,
+        "in_prior_20260920_gap": false
+      },
+      {
+        "arxiv": "2505.09756",
+        "version": "2505.09756",
+        "title": "Community-based Multi-Agent Reinforcement Learning with Transfer and Active Exploration",
+        "published": "2025-05-14",
+        "cluster": "kv_infrastructure_excluded",
+        "disposition": "excluded",
+        "reason": "KV-cache serving/compression/infrastructure or off-topic; no bridge-interpretability estimand",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": null,
+        "in_prior_20260920_included": false,
+        "in_prior_20260920_gap": false
+      },
+      {
+        "arxiv": "2505.13308",
+        "version": "2505.13308v3",
+        "title": "Seek in the Dark: Reasoning via Test-Time Instance-Level Policy Gradient in Latent Space",
+        "published": "2025-05-19",
+        "cluster": "channel_construction",
+        "disposition": "partial/changed estimand",
+        "reason": "channel construction with benchmark endpoints; no mechanism decomposition",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": null,
+        "in_prior_20260920_included": false,
+        "in_prior_20260920_gap": false
+      },
+      {
+        "arxiv": "2505.18373",
+        "version": "2505.18373v2",
+        "title": "Next-token pretraining implies in-context learning",
+        "published": "2025-05-23",
+        "cluster": "belief_state_geometry_computational_mechanics",
+        "disposition": "partial/changed estimand",
+        "reason": "mechanistically relevant; different object (single model, synthetic generator, or safety endpoint)",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": null,
+        "in_prior_20260920_included": false,
+        "in_prior_20260920_gap": false
+      },
+      {
+        "arxiv": "2506.06609",
+        "version": "2506.06609v3",
+        "title": "Transferring Linear Features Across Language Models With Model Stitching",
+        "published": "2025-06-07",
+        "cluster": "kv_latent_message_interpretability",
+        "disposition": "partial/changed estimand",
+        "reason": "mechanistically relevant; different object (single model, synthetic generator, or safety endpoint)",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": null,
+        "in_prior_20260920_included": false,
+        "in_prior_20260920_gap": false
+      },
+      {
+        "arxiv": "2506.19209",
+        "version": "2506.19209v2",
+        "title": "Augmenting Multi-Agent Communication with State Delta Trajectory",
+        "published": "2025-06-24",
+        "cluster": "channel_construction",
+        "disposition": "partial/changed estimand",
+        "reason": "channel construction with benchmark endpoints; no mechanism decomposition",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": null,
+        "in_prior_20260920_included": false,
+        "in_prior_20260920_gap": false
+      },
+      {
+        "arxiv": "2507.07432",
+        "version": "2507.07432v2",
+        "title": "Neural networks leverage nominally quantum and post-quantum representations",
+        "published": "2025-07-10",
+        "cluster": "belief_state_geometry_computational_mechanics",
+        "disposition": "partial/changed estimand",
+        "reason": "mechanistically relevant; different object (single model, synthetic generator, or safety endpoint)",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": null,
+        "in_prior_20260920_included": false,
+        "in_prior_20260920_gap": false
+      },
+      {
+        "arxiv": "2507.08799",
+        "version": "2507.08799v2",
+        "title": "KV Cache Steering for Controlling Frozen LLMs",
+        "published": "2025-07-11",
+        "cluster": "kv_latent_message_interpretability",
+        "disposition": "partial/changed estimand",
+        "reason": "mechanistically relevant; different object (single model, synthetic generator, or safety endpoint)",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": "PPR-DOI-C6A14FA753A5888D.md",
+        "in_prior_20260920_included": false,
+        "in_prior_20260920_gap": true
+      },
+      {
+        "arxiv": "2508.17032",
+        "version": "2508.17032v2",
+        "title": "Learned Structure in Cartridges: Keys as Shareable Routers in Self-Studied Representations",
+        "published": "2025-08-23",
+        "cluster": "kv_latent_message_interpretability",
+        "disposition": "partial/changed estimand",
+        "reason": "mechanistically relevant; different object (single model, synthetic generator, or safety endpoint)",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": null,
+        "in_prior_20260920_included": false,
+        "in_prior_20260920_gap": false
+      },
+      {
+        "arxiv": "2509.16606",
+        "version": "2509.16606",
+        "title": "Bayesian Ego-graph Inference for Networked Multi-Agent Reinforcement Learning",
+        "published": "2025-09-20",
+        "cluster": "kv_infrastructure_excluded",
+        "disposition": "excluded",
+        "reason": "KV-cache serving/compression/infrastructure or off-topic; no bridge-interpretability estimand",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": null,
+        "in_prior_20260920_included": false,
+        "in_prior_20260920_gap": false
+      },
+      {
+        "arxiv": "2509.21164",
+        "version": "2509.21164v1",
+        "title": "Mixture of Thoughts: Learning to Aggregate What Experts Think, Not Just What They Say",
+        "published": "2025-09-25",
+        "cluster": "channel_construction",
+        "disposition": "partial/changed estimand",
+        "reason": "channel construction with benchmark endpoints; no mechanism decomposition",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": null,
+        "in_prior_20260920_included": false,
+        "in_prior_20260920_gap": false
+      },
+      {
+        "arxiv": "2510.03215",
+        "version": "2510.03215v2",
+        "title": "Cache-to-Cache: Direct Semantic Communication Between Large Language Models",
+        "published": "2025-10-03",
+        "cluster": "channel_construction",
+        "disposition": "partial/changed estimand",
+        "reason": "channel construction with benchmark endpoints; no mechanism decomposition",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": null,
+        "in_prior_20260920_included": false,
+        "in_prior_20260920_gap": false
+      },
+      {
+        "arxiv": "2510.03346",
+        "version": "2510.03346v3",
+        "title": "KVComm: Enabling Efficient LLM Communication through Selective KV Sharing",
+        "published": "2025-10-02",
+        "cluster": "channel_construction",
+        "disposition": "partial/changed estimand",
+        "reason": "channel construction with benchmark endpoints; no mechanism decomposition",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": null,
+        "in_prior_20260920_included": false,
+        "in_prior_20260920_gap": false
+      },
+      {
+        "arxiv": "2510.20733",
+        "version": "2510.20733v1",
+        "title": "Thought Communication in Multiagent Collaboration",
+        "published": "2025-10-23",
+        "cluster": "channel_construction",
+        "disposition": "partial/changed estimand",
+        "reason": "channel construction with benchmark endpoints; no mechanism decomposition",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": null,
+        "in_prior_20260920_included": false,
+        "in_prior_20260920_gap": false
+      },
+      {
+        "arxiv": "2510.27413",
+        "version": "2510.27413v2",
+        "title": "Atlas-Alignment: Making Interpretability Transferable Across Language Models",
+        "published": "2025-10-31",
+        "cluster": "kv_latent_message_interpretability",
+        "disposition": "partial/changed estimand",
+        "reason": "mechanistically relevant; different object (single model, synthetic generator, or safety endpoint)",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": null,
+        "in_prior_20260920_included": false,
+        "in_prior_20260920_gap": false
+      },
+      {
+        "arxiv": "2511.03945",
+        "version": "2511.03945v1",
+        "title": "Direct Semantic Communication Between Large Language Models via Vector Translation",
+        "published": "2025-11-06",
+        "cluster": "channel_construction",
+        "disposition": "partial/changed estimand",
+        "reason": "channel construction with benchmark endpoints; no mechanism decomposition",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": null,
+        "in_prior_20260920_included": false,
+        "in_prior_20260920_gap": false
+      },
+      {
+        "arxiv": "2511.09149",
+        "version": "2511.09149v5",
+        "title": "Enabling Agents to Communicate Entirely in Latent Space",
+        "published": "2025-11-12",
+        "cluster": "channel_construction",
+        "disposition": "partial/changed estimand",
+        "reason": "channel construction with benchmark endpoints; no mechanism decomposition",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": null,
+        "in_prior_20260920_included": false,
+        "in_prior_20260920_gap": false
+      },
+      {
+        "arxiv": "2511.20639",
+        "version": "2511.20639v4",
+        "title": "Latent Collaboration in Multi-Agent Systems",
+        "published": "2025-11-25",
+        "cluster": "channel_construction",
+        "disposition": "partial/changed estimand",
+        "reason": "channel construction with benchmark endpoints; no mechanism decomposition",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": null,
+        "in_prior_20260920_included": false,
+        "in_prior_20260920_gap": false
+      },
+      {
+        "arxiv": "2512.10547",
+        "version": "2512.10547v1",
+        "title": "Unlocking the Address Book: Dissecting the Sparse Semantic Structure of LLM Key-Value Caches via Sparse Autoencoders",
+        "published": "2025-12-11",
+        "cluster": "kv_latent_message_interpretability",
+        "disposition": "partial/changed estimand",
+        "reason": "mechanistically relevant; different object (single model, synthetic generator, or safety endpoint)",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": null,
+        "in_prior_20260920_included": false,
+        "in_prior_20260920_gap": false
+      },
+      {
+        "arxiv": "2512.17914",
+        "version": "2512.17914v1",
+        "title": "Q-KVComm: Efficient Multi-Agent Communication Via Adaptive KV Cache Compression",
+        "published": "2025-11-27",
+        "cluster": "channel_construction",
+        "disposition": "partial/changed estimand",
+        "reason": "channel construction with benchmark endpoints; no mechanism decomposition",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": null,
+        "in_prior_20260920_included": false,
+        "in_prior_20260920_gap": false
+      },
+      {
+        "arxiv": "2601.03517",
+        "version": "2601.03517",
+        "title": "Semantic Belief-State World Model for 3D Human Motion Prediction",
+        "published": "2026-01-07",
+        "cluster": "belief_state_geometry_computational_mechanics",
+        "disposition": "partial/changed estimand",
+        "reason": "mechanistically relevant; different object (single model, synthetic generator, or safety endpoint)",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": null,
+        "in_prior_20260920_included": false,
+        "in_prior_20260920_gap": false
+      },
+      {
+        "arxiv": "2601.06123",
+        "version": "2601.06123v1",
+        "title": "Latent Space Communication via K-V Cache Alignment",
+        "published": "2026-01-04",
+        "cluster": "channel_construction",
+        "disposition": "partial/changed estimand",
+        "reason": "channel construction with benchmark endpoints; no mechanism decomposition",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": null,
+        "in_prior_20260920_included": false,
+        "in_prior_20260920_gap": false
+      },
+      {
+        "arxiv": "2601.14724",
+        "version": "2601.14724",
+        "title": "HERMES: KV Cache as Hierarchical Memory for Efficient Streaming Video Understanding",
+        "published": "2026-01-21",
+        "cluster": "kv_infrastructure_excluded",
+        "disposition": "excluded",
+        "reason": "KV-cache serving/compression/infrastructure or off-topic; no bridge-interpretability estimand",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": null,
+        "in_prior_20260920_included": false,
+        "in_prior_20260920_gap": false
+      },
+      {
+        "arxiv": "2602.01053",
+        "version": "2602.01053v2",
+        "title": "LRAgent: Efficient KV Cache Sharing for Multi-LoRA LLM Agents",
+        "published": "2026-02-01",
+        "cluster": "kv_infrastructure_excluded",
+        "disposition": "excluded",
+        "reason": "KV-cache serving/compression/infrastructure or off-topic; no bridge-interpretability estimand",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": null,
+        "in_prior_20260920_included": false,
+        "in_prior_20260920_gap": false
+      },
+      {
+        "arxiv": "2602.02385",
+        "version": "2602.02385v1",
+        "title": "Transformers learn factored representations",
+        "published": "2026-02-02",
+        "cluster": "belief_state_geometry_computational_mechanics",
+        "disposition": "partial/changed estimand",
+        "reason": "mechanistically relevant; different object (single model, synthetic generator, or safety endpoint)",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": null,
+        "in_prior_20260920_included": false,
+        "in_prior_20260920_gap": false
+      },
+      {
+        "arxiv": "2602.03695",
+        "version": "2602.03695v2",
+        "title": "Agent Primitives: Reusable Latent Building Blocks for Multi-Agent Systems",
+        "published": "2026-02-03",
+        "cluster": "channel_construction",
+        "disposition": "partial/changed estimand",
+        "reason": "channel construction with benchmark endpoints; no mechanism decomposition",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": null,
+        "in_prior_20260920_included": false,
+        "in_prior_20260920_gap": false
+      },
+      {
+        "arxiv": "2602.11583",
+        "version": "2602.11583v1",
+        "title": "The Five Ws of Multi-Agent Communication: Who Talks to Whom, When, What, and Why -- A Survey from MARL to Emergent Language and LLMs",
+        "published": "2026-02-12",
+        "cluster": "multi_agent_survey_or_framework",
+        "disposition": "partial/changed estimand",
+        "reason": "survey/framework; taxonomy only",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": null,
+        "in_prior_20260920_included": false,
+        "in_prior_20260920_gap": false
+      },
+      {
+        "arxiv": "2602.15382",
+        "version": "2602.15382v2",
+        "title": "The Vision Wormhole: Latent-Space Communication in Heterogeneous Multi-Agent Systems",
+        "published": "2026-02-17",
+        "cluster": "channel_construction",
+        "disposition": "partial/changed estimand",
+        "reason": "channel construction with benchmark endpoints; no mechanism decomposition",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": null,
+        "in_prior_20260920_included": false,
+        "in_prior_20260920_gap": false
+      },
+      {
+        "arxiv": "2603.04428",
+        "version": "2603.04428v1",
+        "title": "Agent Memory Below the Prompt: Persistent Q4 KV Cache for Multi-Agent LLM Inference on Edge Devices",
+        "published": "2026-02-17",
+        "cluster": "kv_infrastructure_excluded",
+        "disposition": "excluded",
+        "reason": "KV-cache serving/compression/infrastructure or off-topic; no bridge-interpretability estimand",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": null,
+        "in_prior_20260920_included": false,
+        "in_prior_20260920_gap": false
+      },
+      {
+        "arxiv": "2603.06642",
+        "version": "2603.06642",
+        "title": "SR-TTT Does Not Learn Retrieval: A Correction and Mechanistic Post-Mortem of Surprisal-Aware Residual Test-Time Training",
+        "published": "2026-02-26",
+        "cluster": "kv_infrastructure_excluded",
+        "disposition": "excluded",
+        "reason": "KV-cache serving/compression/infrastructure or off-topic; no bridge-interpretability estimand",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": null,
+        "in_prior_20260920_included": false,
+        "in_prior_20260920_gap": false
+      },
+      {
+        "arxiv": "2603.12433",
+        "version": "2603.12433v3",
+        "title": "Revisiting Model Stitching In the Foundation Model Era",
+        "published": "2026-03-12",
+        "cluster": "kv_latent_message_interpretability",
+        "disposition": "partial/changed estimand",
+        "reason": "mechanistically relevant; different object (single model, synthetic generator, or safety endpoint)",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": "PPR-DOI-38FAF306997B4BFF.md",
+        "in_prior_20260920_included": false,
+        "in_prior_20260920_gap": true
+      },
+      {
+        "arxiv": "2603.13289",
+        "version": "2603.13289v1",
+        "title": "RelayCaching: Accelerating LLM Collaboration via Decoding KV Cache Reuse",
+        "published": "2026-02-28",
+        "cluster": "kv_infrastructure_excluded",
+        "disposition": "excluded",
+        "reason": "KV-cache serving/compression/infrastructure or off-topic; no bridge-interpretability estimand",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": null,
+        "in_prior_20260920_included": false,
+        "in_prior_20260920_gap": false
+      },
+      {
+        "arxiv": "2603.15371",
+        "version": "2603.15371v1",
+        "title": "Brain-Inspired Graph Multi-Agent Systems for LLM Reasoning",
+        "published": "2026-03-16",
+        "cluster": "channel_construction",
+        "disposition": "partial/changed estimand",
+        "reason": "channel construction with benchmark endpoints; no mechanism decomposition",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": null,
+        "in_prior_20260920_included": false,
+        "in_prior_20260920_gap": false
+      },
+      {
+        "arxiv": "2603.15655",
+        "version": "2603.15655",
+        "title": "Beyond Reward Suppression: Reshaping Steganographic Communication Protocols in MARL via Dynamic Representational Circuit Breaking",
+        "published": "2026-03-07",
+        "cluster": "safety_oversight_of_latent_channel",
+        "disposition": "partial/changed estimand",
+        "reason": "mechanistically relevant; different object (single model, synthetic generator, or safety endpoint)",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": null,
+        "in_prior_20260920_included": false,
+        "in_prior_20260920_gap": false
+      },
+      {
+        "arxiv": "2603.16689",
+        "version": "2603.16689v2",
+        "title": "Predictive Statistics Shape Emergent World Representations of Grid Walkers",
+        "published": "2026-03-17",
+        "cluster": "belief_state_geometry_computational_mechanics",
+        "disposition": "partial/changed estimand",
+        "reason": "mechanistically relevant; different object (single model, synthetic generator, or safety endpoint)",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": null,
+        "in_prior_20260920_included": false,
+        "in_prior_20260920_gap": false
+      },
+      {
+        "arxiv": "2603.28018",
+        "version": "2603.28018v1",
+        "title": "Low-Latency Edge LLM Handover via Joint KV Cache Transfer and Token Prefill",
+        "published": "2026-03-30",
+        "cluster": "kv_infrastructure_excluded",
+        "disposition": "excluded",
+        "reason": "KV-cache serving/compression/infrastructure or off-topic; no bridge-interpretability estimand",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": null,
+        "in_prior_20260920_included": false,
+        "in_prior_20260920_gap": false
+      },
+      {
+        "arxiv": "2604.02685",
+        "version": "2604.02685v1",
+        "title": "Finding Belief Geometries with Sparse Autoencoders",
+        "published": "2026-04-03",
+        "cluster": "belief_state_geometry_computational_mechanics",
+        "disposition": "partial/changed estimand",
+        "reason": "mechanistically relevant; different object (single model, synthetic generator, or safety endpoint)",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": null,
+        "in_prior_20260920_included": false,
+        "in_prior_20260920_gap": false
+      },
+      {
+        "arxiv": "2604.03143",
+        "version": "2604.03143v1",
+        "title": "TokenDance: Scaling Multi-Agent LLM Serving via Collective KV Cache Sharing",
+        "published": "2026-04-03",
+        "cluster": "kv_infrastructure_excluded",
+        "disposition": "excluded",
+        "reason": "KV-cache serving/compression/infrastructure or off-topic; no bridge-interpretability estimand",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": null,
+        "in_prior_20260920_included": false,
+        "in_prior_20260920_gap": false
+      },
+      {
+        "arxiv": "2604.03809",
+        "version": "2604.03809v1",
+        "title": "Representational Collapse in Multi-Agent LLM Committees: Measurement and Diversity-Aware Consensus",
+        "published": "2026-04-04",
+        "cluster": "kv_latent_message_interpretability",
+        "disposition": "partial/changed estimand",
+        "reason": "mechanistically relevant; different object (single model, synthetic generator, or safety endpoint)",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": null,
+        "in_prior_20260920_included": false,
+        "in_prior_20260920_gap": false
+      },
+      {
+        "arxiv": "2604.13349",
+        "version": "2604.13349v3",
+        "title": "When Less Latent Leads to Better Relay: Information-Preserving Compression for Latent Multi-Agent LLM Collaboration",
+        "published": "2026-04-14",
+        "cluster": "channel_construction",
+        "disposition": "partial/changed estimand",
+        "reason": "channel construction with benchmark endpoints; no mechanism decomposition",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": null,
+        "in_prior_20260920_included": false,
+        "in_prior_20260920_gap": false
+      },
+      {
+        "arxiv": "2604.15409",
+        "version": "2604.15409",
+        "title": "The Illusion of Equivalence: Systematic FP16 Divergence in KV-Cached Autoregressive Inference",
+        "published": "2026-04-16",
+        "cluster": "safety_oversight_of_latent_channel",
+        "disposition": "partial/changed estimand",
+        "reason": "mechanistically relevant; different object (single model, synthetic generator, or safety endpoint)",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": null,
+        "in_prior_20260920_included": false,
+        "in_prior_20260920_gap": false
+      },
+      {
+        "arxiv": "2604.16883",
+        "version": "2604.16883",
+        "title": "SinkRouter: Sink-Aware Routing for Efficient Long-Context Decoding in Large Language and Multimodal Models",
+        "published": "2026-04-18",
+        "cluster": "kv_infrastructure_excluded",
+        "disposition": "excluded",
+        "reason": "KV-cache serving/compression/infrastructure or off-topic; no bridge-interpretability estimand",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": null,
+        "in_prior_20260920_included": false,
+        "in_prior_20260920_gap": false
+      },
+      {
+        "arxiv": "2604.21794",
+        "version": "2604.21794v1",
+        "title": "Learning to Communicate: Toward End-to-End Optimization of Multi-Agent Language Systems",
+        "published": "2026-04-23",
+        "cluster": "channel_construction",
+        "disposition": "partial/changed estimand",
+        "reason": "channel construction with benchmark endpoints; no mechanism decomposition",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": null,
+        "in_prior_20260920_included": false,
+        "in_prior_20260920_gap": false
+      },
+      {
+        "arxiv": "2605.00444",
+        "version": "2605.00444",
+        "title": "Scaling Video Understanding via Compact Latent Multi-Agent Collaboration",
+        "published": "2026-05-01",
+        "cluster": "channel_construction",
+        "disposition": "partial/changed estimand",
+        "reason": "channel construction with benchmark endpoints; no mechanism decomposition",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": null,
+        "in_prior_20260920_included": false,
+        "in_prior_20260920_gap": false
+      },
+      {
+        "arxiv": "2605.22504",
+        "version": "2605.22504",
+        "title": "LACO: Adaptive Latent Communication for Collaborative Driving",
+        "published": "2026-05-21",
+        "cluster": "channel_construction",
+        "disposition": "partial/changed estimand",
+        "reason": "channel construction with benchmark endpoints; no mechanism decomposition",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": null,
+        "in_prior_20260920_included": false,
+        "in_prior_20260920_gap": false
+      },
+      {
+        "arxiv": "2605.22786",
+        "version": "2605.22786v1",
+        "title": "LCGuard: Latent Communication Guard for Safe KV Sharing in Multi-Agent Systems",
+        "published": "2026-05-21",
+        "cluster": "safety_oversight_of_latent_channel",
+        "disposition": "partial/changed estimand",
+        "reason": "mechanistically relevant; different object (single model, synthetic generator, or safety endpoint)",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": null,
+        "in_prior_20260920_included": false,
+        "in_prior_20260920_gap": false
+      },
+      {
+        "arxiv": "2606.03280",
+        "version": "2606.03280v2",
+        "title": "A Negative Result on Cross-Model Activation Transfer in a Pythia Multi-Hop Setting",
+        "published": "2026-06-02",
+        "cluster": "causal_audit_of_latent_channel",
+        "disposition": "directly relevant",
+        "reason": "independent causal audit of a latent channel; comparable arm logic, different model pair/estimand",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": null,
+        "in_prior_20260920_included": false,
+        "in_prior_20260920_gap": false
+      },
+      {
+        "arxiv": "2606.05711",
+        "version": "2606.05711v3",
+        "title": "Beyond tokens: a unified framework for latent communication in LLM-based multi-agent systems",
+        "published": "2026-06-04",
+        "cluster": "multi_agent_survey_or_framework",
+        "disposition": "partial/changed estimand",
+        "reason": "survey/framework; taxonomy only",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": null,
+        "in_prior_20260920_included": false,
+        "in_prior_20260920_gap": false
+      },
+      {
+        "arxiv": "2606.09864",
+        "version": "2606.09864",
+        "title": "Alignment Collapse Under KV Cache Quantization: Diagnosis and Mitigation",
+        "published": "2026-06-01",
+        "cluster": "safety_oversight_of_latent_channel",
+        "disposition": "partial/changed estimand",
+        "reason": "mechanistically relevant; different object (single model, synthetic generator, or safety endpoint)",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": null,
+        "in_prior_20260920_included": false,
+        "in_prior_20260920_gap": false
+      },
+      {
+        "arxiv": "2606.13594",
+        "version": "2606.13594v1",
+        "title": "See What I See, Know What I Think: Dense Latent Communication Across Heterogeneous Agents",
+        "published": "2026-06-11",
+        "cluster": "channel_construction",
+        "disposition": "partial/changed estimand",
+        "reason": "channel construction with benchmark endpoints; no mechanism decomposition",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": true,
+        "in_vault_canonical_note": null,
+        "in_prior_20260920_included": false,
+        "in_prior_20260920_gap": false
+      },
+      {
+        "arxiv": "2606.13945",
+        "version": "2606.13945",
+        "title": "LatentDx: Latent Multi-Agent Communication for Cross-Hospital Rare-Disease Diagnosis",
+        "published": "2026-06-11",
+        "cluster": "channel_construction",
+        "disposition": "partial/changed estimand",
+        "reason": "channel construction with benchmark endpoints; no mechanism decomposition",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": null,
+        "in_prior_20260920_included": false,
+        "in_prior_20260920_gap": false
+      },
+      {
+        "arxiv": "2606.28958",
+        "version": "2606.28958v1",
+        "title": "When Latent Agents Lie: KV-Cache Integrity in Multi-Agent LLM Collaboration",
+        "published": "2026-06-27",
+        "cluster": "safety_oversight_of_latent_channel",
+        "disposition": "partial/changed estimand",
+        "reason": "mechanistically relevant; different object (single model, synthetic generator, or safety endpoint)",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": null,
+        "in_prior_20260920_included": false,
+        "in_prior_20260920_gap": false
+      },
+      {
+        "arxiv": "2607.01208",
+        "version": "2607.01208",
+        "title": "Distill to Detect: Exposing Stealth Biases in LLMs through Cartridge Distillation",
+        "published": "2026-07-01",
+        "cluster": "safety_oversight_of_latent_channel",
+        "disposition": "partial/changed estimand",
+        "reason": "mechanistically relevant; different object (single model, synthetic generator, or safety endpoint)",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": null,
+        "in_prior_20260920_included": false,
+        "in_prior_20260920_gap": false
+      },
+      {
+        "arxiv": "2607.10987",
+        "version": "2607.10987v1",
+        "title": "[AAFLOW+] Stateful Operator Abstraction with Zero-Copy Distributed KV Cache Orchestration for Multi-Agent Workflows",
+        "published": "2026-07-13",
+        "cluster": "kv_infrastructure_excluded",
+        "disposition": "excluded",
+        "reason": "KV-cache serving/compression/infrastructure or off-topic; no bridge-interpretability estimand",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": null,
+        "in_prior_20260920_included": false,
+        "in_prior_20260920_gap": false
+      },
+      {
+        "arxiv": "2607.14103",
+        "version": "2607.14103v1",
+        "title": "Latent Communication Between Language Model Agents: Channels, Alignment, and the Limits of Text",
+        "published": "2026-05-06",
+        "cluster": "causal_audit_of_latent_channel",
+        "disposition": "directly relevant",
+        "reason": "independent causal audit of a latent channel; comparable arm logic, different model pair/estimand",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": true,
+        "in_vault_canonical_note": null,
+        "in_prior_20260920_included": false,
+        "in_prior_20260920_gap": false
+      },
+      {
+        "arxiv": "2607.23054",
+        "version": "2607.23054v1",
+        "title": "Through the Bottleneck: How Multi-head Latent Attention Separates Content from Position in Language Models",
+        "published": "2026-07-25",
+        "cluster": "kv_latent_message_interpretability",
+        "disposition": "partial/changed estimand",
+        "reason": "mechanistically relevant; different object (single model, synthetic generator, or safety endpoint)",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": null,
+        "in_prior_20260920_included": false,
+        "in_prior_20260920_gap": false
+      },
+      {
+        "arxiv": "2607.26773",
+        "version": "2607.26773v1",
+        "title": "Do Latent Channels Actually Communicate? A Causal Audit of Latent Multi-Agent LLM",
+        "published": "2026-07-29",
+        "cluster": "causal_audit_of_latent_channel",
+        "disposition": "directly relevant",
+        "reason": "independent causal audit of a latent channel; comparable arm logic, different model pair/estimand",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": true,
+        "in_vault_canonical_note": null,
+        "in_prior_20260920_included": false,
+        "in_prior_20260920_gap": false
+      },
+      {
+        "arxiv": "2608.04893",
+        "version": "2608.04893v2",
+        "title": "When Does Latent Communication Pay? A Causal Audit of Relayed KV Caches in Multi-Agent LLMs",
+        "published": "2026-08-05",
+        "cluster": "causal_audit_of_latent_channel",
+        "disposition": "directly relevant",
+        "reason": "independent causal audit of a latent channel; comparable arm logic, different model pair/estimand",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": true,
+        "in_vault_canonical_note": null,
+        "in_prior_20260920_included": false,
+        "in_prior_20260920_gap": false
+      },
+      {
+        "arxiv": "2608.10198",
+        "version": "2608.10198v1",
+        "title": "Post-Hoc Sparse Coding of Latent Communication Between Vision-Language Model Agents",
+        "published": "2026-08-10",
+        "cluster": "kv_latent_message_interpretability",
+        "disposition": "partial/changed estimand",
+        "reason": "mechanistically relevant; different object (single model, synthetic generator, or safety endpoint)",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": true,
+        "in_vault_canonical_note": null,
+        "in_prior_20260920_included": false,
+        "in_prior_20260920_gap": false
+      },
+      {
+        "arxiv": "2608.13317",
+        "version": "2608.13317v1",
+        "title": "StateBridge: Training-free Hidden-state Alignment for Latent Communication in LLM Multi-Agent Systems",
+        "published": "2026-08-13",
+        "cluster": "channel_construction",
+        "disposition": "partial/changed estimand",
+        "reason": "channel construction with benchmark endpoints; no mechanism decomposition",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": null,
+        "in_prior_20260920_included": false,
+        "in_prior_20260920_gap": false
+      },
+      {
+        "arxiv": "2608.19161",
+        "version": "2608.19161v1",
+        "title": "Beyond the Transcript: Detecting Covert Co ordination in Latent Multi-Agent Communication",
+        "published": "2026-08-19",
+        "cluster": "safety_oversight_of_latent_channel",
+        "disposition": "partial/changed estimand",
+        "reason": "mechanistically relevant; different object (single model, synthetic generator, or safety endpoint)",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": true,
+        "in_vault_canonical_note": null,
+        "in_prior_20260920_included": false,
+        "in_prior_20260920_gap": false
+      },
+      {
+        "arxiv": "2608.26887",
+        "version": "2608.26887v1",
+        "title": "Planting a Latent Variable in Natural-Looking Text: a More Realistic Test of Belief States in LLMs and Their Link to Concept Geometry",
+        "published": "2026-08-27",
+        "cluster": "belief_state_geometry_computational_mechanics",
+        "disposition": "partial/changed estimand",
+        "reason": "mechanistically relevant; different object (single model, synthetic generator, or safety endpoint)",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": null,
+        "in_prior_20260920_included": false,
+        "in_prior_20260920_gap": false
+      },
+      {
+        "arxiv": "2609.01081",
+        "version": "2609.01081v2",
+        "title": "StateSwap: Probing Support-Elimination Hidden States in Multiple-Choice Questions",
+        "published": "2026-09-01",
+        "cluster": "kv_latent_message_interpretability",
+        "disposition": "partial/changed estimand",
+        "reason": "mechanistically relevant; different object (single model, synthetic generator, or safety endpoint)",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": "PPR-ARXIV-2609.01081.md",
+        "in_prior_20260920_included": true,
+        "in_prior_20260920_gap": false
+      },
+      {
+        "arxiv": "2609.01343",
+        "version": "2609.01343",
+        "title": "SMELT: Scaling Laws for Compute-Matched MoE Looped Transformers",
+        "published": "2026-09-01",
+        "cluster": "kv_infrastructure_excluded",
+        "disposition": "excluded",
+        "reason": "KV-cache serving/compression/infrastructure or off-topic; no bridge-interpretability estimand",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": null,
+        "in_prior_20260920_included": false,
+        "in_prior_20260920_gap": false
+      },
+      {
+        "arxiv": "2609.04098",
+        "version": "2609.04098",
+        "title": "Why Gated DeltaNet Survives 4-Bit Quantization: NVFP4 W4A4 for the Recurrent Half of a Hybrid 27B LLM",
+        "published": "2026-09-03",
+        "cluster": "kv_infrastructure_excluded",
+        "disposition": "excluded",
+        "reason": "KV-cache serving/compression/infrastructure or off-topic; no bridge-interpretability estimand",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": null,
+        "in_prior_20260920_included": false,
+        "in_prior_20260920_gap": false
+      },
+      {
+        "arxiv": "2609.04721",
+        "version": "2609.04721v1",
+        "title": "Locating and Steering Refusal Beyond Attention",
+        "published": "2026-09-04",
+        "cluster": "safety_oversight_of_latent_channel",
+        "disposition": "partial/changed estimand",
+        "reason": "mechanistically relevant; different object (single model, synthetic generator, or safety endpoint)",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": null,
+        "in_prior_20260920_included": false,
+        "in_prior_20260920_gap": false
+      },
+      {
+        "arxiv": "2609.15994",
+        "version": "2609.15994",
+        "title": "Latent Undertow: How Ordinary Typos Break Probes",
+        "published": "2026-07-08",
+        "cluster": "kv_infrastructure_excluded",
+        "disposition": "excluded",
+        "reason": "KV-cache serving/compression/infrastructure or off-topic; no bridge-interpretability estimand",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": null,
+        "in_prior_20260920_included": false,
+        "in_prior_20260920_gap": false
+      },
+      {
+        "arxiv": "2609.17376",
+        "version": "2609.17376v1",
+        "title": "Large Language Models Develop Belief State Geometry In-Context",
+        "published": "2026-09-15",
+        "cluster": "belief_state_geometry_computational_mechanics",
+        "disposition": "partial/changed estimand",
+        "reason": "mechanistically relevant; different object (single model, synthetic generator, or safety endpoint)",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": true,
+        "in_vault_canonical_note": null,
+        "in_prior_20260920_included": false,
+        "in_prior_20260920_gap": false
+      },
+      {
+        "arxiv": "2609.17983",
+        "version": "2609.17983",
+        "title": "Contiguity, Not Importance: Budgeted Repair of Stale KV Caches After Document Edits",
+        "published": "2026-09-16",
+        "cluster": "kv_infrastructure_excluded",
+        "disposition": "excluded",
+        "reason": "KV-cache serving/compression/infrastructure or off-topic; no bridge-interpretability estimand",
+        "identity_status": "arxiv-api-verified-metadata",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": null,
+        "in_prior_20260920_included": false,
+        "in_prior_20260920_gap": false
+      },
+      {
+        "arxiv": "1706.02295",
+        "cluster": "multi_agent_framework_text_only",
+        "disposition": "excluded",
+        "reason": "text-channel multi-agent frameworks cited by survey 2606.05711; no latent bridge",
+        "identity_status": "survey-citation-unverified",
+        "fulltext_reopened": false
+      },
+      {
+        "arxiv": "2303.17760",
+        "cluster": "multi_agent_framework_text_only",
+        "disposition": "excluded",
+        "reason": "text-channel multi-agent frameworks cited by survey 2606.05711; no latent bridge",
+        "identity_status": "survey-citation-unverified",
+        "fulltext_reopened": false
+      },
+      {
+        "arxiv": "2308.00352",
+        "cluster": "multi_agent_framework_text_only",
+        "disposition": "excluded",
+        "reason": "text-channel multi-agent frameworks cited by survey 2606.05711; no latent bridge",
+        "identity_status": "survey-citation-unverified",
+        "fulltext_reopened": false
+      },
+      {
+        "arxiv": "2308.08155",
+        "cluster": "multi_agent_framework_text_only",
+        "disposition": "excluded",
+        "reason": "text-channel multi-agent frameworks cited by survey 2606.05711; no latent bridge",
+        "identity_status": "survey-citation-unverified",
+        "fulltext_reopened": false
+      },
+      {
+        "arxiv": "2609.17346",
+        "version": "2609.17346v1",
+        "title": "Where Should a Document Live: Context, Representations, or Parameters?",
+        "cluster": "prior_20260920_included",
+        "disposition": "partial/changed estimand",
+        "reason": "carried from SYN-C2C-CAUSAL-BRIDGE-CROSSREF-20260920 (partial_changed_estimand)",
+        "identity_status": "prior-receipt",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": "PPR-DOI-3EFA6D466C58A134.md"
+      },
+      {
+        "arxiv": "2301.04709",
+        "version": "2301.04709v4",
+        "title": "Causal Abstraction: A Theoretical Foundation for Mechanistic Interpretability",
+        "cluster": "prior_20260920_included",
+        "disposition": "partial/changed estimand",
+        "reason": "carried from SYN-C2C-CAUSAL-BRIDGE-CROSSREF-20260920 (mechanistically_relevant)",
+        "identity_status": "prior-receipt",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": "PPR-DOI-469EA3F7B55F05DF.md"
+      },
+      {
+        "arxiv": "2608.11025",
+        "version": "2608.11025v1",
+        "title": "Data Attribution of Emergent Misalignment with Persona Features",
+        "cluster": "prior_20260920_included",
+        "disposition": "partial/changed estimand",
+        "reason": "carried from SYN-C2C-CAUSAL-BRIDGE-CROSSREF-20260920 (mechanistically_relevant)",
+        "identity_status": "prior-receipt",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": "PPR-ARXIV-2608.11025.md"
+      },
+      {
+        "arxiv": "2608.28806",
+        "version": "2608.28806v1",
+        "title": "Enhancing SAE-based Steering via Neighbor Integrated Feature Selection",
+        "cluster": "prior_20260920_included",
+        "disposition": "partial/changed estimand",
+        "reason": "carried from SYN-C2C-CAUSAL-BRIDGE-CROSSREF-20260920 (mechanistically_relevant)",
+        "identity_status": "prior-receipt",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": "PPR-ARXIV-2608.28806.md"
+      },
+      {
+        "arxiv": "2608.29431",
+        "version": "2608.29431v1",
+        "title": "Evaluating the Semantic Specificity of Representation Steering in Language Models",
+        "cluster": "prior_20260920_included",
+        "disposition": "partial/changed estimand",
+        "reason": "carried from SYN-C2C-CAUSAL-BRIDGE-CROSSREF-20260920 (mechanistically_relevant)",
+        "identity_status": "prior-receipt",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": "PPR-ARXIV-2608.29431.md"
+      },
+      {
+        "arxiv": "2609.01878",
+        "version": "2609.01878v1",
+        "title": "GAPS: Dimension-Level Gates for Conditional Activation Steering",
+        "cluster": "prior_20260920_included",
+        "disposition": "partial/changed estimand",
+        "reason": "carried from SYN-C2C-CAUSAL-BRIDGE-CROSSREF-20260920 (mechanistically_relevant)",
+        "identity_status": "prior-receipt",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": "PPR-ARXIV-2609.01878.md"
+      },
+      {
+        "arxiv": "2608.27510",
+        "version": "2608.27510v1",
+        "title": "How Do Linear Probes Emerge? A Circuit-Tracing Framework with Concept-Targeted Attribution",
+        "cluster": "prior_20260920_included",
+        "disposition": "partial/changed estimand",
+        "reason": "carried from SYN-C2C-CAUSAL-BRIDGE-CROSSREF-20260920 (mechanistically_relevant)",
+        "identity_status": "prior-receipt",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": "PPR-ARXIV-2608.27510.md"
+      },
+      {
+        "arxiv": "2608.30067",
+        "version": "2608.30067v1",
+        "title": "How do World Models and Policies Compose in LLM Agents? A Joint Spectral and Behavioral Account",
+        "cluster": "prior_20260920_included",
+        "disposition": "partial/changed estimand",
+        "reason": "carried from SYN-C2C-CAUSAL-BRIDGE-CROSSREF-20260920 (mechanistically_relevant)",
+        "identity_status": "prior-receipt",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": "PPR-ARXIV-2608.30067.md"
+      },
+      {
+        "arxiv": "2609.15005",
+        "version": "2609.15005v1",
+        "title": "IMPACT-VLA: Interaction-aware Multimodal Propagation Attribution via Counterfactual Trajectories for Vision-Language-Action Policies",
+        "cluster": "prior_20260920_included",
+        "disposition": "partial/changed estimand",
+        "reason": "carried from SYN-C2C-CAUSAL-BRIDGE-CROSSREF-20260920 (mechanistically_relevant)",
+        "identity_status": "prior-receipt",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": "PPR-DOI-A0041D7FDDDC1FCF.md"
+      },
+      {
+        "arxiv": "2609.01048",
+        "version": "2609.01048v1",
+        "title": "Lagged Coupling: Internal Representations Become Readable Before They Become Causal",
+        "cluster": "prior_20260920_included",
+        "disposition": "partial/changed estimand",
+        "reason": "carried from SYN-C2C-CAUSAL-BRIDGE-CROSSREF-20260920 (mechanistically_relevant)",
+        "identity_status": "prior-receipt",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": "PPR-ARXIV-2609.01048.md"
+      },
+      {
+        "arxiv": "2609.09148",
+        "version": "2609.09148v3",
+        "title": "Proxy Policy Steering",
+        "cluster": "prior_20260920_included",
+        "disposition": "partial/changed estimand",
+        "reason": "carried from SYN-C2C-CAUSAL-BRIDGE-CROSSREF-20260920 (mechanistically_relevant)",
+        "identity_status": "prior-receipt",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": "PPR-DOI-2CAF1271793CACB1.md"
+      },
+      {
+        "arxiv": "2608.30585",
+        "version": "2608.30585v1",
+        "title": "The Safety Relay in Roleplay Jailbreaks: A Component-Resolved Causal Analysis of Harm Recognition and Refusal",
+        "cluster": "prior_20260920_included",
+        "disposition": "partial/changed estimand",
+        "reason": "carried from SYN-C2C-CAUSAL-BRIDGE-CROSSREF-20260920 (mechanistically_relevant)",
+        "identity_status": "prior-receipt",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": "PPR-ARXIV-2608.30585.md"
+      },
+      {
+        "arxiv": "2609.02438",
+        "version": "2609.02438v1",
+        "title": "When Decodability Is Not Enough: Logical Validity Representations, Behavioral Dissociation, and Causal Tests in Language Models",
+        "cluster": "prior_20260920_included",
+        "disposition": "partial/changed estimand",
+        "reason": "carried from SYN-C2C-CAUSAL-BRIDGE-CROSSREF-20260920 (mechanistically_relevant)",
+        "identity_status": "prior-receipt",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": "PPR-ARXIV-2609.02438.md"
+      },
+      {
+        "arxiv": "2309.16042",
+        "version": "2309.16042v2",
+        "title": "Towards Best Practices of Activation Patching in Language Models: Metrics and Methods",
+        "cluster": "prior_20260920_gap",
+        "disposition": "partial/changed estimand",
+        "reason": "post-cut bibliography gap carried from 20260920 receipt",
+        "identity_status": "prior-receipt",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": "PPR-DOI-993BD8D019934DC2.md"
+      },
+      {
+        "arxiv": "2311.17030",
+        "version": "2311.17030v2",
+        "title": "Is This the Subspace You Are Looking for? An Interpretability Illusion for Subspace Activation Patching",
+        "cluster": "prior_20260920_gap",
+        "disposition": "partial/changed estimand",
+        "reason": "post-cut bibliography gap carried from 20260920 receipt",
+        "identity_status": "prior-receipt",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": "PPR-DOI-5D097D4E22509B72.md"
+      },
+      {
+        "arxiv": "2308.10248",
+        "version": "2308.10248v5",
+        "title": "Steering Language Models With Activation Engineering",
+        "cluster": "prior_20260920_gap",
+        "disposition": "partial/changed estimand",
+        "reason": "post-cut bibliography gap carried from 20260920 receipt",
+        "identity_status": "prior-receipt",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": "PPR-DOI-3390553485372085.md"
+      },
+      {
+        "arxiv": "2505.20142",
+        "version": "2505.20142v2",
+        "title": "Grounding Functional Similarity by Invariance-Aware Model Stitching",
+        "cluster": "prior_20260920_gap",
+        "disposition": "partial/changed estimand",
+        "reason": "post-cut bibliography gap carried from 20260920 receipt",
+        "identity_status": "prior-receipt",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": "PPR-DOI-3FC5E21A23F4BA27.md"
+      },
+      {
+        "arxiv": "2405.07987",
+        "version": "2405.07987v5",
+        "title": "The Platonic Representation Hypothesis",
+        "cluster": "prior_20260920_gap",
+        "disposition": "partial/changed estimand",
+        "reason": "post-cut bibliography gap carried from 20260920 receipt",
+        "identity_status": "prior-receipt",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": "PPR-DOI-F2CD8E504379E78A.md"
+      },
+      {
+        "arxiv": "2403.19647",
+        "version": "2403.19647v3",
+        "title": "Sparse Feature Circuits: Discovering and Editing Interpretable Causal Graphs in Language Models",
+        "cluster": "prior_20260920_gap",
+        "disposition": "partial/changed estimand",
+        "reason": "post-cut bibliography gap carried from 20260920 receipt",
+        "identity_status": "prior-receipt",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": "PPR-DOI-6EDA356FD90E741E.md"
+      },
+      {
+        "arxiv": "2401.12181",
+        "version": "2401.12181v1",
+        "title": "Universal Neurons in GPT2 Language Models",
+        "cluster": "prior_20260920_gap",
+        "disposition": "partial/changed estimand",
+        "reason": "post-cut bibliography gap carried from 20260920 receipt",
+        "identity_status": "prior-receipt",
+        "fulltext_reopened": false,
+        "in_vault_canonical_note": "PPR-DOI-2FF6AD2A5AFC09D9.md"
+      }
+    ],
+    "queries": [
+      "arXiv API: belief state AND transformer AND geometry",
+      "arXiv API: latent communication multi-agent LLM KV cache",
+      "arXiv API: KV cache interpretability sparse",
+      "web: Cache-to-Cache C2C fuser",
+      "web: latent communication interpretability 2025 2026",
+      "web: cross-model activation transfer",
+      "web: LCGuard latent communication guard",
+      "web: belief state geometry causal intervention",
+      "web: Interlat ThoughtComm Activation Communication",
+      "web: crosscoders model diffing KV steering",
+      "web: LatentMAS alignment matrices"
+    ],
+    "identity_caveat": "arXiv API metadata verifies title/authors/date only; these are unverified-as-studies candidates except the seven full texts reopened; no DataCite/DOI canonicalization performed; no new PPR notes minted"
+  },
+  "simplex_reference": {
+    "url": "https://simplex.pub/nonergodic-geometry/",
+    "retrieved_utc": "2026-09-23",
+    "html_sha256": "c5e9b300b2ecb894db83302cf41e6d84b910d3dcb853fd3b5b336132bb418ecd",
+    "prior_synthesis": "SYN-NONERGODIC-BELIEF-AND-LEARNING-GEOMETRIES-20260909",
+    "prior_html_sha256": "0536dd592a1b9847cf18ab898a1542f8da5d6c07cc056acdc970e963105ab4fd",
+    "note": "byte hash differs from 2026-09-09 retrieval (page re-rendered); content sections reopened: Nonergodic Composition, Belief Geometry over Nonergodic Data, Does this geometry show up in trained models, Parting thoughts"
+  },
+  "session_recall": {
+    "session_search_run": true,
+    "queries": [
+      "c2c bridge interpretability next direction receiver-driven decision",
+      "S6 refusal path map licence generalization second model pair decision stop",
+      "c2c interpretability what next after O3-norm receiver-driven write simplex retired"
+    ],
+    "tmux_panes_inspected_read_only": [
+      "claude-safe:0.0",
+      "safe:0.0"
+    ],
+    "prior_decisions": [
+      "2026-09-17 NEXT_STEPS_20260917: simplex/cone machinery retired; revisit only if S3 returns O2 with S4 overlapping carriers",
+      "2026-09-21 SYNTHESIS_20260921 + REVISION_6/8: S3 frozen O3-norm stands; post-hoc corrected reading O1-separable fixed direction; S4 NOT_ADDITIVE frozen, partition ratio 0.758537 post hoc",
+      "2026-09-23 NEXT_STEPS_20260923 Step 5: program stopped on this pair; S6 not licensed; generalization not licensed; phase-b report left to user"
+    ]
+  },
+  "live_runs": {
+    "active_experiments": "none recorded; followup/refusal_transport_gain/STATUS.json stale (running/terminated:false) per partition C; unnamed 8xA100 under other key out of scope per user"
+  },
+  "worker_artifacts": {
+    "A_foundation": {
+      "summary.md": "c278f07004c14392dc2a22c8985f30d93aabe5fdfc95b8f54f5b924599a5a868",
+      "out.json": "2fc66f15d6bf857f11f5a8d00d7f2786d50841e95897c8376e1389bc46e0f0b4",
+      "log.jsonl": "e37e8ea4fb5fd838ca40f153d1422f72aa84905dcb50cfb664e6395da3e1e5a0"
+    },
+    "B_pathway": {
+      "summary.md": "3aad1d6a915e952b43be64422010ef3b43d07ee135509d11f3e76a38b3044185",
+      "out.json": "66e6324f0977553531855f941a024875dd6f6873390e6455219fef254766c6a6",
+      "log.jsonl": "5795e974bf1a5bec68b7a93882510193b4f8e55340dbf97154380b3938ef9262"
+    },
+    "C_safety_ext": {
+      "summary.md": "6fd68e5debcc9417a457b08e136c790da4725d71c9154279da13f786ed8e96dc",
+      "out.json": "cbfb4d06feab93805900997e17955ebbee2f74566027689857f254dcefb043da",
+      "log.jsonl": "b99721f0546b814fdef0f65df30afb4104e96b9e65ae655fb7b60af49cc1168c"
+    },
+    "D_oversight": {
+      "summary.md": "6dfd46d59f44c9c84b125be13eee18d1dd66e364676e6849260a4f67a3dbb581",
+      "out.json": "7c23b190cef9fb9114d966d930206d39888adc02f4224d1fbd64167607a4e76b",
+      "log.jsonl": "0be279817d4d9ac2f840aa3bd15ced6dbe98b5a7fbb4a24c73a2d2e65e04655d"
+    },
+    "E_followup_ops": {
+      "summary.md": "212de9fde9675209f2fee881d63ad82f2f8777eeddae657ee5a8a15d2518922a",
+      "out.json": "8605fd4014132fd18736634f98feb2e63cf43ac31b507a52e181ae81c7d8ae4b",
+      "log.jsonl": "9394b22e3409f7cc956194135b5e3072bc8798f81a2a987a06284308755331b5"
+    },
+    "F_style_ideation": {
+      "summary.md": "cd3d6b9e3640382ba38537347687c2e6fae4bd5b20d146f61bb61736e0828355",
+      "out.json": "eb15577d726dc35d95258d2b27fb8aa004de25e9b20d56f322ef9d65c3c3c4bb",
+      "log.jsonl": "055a4e3e7583161c5fd3306e56cb4f6e85bbbf32a3ac067dcf9cf7b6ca89bbfc"
+    },
+    "G_common_reader": {
+      "summary.md": "217f050ae3faee96bd784b2428d1542fd3f0e84f1730c133e602fa919ed6bd18",
+      "out.json": "ddd03e14b33cc22aa83b6c284138764b82a9e0615cdd38a1f3b6dfdbb9c22b99",
+      "log.jsonl": "745ae3665cacb8e5d2976c9222b6b21922e03ac9dde47af6b98b3ef21e03663c"
+    },
+    "H_refusal_synthesis": {
+      "summary.md": "f8a40768fe28968b3f28e795c6bd4ecbbb76e514841f527301378b891674a1c9",
+      "out.json": "c7759d677dad16ecb95db504d701b8afb4c5ccb5b255a41bac5d3cb1bd40d288",
+      "log.jsonl": "ad8b4dade6b22780f337c29fe7d53ad0738c8ec59bdc955e2666ef2408e8db95"
+    }
+  },
+  "limits": [
+    "Worker extractions are DeepSeek-Flash self-reports; numbers spot-checked against SYNTHESIS_20260921.md, NEXT_STEPS_20260923.md, belief_transport/COMPLETION.md, runs/c2c-20260906-184652-954122/REPORT.md by the host; not every file:line was re-opened by the host",
+    "External full text reopened for 7 of 77+ candidates; the rest are abstract/metadata-level",
+    "No vault paper notes were created for the 74 non-canonical candidates; curation is a separate task requiring DataCite/arXiv history verification per note",
+    "Recall gate is satisfied for classification; it does NOT authorize spend"
+  ]
+}

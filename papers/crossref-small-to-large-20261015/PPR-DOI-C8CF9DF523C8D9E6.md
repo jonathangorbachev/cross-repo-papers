@@ -1,0 +1,104 @@
+---
+type: paper
+provenance: external-literature
+paper_id: PPR-DOI-C8CF9DF523C8D9E6
+title: "Feature-Learning Networks Are Consistent Across Widths At Realistic Scales"
+authors: ["Nikhil Vyas", "Alexander Atanasov", "Blake Bordelon", "Depen Morwani", "Sabarish Sainathan", "Cengiz Pehlevan"]
+year: 2023
+doi: "10.48550/arxiv.2305.18411"
+doi_type: arxiv-repository-doi
+arxiv: "2305.18411v2"
+arxiv_version: v2
+url: "https://doi.org/10.48550/arxiv.2305.18411"
+latest_url: "https://arxiv.org/abs/2305.18411"
+identity_status: verified-arxiv-api+datacite-doi-identity
+doi_identity_verified: true
+record_status: active
+withdrawal_notice: null
+positive_evidence_eligible: false
+positive_evidence_eligibility: not-assessed-metadata-only
+scientific_claim_eligibility: not-assessed
+publication_status: arxiv-preprint
+peer_review_status: not-established-by-repository-doi
+independence_group: unresolved
+datasets: []
+models: []
+tasks: []
+categories: ["cs.LG"]
+primary_category: "cs.LG"
+crossref_key: "2305.18411"
+crossref_found_in: ["external:web"]
+crossref_role: agent-triage-not-evidence
+crossref_papers_json_sha256: "48c72709d693aba2dd1365e0c05475c58df84a86191ea8492cf1231163b63ea7"
+crossref_subset_sha256: "cc0e7207f84b2d6e57dfb5faaa2eddf2f49813407e12bd8f4ef5b0aa513c945d"
+arxiv_api_bytes_sha256: "74693a9b5978f5a691916cf2c2b186470dc49541a5db0a71e88edae2b38c4d9b"
+datacite_json_sha256: "aab5d0929681dabe5b9b768d4e5ce40dd95b4eb632197425af8c6eeac71777b0"
+arxiv_abs_html_sha256: "676abb45fbe1596f6fdfdf2dec931528756039af4e66d22d65c82e25396e5b8e"
+metadata_verified_on: 2026-10-15
+created_from_corpus: corpus-92b04db81c08890e2d3e26df
+nomination_status: first-party-crossref-small-to-large-20261015
+crossref_source: "[[syntheses/crossref-small-to-large-20261015/SYN-SMALL-SCALE-PREDICTS-LARGE-LM-20261015|Small-to-large crossref synthesis, 2026-10-15]]"
+tags: [paper, external-literature, crossref-small-to-large-20261015, metadata-only]
+---
+
+# Feature-Learning Networks Are Consistent Across Widths At Realistic Scales
+
+> **Verification boundary:** identity, ordered listed authors, year, current version and landing page were
+> re-derived from the retrieved official arXiv export-API bytes and DataCite bytes, with the live abstract page
+> captured for the version label. The nominating cross-reference is **first-party**: a 2026-10-15 research-crossref
+> run (agent readers screened a web search and checked each identity against the arXiv API; host-validated), not
+> an outside author's list; its fields remain triage, not evidence. The paper text, tables, figures, methods and
+> results have **not** been audited for this note. Repository DOI establishes no journal publication and no peer review.
+
+## Record status
+
+- **Active arXiv record** (no withdrawal statement in the retrieved API comment or live abstract page).
+- Positive-evidence eligibility: **not assessed**. Scientific claim eligibility: **not assessed**.
+
+## Crossref triage (NOT verified by this note)
+
+- `Crossref: small-to-large 2026-10-15`; papers.json entry 136; out_external.json entry 122; found in: external:web; crossref identity check by the agent reader: arXiv API abstract
+- `Crossref: small-to-large 2026-10-15` categories (agent-assigned): C3, C7
+- `Crossref: small-to-large 2026-10-15` disposition (agent-assigned): direct
+- `Crossref: small-to-large 2026-10-15` transfer result (agent-assigned): mixed
+- `Crossref: small-to-large 2026-10-15` small setting (verbatim): narrow feature-learning networks
+- `Crossref: small-to-large 2026-10-15` large target (verbatim): wider networks
+- `Crossref: small-to-large 2026-10-15` finding (verbatim): Wide and narrow networks agree on predictions and internals early in training, but finite-width deviations grow for harder tasks such as language modeling and later in training.
+
+These fields are frozen first-party triage drafted by agent readers from abstracts, reproduced for
+provenance. They are not independently extracted paper findings, and no experiment was reproduced.
+
+## Contribution
+
+Not independently extracted. Official metadata only (title, ordered listed authors, year, version,
+identifiers, categories above); no author abstract is reproduced here and no paper-reported result is restated as verified.
+
+## System and setting
+
+Not independently extracted beyond official metadata.
+
+## Empirical findings
+
+No external claim note was created. Numerical, causal and comparative statements stay ineligible for
+load-bearing synthesis until checked against immutable full text.
+
+## Exact source locations
+
+- Current record page: https://arxiv.org/abs/2305.18411
+- Versioned PDF: https://arxiv.org/pdf/2305.18411v2
+- Official export API batch bytes: `.cache/crossref-small-to-large-20261015/arxiv/batch-05.xml` (SHA-256 `74693a9b5978f5a691916cf2c2b186470dc49541a5db0a71e88edae2b38c4d9b`)
+- DataCite repository DOI record: https://api.datacite.org/dois/10.48550/arxiv.2305.18411 (captured bytes SHA-256 `aab5d0929681dabe5b9b768d4e5ce40dd95b4eb632197425af8c6eeac71777b0`)
+- Frozen crossref list: `attachments/crossref-small-to-large-20261015/papers.json` SHA-256 `48c72709d693aba2dd1365e0c05475c58df84a86191ea8492cf1231163b63ea7` (entry 136); selected subset `attachments/crossref-small-to-large-20261015/selected-not-in-vault.json` SHA-256 `cc0e7207f84b2d6e57dfb5faaa2eddf2f49813407e12bd8f4ef5b0aa513c945d`
+- Frozen external-screen output: `attachments/crossref-small-to-large-20261015/out_external.json` SHA-256 `edd06df548b30b720b47e3465f47dbd621a0770aeda2c5e1b6671042dd42826b` (entry 122)
+
+## Extraction audit
+
+- [x] Identity re-derived from retrieved official API and DataCite bytes
+- [x] Current version and withdrawal status recorded
+- [x] Ordered listed authors and year compared against DataCite
+- [x] Metadata captures hashed
+- [ ] Full-text quotations checked
+- [ ] Tables/figures checked
+- [ ] Conditions and comparators captured
+- [ ] Research-group/dataset/model lineage resolved
+

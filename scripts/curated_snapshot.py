@@ -14,6 +14,12 @@ from typing import Any
 SKIP_TOP_LEVEL = {".cache", ".git", ".obsidian", "generated"}
 
 
+def _is_skipped_path(relative: Path) -> bool:
+    if relative.parts and relative.parts[0] in SKIP_TOP_LEVEL:
+        return True
+    return any(part.startswith(".") for part in relative.parts[:-1])
+
+
 def _is_generated_markdown_text(relative: Path, text: str) -> bool:
     if relative.parts[:2] == ("sources", "repositories"):
         return True
@@ -49,6 +55,8 @@ def _curated_paths_at_head(vault: Path) -> set[str] | None:
         relative_text = raw_path.decode("utf-8")
         relative = Path(relative_text)
         if relative.suffix.lower() != ".md":
+            continue
+        if _is_skipped_path(relative):
             continue
         object_id = metadata.split()[2].decode("ascii")
         try:
@@ -104,7 +112,7 @@ def build_curated_snapshot(vault: Path) -> dict[str, Any]:
     files: list[dict[str, Any]] = []
     for path in sorted(vault.rglob("*.md")):
         relative = path.relative_to(vault)
-        if relative.parts and relative.parts[0] in SKIP_TOP_LEVEL:
+        if _is_skipped_path(relative):
             continue
         if path.is_symlink() or not path.is_file():
             continue

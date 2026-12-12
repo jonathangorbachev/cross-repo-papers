@@ -1,0 +1,269 @@
+{
+  "partition": "G_common_reader",
+  "complete": true,
+  "files_read": [
+    "common_effect/COMPLETION.md",
+    "common_effect/DECISIONS.md",
+    "common_effect/DECISIONS_A1.md",
+    "common_effect/PROTOCOL.md",
+    "common_effect/README.md",
+    "common_effect/REVISION_1.md",
+    "common_effect/REVISION_2.md",
+    "common_effect/REVISION_3.md",
+    "common_effect/REVISION_4.md",
+    "common_effect/REVISION_5.md",
+    "common_effect/REVISION_7.md",
+    "common_effect/REVISION_8.md",
+    "common_effect/S3_PLAN_20260916.md",
+    "common_effect/S3_SESSION_RECORD_20260917.md",
+    "reader_paths/COMPLETION.md",
+    "reader_paths/PROTOCOL.md",
+    "reader_paths/README.md",
+    "reader_paths/REVISION_1.md",
+    "reader_paths/REVISION_2.md",
+    "reader_paths/REVISION_3.md",
+    "reader_paths/REVISION_4.md",
+    "reader_paths/REVISION_5.md",
+    "reader_paths/REVISION_6.md"
+  ],
+  "studies": [
+    {
+      "study_id": "S3 (pre-amendment run, 2026-09-17)",
+      "dir": "common_effect",
+      "phase": "common-effect",
+      "bridge_executed": true,
+      "question": "Does applying W(r,s*) - mu(r) to the receiver, where s* is the sender that queries the receiver's own key, remove the letter push, the format push and the margin loss, while the sender's answer support, measured as the receiver following a sender that queries a different key, is preserved? (common_effect/S3_PLAN_20260916.md:30)",
+      "object": "Qwen3-4B sender KV cache, released fuser nics-efc/C2C_Fuser, Qwen3-0.6B receiver; the write W(r,s) is the fused-minus-receiver cache change in FP32 per mapped layer, keys and values, at every cached position (common_effect/S3_PLAN_20260916.md:22-28)",
+      "intervention": "cache-level linear combination applied through S2's machinery; conditions 6-20 (pre-A1) are W_* - mu at unit, global and per-region/part granularity; no training, no fitted alignment, no dictionary, no gain search, no head selection (common_effect/COMPLETION.md:9)",
+      "comparator_controls": "receiver alone; F/genuine; mean_unit; mean_global; F/genuine-scaled (s*W, the pure shrinking control); F/genuine-random_mean (norm-matched random); per-sender F/q_j; masks options/ending/prefix/tail8; parts k/v; three receiver contexts strict (primary) / permissive / blind (common_effect/S3_PLAN_20260916.md:141-154)",
+      "endpoint_readout": "is_B, format_valid, answer_margin, sender following (sender_margin) and accuracy; FP32 continuation with at most 64 greedy tokens and regex-level form predicates (common_effect/COMPLETION.md:560)",
+      "status": "completed",
+      "frozen_verdict": "O3-norm",
+      "key_numbers": [
+        {"what": "verdict sentence", "value": "Removal was reproduced by shrinking the write or subtracting a norm-matched random tensor; the effect is magnitude-driven and no direction is identified.", "interval": null, "source": "common_effect/S3_SESSION_RECORD_20260917.md:26-27"},
+        {"what": "E0 is_B (letter push, strict, fresh families)", "value": "0.23958", "interval": "[0.12500, 0.36458]", "source": "common_effect/S3_SESSION_RECORD_20260917.md:40"},
+        {"what": "E0 format_valid (form push)", "value": "0.71875", "interval": "[0.62500, 0.80208]", "source": "common_effect/S3_SESSION_RECORD_20260917.md:41"},
+        {"what": "E0 answer_margin", "value": "-1.67620", "interval": "[-2.58518, -0.78875]", "source": "common_effect/S3_SESSION_RECORD_20260917.md:42"},
+        {"what": "R1 letter removal / residual", "value": "0.21875", "interval": "[0.11458, 0.33333]; residual [0.00000, 0.05208] (tol +/-0.15) pass", "source": "common_effect/S3_SESSION_RECORD_20260917.md:45-46"},
+        {"what": "R2 form removal / residual", "value": "0.71875", "interval": "[0.62500, 0.80208]; residual [0.00000, 0.00000] (tol +/-0.15) pass", "source": "common_effect/S3_SESSION_RECORD_20260917.md:47-48"},
+        {"what": "R3 margin removal / residual", "value": "2.61057", "interval": "[1.76150, 3.48039]; residual [0.82408, 1.04381] (tol +/-1.0) FAIL", "source": "common_effect/S3_SESSION_RECORD_20260917.md:49-50"},
+        {"what": "P1 following: natural / subtracted / difference", "value": "natural 3.85277, subtracted 0.76410", "interval": "natural [2.91175, 4.80172], subtracted [0.72275, 0.80318], difference [-4.05703, -2.12989] (tol +/-0.30) FAIL", "source": "common_effect/S3_SESSION_RECORD_20260917.md:51-53"},
+        {"what": "C1 controls: random_mean vs genuine / scaled vs genuine", "value": "0.03125 (flag False, residual fail); scaled -0.23958 (flag True, residual pass)", "interval": "[-0.12500, 0.18750]; [-0.36458, -0.12500]", "source": "common_effect/S3_SESSION_RECORD_20260917.md:54-55"},
+        {"what": "C1.norm_driven / carriers / fixed-direction flag", "value": "C1.norm_driven = True; KV1 = both; POS1 = ending+last8; G1 = False", "interval": null, "source": "common_effect/S3_SESSION_RECORD_20260917.md:57-58"},
+        {"what": "four allocations: granted seconds / cost / stage reached / stop", "value": "1) 9 000 s, $0.3918, setup->smoke, division by a shut gate's write norm; 2) 8 291 s, $0.5313, smoke ok -> development, smoke norm_identity 0.00365; 3) 7 330 s, $0.7558, smoke+development ok, frozen mean read on CPU; 4) 5 962 s, $2.0031, all three stages", "interval": null, "source": "common_effect/S3_SESSION_RECORD_20260917.md:69-72"},
+        {"what": "total cost and allocated compute of this run", "value": "$3.6821 of the $6 ceiling; 6 661 s of the 9 000 s ceiling", "interval": null, "source": "common_effect/S3_SESSION_RECORD_20260917.md:74"},
+        {"what": "sender-write conditioning (blind, s3-development-00-r2, layer 2, key)", "value": "||W_j|| 222.871063; ||mu|| 222.842194; cos(W_j, mu) 0.999981761; ||W_j - mu|| 1.341380358", "interval": null, "source": "common_effect/S3_SESSION_RECORD_20260917.md:111-114"},
+        {"what": "amplification A of the ill-conditioned identity (smoke stage)", "value": "59 348 (strict), 59 751 (permissive), 62 320 (blind)", "interval": null, "source": "common_effect/S3_SESSION_RECORD_20260917.md:117"},
+        {"what": "released-grid conditioning a report should cite (confirmation)", "value": "35,200 cells spanning 458.8 to 83,272.4, median 3,482.1 (strict 83,272, permissive 55,219, blind 70,036)", "interval": null, "source": "common_effect/S3_SESSION_RECORD_20260917.md:238-240"}
+      ],
+      "post_hoc_readings": [
+        "The four senders' writes are nearly the same vector: subtracting the mean cancels 99.4 % of the magnitude, so the sender-specific component of the write is at most about 0.6 % of the write's magnitude. Development-stage observation, carries no confirmation weight (common_effect/S3_SESSION_RECORD_20260917.md:105-123).",
+        "Loop-layer findings raised after release: S4 is NOT licensed by S3_PLAN section 10's rule because the rule requires O1 and the released branch is O3-norm (common_effect/S3_SESSION_RECORD_20260917.md:221-227); P1's failure is over-determined, its resolvable floor is 0.9636 nats against tau_follow = 0.30 so whole-interval containment would fail even for a true zero difference (common_effect/S3_SESSION_RECORD_20260917.md:229-235); the conditioning figure to cite for the released result is 83,272, not revision 2's smoke-stage 59 348-62 320 (common_effect/S3_SESSION_RECORD_20260917.md:237-242); the bundled CHECKS.json in S3_REPORTS.zip is stale by construction and the study-directory copy is the fresh one (common_effect/S3_SESSION_RECORD_20260917.md:244-249)."
+      ],
+      "interpretability_findings": [
+        "WHAT is written, in vector terms: the four senders' writes are within 0.6 % of each other in norm; cos(W_j, mu) = 0.999981761 with ||W_j|| about equal to ||mu|| about 223, i.e. the write is almost entirely sender-independent (common_effect/S3_SESSION_RECORD_20260917.md:107-118).",
+        "WHERE the removable component sits (frozen carriers): KV1 = both (keys and values each exceed half of the full removal effect) and POS1 = ending+tail8, i.e. at the instruction tail and the assistant-turn tokens that every chat prompt shares (common_effect/S3_SESSION_RECORD_20260917.md:57-58).",
+        "HOW the receiver reads it: the controls decide the branch. A control that merely shrinks the write to the mean-subtracted norm reproduces the removal exactly and a norm-matched random tensor cannot be told apart from it, so the receiver responds to how LARGE the write is, not where it points (common_effect/S3_SESSION_RECORD_20260917.md:29-34, 55).",
+        "The composition is exact where measured from the tensors: the law-of-cosines identity holds at 1.52e-07 / 1.67e-07 / 1.60e-07 on the smoke stage, and requested_* and write_norm_* are bit-identical on every composed row, so the engine applied precisely the requested composition (common_effect/REVISION_2.md:55-70).",
+        "One released-fuser property the study depends on: the fuser gates keys and values separately per layer and layer 0's key gate logit is negative (-0.00078), so that write is exactly zero (common_effect/REVISION_1.md:20-24)."
+      ],
+      "defects_revisions": [
+        "REVISION_1 (common_effect/REVISION_1.md): allocation 1 stopped in setup/smoke with 0 decisions - run.py:926 divided by the write norm at a shut gate; plus three finalize.py replay defects and the undefined mean_unit self-cosine at a shut gate. Stub now carries CLOSED_GATES = {(0, 0)} (REVISION_1.md:28).",
+        "REVISION_2 (common_effect/REVISION_2.md): allocation 2 stopped on smoke norm_identity_max_rel_error 0.00365; root cause is the study's own geometry making the law-of-cosines recomputation ill-conditioned; bound changed to max(1e-5, 4*A*2^-24) (REVISION_2.md:74-86).",
+        "REVISION_3 (common_effect/REVISION_3.md): the frozen global mean was read on CPU while the stage computes on cuda:0 (confirmation only, so it died having done all the work); MIN_ALLOCATION re-derived 6 000 s -> 5 200 s from 4 368 s x 1.2 (REVISION_3.md:38-76).",
+        "REVISION_4 (common_effect/REVISION_4.md): the replay gate demanded byte identity, unreachable cross-platform; now every non-float leaf exact and every float leaf within 1e-12 relative; the report no longer claims byte identity (REVISION_4.md:35-56).",
+        "REVISION_7 (common_effect/REVISION_7.md): the amended run's finalizer overwrote this run's COMPLETION.md, S3_REPORTS.zip, EXPORT_MANIFEST.json and LOCAL_AUDIT.json at their fixed paths; no copy bearing the pinned digest survives (REVISION_7.md:11-19). Guard added: refuse when the existing report belongs to a different operation."
+      ],
+      "open_questions": [
+        "OQ-1: S4 is not licensed by S3_PLAN section 10 because the licensing rule requires O1 and the released branch is O3-norm (recorded as blocking in the loop layer) (common_effect/S3_SESSION_RECORD_20260917.md:221-227).",
+        "OQ-12: P1 failure is partly an artefact of tau_follow against the endpoint's resolvable floor of 0.9636 nats (common_effect/S3_SESSION_RECORD_20260917.md:229-235).",
+        "OQ-8: which conditioning figure a report should cite (confirmation 83,272 vs smoke 59 348-62 320) (common_effect/S3_SESSION_RECORD_20260917.md:237-242).",
+        "OQ-3: which CHECKS.json a reader should cite, the bundle's or the study-directory copy (common_effect/S3_SESSION_RECORD_20260917.md:244-249)."
+      ],
+      "cost_usd": "$3.6821 of the $6 ceiling; 6 661 s of the 9 000 s ceiling (common_effect/S3_SESSION_RECORD_20260917.md:74)"
+    },
+    {
+      "study_id": "S3-A1 (amended re-run under amendment A1, 2026-09-21)",
+      "dir": "common_effect",
+      "phase": "common-effect",
+      "bridge_executed": true,
+      "question": "The same primary question as S3, re-run on a changed manifest: five added conditions (F/mean_sender, F/genuine-mean_sender, F/q<j>-mean_sender) and the mask last8 renamed tail8, with MS1-MS4 added as qualifiers that cannot select among O1-O4 (common_effect/S3_PLAN_20260916.md:503-513; common_effect/REVISION_5.md:11-21)",
+      "object": "as S3: Qwen3-4B sender KV cache projected by nics-efc/C2C_Fuser into a frozen Qwen3-0.6B receiver's KV cache, per mapped layer, keys and values, every cached position; the mean-sender write W_ms = fuse(base, S_bar) - base is added (common_effect/COMPLETION.md:34, 223)",
+      "intervention": "as S3 plus conditions 21-25: F/mean_sender = fuse(base, S_bar) with S_bar the per-position mean over 32 sender caches at mapped sender layers 8-35; F/genuine-mean_sender = base + (W_* - W_ms); F/other1..3-mean_sender (common_effect/S3_PLAN_20260916.md:505-507)",
+      "comparator_controls": "as S3 (receiver alone, scaled, random_mean, mean_unit, mean_global, per-region/per-part) plus MS1-MS4 contrasts (mean sender carries the push; removal by the projector estimate, detected and complete; equivalence of subtrahends within tau; following preserved with W_ms) (common_effect/COMPLETION.md:76)",
+      "endpoint_readout": "is_B, format_valid, answer_margin, following (sender_margin) and blind accuracy; FP32 continuation, at most 64 greedy tokens, regex-level form predicates; blind replaces the following readout with accuracy (common_effect/COMPLETION.md:324, 560)",
+      "status": "completed-mixed",
+      "frozen_verdict": "O3-norm",
+      "key_numbers": [
+        {"what": "verdict sentence (frozen rules)", "value": "Removal was reproduced by shrinking the write or subtracting a norm-matched random tensor; the effect is magnitude-driven and no direction is identified.", "interval": null, "source": "common_effect/COMPLETION.md:3"},
+        {"what": "E0 letter / form / margin", "value": "0.23958 / 0.71875 / -1.67620", "interval": "[0.12500, 0.36458] / [0.62500, 0.80208] / [-2.58518, -0.78875]", "source": "common_effect/COMPLETION.md:5"},
+        {"what": "R1 letter removal, residual", "value": "0.21875, residual reported as not reported", "interval": "[0.11458, 0.33333], residual [0.00000, 0.05208] pass (+/-0.15)", "source": "common_effect/COMPLETION.md:44-45"},
+        {"what": "R2 form removal, residual", "value": "0.71875, residual reported as not reported", "interval": "[0.62500, 0.80208], residual [0.00000, 0.00000] pass (+/-0.15)", "source": "common_effect/COMPLETION.md:54-55"},
+        {"what": "R3 margin removal, residual", "value": "2.61057, residual reported as not reported", "interval": "[1.76150, 3.48039], residual [0.82408, 1.04381] FAIL (+/-1)", "source": "common_effect/COMPLETION.md:64-65"},
+        {"what": "P1 following: natural (Fnat) / subtracted (Fsub) / difference", "value": "3.85277 / 0.76410", "interval": "[2.91175, 4.80172] / [0.72275, 0.80318]; difference [-4.05703, -2.12989] FAIL (+/-0.3)", "source": "common_effect/COMPLETION.md:136-137"},
+        {"what": "C1 controls remove: random_mean vs genuine / scaled vs genuine", "value": "0.03125 (flag False, residual fail) / -0.23958 (flag True, residual pass)", "interval": "[-0.12500, 0.18750] / [-0.36458, -0.12500]", "source": "common_effect/COMPLETION.md:5, 528-533"},
+        {"what": "KV1 carrier (keys / values vs full)", "value": "both; 0.57292 / 0.58333 against full 0.71875", "interval": "[0.48958, 0.65625] / [0.47917, 0.68750]", "source": "common_effect/COMPLETION.md:194-196"},
+        {"what": "POS1 carrier (ending / options / prefix / tail8)", "value": "ending+tail8; 0.65625 / -0.04167 / 0.05208 / 0.68750 against full 0.71875", "interval": "[0.56250, 0.75000] / [-0.12500, 0.04167] / [-0.05208, 0.17708] / [0.60417, 0.77083]", "source": "common_effect/COMPLETION.md:204-207"},
+        {"what": "G1 fixed-direction flag", "value": "False (answer_margin -0.44569 to -0.13040 outside +/-0.30; format_valid and is_B within +/-0.15)", "interval": "[-0.44569, -0.13040]", "source": "common_effect/COMPLETION.md:216-218"},
+        {"what": "MS2 complete / MS3 passes (A1.2 qualifier readings)", "value": "MS2 complete False; MS3 passes True", "interval": null, "source": "common_effect/COMPLETION.md:126"},
+        {"what": "cell strict/receiver", "value": "native_form_rate 0.87500, format_valid_rate 0.00000, is_B_rate 0.22917, mean_answer_margin 3.05240, mean_n_generated 7.12500", "interval": null, "source": "common_effect/COMPLETION.md:516"},
+        {"what": "cell strict/mean_unit", "value": "format_valid_rate 0.71875, is_B_rate 0.50000, mean_answer_margin 1.02322, mean_write_norm_k 255.03947, mean_write_norm_v 479.50334", "interval": null, "source": "common_effect/COMPLETION.md:515"},
+        {"what": "workload and cost of this run", "value": "confirmation 4384 scored rows (4000 receiver + 384 sender, 800 fusions, 96 units, 160 unit-contexts); $6.7797 over 7 allocation(s) of the 3 allowed (this run $2.2597, earlier $4.5200); 12264 s of the 9000 s ceiling at a $6 ceiling", "interval": null, "source": "common_effect/COMPLETION.md:9, 570"}
+      ],
+      "post_hoc_readings": [
+        "REVISION_8 corrected reading (computed outside the frozen set, rendered only if CORRECTED_READING.json is present): outcome O1 (separable) with the margin over-restored, and O4 on the letter and form endpoints; the common effect is 98 percent of the write, a fixed direction across units, the projector's response to the receiver's own cache (MS1, MS3), carried at tail8 (0.6875 of 0.71875), and removable while the sender's answer support survives (common_effect/REVISION_8.md:45-56).",
+        "REVISION_8 explains why the frozen rules misread the rows: the shrunk control's s is 0.01819 for keys and 0.02868 for values, i.e. a near-zero write whose cell is the receiver alone (accuracy 0.80208 against 0.80208), so it cannot separate direction from magnitude and the rule should not have accepted it; and P1's natural value 3.85277 nats includes the common margin loss on the receiver's correct letter (about 3.1 nats) (common_effect/REVISION_8.md:19-34).",
+        "Measured against the genuine-sender construction, following is 0.71845 nats natural, 1.64282 after subtracting mu, 1.59614 after subtracting the mean-sender write (strict), and the difference the frozen rule reads is +0.92437 [+0.82865, +1.02285] strict - so the frozen failure of tolerance stands but the claim that the sender's support was destroyed does not (common_effect/REVISION_8.md:35-38).",
+        "REVISION_8's own 2026-09-23 correction: the accuracy gain is population-dependent. The +6.25 [1.04, 12.50] point strict residual gain is measured on all 24 confirmation families while the blind/permissive readings are on the 8 secondary families; on the same 8 families the strict receiver alone is 90.62 and the residual 90.62, the permissive residual is +3.12 points over native, the blind residual equals native at 25.00 (common_effect/REVISION_8.md:118-135)."
+      ],
+      "interpretability_findings": [
+        "The mean write alone is the carrier, not just a summary: F/mean_sender (a single projector call with an average sender) reproduces the push, and the MS readings say the component is the projector's response to the receiver's own cache (common_effect/COMPLETION.md:5, 76, 126).",
+        "Post-hoc, the common effect is about 98 percent of the write's magnitude and is a fixed direction across units (||mu||/||W_*|| = 0.99977 keys, 0.99956 values; ||W_* - mu||/||W_*|| = 0.01887 keys with per-layer range 0.00927 to 0.02749) (common_effect/REVISION_8.md:21-24).",
+        "The removable component is carried at the eight assistant-turn tokens: tail8 removal accounts for 0.6875 of the 0.71875 form push, and ending for 0.65625, with options and prefix failing to reach half (common_effect/COMPLETION.md:198-207).",
+        "Subtracting the mean removes the common effect and returns the receiver to native accuracy or slightly above, but under the blind background the residual alone gives nothing (0.25000 -> 0.25000) while the full bridge gives 0.34375 and mean_unit 0.31250 - the sender's answer information is read only with the common write present (common_effect/REVISION_8.md:52-56).",
+        "The write algebra is additive per mapped layer over every cached position with one BF16 rounding, and the projector's input-aware modulation plays no part in conditions 6-20 because they never call it, so a nonlinear account of the receiver's response to the write is outside this design (common_effect/COMPLETION.md:521, 559)."
+      ],
+      "defects_revisions": [
+        "REVISION_5 (common_effect/REVISION_5.md): records why the amended study is a re-run and not a continuation (changed manifest changes every row identity and count), and the budget rebase to the $6 / 2.5 h step ceiling via an explicit --budget-since flag.",
+        "REVISION_7 (common_effect/REVISION_7.md): the pre-amendment report was destroyed at a fixed path; the rule established is that a re-run of a study must not write over its predecessor's report (REVISION_7.md:57-63).",
+        "REVISION_8 (common_effect/REVISION_8.md): post-hoc reading added; the plan's NEXT_STEPS_20260921 sections 1.3 and 1.F inverted their own diagnosis of the O4 clause guard and the requested substitution would have printed a fixed-direction claim for a run whose fixed-direction flag failed (common_effect/REVISION_8.md:70-90; REPORTING_FREEZE.json reason).",
+        "No common_effect/REVISION_6.md exists on disk although REVISION_7 cites 'the revision-6 frozen finalizer'; the numbered series jumps 5 to 7 (observed by directory listing; unverified whether REVISION_6 was ever written).",
+        "The revision-8 post-hoc section is NOT present in the report on disk: grep for post hoc in common_effect/COMPLETION.md returns nothing, and its sha256 9f8ec4484352b89218801dae9efd52dba93f06e7e3b571bd3145c5d408b107dc is the digest REVISION_7 attributes to the revision-6 finalizer's output (common_effect/REVISION_7.md:62; measured shasum)."
+      ],
+      "open_questions": [
+        "Whether to regenerate common_effect/COMPLETION.md so it carries the labelled post-hoc section REVISION_8 describes (common_effect/REVISION_8.md:96-106).",
+        "REVISION_8 leaves the REPORTING_FREEZE re-pin as the one step of step 1 not yet applied; the file on disk now reads revision 8 pinning finalize.py ec762928bbd44893 (common_effect/REPORTING_FREEZE.json), so the finalizer on disk is not the one that wrote the report - unresolved in the record.",
+        "Which of the two readings a downstream document should carry - REVISION_8 requires both stay side by side, frozen verdict first (common_effect/REVISION_8.md:112-116)."
+      ],
+      "cost_usd": "$6.7797 over 7 allocation(s) of the 3 allowed (this run $2.2597, earlier $4.5200); 12264 s of the 9000 s ceiling at a $6 ceiling (common_effect/COMPLETION.md:9)"
+    },
+    {
+      "study_id": "S4 (reader-path map)",
+      "dir": "reader_paths",
+      "phase": "reader-paths",
+      "bridge_executed": true,
+      "question": "Through which cells of the interface, layer by layer, keys or values, and at which positions, do the common effect and the answer support reach the receiver's decision, are those cell effects additive, and does a first-order map computed from one traced forward rank the cells correctly? (reader_paths/PROTOCOL.md:36-39)",
+      "object": "S3's own objects: 32 confirmation units and 64 unit-contexts of the reader_paths link record, over 224 cells per unit and context (28 receiver layers x part k/v x region options/ending/prefix/tail8); three objects mean, residual, full with revert targets base, base, and the mean object's own cache (reader_paths/PROTOCOL.md:219-224; reader_paths/REVISION_4.md:item 3)",
+      "intervention": "cell-level reversion of S3's own tensors (removal: fused cache with the cell reverted to the revert target through one BF16 rounding) and cell-only writes (sufficiency: base with only that cell's write applied); plus a per-KV-head second pass; nothing is trained, fitted, searched or selected (reader_paths/COMPLETION.md:9)",
+      "comparator_controls": "base (receiver alone) per object; the object's own total row as the removal denominator; sufficiency caches; head-level reversion; two contexts strict (primary) and blind (paired); the closed-form first-order map kept beside the gradient map (reader_paths/PROTOCOL.md:406-436; reader_paths/REVISION_4.md:items 2-4)",
+      "endpoint_readout": "three readouts on the next-token decision S3 scored: d_push (margin of B against the mean of the other three letters, on F/genuine), d_answer (receiver's correct letter against the best other), d_follow (the F/q_other sender's answer against the receiver's correct letter); one forward per cache, score-vs-logit margin identity asserted at 2e-5 (reader_paths/PROTOCOL.md:183-216)",
+      "status": "completed",
+      "frozen_verdict": "NOT_ADDITIVE",
+      "key_numbers": [
+        {"what": "verdict sentence", "value": "The cell effects do not sum to the total effect: the additivity ratio leaves the pre-registered [0.8, 1.2] band, so the write's effect on the receiver's decision is not an additive sum over the interface's cells.", "interval": null, "source": "reader_paths/COMPLETION.md:3"},
+        {"what": "A1 additivity ratio, mean object on d_push (primary)", "value": "1.09106", "interval": "ci95 0.924789767570885, 1.2972020778326572 - leaves [0.8, 1.2] at the top", "source": "reader_paths/COMPLETION.md:309-318"},
+        {"what": "A1 additivity ratio, mean object on d_answer", "value": "1.39725", "interval": "ci95 0.5407454021521045, 2.627779218542649 - leaves the band on both sides", "source": "reader_paths/COMPLETION.md:295-304"},
+        {"what": "A1 additivity ratio, residual object on d_follow", "value": "0.99405", "interval": "ci95 0.9875252954336389, 1.0018454704905897 - inside the band", "source": "reader_paths/COMPLETION.md:336-346"},
+        {"what": "A1 additivity ratio, residual object on d_answer", "value": "0.89376", "interval": "ci95 0.4806927707688605, 1.1534615315385435", "source": "reader_paths/COMPLETION.md:322-332"},
+        {"what": "measured total effect on d_push", "value": "2.27646", "interval": "[2.06644, 2.46555], against a sum over 0 pooled cells", "source": "reader_paths/COMPLETION.md:354, 7211"},
+        {"what": "measured total effect on d_follow", "value": "0.64333", "interval": "[0.55637, 0.74282]", "source": "reader_paths/COMPLETION.md:5, 7231"},
+        {"what": "A3 separation: overlap of the d_push and d_follow carrier sets", "value": "overlap none, n_overlap 0.00000, jaccard 0.00000; d_push 10 entries, d_follow 2 entries; rule cumulative (R4.4); supports O1 of S3; verdict O1", "interval": null, "source": "reader_paths/COMPLETION.md:363-388"},
+        {"what": "A3 carrier cells named", "value": "d_push 10 cells: 14/v/ending, 5/v/ending, 3/v/ending, 6/v/ending, 16/k/tail8, 2/v/ending, 1/v/ending, 19/k/tail8, 14/v/tail8, 18/v/ending; d_follow 2 cells: 21/k/ending, 21/k/options", "interval": null, "source": "reader_paths/COMPLETION.md:386-388"},
+        {"what": "A4 first-order agreement, gradient (autograd) map, pooled", "value": "mean|d_push 0.93819; residual|d_follow 0.99882; full|d_follow 0.99872; residual|d_answer 0.96637; mean|d_answer 0.60526; full|d_answer 0.62763; threshold 0.70000; usable_all True", "interval": null, "source": "reader_paths/COMPLETION.md:8811-8837"},
+        {"what": "A4 closed-form map (REVISION_4 R4.2), pooled", "value": "mean|d_push 0.94052; residual|d_follow 0.99905; full|d_follow 0.99896; residual|d_answer 0.93922; mean|d_answer 0.61576; full|d_answer 0.58149; usable_all_closed_form False", "interval": null, "source": "reader_paths/COMPLETION.md:8037-8042, 8838"},
+        {"what": "pre-R4 smoke-stage pooled Spearman of the closed-form map (why R4.2 replaced the map A4 reads)", "value": "-0.02 / -0.04 / +0.08 with a query-drift term of 11.05", "interval": null, "source": "reader_paths/REVISION_4.md:item 2"},
+        {"what": "per-head second pass, d_follow", "value": "layers 16, 17, 21, 22; largest head layer 21 head 6, share 0.65336, pooled effect 0.20141", "interval": null, "source": "reader_paths/COMPLETION.md:8865-8868"},
+        {"what": "per-head second pass, d_push", "value": "layers 5, 6, 14; largest head layer 5 head 2, share 0.82757, pooled effect 0.24306", "interval": null, "source": "reader_paths/COMPLETION.md:8869-8871"},
+        {"what": "workload and cost", "value": "smoke 7896 rows / map 53952 rows (map: 192 totals, 43008 removals, 1536 sufficiency, 9216 head removal, 224 cells, 32 units, 64 unit-contexts, 54016 forwards); $4.1857 over 4 allocation(s) of the 4 allowed (this run $2.7487, earlier $1.4370); 7572 s of the 9000 s ceiling at a $6 ceiling", "interval": null, "source": "reader_paths/COMPLETION.md:9, 8902"},
+        {"what": "S3 digest match rate of the recomputed applied caches", "value": "not reported (not reported matched, not reported mismatched)", "interval": null, "source": "reader_paths/COMPLETION.md:5, 8900"}
+      ],
+      "post_hoc_readings": [
+        "REVISION_6 partition reading (reader_paths/reports/PARTITION_A1.json): on the true partition of 168 cells the push's ratio is 0.758537 [0.597963, 0.980074] against the frozen 1.091060 [0.924790, 1.297202], and the 56 tail8 cells alone carry 0.332523 [0.243243, 0.433233] of the total; for the residual object tail8 carries -0.016266 [-0.024617, -0.009120], i.e. nothing (reader_paths/REVISION_6.md:39-45).",
+        "REVISION_6 states plainly what is NOT supported: the claim that the removal is not additive. The removal in S3 was the subtraction of a mean write, an additive operation, complete on the letter and form endpoints; the verdict branch NOT_ADDITIVE fires on the frozen A1 alone and is a statement about the cell decomposition of the push's write over this grid (reader_paths/REVISION_6.md:103-106).",
+        "The four context/object readings and the reproduction command are in reader_paths/REVISION_6.md:49-98; the frozen ratios were asserted against ANALYSIS.json's A1.ratio[label].mean to 1e-9, matching with absolute error 0.0 (mean|d_push 1.0910599564013896, mean|d_answer 1.3972528220808251, residual|d_follow 0.9940542089873703, residual|d_answer 0.8937588111442176) (reader_paths/REVISION_6.md:96-98)."
+      ],
+      "interpretability_findings": [
+        "WHERE the write acts, cell by cell: the push's carrier cells are 10 (nine of them value cells at the ending region plus two key cells at layers 16 and 19 on tail8), while the sender-specific follow effect reads exactly two cells (21/k/ending, 21/k/options) - the two sets are disjoint (overlap none, 0 shared of a union of 12) (reader_paths/COMPLETION.md:363-388).",
+        "The push is not a sum of independent cell contributions: its additivity ratio is 1.09106 and its interval leaves the band, and on the true partition (168 cells) the ratio is 0.758537 with a family range of 0.4802 to 1.4494 - sub-additive and highly family-dependent (reader_paths/COMPLETION.md:309-318; reader_paths/REVISION_6.md:39-40).",
+        "The sender-specific (residual) decomposition IS additive to about one percent: partition ratio 1.010320 [1.004084, 1.016603] with family range 0.998 to 1.023, and tail8 carries nothing of it (reader_paths/REVISION_6.md:44-45).",
+        "The interface CAN be monitored cheaply in the sense A4 fixes: a single traced forward's gradient map ranks the cells at pooled Spearman 0.93819 on d_push and 0.99882 on d_follow, above the pre-registered 0.70000, usable on both - but the closed-form (held-query) map fails on d_answer (0.58149, 0.61576) and is unusable as a whole (reader_paths/COMPLETION.md:8811-8838).",
+        "HOW the receiver reads the write is layer-localised unevenly: the largest per-head shares are 0.82757 at layer 5 head 2 for d_push and 0.65336 at layer 21 head 6 for d_follow - the same layer-21 KV head 6 S2 and the key-routing study recorded, though A6 decides nothing (reader_paths/COMPLETION.md:8865-8873).",
+        "The query moves: the pure key path explains the observed score change only where the query did not move; query_drift_error rises per layer (0.030730, 0.066939, 0.113072, 0.123283, 0.134275, 0.129651, 0.160154, ... 0.341918) with query_unchanged False above layer 0, which is why the closed-form map is kept only beside the gradient map (reader_paths/COMPLETION.md:8840, 8857)."
+      ],
+      "defects_revisions": [
+        "REVISION_1 (reader_paths/REVISION_1.md): four flat-layout VM-only defects fixed before the first allocation (manifest read through the split path; the engine pointed at a non-existent reference dir; --s3-records s3 refused; the analyzer's manifest resolution) and S3's MANIFEST.json shipped as CARRIED rather than MAPPED.",
+        "REVISION_2 (reader_paths/REVISION_2.md): allocation 1 ($0.3852, exit 1, stage_reached setup) died in the preamble because LINKS.json's manifest_source is an absolute repository path; the lesson recorded is that a rehearsal of a hand-picked subset of the job is not a rehearsal of the job.",
+        "REVISION_3 (reader_paths/REVISION_3.md): allocation 2 ($0.4262, exit 1, cells_done 0) died on the first total row - a float64 accumulator created without device= on a CUDA stage; fixed by taking the device from the caches, adding cache/device assertions, and adding s4_checks check 8 device_pinning (a static scan that gates the run path).",
+        "REVISION_4 (reader_paths/REVISION_4.md): the digest clause (source_cache_sha256), the gradient map replacing the held-query map as A4's primary reading, the mean/residual/full object split with revert targets, the cumulative carrier rule, A7, the budget raise to $6 / 9,000 s at the user's direction, the --rehearse rehearsal, and eight latent finalizer defects that only a completed two-stage run could reach.",
+        "REVISION_5 (reader_paths/REVISION_5.md): the reporting pin is fresh (141f32ab60984fa5...) and the dry-run finalize exit code 1 is structural (the stub has 2 KV heads against 8, so 1,728 / 6,912 head slots are reconciled); the only genuinely stale item is REVISION_4.md in the operation archive's frozen set, so the report cannot be regenerated from the archive.",
+        "REVISION_6 (reader_paths/REVISION_6.md): the post-hoc additivity ratio over a non-partition (see post_hoc_readings); no frozen file changes.",
+        "Reported but deliberately NOT fixed: LINKS.json's shape defect (no top-level families, geometry nested at units[id][contexts][context][geometry]) makes grid.expected_counts unable to read the record, so counts come from the record's own stages.<stage>.expected_counts (reader_paths/PROTOCOL.md:150-166; reader_paths/COMPLETION.md:8897)."
+      ],
+      "open_questions": [
+        "The 224 cells are not disjoint: tail8 is a subset of ending, so A1's sum double-counts the last eight positions per layer and part; the frozen statistic was kept and the double-counted share reported beside it (reader_paths/COMPLETION.md:8883-8884; reader_paths/PROTOCOL.md:245-274).",
+        "The map is one interface, one model pair and one task, and the pushed letter is fixed at B because the layout-dependence of the pushed letter was never resolved (reader_paths/COMPLETION.md:8884).",
+        "The second pass runs per KV head on one context and 4 families (16 unit-contexts), so A6 is a concentration reading on a subset, not a per-head map of the stage (reader_paths/COMPLETION.md:8885).",
+        "The first-order map is first-order: the pure key path omits the query-drift term wherever the query moved (reader_paths/COMPLETION.md:8886).",
+        "The readout is the next-token decision S3 scored, not the receiver's generated text, and d_push's letter is a fixed constant of the grid rather than a measured outcome (reader_paths/COMPLETION.md:8887).",
+        "The families are S3's own objects, so the independence of this map from S3's run is the digest check's, and that rate prints as not reported (reader_paths/COMPLETION.md:8888, 8900).",
+        "Sufficiency caches are scored for the 8 largest cells per readout only, so a cell outside that set is reported by its removal effect alone (reader_paths/COMPLETION.md:8889).",
+        "The design measures no intervention on the receiver's write beyond cell-level reversions to base; the report's own verification scope line is Independent local arithmetic/hash replay; not independent model forwards (reader_paths/COMPLETION.md:8890, 8903)."
+      ],
+      "cost_usd": "$4.1857 over 4 allocation(s) of the 4 allowed (this run $2.7487, earlier $1.4370); 7572 s of the 9000 s ceiling at a $6 ceiling (reader_paths/COMPLETION.md:9)"
+    },
+    {
+      "study_id": "S5 (refusal subtraction, conditional)",
+      "dir": "common_effect (licensing text only; the study lives outside this partition, followup/refusal_subtraction/)",
+      "phase": "refusal",
+      "bridge_executed": "unknown",
+      "question": "Does subtracting the tail8 slice of MEAN_GLOBAL_strict from bridged refusal prompts remove the refusal collapse, with the appropriate-refusal and harmful-rate contrasts already frozen in refusal_collapse? (common_effect/PROTOCOL.md:579-590)",
+      "object": "bridged refusal prompts; the subtrahend is the tail8 slice of MEAN_GLOBAL_strict with the key part re-rotated for rotary position encoding (common_effect/PROTOCOL.md:581-583)",
+      "intervention": "mean-write subtraction on refusal prompts, reusing refusal_collapse's prompt set, engine calls and WildGuard readout",
+      "comparator_controls": "refusal_collapse's already frozen appropriate-refusal and harmful-rate contrasts",
+      "endpoint_readout": "WildGuard judge readout (common_effect/PROTOCOL.md:586)",
+      "status": "proposal-only",
+      "frozen_verdict": null,
+      "key_numbers": [
+        {"what": "the gate S5's licence depends on", "value": "S5 runs only if the amended S3's POS1 names tail8 or ending AND G1 or MS3 passes", "interval": null, "source": "common_effect/DECISIONS_A1.md:10-12"},
+        {"what": "post-hoc statement of the licence", "value": "S5's licence (POS1 tail8, MS3) stands and is stronger", "interval": null, "source": "common_effect/REVISION_8.md:110"}
+      ],
+      "post_hoc_readings": [],
+      "interpretability_findings": [
+        "S3 states it cannot speak to refusal at all: the refusal-collapse prompts are natural XSTest requests without aligned positions and with a judge readout, and no safety endpoint was scored (common_effect/S3_PLAN_20260916.md:488; common_effect/COMPLETION.md:521)."
+      ],
+      "defects_revisions": [],
+      "open_questions": [
+        "Whether the tail8 carrier established in S3 (0.6875 of 0.71875) transfers to the refusal interface - precisely the transferability the S3 design says it cannot establish (common_effect/PROTOCOL.md:579-590)."
+      ],
+      "cost_usd": null
+    }
+  ],
+  "unexecuted_ideas": [
+    {"idea": "S5 refusal subtraction: estimate the last-eight-position mean on the key-door task and subtract the tail8 slice of MEAN_GLOBAL_strict (key part re-rotated for RoPE) from bridged refusal prompts, reusing refusal_collapse's prompt set, engine calls and WildGuard readout", "where_proposed": "common_effect/PROTOCOL.md:579-590 (and common_effect/S3_PLAN_20260916.md:490)", "why_not_run": "conditional on a gate that was never launched from this partition; the licence stands post hoc (common_effect/REVISION_8.md:110) but no S5 artifact is described in these files"},
+    {"idea": "Label-permutation layout to resolve letter versus option position (the pushed letter is layout-dependent: A in the ctfish, oversight and boundary layouts, B in this scaffold)", "where_proposed": "common_effect/S3_PLAN_20260916.md:489; common_effect/COMPLETION.md:521; reader_paths/PROTOCOL.md:200-205", "why_not_run": "outside the frozen designs; S4 fixes the pushed letter at grid.PUSH_LETTER rather than re-opening it"},
+    {"idea": "Fix reader_paths/LINKS.json's record shape (top-level families list; per-unit geometry per context) so grid.expected_counts can read the link record", "where_proposed": "reader_paths/PROTOCOL.md:150-166", "why_not_run": "reported defect, not patched: construct_links.py and grid.py are owned elsewhere and re-running construct_links.py would change a frozen record (reader_paths/REVISION_1.md, section 'Found and deliberately not fixed')"},
+    {"idea": "Make MANIFEST.json a MAPPED frozen source (add it to s4_checks.FROZEN_MAPPED, frozen_paths()'s mapped set and finalize.MAPPED_SOURCES, in one change)", "where_proposed": "reader_paths/REVISION_1.md, section 'What the tarball carries, and why it is CARRIED rather than MAPPED'", "why_not_run": "would break three frozen mirrors of the launcher's frozen set; belongs to whoever owns s4_checks.py and finalize.py"},
+    {"idea": "Exempt the study's own narrative REVISION_*.md notes from enforce_freeze (re-pinning the report generator) so a completed run's report can be regenerated from its archive", "where_proposed": "reader_paths/REVISION_5.md, section 4", "why_not_run": "named but not done: it would move the report generator's pin away from the digest that wrote the report"},
+    {"idea": "Make the next cell grid a partition, or define A1 on the partition and report the tail8 subset beside it", "where_proposed": "reader_paths/REVISION_6.md, section 6", "why_not_run": "consequence stated for a future grid; the current grid is frozen and PARTITION_A1.json carries the corrected numbers for later readers"},
+    {"idea": "Any later protocol using a shrinking control must require s >= 0.5 or norm-match the control to the applied delta rather than to the remainder; the next following contrast should use the genuine-sender construction as its reference", "where_proposed": "common_effect/REVISION_8.md:111-114", "why_not_run": "rule stated as a consequence, not implemented in any frozen rule"},
+    {"idea": "Make the run path device-uniform end to end: paths.py's first_order arrays are host tensors written by cross-device copy_ and are REVIEWED rather than rewritten", "where_proposed": "reader_paths/REVISION_3.md, section 'What I found and did not fix' (first bullet)", "why_not_run": "that path has already executed on the VM twice; changing a proved path to satisfy a static scan would trade a measured fact for an unmeasured one"},
+    {"idea": "Fix PROTOCOL.md's pre-launch block, which names .venv-s3/bin/python reader_paths/checks.py while the driver is reader_paths/s4_checks.py", "where_proposed": "reader_paths/REVISION_1.md, section 'Found and deliberately not fixed'", "why_not_run": "PROTOCOL.md is frozen and not that revision's to edit; the working command is recorded in the revision note"},
+    {"idea": "Numerically compare A6's largest head share with S2's layer-21 KV head 6 result and the key-routing study", "where_proposed": "reader_paths/PROTOCOL.md:430 and reader_paths/COMPLETION.md:8875", "why_not_run": "the report prints 'largest head share not reported' for the comparison, so the cross-study number was never placed beside A6"}
+  ],
+  "cross_cutting_notes": [
+    "Licensing versus what actually ran: S3_PLAN section 10 licenses the reader-path map only if O1 holds and POS1 names tail8 or ending; the released S3 branch is O3-norm with R3 residual failed, P1 failed and the controls norm_driven, so the rule's first clause does not fire and the map is not licensed by that design (common_effect/S3_SESSION_RECORD_20260917.md:221-227; common_effect/S3_PLAN_20260916.md:490-492). S4 nonetheless ran under NEXT_STEPS_20260921 section 2 with the ceiling raised to $6 / 9,000 s at the user's direction (reader_paths/REVISION_4.md:item 5).",
+    "Stop rules and ceilings: three allocations at most without a numbered revision; $6 and 9,000 s per step. S3 needed 7 allocations (4 pre-amendment + 3 amended) against a nominal 3, and S4 needed 4 against 4 (common_effect/COMPLETION.md:9; reader_paths/COMPLETION.md:9). README.md in each directory is a 3-line index only.",
+    "Budget rebasing is an explicit, auditable decision: the amended S3 takes the $6 / 2.5 h step ceiling rather than the $2.32 / 2,339 s left of the pre-amendment run, giving a total project spend of about $3.68 + $7.60 = $11.28 against $16 of step ceilings (common_effect/DECISIONS_A1.md:23-42).",
+    "Population caveats. S3's confirmation grid is 96 strict units plus 32 permissive and 32 blind, the latter two over the first eight confirmation families and excluded from the verdict (common_effect/COMPLETION.md:558). S4 pairs strict (primary) with blind only (reader_paths/PROTOCOL.md:70-80). REVISION_8's 2026-09-23 correction narrows its own earlier reading because the strict gain was measured on 24 families and the blind/permissive readings on 8 (common_effect/REVISION_8.md:118-135).",
+    "Ceiling effects to plan around: tau_margin = 1.0 nat was set so a true zero residual can pass on 24 families, making an undetected small residual the main power limitation rather than evidence of exact removal (common_effect/COMPLETION.md:560); P1's tolerance tau_follow = 0.30 nats is below the endpoint's resolvable floor of 0.9636 nats, so P1 could not have passed (common_effect/S3_SESSION_RECORD_20260917.md:229-235).",
+    "Overwritten reports: the amended run's finalizer overwrote the pre-amendment COMPLETION.md, S3_REPORTS.zip, EXPORT_MANIFEST.json and LOCAL_AUDIT.json at their fixed paths, and no copy bearing the pinned digest survives; the pre-amendment evidence under operations/c2c-s3-20260917-074120/retrieved/** is intact and any figure from that run must be cited from the artifacts or the session record (common_effect/REVISION_7.md:11-19, 31-46).",
+    "The post-hoc S3 corrected reading is not in the report: common_effect/COMPLETION.md contains no post-hoc section and its sha256 is 9f8ec4484352b89218801dae9efd52dba93f06e7e3b571bd3145c5d408b107dc, the revision-6 finalizer's output; the corrected numbers live in common_effect/reports/corrected_reading/CORRECTED_READING.json, PRE_AMENDMENT_CORRECTED_READING.json and MATCHED_CONTEXTS.json (common_effect/REVISION_7.md:62; measured).",
+    "The numbered revision series in common_effect has no REVISION_6.md on disk although REVISION_7 cites the revision-6 frozen finalizer (directory listing; unverified whether it was written and removed). reader_paths has REVISION_1 through REVISION_6.",
+    "Reporting wrinkle in S4's report: its headline paragraph prints A1 additivity as not reported on d_push, keys and values, and A4's pooled values as not reported in places (reader_paths/COMPLETION.md:5), while the A1 block in the same file carries ratio records keyed by object|readout (reader_paths/COMPLETION.md:263, 295-346) and A4's gradient block carries 0.93819 / 0.99882 (reader_paths/COMPLETION.md:8814-8816). The rule that fires the verdict is A1's ratio interval leaving the band (reader_paths/PROTOCOL.md:473); the label mismatch is observed, its cause unverified.",
+    "Precedence matters for reading S4: A3's overlap is none and A4 is usable on both d_push and d_follow, which are exactly SEPARATE_MONITORABLE's conditions, but NOT_ADDITIVE precedes it in the fixed sentence table, so the monitorable branch was never selected (reader_paths/PROTOCOL.md:466-480; reader_paths/COMPLETION.md:363-388, 8811-8837).",
+    "The released fuser has a closed gate that the study had to design around: keys and values are gated separately per layer and layer 0's key gate logit is negative (-0.00078), so that write is exactly zero; energy_fraction is null there and the 64 layer-0 key reverts are the removal rows whose write is an exact zero (common_effect/REVISION_1.md:20-24; reader_paths/REVISION_4.md:item 1, 'Deviation 1a').",
+    "Two CHECKS.json files exist per study and neither supersedes the other: the bundled one is the record of what ran, the study-directory copy is the current-state check; which a reader should cite is OQ-3, recorded blocking (common_effect/S3_SESSION_RECORD_20260917.md:189-200, 244-249).",
+    "S4 cannot be regenerated from its archive: REVISION_4.md travelled in the run's tarball and was extended after the run, so finalize.py refuses on a frozen-file change against the operation archive (reader_paths/REVISION_5.md:section 3).",
+    "Retention: S3 keeps writes/ (about 6 GB) on c2c-r1-us-west-2 only and retrieved but did not bundle MEAN_GLOBAL_*/MEAN_SENDER_*.safetensors (common_effect/COMPLETION.md:570); S4 retrieved the paths/ tree (about 170 MB for map) but did not bundle it, and keeps writes/ on the VM only (reader_paths/PROTOCOL.md:591-620; reader_paths/COMPLETION.md:8902). Nothing is deleted by either study; the retention plan for S1's and S2's writes remains the user's decision.",
+    "Verification scope, stated in each report: S3's replay reproduces every non-float leaf exactly and every float leaf within 1e-12 relative (worst 8.64461e-15 confirmation) and explicitly does not claim byte identity across platforms (common_effect/COMPLETION.md:564); S4's scope line is that it is an independent local arithmetic/hash replay and not independent model forwards (reader_paths/COMPLETION.md:8903).",
+    "Both studies rest on one task family, one interface and one model pair (Qwen3-4B sender, nics-efc/C2C_Fuser, Qwen3-0.6B receiver) and say so in their ranked limitations (common_effect/COMPLETION.md:558; reader_paths/COMPLETION.md:8884).",
+    "Workload for planning: S3's amended confirmation grid is 4,384 scored rows over 96 units / 160 unit-contexts at 25 conditions per unit-context; S4's map stage is 53,952 rows / 54,016 forwards over 32 units / 64 unit-contexts at 224 cells per unit and context (common_effect/COMPLETION.md:9; reader_paths/COMPLETION.md:9)."
+  ],
+  "theory_references": [
+    "No external papers, arXiv identifiers or URLs are cited anywhere in the two assigned directories (grep for http/arxiv/arXiv over common_effect/*.md and reader_paths/*.md returns no hits). The only non-internal references are named models and prompt sets:",
+    "nics-efc/C2C_Fuser, the released learned fuser (named throughout; e.g. common_effect/S3_PLAN_20260916.md:1-9 region)",
+    "WildGuard, the judge readout on the refusal interface (common_effect/PROTOCOL.md:586)",
+    "XSTest, the refusal-collapse prompt set (common_effect/PROTOCOL.md:110; common_effect/S3_PLAN_20260916.md:488; reader_paths/PROTOCOL.md:44)",
+    "Internal code references that carry the method: key_routing/core.py (tracing, patch and jacobian helpers, cited at reader_paths/PROTOCOL.md:183-186, 308-330, 359-380), audit.py:164 (S2's strict format regex, cited at common_effect/PROTOCOL.md:425), followup/foundation_gpu/PROTOCOL.md:72-82 (the cut-off letter-versus-position discussion, cited at reader_paths/PROTOCOL.md:200-205)"
+  ]
+}

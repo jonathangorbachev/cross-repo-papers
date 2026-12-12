@@ -5,7 +5,7 @@ family: foundations
 git_branch: "nined-memory-clean-merge-plan"
 git_head: "a806d0686c1b224ebda6733d4768e9beb1cb76aa"
 tracked_dirty: null
-corpus_snapshot_id: corpus-7ca780b83ff718e813410163
+corpus_snapshot_id: corpus-92b04db81c08890e2d3e26df
 generated: true
 ---
 
@@ -16,12 +16,12 @@ Source root: [/Users/jonathangorbachev/Documents/9d-foundational-research](file:
 Git revision: `nined-memory-clean-merge-plan@a806d0686c1b`; tracked working tree status unknown.
 
 > This is a generated inventory card. It identifies candidates; it does not certify scientific claims.
-> Corpus snapshot: [[Corpus Snapshot Receipt|`corpus-7ca780b83ff718e813410163`]].
+> Corpus snapshot: [[Corpus Snapshot Receipt|`corpus-92b04db81c08890e2d3e26df`]].
 
 ## Coverage
 
 - Manifested selected files: 1178
-- Retrieval representatives indexed: 319
+- Retrieval representatives indexed: 1
 - evidence: 24
 - implementation: 481
 - knowledge: 540

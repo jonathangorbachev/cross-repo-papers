@@ -1,0 +1,298 @@
+{
+  "chronology_verification": {
+    "errors": [],
+    "passed": true,
+    "row_count": 6
+  },
+  "counts": {
+    "candidate_registry": 93684,
+    "duplication_chronology": 6,
+    "file_ignored_or_unlisted": 32523,
+    "file_universe": 62944,
+    "file_untracked": 19726,
+    "modal_and_provider_universe": 778420,
+    "pane_universe": 6121,
+    "proposed_active_map": 1729,
+    "session_universe": 227448
+  },
+  "gate_checks": {
+    "all_configured_file_parts_complete": true,
+    "all_modal_candidate_payloads_hashed": true,
+    "all_referenced_modal_volumes_enumerated": true,
+    "authorized_panes_captured": true,
+    "candidate_dispositions_complete": true,
+    "configured_source_heads_unchanged": true,
+    "confirmation_bindings_verified": true,
+    "confirmation_jobs_enumerated": true,
+    "confirmation_status_rows_enumerated": true,
+    "duplication_chronology_verified": true,
+    "file_candidate_classification_complete": true,
+    "proposal_map_complete": true,
+    "requested_runtime_configuration_persisted": true,
+    "session_candidate_classification_complete": true,
+    "session_cut_is_exact": true,
+    "task_start_active_work_registered": true
+  },
+  "gate_status": "RECALL_GATE_PASS_ACTIVE_WORK_REGISTERED",
+  "generated_at_utc": "2026-09-03T22:05:14.666304+00:00",
+  "limitations": [
+    "Repository, session, pane, provider, and active-status cuts are recorded separately; task-start-active work is preserved through its terminal transition, but these stores are not a simultaneous atomic snapshot.",
+    "Tmux coverage is bounded to retained scrollback for the two explicitly authorized named panes; scrollback erased before capture is unreachable.",
+    "Current task-generated registry files are outputs after the frozen prior-work scan and are not recursively treated as prior work.",
+    "Provider volume metadata includes all 421 names; recursive artifact enumeration is required only for the 42 volumes literally referenced by the five learnability repositories.",
+    "A cloud candidate without readable payload bytes is retained as blocked and prevents recall-gate passage.",
+    "Exact-byte aliases are dispositions, not independent studies; shared ancestry or substrate is never counted as replication by this registry."
+  ],
+  "schema_version": "learnability_prior_work_registry_coverage_v1",
+  "scope": {
+    "active_transition": {
+      "current_active_candidate_count": 0,
+      "current_active_proposal_count": 0,
+      "meaning_of_gate_suffix": "ACTIVE_WORK_REGISTERED means task-start-active work is retained through its terminal transition; it does not assert that work remains active at the final provider cut",
+      "task_start_active_confirmation_job_count": 38,
+      "terminalized_task_start_confirmation_job_count": 38
+    },
+    "authorized_panes": [
+      "cl-early",
+      "cl-final",
+      "learn-early",
+      "learn-final"
+    ],
+    "configured_repository_count": 11,
+    "configured_source_ids": [
+      "9d-learnability",
+      "9d-learnability-integration",
+      "9d-learnability-jonat",
+      "9d-learnability-research",
+      "9d-learnability-robotwin",
+      "9d-memory-dev",
+      "9d-spectral-research",
+      "9d-reasoning",
+      "9d-foundational-research",
+      "9d-memory-theory",
+      "9d-memory-full"
+    ],
+    "confirmation": {
+      "authorization_sha256": "fd355934e6cf4addf72ec908b1f8b850f5eee0f00df22a392b11caf190d0d40c",
+      "binding_verification": {
+        "authorization_sha256": "fd355934e6cf4addf72ec908b1f8b850f5eee0f00df22a392b11caf190d0d40c",
+        "contract_sha256": "cf46da289e2d6fbb0fb1090ac7e933433aea84c5b93a97e9ff5c1e3294fcf659",
+        "new_receipt_count": 38,
+        "parent_result_sha256": "75df1055eceae063418f1d57cadfc23e5974a856804010a242b4582dc9046f6f",
+        "passed": true
+      },
+      "job_count": 38,
+      "status_retrieved_count": 38,
+      "status_row_count": 38,
+      "status_unavailable_count": 0,
+      "terminal_result_present": true,
+      "terminal_result_sha256": "4cdfdfb0d7e2e8e9ebbafbb3b85cef19e5596f5353ba44cf9f800aebd178e59e",
+      "terminal_status": "CURATOR_PCA20_CONFIRMATION_NULL_OR_UNRESOLVED"
+    },
+    "curated_vault_included": true,
+    "file_parts": {
+      "completed_part_ids": [
+        "9d-learnability",
+        "9d-learnability-integration",
+        "9d-learnability-jonat",
+        "9d-learnability-research",
+        "9d-learnability-robotwin",
+        "9d-memory-dev",
+        "9d-spectral-research",
+        "9d-reasoning",
+        "9d-foundational-research",
+        "9d-memory-theory",
+        "9d-memory-full",
+        "curated-vault"
+      ],
+      "configured_source_ids": [
+        "9d-learnability",
+        "9d-learnability-integration",
+        "9d-learnability-jonat",
+        "9d-learnability-research",
+        "9d-learnability-robotwin",
+        "9d-memory-dev",
+        "9d-spectral-research",
+        "9d-reasoning",
+        "9d-foundational-research",
+        "9d-memory-theory",
+        "9d-memory-full"
+      ],
+      "expected_part_ids": [
+        "9d-learnability",
+        "9d-learnability-integration",
+        "9d-learnability-jonat",
+        "9d-learnability-research",
+        "9d-learnability-robotwin",
+        "9d-memory-dev",
+        "9d-spectral-research",
+        "9d-reasoning",
+        "9d-foundational-research",
+        "9d-memory-theory",
+        "9d-memory-full",
+        "curated-vault"
+      ],
+      "missing_part_ids": []
+    },
+    "modal": {
+      "missing_referenced_volumes": [],
+      "modal_candidate_count": 4196,
+      "modal_universe_count": 778389,
+      "payload_blocked_count": 0,
+      "payload_hashed_count": 4196,
+      "provider_volume_count": 421,
+      "recursively_enumerated_volume_count": 42,
+      "referenced_volume_count": 42
+    },
+    "provider_runs": {
+      "provider_app_count": 31,
+      "provider_container_count": 0
+    },
+    "runtime_configuration": {
+      "current_parent_hot_adoption": "not independently observable; parent session predates config write",
+      "passed": true,
+      "persistent_effective": {
+        "agent.max_turns": 500,
+        "delegation.max_iterations": 500,
+        "model.context_length": 1000000
+      },
+      "requested": {
+        "agent.max_turns": 500,
+        "delegation.max_iterations": 500,
+        "model.context_length": 1000000
+      }
+    },
+    "session": {
+      "cutoff_message_id": 227448,
+      "database_bytes": 6177378304,
+      "database_path": "/Users/jonathangorbachev/.hermes/state.db",
+      "maximum_message_id_observed": 230131,
+      "message_universe_count_at_cut": 227448,
+      "scoped_session_count": 454,
+      "selection_rule": "all messages at or below cut; candidate when artifact-role fingerprint and either scoped cwd/git root or learnability fingerprint",
+      "session_candidate_count": 57036,
+      "total_message_count": 230131,
+      "total_session_count": 1495
+    },
+    "source_head_check": {
+      "passed": true,
+      "rows": [
+        {
+          "current_head": "6cffebd2aa0b6838cbb6f76a957228d731dd6bee",
+          "matches": true,
+          "path": "/Users/jonathangorbachev/dev/9d-learnability",
+          "scanned_head": "6cffebd2aa0b6838cbb6f76a957228d731dd6bee",
+          "source_id": "9d-learnability"
+        },
+        {
+          "current_head": "015adcd123229153e8fb148a80bd9f4c04d5c5bf",
+          "matches": true,
+          "path": "/Users/jonathangorbachev/dev/9d-learnability-integration",
+          "scanned_head": "015adcd123229153e8fb148a80bd9f4c04d5c5bf",
+          "source_id": "9d-learnability-integration"
+        },
+        {
+          "current_head": "9116abf1d09aee262ef6b49411ab495687696405",
+          "matches": true,
+          "path": "/Users/jonathangorbachev/dev/9d-learnability-jonat",
+          "scanned_head": "9116abf1d09aee262ef6b49411ab495687696405",
+          "source_id": "9d-learnability-jonat"
+        },
+        {
+          "current_head": "c2e1172e4f779e9100c96e3548de76311abd65e2",
+          "matches": true,
+          "path": "/Users/jonathangorbachev/dev/9d-learnability-research",
+          "scanned_head": "c2e1172e4f779e9100c96e3548de76311abd65e2",
+          "source_id": "9d-learnability-research"
+        },
+        {
+          "current_head": "e7e2250716864344c3f4468ddd057bcab115d0ea",
+          "matches": true,
+          "path": "/Users/jonathangorbachev/dev/9d-learnability-robotwin",
+          "scanned_head": "e7e2250716864344c3f4468ddd057bcab115d0ea",
+          "source_id": "9d-learnability-robotwin"
+        },
+        {
+          "current_head": "770e08927389d0225d8bd0c6e8e813ad1b9ebca1",
+          "matches": true,
+          "path": "/Users/jonathangorbachev/dev/9d-memory",
+          "scanned_head": "770e08927389d0225d8bd0c6e8e813ad1b9ebca1",
+          "source_id": "9d-memory-dev"
+        },
+        {
+          "current_head": "2b8b38700a5c775adf29c08c798d8e1dea550370",
+          "matches": true,
+          "path": "/Users/jonathangorbachev/dev/9d-spectral-research",
+          "scanned_head": "2b8b38700a5c775adf29c08c798d8e1dea550370",
+          "source_id": "9d-spectral-research"
+        },
+        {
+          "current_head": "f059d5960084fb94e51ab12c8d43187f0ad9bfae",
+          "matches": true,
+          "path": "/Users/jonathangorbachev/dev/9d-reasoning",
+          "scanned_head": "f059d5960084fb94e51ab12c8d43187f0ad9bfae",
+          "source_id": "9d-reasoning"
+        },
+        {
+          "current_head": "a806d0686c1b224ebda6733d4768e9beb1cb76aa",
+          "matches": true,
+          "path": "/Users/jonathangorbachev/Documents/9d-foundational-research",
+          "scanned_head": "a806d0686c1b224ebda6733d4768e9beb1cb76aa",
+          "source_id": "9d-foundational-research"
+        },
+        {
+          "current_head": "7ccfd19e3e5a3aad73026e99137ac695e22f02ca",
+          "matches": true,
+          "path": "/Users/jonathangorbachev/Documents/9d-memory",
+          "scanned_head": "7ccfd19e3e5a3aad73026e99137ac695e22f02ca",
+          "source_id": "9d-memory-theory"
+        },
+        {
+          "current_head": "a3435e00e57aaba85b6f25b818e6af89ed6a45df",
+          "matches": true,
+          "path": "/Users/jonathangorbachev/Documents/9d-memory-full",
+          "scanned_head": "a3435e00e57aaba85b6f25b818e6af89ed6a45df",
+          "source_id": "9d-memory-full"
+        },
+        {
+          "current_head": "5e5406ebe5f804f17ba8bec4553591a72f9183cb",
+          "matches": true,
+          "path": "/Users/jonathangorbachev/dev/cross-repo-papers",
+          "scanned_head": "5e5406ebe5f804f17ba8bec4553591a72f9183cb",
+          "source_id": "cross-repo-papers-curated"
+        }
+      ]
+    }
+  },
+  "verification": {
+    "allowed_dispositions": [
+      "active",
+      "blocked",
+      "duplicate",
+      "excluded",
+      "included",
+      "invalid",
+      "superseded"
+    ],
+    "allowed_proposal_classifications": [
+      "active",
+      "already answered",
+      "invalidated",
+      "partially answered",
+      "unanswered"
+    ],
+    "candidate_count": 93684,
+    "chronology_count": 6,
+    "classified_count": 93684,
+    "disposition_counts": {
+      "blocked": 37,
+      "duplicate": 38000,
+      "excluded": 126,
+      "included": 55479,
+      "invalid": 36,
+      "superseded": 6
+    },
+    "proposal_count": 1729,
+    "unclassified_count": 0
+  }
+}

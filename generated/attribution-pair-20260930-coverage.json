@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "question": "Two nominated attribution papers versus completed herding and finite-update specification; curation, not experiment planning",
+  "corpus_snapshot_id": "corpus-92b04db81c08890e2d3e26df",
+  "candidate_snapshot_id": "candidates-298a42f2471c81b1d2456951",
+  "candidate_corpus_snapshot_id": "corpus-7ca780b83ff718e813410163",
+  "requested_count": 2,
+  "new_canonical_count": 2,
+  "reused_count": 0,
+  "identities": [
+    {
+      "requested_arxiv": "2609.37914",
+      "version_read": "v1",
+      "doi": "10.48550/arxiv.2609.37914",
+      "paper_id": "PPR-DOI-039CB18BAFC29D89",
+      "note_path": "papers/PPR-DOI-039CB18BAFC29D89.md",
+      "note_sha256": "60d960538c341254344ee398ac3e4b330f8d09cbc72a2e3df0ad48a051d2e9d4",
+      "disposition": "added-new-canonical-note",
+      "identity_verified": [
+        "title",
+        "ordered_authors",
+        "year",
+        "landing_page"
+      ],
+      "withdrawal_notice_observed": false,
+      "pdf_sha256": "ab6f9385225eb980f82cd985b3f94b62b8c94e69c2e5a771f83e49f5ae7a0fbd"
+    },
+    {
+      "requested_arxiv": "2609.25518",
+      "version_read": "v1",
+      "doi": "10.48550/arxiv.2609.25518",
+      "paper_id": "PPR-DOI-1861A27CF4007993",
+      "note_path": "papers/PPR-DOI-1861A27CF4007993.md",
+      "note_sha256": "4daf715e1dc574b21c187c69aa05576f498bee61e52e5e81e2fc823bbd61eaed",
+      "disposition": "added-new-canonical-note",
+      "identity_verified": [
+        "title",
+        "ordered_authors",
+        "year",
+        "landing_page"
+      ],
+      "withdrawal_notice_observed": false,
+      "pdf_sha256": "9c49093f719aaace3f2c3dbe2ce5a9af80660f699f5ef579cc437460873cb8ca"
+    }
+  ],
+  "first_party_sources": [
+    {
+      "source_path": "/Users/jonathangorbachev/dev/9d-learnability-research/workspaces/gradient-selection/pdf_triad/PROTOCOL_BRIEF.md",
+      "capture_path": "attachments/attribution-pair-20260930/first-party/PROTOCOL_BRIEF.md",
+      "sha256": "4a2d70052dd3e08f8e5ad437bbfac6938a6cf418e2f41f51b7e1bf544fbeaea5"
+    },
+    {
+      "source_path": "/Users/jonathangorbachev/dev/9d-learnability-research/workspaces/gradient-selection/pdf_triad/results_brief/BRIEF_REPORT_RECONCILED.md",
+      "capture_path": "attachments/attribution-pair-20260930/first-party/BRIEF_REPORT_RECONCILED.md",
+      "sha256": "ce20ecdca84fe915c1840689762c42a01b7f898bdf6b1a1ad487dc8e151fefa0"
+    },
+    {
+      "source_path": "/Users/jonathangorbachev/dev/9d-learnability-jonat/research/long_term/policy-embodiment-capability-and-finite-data-value.md",
+      "capture_path": "attachments/attribution-pair-20260930/first-party/policy-embodiment-capability-and-finite-data-value.md",
+      "sha256": "20b494e813977c891fcafbd92b2c1a1be129b6d98c81336a9040547fa97f0da5"
+    }
+  ],
+  "new_note_hashes": {
+    "papers/PPR-DOI-039CB18BAFC29D89.md": "60d960538c341254344ee398ac3e4b330f8d09cbc72a2e3df0ad48a051d2e9d4",
+    "papers/PPR-DOI-1861A27CF4007993.md": "4daf715e1dc574b21c187c69aa05576f498bee61e52e5e81e2fc823bbd61eaed",
+    "claims/CLM-DOI-039CB18BAFC29D89-CAREER-FILTERING.md": "feebe793dde5e07f341b39264eca14558e87509f1413031ddd96a48dcbc1aaba",
+    "claims/CLM-DOI-1861A27CF4007993-MIB-PUBLIC-CPR.md": "7dbbaa8748683fc3d9a247ed455eeed5864293c3fe0564822a53094bd6f02853",
+    "syntheses/SYN-DATA-AND-COMPONENT-ATTRIBUTION-20260930.md": "5dca53fc114e7359ffa83fbbc1ec888dbc56b4eb57bf718f1a5de4ecd5a3d764"
+  },
+  "append_only_indexes": [
+    {
+      "path": "papers/README.md",
+      "before_sha256": "ab507080a25fc592a886c29b953cb445611d834002c77640d99decbe6848674c",
+      "after_sha256": "3fd151e7b6b664513161faeb76cbb1d5fd7bc0acb79b92e93de0a9ef9f6072bd",
+      "append_only_verified": true
+    },
+    {
+      "path": "claims/README.md",
+      "before_sha256": "ea9b5d8a176e942abcfb7604346549d4aae3b72598851b4a129244e826d58852",
+      "after_sha256": "7fa922c36ecb8d9b3ee6812b422d8aaefc083a0b828df6ed1e684ed23b06dc76",
+      "append_only_verified": true
+    },
+    {
+      "path": "syntheses/README.md",
+      "before_sha256": "2a8c640ecb71105e14a96f3baa70c918866097be163d36fc14e1d5ff6951f6f4",
+      "after_sha256": "bd36c096f3d2b8ca4acdaae7804c48fd5e631975d1af5cb6f810e5fa582e6ab8",
+      "append_only_verified": true
+    },
+    {
+      "path": "maps/Literature Map.md",
+      "before_sha256": "fd854d04009dac0d8f8f0eb5fac6c1b1875bb2fa096872b1ac1d33af78fac8d6",
+      "after_sha256": "076ba36902471a77232e9b4fc2b42ab1e86acef1d708f06735be18639a374550",
+      "append_only_verified": true
+    }
+  ],
+  "retrieval": [
+    {
+      "query": "\"2609.37914\" OR \"2609.25518\"",
+      "file": "fts-0.json",
+      "exit_code": 0
+    },
+    {
+      "query": "\"gradient-selection\" OR \"target-gradient herding\"",
+      "file": "fts-1.json",
+      "exit_code": 0
+    },
+    {
+      "query": "\"finite-update\" AND \"influence\"",
+      "file": "fts-2.json",
+      "exit_code": 0
+    },
+    {
+      "query": "\"causal\" AND \"attribution\"",
+      "file": "fts-3.json",
+      "exit_code": 0
+    }
+  ],
+  "scope_limit": "Not an exhaustive source denominator; broad causal-attribution FTS limited to 30. No consensus or new-experiment clearance.",
+  "prior_decision_context": "Existing conversation and frozen herding protocol/results; no full session or live-run sweep in this curation.",
+  "recall_gate": "RECALL_GATE_BLOCKED for new experiment spend",
+  "custody_limits": [
+    {
+      "path": "/Users/jonathangorbachev/dev/9d-learnability-research/c2c_causal_audit/",
+      "status": "directory-not-found",
+      "action": "No first-party C2C numeric or current-state conclusion promoted"
+    }
+  ],
+  "external_dispositions": {
+    "PPR-DOI-039CB18BAFC29D89": "partially-comparable: subset retraining, changed model budget endpoint",
+    "PPR-DOI-1861A27CF4007993": "mechanistically-relevant: component/weight interventions, not data selection"
+  },
+  "verification": {
+    "new_note_missing_links": [],
+    "global_missing_count": 8,
+    "global_exit_code": 1,
+    "preexisting_missing_count": 8,
+    "missing": [
+      {
+        "note": "/Users/jonathangorbachev/dev/cross-repo-papers/papers/PPR-DOI-A7A51EAFEBD87557.md",
+        "target": "/Users/jonathangorbachev/research-artifacts/memory-post-remediation-diagnosis-20260910T061625Z/cookie-box-cross-reference-20260910T161106Z/CROSS_REFERENCE.md",
+        "uri": "file:///Users/jonathangorbachev/research-artifacts/memory-post-remediation-diagnosis-20260910T061625Z/cookie-box-cross-reference-20260910T161106Z/CROSS_REFERENCE.md"
+      },
+      {
+        "note": "/Users/jonathangorbachev/dev/cross-repo-papers/sources/repositories/9d-reasoning.md",
+        "target": "/Users/jonathangorbachev/dev/9d-reasoning/benchmarks/fact_grip_video/FACT_MUG_GOLDEN_REFERENCE_V1_PROTOCOL.md",
+        "uri": "file:///Users/jonathangorbachev/dev/9d-reasoning/benchmarks/fact_grip_video/FACT_MUG_GOLDEN_REFERENCE_V1_PROTOCOL.md"
+      },
+      {
+        "note": "/Users/jonathangorbachev/dev/cross-repo-papers/sources/repositories/9d-reasoning.md",
+        "target": "/Users/jonathangorbachev/dev/9d-reasoning/benchmarks/fact_grip_video/fact_golden_successful_grab_reference_v1_receipt.json",
+        "uri": "file:///Users/jonathangorbachev/dev/9d-reasoning/benchmarks/fact_grip_video/fact_golden_successful_grab_reference_v1_receipt.json"
+      },
+      {
+        "note": "/Users/jonathangorbachev/dev/cross-repo-papers/sources/repositories/9d-reasoning.md",
+        "target": "/Users/jonathangorbachev/dev/9d-reasoning/benchmarks/grip_robotwin/robotwin_qpos_executor_semantics_qualification_dev_v1_1/artifacts/qpos-v1-1-detector-reference-20260827b/pre-action-command-receipt.json",
+        "uri": "file:///Users/jonathangorbachev/dev/9d-reasoning/benchmarks/grip_robotwin/robotwin_qpos_executor_semantics_qualification_dev_v1_1/artifacts/qpos-v1-1-detector-reference-20260827b/pre-action-command-receipt.json"
+      },
+      {
+        "note": "/Users/jonathangorbachev/dev/cross-repo-papers/sources/repositories/9d-reasoning.md",
+        "target": "/Users/jonathangorbachev/dev/9d-reasoning/benchmarks/grip_robotwin/robotwin_qpos_executor_semantics_qualification_dev_v1_1/artifacts/qpos-v1-1-detector-reference-20260827b/result.json",
+        "uri": "file:///Users/jonathangorbachev/dev/9d-reasoning/benchmarks/grip_robotwin/robotwin_qpos_executor_semantics_qualification_dev_v1_1/artifacts/qpos-v1-1-detector-reference-20260827b/result.json"
+      },
+      {
+        "note": "/Users/jonathangorbachev/dev/cross-repo-papers/sources/repositories/9d-reasoning.md",
+        "target": "/Users/jonathangorbachev/dev/9d-reasoning/benchmarks/grip_robotwin/robotwin_qpos_executor_semantics_qualification_dev_v1_1/artifacts/qpos-v1-1-detector-reference-repeat-20260827b/pre-action-command-receipt.json",
+        "uri": "file:///Users/jonathangorbachev/dev/9d-reasoning/benchmarks/grip_robotwin/robotwin_qpos_executor_semantics_qualification_dev_v1_1/artifacts/qpos-v1-1-detector-reference-repeat-20260827b/pre-action-command-receipt.json"
+      },
+      {
+        "note": "/Users/jonathangorbachev/dev/cross-repo-papers/sources/repositories/9d-reasoning.md",
+        "target": "/Users/jonathangorbachev/dev/9d-reasoning/benchmarks/grip_robotwin/robotwin_qpos_executor_semantics_qualification_dev_v1_1/artifacts/qpos-v1-1-detector-reference-repeat-20260827b/result.json",
+        "uri": "file:///Users/jonathangorbachev/dev/9d-reasoning/benchmarks/grip_robotwin/robotwin_qpos_executor_semantics_qualification_dev_v1_1/artifacts/qpos-v1-1-detector-reference-repeat-20260827b/result.json"
+      },
+      {
+        "note": "/Users/jonathangorbachev/dev/cross-repo-papers/sources/repositories/9d-reasoning.md",
+        "target": "/Users/jonathangorbachev/dev/9d-reasoning/runs/family-coverage/family-coverage-dense-reference-20260730-01/summary.json",
+        "uri": "file:///Users/jonathangorbachev/dev/9d-reasoning/runs/family-coverage/family-coverage-dense-reference-20260730-01/summary.json"
+      }
+    ],
+    "unrelated_links_left_unchanged": true
+  },
+  "manifest_sha256": "2791bd4e02a66882f052824d28793a16f92e1b20f6ea8d109751501d4eb5ee45",
+  "no_source_repo_edits": true,
+  "no_commit_or_push": true,
+  "no_experiments_launched": true
+}

@@ -1,0 +1,35 @@
+HTTP/2 200 
+content-type: text/html; charset=utf-8
+content-length: 2173399
+server: AmazonS3
+last-modified: Thu, 15 Oct 2026 23:07:19 GMT
+x-amz-server-side-encryption: AES256
+x-amz-version-id: 99vjdc0IicNILI0hvyEBcVpqe7EtUoUT
+accept-ranges: bytes
+date: Thu, 15 Oct 2026 23:24:17 GMT
+cache-control: no-cache
+etag: "4ec76358404d0d4d1058961ffef09319"
+x-cache: RefreshHit from cloudfront
+via: 1.1 0113a71a4be95c1ea6c4a193aad565aa.cloudfront.net (CloudFront)
+x-amz-cf-pop: SFO53-P7
+alt-svc: h3=":443"; ma=86400
+x-amz-cf-id: 0-iO_KCHBQB5lNUV37n5oFv32lm2c41yyYS0kdGCSJTs7oHr7WYKKQ==
+
+HTTP/2 200 
+content-type: text/markdown
+content-length: 166130
+server: AmazonS3
+last-modified: Thu, 15 Oct 2026 23:06:32 GMT
+x-amz-server-side-encryption: AES256
+x-amz-version-id: OSYCykHG8ufBfn_oA9U4eXN8PA8HdU5M
+accept-ranges: bytes
+date: Thu, 15 Oct 2026 23:24:42 GMT
+cache-control: public, max-age=60
+etag: "cd8345f3fc4da211cc6155145cb52af6"
+x-cache: Hit from cloudfront
+via: 1.1 0ac5a786563da4ae2e2a28a1fe210e04.cloudfront.net (CloudFront)
+x-amz-cf-pop: SFO53-P7
+alt-svc: h3=":443"; ma=86400
+x-amz-cf-id: NmrhthYQHEtg4DQ7RMlrMlprO-JoLAwAEokaHSIk6vgutDNb1tWxvg==
+age: 43
+

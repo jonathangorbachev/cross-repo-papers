@@ -1,0 +1,917 @@
+
+Do Latent Channels Actually Communicate?A Causal Audit of Latent Multi-Agent LLM Communication
+Report GitHub Issue
+×
+Title:
+Content selection saved. Describe the issue below:
+Description:
+Submit without GitHub
+Submit in GitHub
+arXiv is now an independent nonprofit!
+Learn more
+×
+Back to arXiv
+Why HTML?
+Report Issue
+Back to Abstract
+Download PDF
+Abstract
+Introduction
+Related Work
+The Audit Framework
+Setup and Audited Boundary
+Message Settings and Audit Metrics
+Component Attribution
+Inference and Validity Checks
+Experiments and Results
+Experimental Setup
+Aggregate Performance Conceals Distinct Effects
+Example-Specific Content Does Not Imply Other-Agent Value
+Prediction Sensitivity and Task Value Are Distinct
+Conclusion
+References
+    License: arXiv.org perpetual non-exclusive license
+arXiv:2607.26773v1 [cs.AI] 29 Jul 2026
+Do Latent Channels Actually Communicate?
+A Causal Audit of Latent Multi-Agent LLM Communication
+These authors contributed equally.
+Corresponding author.
+Huixiang Zhang
+Mahzabeen Emu
+\corresponding
+Abstract
+Latent communication in large language model (LLM)-based multi-agent systems (MAS) transmits continuous internal representations instead of text, but greater representational capacity does not establish that the receiver uses task-relevant information. End-task performance alone also cannot reveal whether an observed effect depends on message presence, content generated for the evaluated example, or information supplied by a separate agent. We introduce a causal audit that applies controlled message replacements at the boundary where the sender-produced representation enters the receiver. Four message settings support five measurements of encoded sender information, receiver sensitivity to message presence and identity, the task value of example-specific content, and the additional value supplied by a separate agent. We apply the audit to latent relay with Qwen3-4B and Qwen3-8B on GSM8K, ARC-C, and MATH-500. On GSM8K, the Qwen3-4B overall performance effect of  percentage point decomposes into a -point effect retained by an other-example message and a -point effect attributable to example-specific content; both component directions reverse at 8B. On MATH-500, the Qwen3-4B gain of  points comprises  points retained by an other-example message and  points attributable to example-specific content, while the 8B gain is dominated by the former component. Self-substitution comparisons further show that example-specific content and other-agent value are distinct. These results show that aggregate accuracy does not identify how a latent message affects the receiver and motivate controlled message comparisons as a standard evaluation for latent communication.
+Georgia Institute of Technology     
+Memorial University
+North Ave     
+100 Signal Hill Rd
+Atlanta, GA 30332 USA     
+St. John’s, NL A1C 5S7 Canada
+hzhang985@gatech.edu     
+memu@mun.ca
+Introduction
+Recent large language model (LLM)-based multi-agent systems (MAS) have begun to explore communication channels beyond natural language. Conventional MAS typically coordinate agents through text messages, but text communication requires an agent to project its internal computation into discrete token sequences. This discretization exposes only the sampled symbols while discarding alternative information represented during generation 
+(
+Pham et al. 2023
+; 
+Du et al. 2026
+)
+. To overcome this limitation, recent studies have explored richer communication carriers, including probability-weighted embeddings, hidden states, and key-value (KV) caches 
+(
+Pham et al. 2023
+; 
+Zou et al. 2026
+; 
+Du et al. 2026
+)
+.
+We refer to these approaches collectively as latent communication: communication protocols that transmit continuous internal representations, such as embeddings, hidden states, or KV caches, without requiring intermediate decoding into natural language. These approaches share a common intuition: preserving more information at the communication boundary may provide the receiver with a richer signal than text exchange. They report improved task performance over text-based communication or single-agent baselines, often together with reduced communication cost or inference overhead 
+(
+Pham et al. 2023
+; 
+Zou et al. 2026
+; 
+Du et al. 2026
+)
+.
+A performance gain after communication can arise from multiple sources: sender-specific content transferred across the boundary, additional computation introduced by the communication process, context reuse, or redundant reasoning trajectories 
+(
+Cemri et al. 2025
+)
+. Therefore, an end-task accuracy difference alone cannot identify whether latent communication achieves genuine information transfer. The distinction is analogous to causal analysis in neural networks, where observing a representation’s correlation with an output does not establish that the representation mediates the computation 
+(
+Vig et al. 2020
+; 
+Meng et al. 2022
+)
+. A latent channel may influence receiver behavior without the receiver using the sender-specific information contained in the message 
+(
+Lowe et al. 2019
+)
+. The research question is whether transmitted information causally contributes to receiver behavior.
+Figure 1: 
+A causal audit of latent communication.
+(a) The sender produces a latent message  as an embedding sequence, hidden states, or a KV cache; each intervention removes or replaces  before it is injected into the receiver, while the receiver context and downstream computation are held fixed.
+(b) An example is one test case from a benchmark test set. The four message settings are no message; an other-example message, generated by the sender through the same communication interface from a different example in the same test set and matched approximately in length; a compute-matched self-generated message; and the current-example message, generated from the evaluated example. Their comparisons define PL and CIC at the prediction-distribution level, and the overall performance effect, CAG and SSG at the task-performance level. PS instead tests whether the correctness of the sender’s answer is decodable from .
+(c) On GSM8K with LatentMAS , the overall performance effect decomposes into the other-example message effect plus CAG:  percentage points (pp) for Qwen3-4B () and  pp for Qwen3-8B (). Bars show point estimates and whiskers show 95% confidence intervals. The near-zero 4B overall effect combines two opposing effects whose intervals exclude zero; both component estimates reverse sign at 8B; an interval crossing zero establishes neither a sign nor negligibility.
+Existing analyses of LLM-based MAS do not yet provide such an identification test. Failure taxonomies characterize recurrent coordination problems, while recent counterfactual studies intervene on individual agents, communication edges, or no-communication topologies to study error propagation and correlated agreement 
+(
+Cemri et al. 2025
+; 
+Shen et al. 2025
+; 
+Huang et al. 2026
+; 
+Li et al. 2026b
+)
+. These analyses establish whether communication helps or harms a system, but they do not determine which information inside a latent message causes the effect. Existing taxonomies classify latent-communication methods by the transmitted representation, sender–receiver alignment, and receiver-side fusion mechanism, but do not test whether the receiver uses content generated for the evaluated example 
+(
+Liu 2026
+)
+.
+We introduce a causal audit that intervenes on the message before it enters the receiver while holding the receiver context and downstream computation fixed. We use example to mean one test case from a benchmark test set. The current-example message is the original message generated by the sender from the evaluated example. The first question is whether the message contains information about the sender. Positive signaling (PS) asks whether a declared sender variable is decodable from the message. In this work, the primary variable is whether the sender’s own answer is correct. PS measures information encoded in the message, not whether the receiver uses that information. Encoded information establishes receiver use only when changing the message changes receiver behavior. Positive listening (PL) therefore compares the receiver’s prediction distributions under the current-example message and no message. This comparison asks whether message presence affects the receiver at all, without yet identifying which part of the message produces the change.
+To test whether content from the evaluated example matters, we replace the current-example message with an other-example message. An other-example message is generated by the sender from a different example in the same test set and is approximately matched in length. Because it is model-generated through the same communication interface, it preserves the original message structure, but its content comes from another example. Causal influence of communication (CIC) measures how the receiver’s prediction distribution changes between the current-example and other-example messages. Content-attributable gain (CAG) measures the corresponding signed difference in task performance. CIC tests whether message identity affects receiver predictions, whereas CAG isolates the task value of content generated for the evaluated example. Content generated for the evaluated example may be useful without requiring a separate agent. The self-substitution gap (SSG) therefore compares the sender’s current-example message with a self-generated message produced by the receiver through the same communication interface under a matched computation budget. This comparison asks whether a separate agent contributes task value beyond what the receiver can generate for itself.
+Figure 
+1
+ summarizes the audit. Panel (a) places embedding sequences, hidden states, and KV caches behind a shared message boundary, so every intervention removes or replaces the message before receiver injection. Panel (b) presents four message settings: no message, an other-example message, a self-generated message, and the current-example message. Their comparisons separate message presence, message identity, example-specific content, and other-agent value, while PS is measured directly on the message. Panel (c) shows that the overall performance effect decomposes exactly into the other-example message effect and CAG. The results illustrate why the decomposition is necessary. On GSM8K, the near-zero overall performance effect for Qwen3-4B combines two opposing components, while both component directions reverse for Qwen3-8B. Across models and tasks, similar overall performance can therefore arise from different communication mechanisms. We make the following contributions:
+•
+We formulate latent communication as a capacity-versus-usage problem and provide a common causal audit for probability-weighted embeddings, latent-thought hidden states, KV caches.
+•
+We introduce a five-part measurement suite comprising PS, PL, CIC, CAG, and SSG. The suite separates information encoded in a message, receiver sensitivity to message presence and identity, the task value of example-specific content, and the value contributed by a separate agent.
+•
+We develop a standardized intervention design centered on four model-generated message settings, complemented by a preservation-ordered diagnostic ladder, component restoration, message-realism measurements, receiver-instability checks, and paired inference with positive, negligible-effect, and inconclusive outcomes.
+•
+We provide evidence that latent-channel behavior is heterogeneous: faithful relay can cause degradation in one operating regime, while another regime exhibits both a substantial content-attributable effect and a comparably content-independent effect. This decomposition changes the interpretation of the same end-task accuracy gain.
+Related Work
+This section positions our audit against four lines of work: latent-communication methods, measurement of emergent communication, causal interventions on neural representations, and system-level analyses of MAS communication. Table 
+1
+ summarizes the identification properties that distinguish these lines.
+Work
+Object / level
+Latent
+object
+Message-
+level
+intervention
+Example-
+specific
+content
+Matched
+compute /
+self-subst.
+Equivalence-
+based
+inference
+Block A: latent-channel proposals
+CIPHER 
+(
+Pham et al. 2023
+)
+soft tokens
+LatentMAS 
+(
+Zou et al. 2026
+)
+hidden states, KV rows
+OBF 
+(
+Li et al. 2026a
+)
+compressed KV relay
+DroidSpeak 
+(
+Liu et al. 2026
+)
+prompt-KV reuse
+C2C 
+(
+Fu et al. 2025
+)
+fused KV
+Interlat 
+(
+Du et al. 2026
+)
+adapter hidden states
+ThoughtComm 
+(
+Zheng et al. 2025
+)
+shared latent workspace
+Block B: causal and diagnostic analyses of MAS communication
+Lowe et al. (2019)
+RL discrete symbols
+Jaques et al. (2019)
+RL messages
+MAST 
+(
+Cemri et al. 2025
+)
+text traces, observational
+CAPE/TCTE 
+(
+Shen et al. 2025
+)
+agent text outputs
+CAGE-CAL 
+(
+Huang et al. 2026
+)
+agent answer graph
+This paper
+latent message at boundary
+Table 1: 
+Identification properties of related work. Columns indicate whether each
+work studies a latent inter-agent message, intervenes on the message itself,
+separates the effect of content generated for the evaluated example from the
+effect retained under an other-example message, compares against a
+compute-matched self-generated alternative (self-subst.), and supports
+negligible-effect conclusions through equivalence-based inference.
+() satisfied; () partial; () absent.
+Latent inter-agent communication builds on work in single-agent latent reasoning, where Coconut feeds a model its own last hidden state back as the next input instead of a sampled token 
+(
+Hao et al. 2025
+)
+. Multi-agent methods replace text messages with different continuous representations. CIPHER transmits the expectation of vocabulary embeddings under the sender’s token belief 
+(
+Pham et al. 2023
+)
+. LatentMAS generates latent thoughts as last-layer states and relays the sender’s layer-wise KV cache as working memory 
+(
+Zou et al. 2026
+)
+. DroidSpeak reuses prompt KV across same-architecture models to cut serving latency 
+(
+Liu et al. 2026
+)
+. C2C learns a projector and fusion module that injects a sender’s KV cache into a target model 
+(
+Fu et al. 2025
+)
+. Interlat trains a receiver-side adapter over compressed hidden states 
+(
+Du et al. 2026
+)
+, and ThoughtComm fuses inferred latent thoughts through a shared workspace 
+(
+Zheng et al. 2025
+)
+. A recent framework organizes these designs by carrier and injection mechanism 
+(
+Liu 2026
+)
+. These methods are evaluated primarily through end-task performance and, in several cases, communication or inference efficiency. Compression results further challenge a simple bandwidth explanation: compressed KV relay can match or exceed full relay on several benchmarks, indicating that the size of the transmitted representation does not map monotonically to downstream utility 
+(
+Li et al. 2026a
+)
+. Table 
+1
+, block A, locates these proposals by their identification properties.
+Emergent-communication research has long distinguished information encoded by a sender from information used by a receiver. Referential-game studies induced protocols between neural agents 
+(
+Lazaridou et al. 2017
+)
+, and measurement pitfalls followed quickly. 
+Lowe et al. (2019)
+ distinguish positive signaling, where the message depends on the sender’s state, from positive listening, where the receiver’s behavior depends on the message, and show that widely used metrics can certify the former while the latter fails entirely. 
+Jaques et al. (2019)
+ make listening causal, scoring a message by the counterfactual shift it induces in the receiver’s policy. We adapt these constructs as PS, PL, and CIC for continuous latent messages between LLM agents. PS introduces an additional estimation problem because the message is continuous and high-dimensional. Distribution-free mutual-information lower bounds are limited by sample size, while variational estimators trade bias against variance 
+(
+McAllester and Stratos 2020
+; 
+Poole et al. 2019
+; 
+Song and Ermon 2020
+)
+. We therefore interpret signaling estimates as finite-sample lower bounds rather than direct measurements of the channel’s full information content. Section 3 adapts these measurements to continuous pretrained-model representations transmitted without a token interface.
+Our intervention design also builds on causal analyses of internal model representations. Causal mediation analysis introduced indirect-effect estimands for neural components 
+(
+Vig et al. 2020
+)
+. ROME operationalized causal tracing through clean, corrupted, and restored forward passes 
+(
+Meng et al. 2022
+)
+. Later work cataloged the design choices that make patching results trustworthy, including corruption type, metric choice, and a preference for in-distribution replacement over Gaussian noising 
+(
+Zhang and Nanda 2024
+)
+, and documented off-distribution hazards when patching real LLMs 
+(
+Yeo et al. 2025
+)
+. We inherit the protocol and its cautions: restoration sweeps are primary, and we accompany each intervention with checks of message-distribution similarity and receiver instability. The difference is the locus and the target. Patching work localizes circuits within one forward pass; we patch across agents, at the pre-injection boundary where one model’s tensor enters another model’s computation. The mediator is the relayed message itself, and the quantity of interest is a channel-level verdict about transmitted content, not a component map.
+A parallel line analyzes communication failures and dependencies at the system level. MAST derives a fourteen-mode failure taxonomy from more than sixteen hundred annotated traces and reports that measured gains over single agents are often minimal, with inter-agent misalignment as one of its three top-level categories 
+(
+Cemri et al. 2025
+)
+. CAPE and TCTE intervene on an agent’s text output with a do-operation and measure how errors and insights propagate through communication topologies 
+(
+Shen et al. 2025
+)
+. CAGE-CAL contrasts a post-communication agent graph with a matched no-communication counterfactual and shows that communication can produce correlated consensus, which vote-share confidence mistakes for evidence 
+(
+Huang et al. 2026
+)
+.
+Together, these studies show that end-task performance and agent agreement are insufficient to identify content-based communication. Yet they analyze or intervene on text outputs or agent-level structures rather than the latent message crossing the sender–receiver boundary. Prior work therefore leaves three methodological strands separate: latent-channel design, causal listening measures for discrete protocols, and system-level counterfactual analysis of text communication. The missing test is a latent-boundary audit that intervenes on the transmitted message itself and separates example-specific content from the other-example message effect. It must also compare the sender’s message with a compute-matched self-generated alternative and support equivalence-based conclusions when content or other-agent value is practically negligible. Our audit provides this identification test.
+The Audit Framework
+This section defines a common intervention boundary for latent communication and the measurements it supports. We first formalize the message pathway, then introduce four message settings, five audit metrics, component attribution, and the associated inference checks.
+Setup and Audited Boundary
+We use 
+example
+ to mean one test case from a benchmark test set. In the formal notation, an example and its associated contexts form an episode
+(1)
+where  is the question,  is the gold answer, and  and  are the sender and receiver contexts. The sender produces a latent message , and the receiver combines it with its context through the injection map . For a replacement message , the receiver output is
+(2)
+A message intervention replaces  with  while holding the receiver context, model weights, prompt template, decoding procedure, and downstream computation fixed. The declared message must be the only inter-agent information path that changes. The same boundary applies to probability-weighted embeddings, hidden states, and KV caches used by existing latent-communication methods 
+(
+Pham et al. 2023
+; 
+Zou et al. 2026
+; 
+Du et al. 2026
+)
+: intervention always occurs after sender-side construction and before receiver-side injection.
+Operationally, each method exposes its native message representation at this boundary. For CIPHER, we replace the probability-weighted embedding sequence before it enters the receiver input. For hidden-state methods, we replace the transmitted hidden-state sequence before receiver-side adaptation or re-encoding. For KV-cache relay, we replace only sender-produced rows in the receiver’s initial cache, leaving receiver-generated states unchanged. Current-example and other-example messages are generated through the same native interface and are approximately length-matched. The comparison therefore changes example identity while preserving the communication carrier, message structure, and receiver-side computation.
+Table 
+2
+ previews the audit questions and their identifying comparisons.
+Metric
+Question
+Comparison
+Estimand
+PS
+Does  encode sender information?
+Message  and sender variable 
+PL
+Does message presence change receiver predictions?
+Current-example message vs. no message
+CIC
+Does message identity change receiver predictions?
+Current-example vs. other-example message
+CAG
+Does example-specific content add task value?
+Current-example vs. other-example message
+SSG
+Does a separate agent add task value?
+Current-example vs. self-generated message
+Derived task-performance contrasts (exact identities)
+OPE
+What changes when the message pathway is added?
+Current-example message vs. no message
+OME
+What changes without evaluated-example content?
+Other-example message vs. no message
+BME
+Does same-benchmark content add value?
+Other-example vs. other-benchmark message
+DSC
+How much of CAG can the receiver generate itself?
+Self-generated vs. other-example message
+Table 2: 
+Audit metrics and their identifying comparisons. OPE, OME, BME, and DSC denote the overall performance, other-example message, benchmark-match, and derived self-generated contrasts;  and .
+Message Settings and Audit Metrics
+The audit uses four message settings. The current-example message is generated by the sender from the evaluated example. The other-example message is generated by the same sender from a different, approximately length-matched example in the same test set; it preserves the original message structure, but its content comes from another example. The self-generated message is produced by the receiver through the same interface under matched computation. The fourth setting supplies no message:
+(3)
+where  and  is the matched message-generation budget. A length-matched other-benchmark message is used only for BME.
+PS asks whether a finite sender variable , here primarily sender answer correctness, is decodable from . We estimate  with a cross-fitted lower bound and compare it with a permutation reference. PS establishes encoded information, not receiver use.
+For setting , let  be the receiver prediction distribution and  its parsed answer. Define
+(4)
+We use Jensen–Shannon divergence at the first completion token and along a teacher-forced reference continuation for prediction-level readouts. Task-level readouts use exact-match accuracy or the declared task-specific score. The receiver-use metrics are
+(5)
+PL measures the message-presence effect and CIC the message-identity effect. CAG isolates the task value of example-specific content, whereas SSG measures the additional task value supplied by a separate agent. The task-level contrasts satisfy
+(6)
+Component Attribution
+CIC shows whether message identity changes receiver predictions, but not which components cause the change. Starting from an other-example message, we restore selected current-example components  while leaving the rest fixed. Their contribution is summarized by
+(7)
+where  is the teacher-forced answer log-probability difference. NLD near  indicates substantial restoration and NLD near  little restoration; it is evaluated only when the denominator exceeds the numerical reference floor. Components follow the message structure, such as sequence windows or layer by region by key-or-value cells.
+Inference and Validity Checks
+All task-performance contrasts are paired at the example level. Multiple other-example messages are averaged within each example before aggregation. We report paired bootstrap confidence intervals together with sign-flip or exact paired tests. PS uses label permutations, PL and CIC use the numerical reference floor from repeated identical runs, and signed task-level effects are compared with zero. Practical negligibility is assessed with an equivalence test under a declared margin.
+Synthetic messages, including noise, scrambling, and shuffling, are used only as diagnostics. Each intervention is accompanied by message-distribution similarity and receiver-instability measurements, and outputs with no valid parsed answer remain in the analysis with task score zero. Three hard checks validate the implementation: masking the message must reduce identity effects to the numerical floor, replacing an other-example message with the current-example message must yield zero CIC and CAG, and full restoration must give .
+Experiments and Results
+Experimental Setup
+We evaluate Qwen3-4B and Qwen3-8B on GSM8K 
+(
+Cobbe et al. 2021
+)
+, ARC-Challenge (ARC-C) 
+(
+Clark et al. 2018
+)
+, and MATH-500 
+(
+Lightman et al. 2024
+)
+. GSM8K and ARC-C retain two benchmarks from the LatentMAS evaluation 
+(
+Zou et al. 2026
+)
+ and cover open-form arithmetic reasoning and multiple-choice science question answering, respectively. MATH-500 adds a lower-accuracy setting of competition-level mathematics, reducing the risk that ceiling performance obscures communication effects. The paired analyses contain 100 and 60 GSM8K examples, 80 and 40 ARC-C examples, and 60 and 40 MATH-500 examples for the 4B and 8B models, respectively. All runs use one NVIDIA A40 GPU with 48GB of memory, 16 Intel Xeon Gold 6338 CPU cores, and 128GB of RAM under Ubuntu 24.04, Python 3.12, CUDA 12.6, PyTorch 2.11.0, and Transformers 5.13.0.
+We evaluated latent-step counts  and use  in the reported experiments. This value follows the original method’s reported – high-performance range and selects its lower-compute endpoint; it was not selected using performance on the evaluated examples. Across the repository, decoding was evaluated with greedy sampling and , generation caps of 256, 2048, and 3072 tokens, thinking mode enabled and disabled, and the default and aligned KV-relay variants. The reported experiments use nucleus sampling with  and top-, a 2048-token generation cap, thinking mode enabled, and the default KV-relay implementation to match the original method’s main configuration. The number of other-example messages was fixed at  rather than selected through tuning. Unless otherwise specified, the sender denotes one or more upstream agents other than the final-answer agent, the receiver denotes the agent that produces the final answer, and the audited communication boundary is the point at which the sender-produced message is handed to the receiver.
+Figure 2: 
+MATH-500 decomposition of the overall performance effect into the other-example message effect and CAG. Bars show accuracy differences and whiskers show paired 95% confidence intervals for Qwen3-4B () and Qwen3-8B ().
+Each model–benchmark configuration is evaluated on a fixed example set using independently seeded decoding runs. The Qwen3-4B and Qwen3-8B GSM8K results aggregate three and two seeds, respectively; the corresponding ARC-C results aggregate two and two seeds, and both MATH-500 configurations use one seed. These settings yield 300, 120, 160, 80, 60, and 40 example-draws for 4B GSM8K, 8B GSM8K, 4B ARC-C, 8B ARC-C, 4B MATH-500, and 8B MATH-500, respectively. Within each example-draw, the no-message, current-example, and self-generated settings are each executed once, while the other-example setting uses four independently assigned, length-matched messages. The four other-example outcomes are averaged within the evaluated example before paired aggregation. Runs across decode seeds are independent stochastic draws, whereas duplicate replays of an identical configuration reproduce the output bitwise. Accuracy differences are reported in percentage points (pp) with paired 95% confidence intervals.
+Aggregate Performance Conceals Distinct Effects
+Figure 
+1
+(c) shows the GSM8K decomposition. For Qwen3-4B, the overall performance effect is only  pp, but it combines a  pp other-example message effect with a  pp CAG. Both component intervals exclude zero. For Qwen3-8B, the overall effect remains small at  pp, while the component point estimates reverse direction: the other-example message effect is  pp and CAG is  pp. A near-zero aggregate effect can therefore conceal substantial and opposing communication effects.
+MATH-500 produces a different decomposition. As shown in Figure 
+2
+, the Qwen3-4B overall performance effect is  pp, comprising a  pp other-example message effect and a  pp CAG. The CAG confidence interval is  pp. For Qwen3-8B, the  pp overall effect is dominated by the  pp other-example message effect, while CAG is  pp with an interval crossing zero. Thus, similar overall improvements can differ in how much they depend on content generated for the evaluated example.
+ARC-C provides a lower-effect comparison. For Qwen3-4B, the  pp overall effect combines a  pp other-example message effect with a  pp CAG. The corresponding Qwen3-8B point estimates are , , and  pp. Their intervals include zero, but the decomposition again separates effects hidden by the aggregate comparison.
+Example-Specific Content Does Not Imply Other-Agent Value
+CAG asks whether content from the evaluated example adds task value, whereas SSG asks whether that value requires a separate sender. Figure 
+3
+ shows that these questions can receive different answers. On GSM8K with Qwen3-4B, CAG is  pp, while SSG is  pp with an interval crossing zero. The sender’s message therefore outperforms an other-example message, but not the receiver’s compute-matched self-generated message. On MATH-500 with Qwen3-4B, CAG and SSG have the same point estimate of  pp, although the SSG interval crosses zero. For Qwen3-8B, CAG is only  pp, whereas SSG is  pp with a 95% interval of  pp. A separate agent can therefore add value even when the current-example versus other-example performance difference is small. None of the displayed intervals lies entirely within the  pp margin, so the data do not establish practical equivalence.
+Figure 3: 
+CAG and SSG across GSM8K and MATH-500. Points show signed accuracy differences, whiskers show paired 95% confidence intervals, and the shaded region marks the  pp equivalence margin.
+Prediction Sensitivity and Task Value Are Distinct
+Figure 
+4
+ compares first-token PL and CIC. The measured Jensen–Shannon divergences span several orders of magnitude. Several Qwen3-4B runs show large first-token responses to both message presence and message identity, whereas the plotted Qwen3-8B CIC values are consistently much smaller than their corresponding PL values.
+This distributional pattern does not determine task performance. MATH-500 exhibits positive task-level effects even in runs with small first-token divergence, while large first-token sensitivity on GSM8K or ARC-C does not imply a positive overall performance effect. PL, CIC, CAG, and SSG provide complementary rather than interchangeable evidence.
+Figure 4: 
+First-token prediction sensitivity to message presence (PL) and message identity (CIC). Each pair reports Jensen–Shannon divergence for the same model, benchmark, and decode seed; the logarithmic axis emphasizes differences across scales rather than task-level utility.
+Conclusion
+We presented a causal audit for testing whether latent messages in LLM-based multi-agent systems carry information that the receiver actually uses. By intervening at a common sender–receiver boundary, the audit separates encoded sender information, sensitivity to message presence and identity, the task value of example-specific content, and the additional value supplied by a separate agent. Our results show that aggregate performance alone does not identify the mechanism of latent communication. Similar overall effects can arise from opposing components, while example-specific content and other-agent value can differ substantially across models and tasks. These findings motivate evaluating latent-communication methods through controlled message comparisons rather than a single end-task score.
+References
+Cemri 
+et al.
+ (2025)
+M. Cemri, M. Z. Pan, S. Yang, L. A. Agrawal, B. Chopra, R. Tiwari, K. Keutzer, A. G. Parameswaran, D. Klein, K. Ramchandran, M. A. Zaharia, J. E. Gonzalez, and I. Stoica
+Why do multi-agent LLM systems fail?
+.
+In 
+Advances in Neural Information Processing Systems 38: Annual Conference on Neural Information Processing Systems 2025, NeurIPS 2025, San Diego, CA, USA, December 2-7, 2025 / Mexico City, Mexico, November 30 - December 5, 2025
+,  
+D. Belgrave, C. Zhang, L. N. Montoya, H. Lin, R. Pascanu, P. Koniusz, M. Ghassemi, N. Chen, I. V. M. Ruíz, and A. Loaiza-Bonilla (Eds.)
+,
+Cited by: 
+Introduction
+,
+Introduction
+,
+Table 1
+,
+Related Work
+.
+Clark 
+et al.
+ (2018)
+P. Clark, I. Cowhey, O. Etzioni, T. Khot, A. Sabharwal, C. Schoenick, and O. Tafjord
+Think you have solved question answering? Try ARC, the AI2 reasoning challenge
+.
+CoRR
+abs/1803.05457
+.
+External Links: 
+1803.05457
+Cited by: 
+Experimental Setup
+.
+Cobbe 
+et al.
+ (2021)
+K. Cobbe, V. Kosaraju, M. Bavarian, M. Chen, H. Jun, L. Kaiser, M. Plappert, J. Tworek, J. Hilton, R. Nakano, C. Hesse, and J. Schulman
+Training verifiers to solve math word problems
+.
+CoRR
+abs/2110.14168
+.
+External Links: 
+2110.14168
+Cited by: 
+Experimental Setup
+.
+Du 
+et al.
+ (2026)
+Z. Du, R. Wang, H. Bai, Z. Cao, X. Zhu, Y. Cheng, B. Zheng, W. Chen, and H. Ying
+Enabling agents to communicate entirely in latent space
+.
+In 
+Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)
+,  
+M. Liakata, V. P. Moreira, J. Zhang, and D. Jurgens (Eds.)
+,
+San Diego, California, United States
+, 
+pp. 27106–27129
+.
+External Links: 
+Document
+,
+ISBN 979-8-89176-390-6
+Cited by: 
+Introduction
+,
+Introduction
+,
+Table 1
+,
+Related Work
+,
+Setup and Audited Boundary
+.
+Fu 
+et al.
+ (2025)
+T. Fu, Z. Min, H. Zhang, J. Yan, G. Dai, W. Ouyang, and Y. Wang
+Cache-to-Cache: Direct semantic communication between large language models
+.
+CoRR
+abs/2510.03215
+.
+External Links: 
+2510.03215
+,
+Document
+Cited by: 
+Table 1
+,
+Related Work
+.
+Hao 
+et al.
+ (2025)
+S. Hao, S. Sukhbaatar, D. Su, X. Li, Z. Hu, J. E. Weston, and Y. Tian
+Training Large Language Models to Reason in a Continuous Latent Space
+.
+In 
+Second Conference on Language Modeling
+,
+Cited by: 
+Related Work
+.
+Huang 
+et al.
+ (2026)
+J. Huang, M. Li, Z. Li, S. Kwon, H. Yu, and C. Zhang
+Counterfactual graph for multi-agent LLM calibration
+.
+arXiv
+.
+External Links: 
+2605.30653
+,
+Document
+Cited by: 
+Introduction
+,
+Table 1
+,
+Related Work
+.
+Jaques 
+et al.
+ (2019)
+N. Jaques, A. Lazaridou, E. Hughes, Ç. Gülçehre, P. A. Ortega, D. Strouse, J. Z. Leibo, and N. de Freitas
+Social influence as intrinsic motivation for multi-agent deep reinforcement learning
+.
+In 
+Proceedings of the 36th International Conference on Machine Learning, ICML 2019, 9-15 June 2019, Long Beach, California, USA
+,  
+K. Chaudhuri and R. Salakhutdinov (Eds.)
+,
+Proceedings of Machine Learning Research
+, Vol. 
+97
+, 
+pp. 3040–3049
+.
+Cited by: 
+Table 1
+,
+Related Work
+.
+Lazaridou 
+et al.
+ (2017)
+A. Lazaridou, A. Peysakhovich, and M. Baroni
+Multi-Agent Cooperation and the Emergence of (Natural) Language
+.
+In 
+International Conference on Learning Representations
+,
+Cited by: 
+Related Work
+.
+Li 
+et al.
+ (2026a)
+Y. Li, Z. An, and W. Du
+When less latent leads to better relay: information-preserving compression for latent multi-agent LLM collaboration
+.
+arXiv
+.
+External Links: 
+2604.13349
+,
+Document
+Cited by: 
+Table 1
+,
+Related Work
+.
+Li 
+et al.
+ (2026b)
+Z. Li, W. Tian, J. Chen, H. Zhang, Y. Liu, Y. Ban, and F. Zhuang
+Counterfactual credit policy optimization for multi-agent collaboration
+.
+arXiv
+.
+External Links: 
+2603.21563
+,
+Document
+Cited by: 
+Introduction
+.
+Lightman 
+et al.
+ (2024)
+H. Lightman, V. Kosaraju, Y. Burda, H. Edwards, B. Baker, T. Lee, J. Leike, J. Schulman, I. Sutskever, and K. Cobbe
+Let’s verify step by step
+.
+In 
+The Twelfth International Conference on Learning Representations, ICLR 2024, Vienna, Austria, May 7-11, 2024
+,
+Cited by: 
+Experimental Setup
+.
+Liu (2026)
+Y. Liu
+Beyond Tokens: a unified framework for latent communication in LLM-based multi-agent systems
+.
+arXiv
+.
+External Links: 
+2606.05711
+,
+Document
+Cited by: 
+Introduction
+,
+Related Work
+.
+Liu 
+et al.
+ (2026)
+Y. Liu, Y. Huang, J. Yao, S. Feng, Z. Gu, K. Du, H. Li, Y. Cheng, J. Jiang, S. Lu, M. Musuvathi, and E. Choukse
+DroidSpeak: KV Cache Sharing Across Fine-tuned Model Variants
+.
+In 
+NSDI’26
+,
+Cited by: 
+Table 1
+,
+Related Work
+.
+Lowe 
+et al.
+ (2019)
+R. Lowe, J. Foerster, Y. Boureau, J. Pineau, and Y. Dauphin
+On the Pitfalls of Measuring Emergent Communication
+.
+In 
+Proceedings of the Third International Joint Conference on Autonomous Agents and Multiagent Systems - Volume 1
+,
+New York, New York
+, 
+pp. 693–701
+.
+External Links: 
+Document
+Cited by: 
+Introduction
+,
+Table 1
+,
+Related Work
+.
+McAllester and Stratos (2020)
+D. McAllester and K. Stratos
+Formal limitations on the measurement of mutual information
+.
+In 
+Proceedings of the Twenty Third International Conference on Artificial Intelligence and Statistics
+,
+pp. 875–884
+.
+External Links: 
+ISSN 2640-3498
+Cited by: 
+Related Work
+.
+Meng 
+et al.
+ (2022)
+K. Meng, D. Bau, A. Andonian, and Y. Belinkov
+Locating and Editing Factual Associations in GPT
+.
+In 
+Advances in Neural Information Processing Systems 35
+,
+New Orleans, Louisiana, USA
+, 
+pp. 17359–17372
+.
+External Links: 
+Document
+,
+ISBN 978-1-7138-7108-8
+Cited by: 
+Introduction
+,
+Related Work
+.
+Pham 
+et al.
+ (2023)
+C. Pham, B. Liu, Y. Yang, Z. Chen, T. Liu, J. Yuan, B. A. Plummer, Z. Wang, and H. Yang
+Let Models Speak Ciphers: Multiagent Debate through Embeddings
+.
+In 
+The Twelfth International Conference on Learning Representations
+,
+Cited by: 
+Introduction
+,
+Introduction
+,
+Table 1
+,
+Related Work
+,
+Setup and Audited Boundary
+.
+Poole 
+et al.
+ (2019)
+B. Poole, S. Ozair, A. V. D. Oord, A. Alemi, and G. Tucker
+On Variational Bounds of Mutual Information
+.
+In 
+Proceedings of the 36th International Conference on Machine Learning
+,
+pp. 5171–5180
+.
+External Links: 
+ISSN 2640-3498
+Cited by: 
+Related Work
+.
+Shen 
+et al.
+ (2025)
+X. Shen, Y. Liu, Y. Dai, Y. Wang, R. Miao, Y. Tan, S. Pan, and X. Wang
+Understanding the Information Propagation Effects of Communication Topologies in LLM-based Multi-Agent Systems
+.
+In 
+Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing
+,
+Suzhou, China
+, 
+pp. 12358–12372
+.
+External Links: 
+Document
+Cited by: 
+Introduction
+,
+Table 1
+,
+Related Work
+.
+Song and Ermon (2020)
+J. Song and S. Ermon
+Understanding the limitations of variational mutual information estimators
+.
+In 
+8th International Conference on Learning Representations, ICLR 2020, Addis Ababa, Ethiopia, April 26-30, 2020
+,
+Cited by: 
+Related Work
+.
+Vig 
+et al.
+ (2020)
+J. Vig, S. Gehrmann, Y. Belinkov, S. Qian, D. Nevo, Y. Singer, and S. Shieber
+Investigating Gender Bias in Language Models Using Causal Mediation Analysis
+.
+In 
+Advances in Neural Information Processing Systems
+,
+Vol. 
+33
+, 
+pp. 12388–12401
+.
+Cited by: 
+Introduction
+,
+Related Work
+.
+Yeo 
+et al.
+ (2025)
+W. J. Yeo, R. Satapathy, and E. Cambria
+Towards faithful natural language explanations: A study using activation patching in large language models
+.
+In 
+Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing, EMNLP 2025, Suzhou, China, November 4-9, 2025
+,  
+C. Christodoulopoulos, T. Chakraborty, C. Rose, and V. Peng (Eds.)
+,
+pp. 10425–10447
+.
+External Links: 
+Document
+Cited by: 
+Related Work
+.
+Zhang and Nanda (2024)
+F. Zhang and N. Nanda
+Towards best practices of activation patching in language models: Metrics and methods
+.
+In 
+The Twelfth International Conference on Learning Representations, ICLR 2024, Vienna, Austria, May 7-11, 2024
+,
+Cited by: 
+Related Work
+.
+Zheng 
+et al.
+ (2025)
+Y. Zheng, Z. Zhao, Z. Li, Y. Xie, M. Gao, L. Zhang, and K. Zhang
+Thought communication in multiagent collaboration
+.
+In 
+Advances in Neural Information Processing Systems 38: Annual Conference on Neural Information Processing Systems 2025, NeurIPS 2025, San Diego, CA, USA, December 2-7, 2025 / Mexico City, Mexico, November 30 - December 5, 2025
+,  
+D. Belgrave, C. Zhang, L. N. Montoya, H. Lin, R. Pascanu, P. Koniusz, M. Ghassemi, N. Chen, I. V. M. Ruíz, and A. Loaiza-Bonilla (Eds.)
+,
+Cited by: 
+Table 1
+,
+Related Work
+.
+Zou 
+et al.
+ (2026)
+J. Zou, R. Qiu, G. Li, X. Yang, K. Tieu, P. Lu, K. Shen, H. Tong, Y. Choi, J. He, J. Zou, M. Wang, and L. Yang
+Latent Collaboration in Multi-Agent Systems
+.
+In 
+Forty-Third International Conference on Machine Learning
+,
+Cited by: 
+Introduction
+,
+Introduction
+,
+Table 1
+,
+Related Work
+,
+Setup and Audited Boundary
+,
+Experimental Setup
+.
+    Experimental support, please
+view the build logs
+    for errors. Generated by
+        L
+A
+        T
+E
+xml
+.
+Instructions for reporting errors
+We are continuing to improve HTML versions of papers, and your feedback helps enhance accessibility and mobile
+      support. To report errors in the HTML that will help us improve conversion and rendering, choose any of the
+      methods listed below:
+Click the "Report Issue" 
+()
+ button, located in the page header.
+Tip:
+ You can select the relevant text first, to include it in your report.
+Our team has already identified 
+the following issues
+. We appreciate your time reviewing and reporting rendering errors we
+      may not have found yet. Your efforts will help us improve the HTML versions for all readers, because disability
+      should not be a barrier to accessing research. Thank you for your continued support in championing open access for
+      all.
+Have a free development cycle? Help support accessibility at arXiv! Our collaborators at LaTeXML maintain a 
+list of packages that need conversion
+, and welcome 
+developer contributions
+.
+        We gratefully acknowledge support from
+        our 
+major funders
+,
+member institutions
+, 
+,
+        and all contributors.
+About
+·
+Help
+·
+Contact
+·
+Subscribe
+·
+Copyright
+·
+Privacy
+·
+Accessibility
+·
+Operational Status
+ (opens in new tab)
+Major funding support from
