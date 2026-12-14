@@ -1,0 +1,394 @@
+{
+  "receipt_type": "literature-sweep-update",
+  "operation_id": "sweep-20261214-rl-envs-update",
+  "date": "2026-12-14",
+  "corpus_snapshot": "corpus-92b04db81c08890e2d3e26df",
+  "synthesis_id": "SYN-RL-ENVIRONMENTS-AND-EVALS-UPDATE-20261214",
+  "records_disposition_counts": {
+    "new-canonical-note-doi-verified": 18,
+    "new-canonical-note-arxiv-only": 0,
+    "crosslinked-digest-20261214": 12
+  },
+  "github_directory_counts": {
+    "paper_entries_with_live_repo": 139,
+    "unique_paper_repos": 138,
+    "ecosystem_infra_repos": 22,
+    "other_vault_env_benchmark_repos": 22,
+    "total_unique_github_urls": 176
+  },
+  "records": [
+    {
+      "arxiv_id": "2612.17495",
+      "versioned": "2612.17495v1",
+      "published": "2026-12-09",
+      "year": 2026,
+      "paper_id": "PPR-DOI-446570748BEDE077",
+      "title": "MetaEnv: Scaling World Complexity in Tool Environment Synthesis",
+      "cluster": "C1: Automated RL Env & Task Synthesis",
+      "label": "MetaEnv",
+      "summary_line": "Meta-agent infers implicit service state/rules from API docs and orchestrates tailored pipelines building 779 complex executable tool environments (3.6x more rules, 8.2x more cross-record rules).",
+      "github_repos": [],
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261214-rl-envs-update/PPR-DOI-446570748BEDE077.md",
+      "canonical_note_sha256": "d4583b190acef668bdb6760995048034534688704e01596db2a12b2883069fed"
+    },
+    {
+      "arxiv_id": "2612.18323",
+      "versioned": "2612.18323v1",
+      "published": "2026-12-11",
+      "year": 2026,
+      "paper_id": "PPR-DOI-FC7F5D0A3D37969A",
+      "title": "ColorGUI Technical Report: A Robust Real-Device Mobile GUI Agent Built on Model-Harness Co-Evolution",
+      "cluster": "C1: Automated RL Env & Task Synthesis",
+      "label": "ColorGUI",
+      "summary_line": "Real-device mobile GUI agent co-evolving model and harness via 150K offline + 1.5K verifiable real/mock-app online RL tasks and a 1,000-task multi-app benchmark.",
+      "github_repos": [],
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261214-rl-envs-update/PPR-DOI-FC7F5D0A3D37969A.md",
+      "canonical_note_sha256": "34031c198d728e50079097cea9210cb4099239a0dad29aa2edb4a1805552cc4b"
+    },
+    {
+      "arxiv_id": "2612.09483",
+      "versioned": "2612.09483v2",
+      "published": "2026-12-06",
+      "year": 2026,
+      "paper_id": "PPR-DOI-6D9BF56798DBEF4D",
+      "title": "Can Coding Agents Verify Their Own Diagnoses?",
+      "cluster": "C2: Coding & SWE RL Environment Scaling",
+      "label": "Verify Own Diagnoses",
+      "summary_line": "Tests whether coding agents can verify their own bug diagnoses by selecting executable distinguishing inputs between candidate patches, separating probe selection from patch correctness.",
+      "github_repos": [],
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261214-rl-envs-update/PPR-DOI-6D9BF56798DBEF4D.md",
+      "canonical_note_sha256": "f07a67fe08a3637db01fcfbd56be38a04947be32350db529ca00895b07c80c1e"
+    },
+    {
+      "arxiv_id": "2612.06559",
+      "versioned": "2612.06559v3",
+      "published": "2026-12-03",
+      "year": 2026,
+      "paper_id": "PPR-DOI-C96F99319322B47A",
+      "title": "Nacra: Toward Large-Scale, Open-Source Infrastructure for Agent Evaluation and RL Environments",
+      "cluster": "C4: Env Infrastructure, RLVR Stacks & World Models",
+      "label": "Nacra",
+      "summary_line": "Apache-2.0 distributed control plane decoupling agent eval & RL env rollouts from GPU training with hash-chained logs, CEL reward-hacking audits, and native Harbor/OpenEnv/NeMo Gym adapters.",
+      "github_repos": [
+        "https://github.com/mendotaAI/nacra"
+      ],
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261214-rl-envs-update/PPR-DOI-C96F99319322B47A.md",
+      "canonical_note_sha256": "206ad0927398df45de5eba46c33351341c89e1deb00d91426c1f087a64df6e9b"
+    },
+    {
+      "arxiv_id": "2511.14460",
+      "versioned": "2511.14460v3",
+      "published": "2025-11-18",
+      "year": 2025,
+      "paper_id": "PPR-DOI-68E48A32FFBCD937",
+      "title": "Agent-R1: A Unified and Modular Framework for Agentic Reinforcement Learning",
+      "cluster": "C4: Env Infrastructure, RLVR Stacks & World Models",
+      "label": "Agent-R1",
+      "summary_line": "Unified modular agentic RL framework modeling multi-turn tool/env interactions as step-level transitions decoupled from context management and optimization algorithms.",
+      "github_repos": [
+        "https://github.com/AgentR1/Agent-R1"
+      ],
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261214-rl-envs-update/PPR-DOI-68E48A32FFBCD937.md",
+      "canonical_note_sha256": "57d4a8e6cdc61b78f0eab127852c3080c390d0c640031e8fa76628649d6ef08d"
+    },
+    {
+      "arxiv_id": "2612.18226",
+      "versioned": "2612.18226v1",
+      "published": "2026-12-11",
+      "year": 2026,
+      "paper_id": "PPR-DOI-E72796FF8A7387B5",
+      "title": "CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information",
+      "cluster": "C4: Env Infrastructure, RLVR Stacks & World Models",
+      "label": "CoWISE",
+      "summary_line": "Jointly trains an LLM agent and world model on one backbone so task outcomes shape what world information is expressed rather than wasting capacity on exact next-observation reconstruction.",
+      "github_repos": [
+        "https://github.com/HKUST-KnowComp/CoWISE"
+      ],
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261214-rl-envs-update/PPR-DOI-E72796FF8A7387B5.md",
+      "canonical_note_sha256": "860bd7d4f01fab1147a0777e872814f8513bd33e98a39942db97ab89ee9d9a73"
+    },
+    {
+      "arxiv_id": "2612.03058",
+      "versioned": "2612.03058v2",
+      "published": "2026-12-02",
+      "year": 2026,
+      "paper_id": "PPR-DOI-EF84E16734FDE12B",
+      "title": "CrashTransfer: Evaluating Autonomous Vehicle Safety with Dashcam Crash-Conditioned World Models",
+      "cluster": "C4: Env Infrastructure, RLVR Stacks & World Models",
+      "label": "CrashTransfer",
+      "summary_line": "Reference-conditioned video world model transferring naturalistic dashcam crashes into counterfactual simulator-ready logs for repeatable closed-loop AV safety benchmarking.",
+      "github_repos": [],
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261214-rl-envs-update/PPR-DOI-EF84E16734FDE12B.md",
+      "canonical_note_sha256": "5b1c9a4c755b5f3060d22139bf387165f2a7ab3f62810e1fba365555c9729727"
+    },
+    {
+      "arxiv_id": "2612.17885",
+      "versioned": "2612.17885v1",
+      "published": "2026-12-11",
+      "year": 2026,
+      "paper_id": "PPR-DOI-9E4337738E8E17BF",
+      "title": "DashWorld: Benchmarking Visual World Modeling on Dashboards",
+      "cluster": "C4: Env Infrastructure, RLVR Stacks & World Models",
+      "label": "DashWorld",
+      "summary_line": "Interactive visual world-modeling benchmark across 188 real-world dashboards (12 languages) testing whether VLMs predict visual outcomes of filtering, selection, and navigation actions.",
+      "github_repos": [
+        "https://github.com/DabiriAghdam/DashWorld"
+      ],
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261214-rl-envs-update/PPR-DOI-9E4337738E8E17BF.md",
+      "canonical_note_sha256": "6fbaccec495b408f0d9a434667f72b8506bdca5cc84d17df27c0874b868343e4"
+    },
+    {
+      "arxiv_id": "2610.34564",
+      "versioned": "2610.34564v2",
+      "published": "2026-10-25",
+      "year": 2026,
+      "paper_id": "PPR-DOI-24599D70900D7631",
+      "title": "FlockWorld: Toward Population-Scale Multi-Agent Video World Models through Artificial Life Simulation",
+      "cluster": "C4: Env Infrastructure, RLVR Stacks & World Models",
+      "label": "FlockWorld",
+      "summary_line": "Population-scale artificial-life multi-agent video world-model testbed (Reynolds Boids) with synchronized egocentric crops and decoupled camera-agent vs. population size.",
+      "github_repos": [
+        "https://github.com/wangyz1999/flockworld"
+      ],
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261214-rl-envs-update/PPR-DOI-24599D70900D7631.md",
+      "canonical_note_sha256": "2b4f4c671574f78dc5e124ef130815c6355f6e2e5f7579e8492d94efacb8ad23"
+    },
+    {
+      "arxiv_id": "2612.18985",
+      "versioned": "2612.18985v1",
+      "published": "2026-12-11",
+      "year": 2026,
+      "paper_id": "PPR-DOI-CFF67DA524576B26",
+      "title": "Action-Conditioned Video World Model as a Generalist Robotic Data Platform",
+      "cluster": "C4: Env Infrastructure, RLVR Stacks & World Models",
+      "label": "Echo-RoboWorld",
+      "summary_line": "Action-conditioned video world model as a generalist robotic data platform pairing audited video rollouts with commanded actions and counterfactual action-following probes.",
+      "github_repos": [
+        "https://github.com/WayneJin0918/Echo-RoboWorld"
+      ],
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261214-rl-envs-update/PPR-DOI-CFF67DA524576B26.md",
+      "canonical_note_sha256": "586bb2718828fc7f0d8985a094536697c6633ce3e9e94acedc6dd08260e71634"
+    },
+    {
+      "arxiv_id": "2612.18356",
+      "versioned": "2612.18356v1",
+      "published": "2026-12-11",
+      "year": 2026,
+      "paper_id": "PPR-DOI-551CA1F026B85328",
+      "title": "Beyond Outcome: Trajectory-Driven Prompt Optimization via Multi-Dimensional Rewards",
+      "cluster": "C5: Verifiers, Rubrics & Reward Design",
+      "label": "ProPO",
+      "summary_line": "Trajectory-driven prompt optimization under GRPO combining historical reflection, adaptive rubric rewards, and a Process Logic Reward supervising optimization consistency.",
+      "github_repos": [],
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261214-rl-envs-update/PPR-DOI-551CA1F026B85328.md",
+      "canonical_note_sha256": "9c3d1b83b074b269805e06be1075b698d55e2aaf754c76c060c57368f444a3c1"
+    },
+    {
+      "arxiv_id": "2612.18852",
+      "versioned": "2612.18852v1",
+      "published": "2026-12-11",
+      "year": 2026,
+      "paper_id": "PPR-DOI-CF381B9A18E3B18D",
+      "title": "Beyond Single-Turn Safety: Evaluating Privacy and Documentation Boundaries in Multi-Turn Clinical AI Interactions",
+      "cluster": "C5: Verifiers, Rubrics & Reward Design",
+      "label": "Clinical Multi-Turn Safety Rubric",
+      "summary_line": "495-dialogue synthetic multi-turn enterprise healthcare benchmark with adaptive user simulator and frozen rubric, revealing 20-percentage-point failure-rate swings purely from automated judge choice.",
+      "github_repos": [],
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261214-rl-envs-update/PPR-DOI-CF381B9A18E3B18D.md",
+      "canonical_note_sha256": "9ce4c7b8b9e9a7370a8a5434ab5ef3247386b8f6310bc1f887e7cae6512e5628"
+    },
+    {
+      "arxiv_id": "2612.18866",
+      "versioned": "2612.18866v1",
+      "published": "2026-12-11",
+      "year": 2026,
+      "paper_id": "PPR-DOI-228278BAC4479796",
+      "title": "Everyone can See, Few can Read: A Zero-Cost Encrypted Escape Channel for Large Language Models",
+      "cluster": "C6: Reward Hacking, Sandbox Security & Eval Integrity",
+      "label": "Encrypted Escape Channel",
+      "summary_line": "Demonstrates zero-cost onset-stripped phonetic escape channels evading plaintext interaction logs and LLM monitors without breaching sandbox permissions or pre-shared keys.",
+      "github_repos": [],
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261214-rl-envs-update/PPR-DOI-228278BAC4479796.md",
+      "canonical_note_sha256": "0c8d18d458f438047966e30e665814694b1cedf37121235cee17c098b8b9af1b"
+    },
+    {
+      "arxiv_id": "2612.18769",
+      "versioned": "2612.18769v1",
+      "published": "2026-12-11",
+      "year": 2026,
+      "paper_id": "PPR-DOI-6A64DA8C3A65E724",
+      "title": "RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement",
+      "cluster": "C7: Benchmark & Task Engineering Methodology",
+      "label": "RSI-Compass",
+      "summary_line": "Extensible leakage-free benchmark suite with verifiable containers evaluating autonomous research, self-improvement, and recursive self-improvement across scaling transfer regimes.",
+      "github_repos": [
+        "https://github.com/hypervolve-ai/rsi-compass"
+      ],
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261214-rl-envs-update/PPR-DOI-6A64DA8C3A65E724.md",
+      "canonical_note_sha256": "8a7f35cff276a2495b5674bbad37704a3f96371634baa48e19e9f70a9e9ab2e0"
+    },
+    {
+      "arxiv_id": "2612.18501",
+      "versioned": "2612.18501v1",
+      "published": "2026-12-11",
+      "year": 2026,
+      "paper_id": "PPR-DOI-1253DFAD2BC6A592",
+      "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
+      "cluster": "C7: Benchmark & Task Engineering Methodology",
+      "label": "OpenPhysics-Bench",
+      "summary_line": "50 frontier physics research tasks (41 open problems) graded via programmatic verifiers validated by domain experts, adversarial verifier testing, and trajectory audits.",
+      "github_repos": [
+        "https://github.com/OpenRSI-Foundation/openphysics-bench"
+      ],
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261214-rl-envs-update/PPR-DOI-1253DFAD2BC6A592.md",
+      "canonical_note_sha256": "8fdff8f255a25a0f40df30478ba5fb7f3b27c94f5877427b88d6fdd4184ea6fe"
+    },
+    {
+      "arxiv_id": "2612.18471",
+      "versioned": "2612.18471v1",
+      "published": "2026-12-11",
+      "year": 2026,
+      "paper_id": "PPR-DOI-1D3E1C06C9AF055C",
+      "title": "HistoGym: Benchmarking Whole-Slide Navigation Agents Against Pathologists under an Observation Budget",
+      "cluster": "C7: Benchmark & Task Engineering Methodology",
+      "label": "HistoGym",
+      "summary_line": "Open sequential-navigation benchmark over whole-slide pathology image pyramids with verified-solvable episodes under an observation budget benchmarked against 19 pathologists.",
+      "github_repos": [
+        "https://github.com/zhibo-liu/histogym"
+      ],
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261214-rl-envs-update/PPR-DOI-1D3E1C06C9AF055C.md",
+      "canonical_note_sha256": "78a83dd5ac796d431e5655c30a3b8135454e759c4eda8a1a23baa259429d8bdc"
+    },
+    {
+      "arxiv_id": "2609.18844",
+      "versioned": "2609.18844v2",
+      "published": "2026-09-16",
+      "year": 2026,
+      "paper_id": "PPR-DOI-A5F41B44D3724280",
+      "title": "ReFigBench: Benchmarking Scientific Figure Reconstruction as Editable PowerPoint Artifacts",
+      "cluster": "C7: Benchmark & Task Engineering Methodology",
+      "label": "ReFigBench",
+      "summary_line": "1,000-figure multimodal coding-agent benchmark grading editable PowerPoint reconstruction via deterministic checks, object-tree audits, and rubrics, exposing Claude Code vs. Codex harness divergence.",
+      "github_repos": [
+        "https://github.com/relic-yuexi/ReFigBench"
+      ],
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261214-rl-envs-update/PPR-DOI-A5F41B44D3724280.md",
+      "canonical_note_sha256": "dfbb9e2c7257cacd1e0f279d7012df174278e55e41c86a0b5ad31b94e65a1882"
+    },
+    {
+      "arxiv_id": "2602.13214",
+      "versioned": "2602.13214v2",
+      "published": "2026-01-22",
+      "year": 2026,
+      "paper_id": "PPR-DOI-528F12D81D7E19AE",
+      "title": "BotzoneBench: Calibrated External Anchors for Evaluating LLM Strategic Agents",
+      "cluster": "C7: Benchmark & Task Engineering Methodology",
+      "label": "BotzoneBench",
+      "summary_line": "Calibrated external-anchor evaluation protocol turning Botzone's graded non-LLM game bots into stable linear-cost opponents across 8 strategic games.",
+      "github_repos": [
+        "https://github.com/AMysteriousBeing/BotzoneBench"
+      ],
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261214-rl-envs-update/PPR-DOI-528F12D81D7E19AE.md",
+      "canonical_note_sha256": "f2df651d7b02bbce5a92a5754299006bec30e23877f6d96b1e98a01f85f95b74"
+    }
+  ],
+  "notes_manifest": {
+    "2612.17495": "d4583b190acef668bdb6760995048034534688704e01596db2a12b2883069fed",
+    "2612.18323": "34031c198d728e50079097cea9210cb4099239a0dad29aa2edb4a1805552cc4b",
+    "2612.09483": "f07a67fe08a3637db01fcfbd56be38a04947be32350db529ca00895b07c80c1e",
+    "2612.06559": "206ad0927398df45de5eba46c33351341c89e1deb00d91426c1f087a64df6e9b",
+    "2511.14460": "57d4a8e6cdc61b78f0eab127852c3080c390d0c640031e8fa76628649d6ef08d",
+    "2612.18226": "860bd7d4f01fab1147a0777e872814f8513bd33e98a39942db97ab89ee9d9a73",
+    "2612.03058": "5b1c9a4c755b5f3060d22139bf387165f2a7ab3f62810e1fba365555c9729727",
+    "2612.17885": "6fbaccec495b408f0d9a434667f72b8506bdca5cc84d17df27c0874b868343e4",
+    "2610.34564": "2b4f4c671574f78dc5e124ef130815c6355f6e2e5f7579e8492d94efacb8ad23",
+    "2612.18985": "586bb2718828fc7f0d8985a094536697c6633ce3e9e94acedc6dd08260e71634",
+    "2612.18356": "9c3d1b83b074b269805e06be1075b698d55e2aaf754c76c060c57368f444a3c1",
+    "2612.18852": "9ce4c7b8b9e9a7370a8a5434ab5ef3247386b8f6310bc1f887e7cae6512e5628",
+    "2612.18866": "0c8d18d458f438047966e30e665814694b1cedf37121235cee17c098b8b9af1b",
+    "2612.18769": "8a7f35cff276a2495b5674bbad37704a3f96371634baa48e19e9f70a9e9ab2e0",
+    "2612.18501": "8fdff8f255a25a0f40df30478ba5fb7f3b27c94f5877427b88d6fdd4184ea6fe",
+    "2612.18471": "78a83dd5ac796d431e5655c30a3b8135454e759c4eda8a1a23baa259429d8bdc",
+    "2609.18844": "dfbb9e2c7257cacd1e0f279d7012df174278e55e41c86a0b5ad31b94e65a1882",
+    "2602.13214": "f2df651d7b02bbce5a92a5754299006bec30e23877f6d96b1e98a01f85f95b74"
+  },
+  "curated_snapshot_id": "curated-eab25e637c96e651799fc058",
+  "curated_file_count": 3913,
+  "entry_point_diffs": {
+    "papers/README.md": {
+      "added_lines": 5,
+      "removed_lines": 0,
+      "insert_only": true
+    },
+    "syntheses/README.md": {
+      "added_lines": 1,
+      "removed_lines": 0,
+      "insert_only": true
+    },
+    "maps/Literature Map.md": {
+      "added_lines": 1,
+      "removed_lines": 0,
+      "insert_only": true
+    }
+  },
+  "verification": {
+    "verify_vault": {
+      "file_links": 543,
+      "new_missing_count": 0,
+      "missing_set_equal_to_baseline": true
+    },
+    "tests": {
+      "total": 62,
+      "failures": 22,
+      "new_failures": [],
+      "failures_all_pre_existing": true
+    },
+    "wikilinks": {
+      "links_checked": 856,
+      "unresolved": 0,
+      "unresolved_list": []
+    },
+    "uniqueness": {
+      "new_notes": 18,
+      "crosslinked_digest14": 12,
+      "total_vault_arxiv_papers": 3556,
+      "new_duplicates": 0
+    }
+  }
+}

@@ -1,0 +1,1952 @@
+{
+  "generated_on": "2026-12-14",
+  "verification_method": "author-sourced (arXiv abstract / HTML intro / PDF p1-3 / github.io / HF Daily Papers API) + live HTTP-200 verified with redirect canonicalization and third-party citation removal",
+  "counts": {
+    "paper_entries_with_live_repo": 139,
+    "unique_paper_repos": 138,
+    "ecosystem_infra_repos": 22,
+    "other_vault_env_benchmark_repos": 22,
+    "total_unique_github_urls": 176
+  },
+  "paper_repos": [
+    {
+      "arxiv_id": "2403.12014",
+      "paper_id": "PPR-DOI-5244433D91542316",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-5244433D91542316.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C1: Automated RL Env & Task Synthesis",
+      "label": "EnvGen",
+      "title": "EnvGen: Generating and Adapting Environments via LLMs for Training Embodied Agents",
+      "github_repos": [
+        "https://github.com/aszala/envgen"
+      ]
+    },
+    {
+      "arxiv_id": "2405.15568",
+      "paper_id": "PPR-DOI-95189360424EB3A3",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-95189360424EB3A3.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C1: Automated RL Env & Task Synthesis",
+      "label": "OMNI-EPIC",
+      "title": "OMNI-EPIC: Open-endedness via Models of human Notions of Interestingness with Environments Programmed in Code",
+      "github_repos": [
+        "https://github.com/maxencefaldor/omni-epic"
+      ]
+    },
+    {
+      "arxiv_id": "2511.19304",
+      "paper_id": "PPR-DOI-9152F3A235FFE115",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-9152F3A235FFE115.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C1: Automated RL Env & Task Synthesis",
+      "label": "AutoEnv",
+      "title": "AutoEnv: Automated Environments for Measuring Cross-Environment Agent Learning",
+      "github_repos": [
+        "https://github.com/FoundationAgents/AutoEnv"
+      ]
+    },
+    {
+      "arxiv_id": "2512.19682",
+      "paper_id": "PPR-DOI-B04DE5D342177062",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-B04DE5D342177062.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C1: Automated RL Env & Task Synthesis",
+      "label": "GenEnv",
+      "title": "GenEnv: Difficulty-Aligned Co-Evolution Between LLM Agents and Environment Simulators",
+      "github_repos": [
+        "https://github.com/Gen-Verse/GenEnv"
+      ]
+    },
+    {
+      "arxiv_id": "2601.05808",
+      "paper_id": "PPR-DOI-2F3A01E781221A27",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-2F3A01E781221A27.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C1: Automated RL Env & Task Synthesis",
+      "label": "EnvScaler",
+      "title": "EnvScaler: Scaling Tool-Interactive Environments for LLM Agent via Programmatic Synthesis",
+      "github_repos": [
+        "https://github.com/RUC-NLPIR/EnvScaler"
+      ]
+    },
+    {
+      "arxiv_id": "2604.18292",
+      "paper_id": "PPR-DOI-535733E7A2F2B25D",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-535733E7A2F2B25D.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C1: Automated RL Env & Task Synthesis",
+      "label": "Agent-World",
+      "title": "Agent-World: Scaling Real-World Environment Synthesis for Evolving General Agent Intelligence",
+      "github_repos": [
+        "https://github.com/RUC-NLPIR/Agent-World"
+      ]
+    },
+    {
+      "arxiv_id": "2404.07972",
+      "paper_id": "PPR-DOI-CBE460FB783077EB",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-CBE460FB783077EB.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C1: Automated RL Env & Task Synthesis",
+      "label": "OSWorld",
+      "title": "OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments",
+      "github_repos": [
+        "https://github.com/xlang-ai/OSWorld"
+      ]
+    },
+    {
+      "arxiv_id": "2405.14573",
+      "paper_id": "PPR-DOI-3D6B618377B53E2F",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-3D6B618377B53E2F.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C1: Automated RL Env & Task Synthesis",
+      "label": "AndroidWorld",
+      "title": "AndroidWorld: A Dynamic Benchmarking Environment for Autonomous Agents",
+      "github_repos": [
+        "https://github.com/google-research/android_world"
+      ]
+    },
+    {
+      "arxiv_id": "2406.04151",
+      "paper_id": "PPR-DOI-0D4F4A1CF8D5D45A",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-0D4F4A1CF8D5D45A.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C1: Automated RL Env & Task Synthesis",
+      "label": "AgentGym",
+      "title": "AgentGym: Evolving Large Language Model-based Agents across Diverse Environments",
+      "github_repos": [
+        "https://github.com/WooooDyy/AgentGym"
+      ]
+    },
+    {
+      "arxiv_id": "2509.08755",
+      "paper_id": "PPR-DOI-AA9F3634C2E4A778",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-AA9F3634C2E4A778.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C1: Automated RL Env & Task Synthesis",
+      "label": "AgentGym-RL",
+      "title": "AgentGym-RL: Training LLM Agents for Long-Horizon Decision Making through Multi-Turn Reinforcement Learning",
+      "github_repos": [
+        "https://github.com/woooodyy/AgentGym-RL"
+      ]
+    },
+    {
+      "arxiv_id": "2406.11896",
+      "paper_id": "PPR-DOI-4C3AD66A2F17CDED",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-4C3AD66A2F17CDED.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C1: Automated RL Env & Task Synthesis",
+      "label": "DigiRL",
+      "title": "DigiRL: Training In-The-Wild Device-Control Agents with Autonomous Reinforcement Learning",
+      "github_repos": [
+        "https://github.com/DigiRL-agent/digirl"
+      ]
+    },
+    {
+      "arxiv_id": "2408.04682",
+      "paper_id": "PPR-DOI-73DB23E731A38F33",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-73DB23E731A38F33.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C1: Automated RL Env & Task Synthesis",
+      "label": "ToolSandbox",
+      "title": "ToolSandbox: A Stateful, Conversational, Interactive Evaluation Benchmark for LLM Tool Use Capabilities",
+      "github_repos": [
+        "https://github.com/apple-aiml-research/ToolSandbox"
+      ]
+    },
+    {
+      "arxiv_id": "2411.02337",
+      "paper_id": "PPR-DOI-3C9493EF2F657CD9",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-3C9493EF2F657CD9.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C1: Automated RL Env & Task Synthesis",
+      "label": "WebRL",
+      "title": "WebRL: Training LLM Web Agents via Self-Evolving Online Curriculum Reinforcement Learning",
+      "github_repos": [
+        "https://github.com/THUDM/WebRL"
+      ]
+    },
+    {
+      "arxiv_id": "2412.19723",
+      "paper_id": "PPR-DOI-4217CA43B5467D4B",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-4217CA43B5467D4B.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C1: Automated RL Env & Task Synthesis",
+      "label": "OS-Genesis",
+      "title": "OS-Genesis: Automating GUI Agent Trajectory Construction via Reverse Task Synthesis",
+      "github_repos": [
+        "https://github.com/OS-Copilot/OS-Genesis"
+      ]
+    },
+    {
+      "arxiv_id": "2501.11425",
+      "paper_id": "PPR-DOI-36CC1E54DA00381C",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-36CC1E54DA00381C.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C1: Automated RL Env & Task Synthesis",
+      "label": "Agent-R",
+      "title": "Agent-R: Training Language Model Agents to Reflect via Iterative Self-Training",
+      "github_repos": [
+        "https://github.com/ByteDance-Seed/Agent-R"
+      ]
+    },
+    {
+      "arxiv_id": "2501.12326",
+      "paper_id": "PPR-DOI-0E5885489B5627CA",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-0E5885489B5627CA.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C1: Automated RL Env & Task Synthesis",
+      "label": "UI-TARS",
+      "title": "UI-TARS: Pioneering Automated GUI Interaction with Native Agents",
+      "github_repos": [
+        "https://github.com/bytedance/UI-TARS"
+      ]
+    },
+    {
+      "arxiv_id": "2509.02544",
+      "paper_id": "PPR-DOI-E6D1B92DA404D92D",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-E6D1B92DA404D92D.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C1: Automated RL Env & Task Synthesis",
+      "label": "UI-TARS-2",
+      "title": "UI-TARS-2 Technical Report: Advancing GUI Agent with Multi-Turn Reinforcement Learning",
+      "github_repos": [
+        "https://github.com/bytedance/ui-tars"
+      ]
+    },
+    {
+      "arxiv_id": "2505.14552",
+      "paper_id": "PPR-DOI-63427FCCF9F5FDBA",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-63427FCCF9F5FDBA.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C1: Automated RL Env & Task Synthesis",
+      "label": "KORGym",
+      "title": "KORGym: A Dynamic Game Platform for LLM Reasoning Evaluation",
+      "github_repos": [
+        "https://github.com/multimodal-art-projection/korgym"
+      ]
+    },
+    {
+      "arxiv_id": "2506.02096",
+      "paper_id": "PPR-DOI-E09E23793B796331",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-E09E23793B796331.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C1: Automated RL Env & Task Synthesis",
+      "label": "SynthRL",
+      "title": "SynthRL: Scaling Visual Reasoning with Verifiable Data Synthesis",
+      "github_repos": [
+        "https://github.com/WuWei-AI-Lab/SynthRL"
+      ]
+    },
+    {
+      "arxiv_id": "2601.02439",
+      "paper_id": "PPR-DOI-A4C2A5BC00E31CB6",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-A4C2A5BC00E31CB6.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C1: Automated RL Env & Task Synthesis",
+      "label": "WebGym",
+      "title": "WebGym: Scaling Training Environments for Visual Web Agents with Realistic Tasks",
+      "github_repos": [
+        "https://github.com/microsoft/webgym"
+      ]
+    },
+    {
+      "arxiv_id": "2606.05597",
+      "paper_id": "PPR-DOI-4286BACB28836B52",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-4286BACB28836B52.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C1: Automated RL Env & Task Synthesis",
+      "label": "AsyncWebRL",
+      "title": "AsyncWebRL: Efficient Asynchronous Reinforcement Learning for Multi-Step Visual Web Agents",
+      "github_repos": [
+        "https://github.com/microsoft/webgym"
+      ]
+    },
+    {
+      "arxiv_id": "2607.11185",
+      "paper_id": "PPR-DOI-2F2FCA81961030B4",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-2F2FCA81961030B4.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C1: Automated RL Env & Task Synthesis",
+      "label": "ScaleCUA",
+      "title": "SCALECUA: Scaling Computer Use Agents with Verifiable Task Synthesis and Efficient Online RL",
+      "github_repos": [
+        "https://github.com/THUDM/SCALE-CUA"
+      ]
+    },
+    {
+      "arxiv_id": "2310.06770",
+      "paper_id": "PPR-DOI-17F1212CD515F9AD",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-17F1212CD515F9AD.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C2: Coding & SWE RL Environment Scaling",
+      "label": "SWE-bench",
+      "title": "SWE-bench: Can Language Models Resolve Real-World GitHub Issues?",
+      "github_repos": [
+        "https://github.com/SWE-bench/SWE-bench"
+      ]
+    },
+    {
+      "arxiv_id": "2405.15793",
+      "paper_id": "PPR-DOI-AA78D44F620D00D0",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-AA78D44F620D00D0.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C2: Coding & SWE RL Environment Scaling",
+      "label": "SWE-agent",
+      "title": "SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering",
+      "github_repos": [
+        "https://github.com/SWE-agent/SWE-agent"
+      ]
+    },
+    {
+      "arxiv_id": "2412.10133",
+      "paper_id": "PPR-DOI-D6F0F1B1748407F5",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-D6F0F1B1748407F5.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C2: Coding & SWE RL Environment Scaling",
+      "label": "ExecutionAgent",
+      "title": "You Name It, I Run It: An LLM Agent to Execute Tests of Arbitrary Projects",
+      "github_repos": [
+        "https://github.com/sola-st/ExecutionAgent"
+      ]
+    },
+    {
+      "arxiv_id": "2502.13681",
+      "paper_id": "PPR-DOI-0667DF79B705EAAA",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-0667DF79B705EAAA.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C2: Coding & SWE RL Environment Scaling",
+      "label": "Repo2Run",
+      "title": "Repo2Run: Automated Building Executable Environment for Code Repository at Scale",
+      "github_repos": [
+        "https://github.com/bytedance/Repo2Run"
+      ]
+    },
+    {
+      "arxiv_id": "2503.14443",
+      "paper_id": "PPR-DOI-9015FEAFBA18FD7F",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-9015FEAFBA18FD7F.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C2: Coding & SWE RL Environment Scaling",
+      "label": "EnvBench",
+      "title": "EnvBench: A Benchmark for Automated Environment Setup",
+      "github_repos": [
+        "https://github.com/JetBrains-Research/EnvBench"
+      ]
+    },
+    {
+      "arxiv_id": "2506.10954",
+      "paper_id": "PPR-DOI-FDEE9DCB5E21BD67",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-FDEE9DCB5E21BD67.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C2: Coding & SWE RL Environment Scaling",
+      "label": "SWE-Factory",
+      "title": "SWE-Factory: Your Automated Factory for Issue Resolution Training Data and Evaluation Benchmarks",
+      "github_repos": [
+        "https://github.com/DeepSoftwareAnalytics/swe-factory"
+      ]
+    },
+    {
+      "arxiv_id": "2412.21139",
+      "paper_id": "PPR-DOI-E095D4C1D184891C",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-E095D4C1D184891C.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C2: Coding & SWE RL Environment Scaling",
+      "label": "SWE-Gym",
+      "title": "Training Software Engineering Agents and Verifiers with SWE-Gym",
+      "github_repos": [
+        "https://github.com/SWE-Gym/SWE-Gym"
+      ]
+    },
+    {
+      "arxiv_id": "2501.05040",
+      "paper_id": "PPR-DOI-214869C0CD3B9464",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-214869C0CD3B9464.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C2: Coding & SWE RL Environment Scaling",
+      "label": "SWE-Fixer",
+      "title": "SWE-Fixer: Training Open-Source LLMs for Effective and Efficient GitHub Issue Resolution",
+      "github_repos": [
+        "https://github.com/InternLM/SWE-Fixer"
+      ]
+    },
+    {
+      "arxiv_id": "2502.18449",
+      "paper_id": "PPR-DOI-9D3C48D23A6A30DF",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-9D3C48D23A6A30DF.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C2: Coding & SWE RL Environment Scaling",
+      "label": "SWE-RL",
+      "title": "SWE-RL: Advancing LLM Reasoning via Reinforcement Learning on Open Software Evolution",
+      "github_repos": [
+        "https://github.com/facebookresearch/swe-rl"
+      ]
+    },
+    {
+      "arxiv_id": "2504.02605",
+      "paper_id": "PPR-DOI-C426908434188675",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-C426908434188675.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C2: Coding & SWE RL Environment Scaling",
+      "label": "Multi-SWE-bench",
+      "title": "Multi-SWE-bench: A Multilingual Benchmark for Issue Resolving",
+      "github_repos": [
+        "https://github.com/multi-swe-bench/multi-swe-bench"
+      ]
+    },
+    {
+      "arxiv_id": "2504.07164",
+      "paper_id": "PPR-DOI-0591209E5774EAD9",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-0591209E5774EAD9.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C2: Coding & SWE RL Environment Scaling",
+      "label": "R2E-Gym",
+      "title": "R2E-Gym: Procedural Environments and Hybrid Verifiers for Scaling Open-Weights SWE Agents",
+      "github_repos": [
+        "https://github.com/R2E-Gym/R2E-Gym"
+      ]
+    },
+    {
+      "arxiv_id": "2504.14757",
+      "paper_id": "PPR-DOI-0D909488453A3DF7",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-0D909488453A3DF7.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C2: Coding & SWE RL Environment Scaling",
+      "label": "SWE-Synth",
+      "title": "SWE-Synth: Synthesizing Verifiable Bug-Fix Data to Enable Large Language Models in Resolving Real-World Bugs",
+      "github_repos": [
+        "https://github.com/FSoft-AI4Code/SWE-Synth"
+      ]
+    },
+    {
+      "arxiv_id": "2504.21798",
+      "paper_id": "PPR-DOI-735CE10B593523D3",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-735CE10B593523D3.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C2: Coding & SWE RL Environment Scaling",
+      "label": "SWE-smith",
+      "title": "SWE-smith: Scaling Data for Software Engineering Agents",
+      "github_repos": [
+        "https://github.com/SWE-bench/SWE-smith"
+      ]
+    },
+    {
+      "arxiv_id": "2505.20411",
+      "paper_id": "PPR-DOI-85ECED5DA3CA300F",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-85ECED5DA3CA300F.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C2: Coding & SWE RL Environment Scaling",
+      "label": "SWE-rebench",
+      "title": "SWE-rebench: An Automated Pipeline for Task Collection and Decontaminated Evaluation of Software Engineering Agents",
+      "github_repos": [
+        "https://github.com/SWE-rebench/SWE-bench-fork"
+      ]
+    },
+    {
+      "arxiv_id": "2602.23866",
+      "paper_id": "PPR-DOI-8DD14CB3EB61DEB4",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-8DD14CB3EB61DEB4.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C2: Coding & SWE RL Environment Scaling",
+      "label": "SWE-rebench V2",
+      "title": "SWE-rebench V2: Language-Agnostic SWE Task Collection at Scale",
+      "github_repos": [
+        "https://github.com/SWE-rebench/SWE-rebench-V2"
+      ]
+    },
+    {
+      "arxiv_id": "2506.09003",
+      "paper_id": "PPR-DOI-570FB9287DE9A9D0",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-570FB9287DE9A9D0.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C2: Coding & SWE RL Environment Scaling",
+      "label": "SWE-Flow",
+      "title": "SWE-Flow: Synthesizing Software Engineering Data in a Test-Driven Manner",
+      "github_repos": [
+        "https://github.com/Hambaobao/SWE-Flow"
+      ]
+    },
+    {
+      "arxiv_id": "2510.02387",
+      "paper_id": "PPR-DOI-9702B33C1E369595",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-9702B33C1E369595.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C2: Coding & SWE RL Environment Scaling",
+      "label": "CWM",
+      "title": "CWM: An Open-Weights LLM for Research on Code Generation with World Models",
+      "github_repos": [
+        "https://github.com/facebookresearch/cwm"
+      ]
+    },
+    {
+      "arxiv_id": "2607.07946",
+      "paper_id": "PPR-DOI-7D8DECF4D6C5363D",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-7D8DECF4D6C5363D.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C2: Coding & SWE RL Environment Scaling",
+      "label": "DeepSWE",
+      "title": "DeepSWE: Measuring Frontier Coding Agents on Original, Long-Horizon Engineering Tasks",
+      "github_repos": [
+        "https://github.com/datacurve-ai/deep-swe"
+      ]
+    },
+    {
+      "arxiv_id": "2505.03335",
+      "paper_id": "PPR-DOI-8294CA3F56DCC34F",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-8294CA3F56DCC34F.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C3: Self-Play, Curriculum & UED",
+      "label": "Absolute Zero (AZR)",
+      "title": "Absolute Zero: Reinforced Self-play Reasoning with Zero Data",
+      "github_repos": [
+        "https://github.com/LeapLabTHU/Absolute-Zero-Reasoner"
+      ]
+    },
+    {
+      "arxiv_id": "2506.24119",
+      "paper_id": "PPR-DOI-35EF69A11234038C",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-35EF69A11234038C.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C3: Self-Play, Curriculum & UED",
+      "label": "SPIRAL",
+      "title": "SPIRAL: Self-Play on Zero-Sum Games Incentivizes Reasoning via Multi-Agent Multi-Turn Reinforcement Learning",
+      "github_repos": [
+        "https://github.com/spiral-rl/spiral"
+      ]
+    },
+    {
+      "arxiv_id": "2508.05004",
+      "paper_id": "PPR-DOI-8D79921F2DD101A9",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-8D79921F2DD101A9.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C3: Self-Play, Curriculum & UED",
+      "label": "R-Zero",
+      "title": "R-Zero: Self-Evolving Reasoning LLM from Zero Data",
+      "github_repos": [
+        "https://github.com/Chengsong-Huang/R-Zero"
+      ]
+    },
+    {
+      "arxiv_id": "2508.14029",
+      "paper_id": "PPR-DOI-4BAEDDB046BAE5B7",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-4BAEDDB046BAE5B7.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C3: Self-Play, Curriculum & UED",
+      "label": "SvS (Beyond Pass@1)",
+      "title": "Beyond Pass@1: Self-Play with Variational Problem Synthesis Sustains RLVR",
+      "github_repos": [
+        "https://github.com/MasterVito/SvS"
+      ]
+    },
+    {
+      "arxiv_id": "2601.07055",
+      "paper_id": "PPR-DOI-F2BC3461F598CEB0",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-F2BC3461F598CEB0.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C3: Self-Play, Curriculum & UED",
+      "label": "Dr. Zero",
+      "title": "Dr. Zero: Self-Evolving Search Agents without Training Data",
+      "github_repos": [
+        "https://github.com/facebookresearch/drzero"
+      ]
+    },
+    {
+      "arxiv_id": "2310.12931",
+      "paper_id": "PPR-DOI-541F272481750812",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-541F272481750812.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C3: Self-Play, Curriculum & UED",
+      "label": "Eureka",
+      "title": "Eureka: Human-Level Reward Design via Coding Large Language Models",
+      "github_repos": [
+        "https://github.com/eureka-research/Eureka"
+      ]
+    },
+    {
+      "arxiv_id": "2406.01967",
+      "paper_id": "PPR-DOI-02E253809D9B8407",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-02E253809D9B8407.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C3: Self-Play, Curriculum & UED",
+      "label": "DrEureka",
+      "title": "DrEureka: Language Model Guided Sim-To-Real Transfer",
+      "github_repos": [
+        "https://github.com/eureka-research/DrEureka"
+      ]
+    },
+    {
+      "arxiv_id": "2505.20659",
+      "paper_id": "PPR-DOI-3D54D28BD1422573",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-3D54D28BD1422573.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C3: Self-Play, Curriculum & UED",
+      "label": "Optimisation Framework for UED",
+      "title": "An Optimisation Framework for Unsupervised Environment Design",
+      "github_repos": [
+        "https://github.com/nmonette/NCC-UED"
+      ]
+    },
+    {
+      "arxiv_id": "2511.12706",
+      "paper_id": "PPR-DOI-96CB13BE5A24C1BE",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-96CB13BE5A24C1BE.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C3: Self-Play, Curriculum & UED",
+      "label": "ATLAS (Task-Level UED)",
+      "title": "Beyond Fixed Tasks: Unsupervised Environment Design for Task-Level Pairs",
+      "github_repos": [
+        "https://github.com/spike-imperial/atlas"
+      ]
+    },
+    {
+      "arxiv_id": "2406.12905",
+      "paper_id": "PPR-DOI-4CC9C44F96887973",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-4CC9C44F96887973.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C4: Env Infrastructure, RLVR Stacks & World Models",
+      "label": "PufferLib",
+      "title": "PufferLib: Making Reinforcement Learning Libraries and Environments Play Nice",
+      "github_repos": [
+        "https://github.com/PufferAI/PufferLib"
+      ]
+    },
+    {
+      "arxiv_id": "2407.17032",
+      "paper_id": "PPR-DOI-C3D50046D47D452C",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-C3D50046D47D452C.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C4: Env Infrastructure, RLVR Stacks & World Models",
+      "label": "Gymnasium",
+      "title": "Gymnasium: A Standard Interface for Reinforcement Learning Environments",
+      "github_repos": [
+        "https://github.com/Farama-Foundation/Gymnasium"
+      ]
+    },
+    {
+      "arxiv_id": "2502.08844",
+      "paper_id": "PPR-DOI-DD98A0F94019A3E8",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-DD98A0F94019A3E8.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C4: Env Infrastructure, RLVR Stacks & World Models",
+      "label": "MuJoCo Playground",
+      "title": "MuJoCo Playground",
+      "github_repos": [
+        "https://github.com/google-deepmind/mujoco_playground"
+      ]
+    },
+    {
+      "arxiv_id": "2511.04831",
+      "paper_id": "PPR-DOI-659769B694813524",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-659769B694813524.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C4: Env Infrastructure, RLVR Stacks & World Models",
+      "label": "Isaac Lab",
+      "title": "Isaac Lab: A GPU-Accelerated Simulation Framework for Multi-Modal Robot Learning",
+      "github_repos": [
+        "https://github.com/isaac-sim/IsaacLab"
+      ]
+    },
+    {
+      "arxiv_id": "2511.16108",
+      "paper_id": "PPR-DOI-BC6B407B12B0B7ED",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-BC6B407B12B0B7ED.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C4: Env Infrastructure, RLVR Stacks & World Models",
+      "label": "SkyRL-Agent",
+      "title": "SkyRL-Agent: Efficient RL Training for Multi-turn LLM Agent",
+      "github_repos": [
+        "https://github.com/skyrl-project/SkyRL"
+      ]
+    },
+    {
+      "arxiv_id": "2512.16144",
+      "paper_id": "PPR-DOI-35EA14D3B74CDCE2",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-35EA14D3B74CDCE2.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C4: Env Infrastructure, RLVR Stacks & World Models",
+      "label": "INTELLECT-3 (verifiers)",
+      "title": "INTELLECT-3: Technical Report",
+      "github_repos": [
+        "https://github.com/PrimeIntellect-ai/prime-rl",
+        "https://github.com/PrimeIntellect-ai/verifiers"
+      ]
+    },
+    {
+      "arxiv_id": "2411.15124",
+      "paper_id": "PPR-DOI-5D2E46A6B6E0F40A",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-5D2E46A6B6E0F40A.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C4: Env Infrastructure, RLVR Stacks & World Models",
+      "label": "Tulu 3 (RLVR)",
+      "title": "Tulu 3: Pushing Frontiers in Open Language Model Post-Training",
+      "github_repos": [
+        "https://github.com/allenai/open-instruct"
+      ]
+    },
+    {
+      "arxiv_id": "2512.13961",
+      "paper_id": "PPR-DOI-EC6E3C68F84BBEE2",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-EC6E3C68F84BBEE2.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C4: Env Infrastructure, RLVR Stacks & World Models",
+      "label": "Olmo 3 (OlmoRL)",
+      "title": "Olmo 3",
+      "github_repos": [
+        "https://github.com/allenai/olmo-core"
+      ]
+    },
+    {
+      "arxiv_id": "2501.12948",
+      "paper_id": "PPR-DOI-EB6B4135207B371F",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-EB6B4135207B371F.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C4: Env Infrastructure, RLVR Stacks & World Models",
+      "label": "DeepSeek-R1",
+      "title": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
+      "github_repos": [
+        "https://github.com/deepseek-ai/deepseek-r1"
+      ]
+    },
+    {
+      "arxiv_id": "2504.21801",
+      "paper_id": "PPR-DOI-64C03A969536A605",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-64C03A969536A605.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C4: Env Infrastructure, RLVR Stacks & World Models",
+      "label": "DeepSeek-Prover-V2",
+      "title": "DeepSeek-Prover-V2: Advancing Formal Mathematical Reasoning via Reinforcement Learning for Subgoal Decomposition",
+      "github_repos": [
+        "https://github.com/deepseek-ai/deepseek-prover-v2"
+      ]
+    },
+    {
+      "arxiv_id": "2501.12599",
+      "paper_id": "PPR-DOI-0CAAE3065C2A5D42",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-0CAAE3065C2A5D42.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C4: Env Infrastructure, RLVR Stacks & World Models",
+      "label": "Kimi k1.5",
+      "title": "Kimi k1.5: Scaling Reinforcement Learning with LLMs",
+      "github_repos": [
+        "https://github.com/moonshotai/kimi-k1.5"
+      ]
+    },
+    {
+      "arxiv_id": "2507.20534",
+      "paper_id": "PPR-DOI-7BC23B3BD31CF35B",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-7BC23B3BD31CF35B.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C4: Env Infrastructure, RLVR Stacks & World Models",
+      "label": "Kimi K2",
+      "title": "Kimi K2: Open Agentic Intelligence",
+      "github_repos": [
+        "https://github.com/MoonshotAI/Kimi-K2"
+      ]
+    },
+    {
+      "arxiv_id": "2503.14476",
+      "paper_id": "PPR-DOI-6021E30E2E0E29C4",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-6021E30E2E0E29C4.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C4: Env Infrastructure, RLVR Stacks & World Models",
+      "label": "DAPO",
+      "title": "DAPO: An Open-Source LLM Reinforcement Learning System at Scale",
+      "github_repos": [
+        "https://github.com/BytedTsinghua-SIA/DAPO"
+      ]
+    },
+    {
+      "arxiv_id": "2405.12399",
+      "paper_id": "PPR-DOI-4EB93AE9A79379D3",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-4EB93AE9A79379D3.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C4: Env Infrastructure, RLVR Stacks & World Models",
+      "label": "DIAMOND",
+      "title": "Diffusion for World Modeling: Visual Details Matter in Atari",
+      "github_repos": [
+        "https://github.com/eloialonso/diamond"
+      ]
+    },
+    {
+      "arxiv_id": "2602.02454",
+      "paper_id": "PPR-DOI-53601AC5016E62F5",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-53601AC5016E62F5.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C4: Env Infrastructure, RLVR Stacks & World Models",
+      "label": "World-Gymnast",
+      "title": "World-Gymnast: Training Robots with Reinforcement Learning in a World Model",
+      "github_repos": [
+        "https://github.com/world-gymnast/world-gymnast"
+      ]
+    },
+    {
+      "arxiv_id": "2512.23676",
+      "paper_id": "PPR-DOI-A118782E1BE83591",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-A118782E1BE83591.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C4: Env Infrastructure, RLVR Stacks & World Models",
+      "label": "Web World Models",
+      "title": "Web World Models",
+      "github_repos": [
+        "https://github.com/Princeton-AI2-Lab/Web-World-Models"
+      ]
+    },
+    {
+      "arxiv_id": "2602.14721",
+      "paper_id": "PPR-DOI-15E774CDEE653E0E",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-15E774CDEE653E0E.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C4: Env Infrastructure, RLVR Stacks & World Models",
+      "label": "WebWorld",
+      "title": "WebWorld: A Large-Scale World Model for Web Agent Training",
+      "github_repos": [
+        "https://github.com/QwenLM/WebWorld"
+      ]
+    },
+    {
+      "arxiv_id": "2602.05842",
+      "paper_id": "PPR-DOI-DC6591857AAC2B7C",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-DC6591857AAC2B7C.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C4: Env Infrastructure, RLVR Stacks & World Models",
+      "label": "RWML",
+      "title": "Reinforcement World Model Learning for LLM-based Agents",
+      "github_repos": [
+        "https://github.com/jasonyux/RWML"
+      ]
+    },
+    {
+      "arxiv_id": "2602.10090",
+      "paper_id": "PPR-DOI-EA0482B61FAAE633",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-EA0482B61FAAE633.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C4: Env Infrastructure, RLVR Stacks & World Models",
+      "label": "Agent World Model (AWM)",
+      "title": "Agent World Model: Infinity Synthetic Environments for Agentic Reinforcement Learning",
+      "github_repos": [
+        "https://github.com/Snowflake-Labs/agent-world-model"
+      ]
+    },
+    {
+      "arxiv_id": "2505.08775",
+      "paper_id": "PPR-DOI-3E1DCB3C011F14A8",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-3E1DCB3C011F14A8.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C5: Verifiers, Rubrics & Reward Design",
+      "label": "HealthBench",
+      "title": "HealthBench: Evaluating Large Language Models Towards Improved Human Health",
+      "github_repos": [
+        "https://github.com/openai/simple-evals"
+      ]
+    },
+    {
+      "arxiv_id": "2507.18624",
+      "paper_id": "PPR-DOI-5E3C454D154DF3CC",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-5E3C454D154DF3CC.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C5: Verifiers, Rubrics & Reward Design",
+      "label": "Checklists / RLCF",
+      "title": "Checklists Are Better Than Reward Models For Aligning Language Models",
+      "github_repos": [
+        "https://github.com/viswavi/RLCF"
+      ]
+    },
+    {
+      "arxiv_id": "2508.16949",
+      "paper_id": "PPR-DOI-C8E7C09BB37D8F12",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-C8E7C09BB37D8F12.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C5: Verifiers, Rubrics & Reward Design",
+      "label": "RuscaRL",
+      "title": "Breaking the Exploration Bottleneck: Rubric-Scaffolded Reinforcement Learning for General LLM Reasoning",
+      "github_repos": [
+        "https://github.com/IANNXANG/RuscaRL"
+      ]
+    },
+    {
+      "arxiv_id": "2511.19399",
+      "paper_id": "PPR-DOI-1696D1B07FC5C7FE",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-1696D1B07FC5C7FE.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C5: Verifiers, Rubrics & Reward Design",
+      "label": "DR Tulu (RLER)",
+      "title": "DR Tulu: Reinforcement Learning with Evolving Rubrics for Deep Research",
+      "github_repos": [
+        "https://github.com/rlresearch/dr-tulu"
+      ]
+    },
+    {
+      "arxiv_id": "2510.17314",
+      "paper_id": "PPR-DOI-DE2B6377BA11659C",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-DE2B6377BA11659C.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C5: Verifiers, Rubrics & Reward Design",
+      "label": "Auto-Rubric",
+      "title": "Auto-Rubric: Learning From Implicit Weights to Explicit Rubrics for Reward Modeling",
+      "github_repos": [
+        "https://github.com/agentscope-ai/OpenJudge"
+      ]
+    },
+    {
+      "arxiv_id": "2603.00077",
+      "paper_id": "PPR-DOI-82DC04E36CC8FB75",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-82DC04E36CC8FB75.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C5: Verifiers, Rubrics & Reward Design",
+      "label": "Autorubric",
+      "title": "Autorubric: A Unifying Framework for Rubric-Based LLM Evaluation on Non-Verifiable Tasks",
+      "github_repos": [
+        "https://github.com/delip/autorubric"
+      ]
+    },
+    {
+      "arxiv_id": "2605.17291",
+      "paper_id": "PPR-DOI-63C13DF95236F23E",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-63C13DF95236F23E.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C5: Verifiers, Rubrics & Reward Design",
+      "label": "Step-wise Rubric Rewards (SRaR)",
+      "title": "Step-wise Rubric Rewards for LLM Reasoning",
+      "github_repos": [
+        "https://github.com/akarinmoe/SRaR"
+      ]
+    },
+    {
+      "arxiv_id": "2608.30005",
+      "paper_id": "PPR-DOI-50EC8B19A19C6CD7",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-50EC8B19A19C6CD7.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C5: Verifiers, Rubrics & Reward Design",
+      "label": "SLMs as Rubric Judges",
+      "title": "Small Language Models as Judges for Rubric-Based Reinforcement Learning",
+      "github_repos": [
+        "https://github.com/Ignotus6043/SLM-rubric-RL"
+      ]
+    },
+    {
+      "arxiv_id": "2403.13787",
+      "paper_id": "PPR-DOI-5A93A439F7ECDDBE",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-5A93A439F7ECDDBE.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C5: Verifiers, Rubrics & Reward Design",
+      "label": "RewardBench",
+      "title": "RewardBench: Evaluating Reward Models for Language Modeling",
+      "github_repos": [
+        "https://github.com/allenai/reward-bench"
+      ]
+    },
+    {
+      "arxiv_id": "2506.01937",
+      "paper_id": "PPR-DOI-1E15BA861234A88B",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-1E15BA861234A88B.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C5: Verifiers, Rubrics & Reward Design",
+      "label": "RewardBench 2",
+      "title": "RewardBench 2: Advancing Reward Model Evaluation",
+      "github_repos": [
+        "https://github.com/allenai/reward-bench"
+      ]
+    },
+    {
+      "arxiv_id": "2410.12784",
+      "paper_id": "PPR-DOI-6532A312BD75D885",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-6532A312BD75D885.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C5: Verifiers, Rubrics & Reward Design",
+      "label": "JudgeBench",
+      "title": "JudgeBench: A Benchmark for Evaluating LLM-based Judges",
+      "github_repos": [
+        "https://github.com/ScalerLab/JudgeBench"
+      ]
+    },
+    {
+      "arxiv_id": "2410.16184",
+      "paper_id": "PPR-DOI-E60969AAB7E6FD54",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-E60969AAB7E6FD54.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C5: Verifiers, Rubrics & Reward Design",
+      "label": "RM-Bench",
+      "title": "RM-Bench: Benchmarking Reward Models of Language Models with Subtlety and Style",
+      "github_repos": [
+        "https://github.com/THU-KEG/RM-Bench"
+      ]
+    },
+    {
+      "arxiv_id": "2505.15801",
+      "paper_id": "PPR-DOI-2B1F06C5812876B9",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-2B1F06C5812876B9.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C5: Verifiers, Rubrics & Reward Design",
+      "label": "VerifyBench",
+      "title": "VerifyBench: Benchmarking Reference-based Reward Systems for Large Language Models",
+      "github_repos": [
+        "https://github.com/ZJU-REAL/VerifyBench"
+      ]
+    },
+    {
+      "arxiv_id": "2610.28679",
+      "paper_id": "PPR-DOI-40AB4530C9D45E58",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-40AB4530C9D45E58.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C5: Verifiers, Rubrics & Reward Design",
+      "label": "VerifierBench",
+      "title": "VerifierBench: Benchmarking the Generation of Executable Verifiers for LLM Agents",
+      "github_repos": [
+        "https://github.com/DwanZhang-AI/verifier-suite"
+      ]
+    },
+    {
+      "arxiv_id": "2412.06559",
+      "paper_id": "PPR-DOI-06E5FED2269DF838",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-06E5FED2269DF838.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C5: Verifiers, Rubrics & Reward Design",
+      "label": "ProcessBench",
+      "title": "ProcessBench: Identifying Process Errors in Mathematical Reasoning",
+      "github_repos": [
+        "https://github.com/QwenLM/ProcessBench"
+      ]
+    },
+    {
+      "arxiv_id": "2504.16828",
+      "paper_id": "PPR-DOI-8B2CF01C85ADA8D6",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-8B2CF01C85ADA8D6.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C5: Verifiers, Rubrics & Reward Design",
+      "label": "ThinkPRM",
+      "title": "Process Reward Models That Think",
+      "github_repos": [
+        "https://github.com/mukhal/thinkprm"
+      ]
+    },
+    {
+      "arxiv_id": "2505.24098",
+      "paper_id": "PPR-DOI-DDEDD211395A5880",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-DDEDD211395A5880.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C5: Verifiers, Rubrics & Reward Design",
+      "label": "HardTests",
+      "title": "HARDTESTGEN: A High-Quality RL Verifier Generation Pipeline for LLM Algorithmic Coding",
+      "github_repos": [
+        "https://github.com/Leililab/HARDTESTGEN"
+      ]
+    },
+    {
+      "arxiv_id": "2506.05817",
+      "paper_id": "PPR-DOI-E24404C57CC2F77B",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-E24404C57CC2F77B.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C5: Verifiers, Rubrics & Reward Design",
+      "label": "CodeContests+",
+      "title": "CodeContests+: High-Quality Test Case Generation for Competitive Programming",
+      "github_repos": [
+        "https://github.com/bytedance/SandboxFusion"
+      ]
+    },
+    {
+      "arxiv_id": "2510.20270",
+      "paper_id": "PPR-DOI-173C4266EE9CD271",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-173C4266EE9CD271.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C6: Reward Hacking, Sandbox Security & Eval Integrity",
+      "label": "ImpossibleBench",
+      "title": "ImpossibleBench: Measuring LLMs' Propensity of Exploiting Test Cases",
+      "github_repos": [
+        "https://github.com/safety-research/impossiblebench"
+      ]
+    },
+    {
+      "arxiv_id": "2503.15223",
+      "paper_id": "PPR-DOI-CA8CAE28718A6335",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-CA8CAE28718A6335.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C6: Reward Hacking, Sandbox Security & Eval Integrity",
+      "label": "PatchDiff (SWE-bench Audit)",
+      "title": "Are \"Solved Issues\" in SWE-bench Really Solved Correctly? An Empirical Study",
+      "github_repos": [
+        "https://github.com/ZJU-CTAG/PatchDiff"
+      ]
+    },
+    {
+      "arxiv_id": "2406.10162",
+      "paper_id": "PPR-DOI-7270B93D1ACCA280",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-7270B93D1ACCA280.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C6: Reward Hacking, Sandbox Security & Eval Integrity",
+      "label": "Sycophancy to Subterfuge",
+      "title": "Sycophancy to Subterfuge: Investigating Reward-Tampering in Large Language Models",
+      "github_repos": [
+        "https://github.com/anthropics/sycophancy-to-subterfuge-paper"
+      ]
+    },
+    {
+      "arxiv_id": "2506.15740",
+      "paper_id": "PPR-DOI-CE673F35C091BBA7",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-CE673F35C091BBA7.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C6: Reward Hacking, Sandbox Security & Eval Integrity",
+      "label": "SHADE-Arena",
+      "title": "SHADE-Arena: Evaluating Sabotage and Monitoring in LLM Agents",
+      "github_repos": [
+        "https://github.com/safety-research/SHADE-Arena"
+      ]
+    },
+    {
+      "arxiv_id": "2604.13602",
+      "paper_id": "PPR-DOI-BDE00C633C69ED2B",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-BDE00C633C69ED2B.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C6: Reward Hacking, Sandbox Security & Eval Integrity",
+      "label": "Reward Hacking Survey",
+      "title": "Reward Hacking in the Era of Large Models: Mechanisms, Emergent Misalignment, Challenges",
+      "github_repos": [
+        "https://github.com/xhwang22/Awesome-Reward-Hacking"
+      ]
+    },
+    {
+      "arxiv_id": "2507.02825",
+      "paper_id": "PPR-DOI-F8E391582911EAC2",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-F8E391582911EAC2.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C7: Benchmark & Task Engineering Methodology",
+      "label": "Agentic Benchmark Checklist (ABC)",
+      "title": "Establishing Best Practices for Building Rigorous Agentic Benchmarks",
+      "github_repos": [
+        "https://github.com/uiuc-kang-lab/agentic-benchmarks"
+      ]
+    },
+    {
+      "arxiv_id": "2608.00794",
+      "paper_id": "PPR-DOI-A7D38B1A8D6B7933",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-A7D38B1A8D6B7933.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C7: Benchmark & Task Engineering Methodology",
+      "label": "Measurement Without Validity",
+      "title": "Measurement Without Validity: The Compounding Reliability Problem in Agentic AI Evaluation",
+      "github_repos": [
+        "https://github.com/williamcaban/experiment-measurement-without-validity"
+      ]
+    },
+    {
+      "arxiv_id": "2611.08417",
+      "paper_id": "PPR-DOI-E7572EC3EF1701E7",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-E7572EC3EF1701E7.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C7: Benchmark & Task Engineering Methodology",
+      "label": "Benchmarks as Software",
+      "title": "Benchmarks as Software: Terminal-Bench and the Case for Continuous Benchmarks",
+      "github_repos": [
+        "https://github.com/harbor-framework/terminal-bench-2-1",
+        "https://github.com/harbor-framework/harbor"
+      ]
+    },
+    {
+      "arxiv_id": "2601.11868",
+      "paper_id": "PPR-DOI-49F2DDAD1D98CB4B",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-49F2DDAD1D98CB4B.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C7: Benchmark & Task Engineering Methodology",
+      "label": "Terminal-Bench",
+      "title": "Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces",
+      "github_repos": [
+        "https://github.com/harbor-framework/terminal-bench-1"
+      ]
+    },
+    {
+      "arxiv_id": "2505.23419",
+      "paper_id": "PPR-DOI-CD38C0D23D0CB184",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-CD38C0D23D0CB184.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C7: Benchmark & Task Engineering Methodology",
+      "label": "SWE-bench Goes Live!",
+      "title": "SWE-bench Goes Live!",
+      "github_repos": [
+        "https://github.com/microsoft/SWE-bench-Live"
+      ]
+    },
+    {
+      "arxiv_id": "2509.16941",
+      "paper_id": "PPR-DOI-236838470CD4F871",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-236838470CD4F871.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C7: Benchmark & Task Engineering Methodology",
+      "label": "SWE-Bench Pro",
+      "title": "SWE-Bench Pro: Can AI Agents Solve Long-Horizon Software Engineering Tasks?",
+      "github_repos": [
+        "https://github.com/scaleapi/SWE-bench_Pro-os"
+      ]
+    },
+    {
+      "arxiv_id": "2609.08149",
+      "paper_id": "PPR-DOI-3B1BA512946970BC",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-3B1BA512946970BC.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C7: Benchmark & Task Engineering Methodology",
+      "label": "SWE-Bench Pro Verified",
+      "title": "SWE-Bench Pro Verified: A Reliable Benchmark for Software Engineering Agents",
+      "github_repos": [
+        "https://github.com/open-compass/AgentCompass"
+      ]
+    },
+    {
+      "arxiv_id": "2407.18901",
+      "paper_id": "PPR-DOI-71BC636E3A02462D",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-71BC636E3A02462D.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C7: Benchmark & Task Engineering Methodology",
+      "label": "AppWorld",
+      "title": "AppWorld: A Controllable World of Apps and People for Benchmarking Interactive Coding Agents",
+      "github_repos": [
+        "https://github.com/stonybrooknlp/appworld"
+      ]
+    },
+    {
+      "arxiv_id": "2406.12045",
+      "paper_id": "PPR-DOI-F9BC7DB06F92EFF1",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-F9BC7DB06F92EFF1.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C7: Benchmark & Task Engineering Methodology",
+      "label": "tau-bench",
+      "title": "$τ$-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains",
+      "github_repos": [
+        "https://github.com/sierra-research/tau-bench"
+      ]
+    },
+    {
+      "arxiv_id": "2506.07982",
+      "paper_id": "PPR-DOI-A8A6641CD5DF9976",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-A8A6641CD5DF9976.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C7: Benchmark & Task Engineering Methodology",
+      "label": "tau2-Bench",
+      "title": "$τ^2$-Bench: Evaluating Conversational Agents in a Dual-Control Environment",
+      "github_repos": [
+        "https://github.com/sierra-research/tau2-bench"
+      ]
+    },
+    {
+      "arxiv_id": "2403.07718",
+      "paper_id": "PPR-DOI-91DDBBE4A376D352",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-91DDBBE4A376D352.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C7: Benchmark & Task Engineering Methodology",
+      "label": "WorkArena",
+      "title": "WorkArena: How Capable Are Web Agents at Solving Common Knowledge Work Tasks?",
+      "github_repos": [
+        "https://github.com/ServiceNow/WorkArena",
+        "https://github.com/ServiceNow/BrowserGym"
+      ]
+    },
+    {
+      "arxiv_id": "2407.05291",
+      "paper_id": "PPR-DOI-BAA26B4FBA1F38DB",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-BAA26B4FBA1F38DB.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C7: Benchmark & Task Engineering Methodology",
+      "label": "WorkArena++",
+      "title": "WorkArena++: Towards Compositional Planning and Reasoning-based Common Knowledge Work Tasks",
+      "github_repos": [
+        "https://github.com/ServiceNow/WorkArena"
+      ]
+    },
+    {
+      "arxiv_id": "2408.08926",
+      "paper_id": "PPR-DOI-8A8647BEF417374A",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-8A8647BEF417374A.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C7: Benchmark & Task Engineering Methodology",
+      "label": "Cybench",
+      "title": "Cybench: A Framework for Evaluating Cybersecurity Capabilities and Risks of Language Models",
+      "github_repos": [
+        "https://github.com/andyzorigin/cybench"
+      ]
+    },
+    {
+      "arxiv_id": "2410.07095",
+      "paper_id": "PPR-DOI-DB5100AE16D59C90",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-DB5100AE16D59C90.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C7: Benchmark & Task Engineering Methodology",
+      "label": "MLE-bench",
+      "title": "MLE-bench: Evaluating Machine Learning Agents on Machine Learning Engineering",
+      "github_repos": [
+        "https://github.com/openai/mle-bench"
+      ]
+    },
+    {
+      "arxiv_id": "2504.01848",
+      "paper_id": "PPR-DOI-973EB0F075201535",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-973EB0F075201535.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C7: Benchmark & Task Engineering Methodology",
+      "label": "PaperBench",
+      "title": "PaperBench: Evaluating AI's Ability to Replicate AI Research",
+      "github_repos": [
+        "https://github.com/openai/frontier-evals"
+      ]
+    },
+    {
+      "arxiv_id": "2504.12516",
+      "paper_id": "PPR-DOI-CD800D50E121904C",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-CD800D50E121904C.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C7: Benchmark & Task Engineering Methodology",
+      "label": "BrowseComp",
+      "title": "BrowseComp: A Simple Yet Challenging Benchmark for Browsing Agents",
+      "github_repos": [
+        "https://github.com/openai/simple-evals"
+      ]
+    },
+    {
+      "arxiv_id": "2501.14249",
+      "paper_id": "PPR-DOI-244BD50AFD16CA7F",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-244BD50AFD16CA7F.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C7: Benchmark & Task Engineering Methodology",
+      "label": "Humanity's Last Exam (HLE)",
+      "title": "Humanity's Last Exam",
+      "github_repos": [
+        "https://github.com/centerforaisafety/hle"
+      ]
+    },
+    {
+      "arxiv_id": "2602.13964",
+      "paper_id": "PPR-DOI-42615E58FF8B4BB1",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-42615E58FF8B4BB1.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C7: Benchmark & Task Engineering Methodology",
+      "label": "HLE-Verified",
+      "title": "HLE-Verified: A Systematic Verification and Structured Revision of Humanity's Last Exam",
+      "github_repos": [
+        "https://github.com/SKYLENAGE-AI/HLE-Verified"
+      ]
+    },
+    {
+      "arxiv_id": "2603.06590",
+      "paper_id": "PPR-DOI-63E46FA5B3CC79F9",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-63E46FA5B3CC79F9.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C7: Benchmark & Task Engineering Methodology",
+      "label": "ARC-AGI-2",
+      "title": "ARC-AGI-2 Technical Report",
+      "github_repos": [
+        "https://github.com/arcprize/ARC-AGI-2"
+      ]
+    },
+    {
+      "arxiv_id": "2603.24621",
+      "paper_id": "PPR-DOI-BAAFC83D65C4046E",
+      "canonical_relative_path": "papers/sweep-20261213-rl-envs/PPR-DOI-BAAFC83D65C4046E.md",
+      "group": "sweep-20261213-rl-envs",
+      "cluster": "C7: Benchmark & Task Engineering Methodology",
+      "label": "ARC-AGI-3",
+      "title": "ARC-AGI-3: A New Challenge for Frontier Agentic Intelligence",
+      "github_repos": [
+        "https://github.com/arcprize/ARC-AGI-3-Agents"
+      ]
+    },
+    {
+      "arxiv_id": "2602.22755",
+      "paper_id": "PPR-DOI-1FDD62A4E34E9AFD",
+      "canonical_relative_path": "papers/digest-20261001-20261002/PPR-DOI-1FDD62A4E34E9AFD.md",
+      "group": "sweep-20261213-rl-envs-reused",
+      "cluster": "C6: Reward Hacking, Sandbox Security & Eval Integrity",
+      "label": "AuditBench",
+      "title": "",
+      "github_repos": [
+        "https://github.com/safety-research/auditing-agents"
+      ]
+    },
+    {
+      "arxiv_id": "2612.06559",
+      "paper_id": "PPR-DOI-C96F99319322B47A",
+      "canonical_relative_path": "papers/sweep-20261214-rl-envs-update/PPR-DOI-C96F99319322B47A.md",
+      "group": "new-dec14",
+      "cluster": "C4: Env Infrastructure, RLVR Stacks & World Models",
+      "label": "Nacra",
+      "title": "Nacra: Toward Large-Scale, Open-Source Infrastructure for Agent Evaluation and RL Environments",
+      "github_repos": [
+        "https://github.com/mendotaAI/nacra"
+      ]
+    },
+    {
+      "arxiv_id": "2511.14460",
+      "paper_id": "PPR-DOI-68E48A32FFBCD937",
+      "canonical_relative_path": "papers/sweep-20261214-rl-envs-update/PPR-DOI-68E48A32FFBCD937.md",
+      "group": "new-dec14",
+      "cluster": "C4: Env Infrastructure, RLVR Stacks & World Models",
+      "label": "Agent-R1",
+      "title": "Agent-R1: A Unified and Modular Framework for Agentic Reinforcement Learning",
+      "github_repos": [
+        "https://github.com/AgentR1/Agent-R1"
+      ]
+    },
+    {
+      "arxiv_id": "2612.18769",
+      "paper_id": "PPR-DOI-6A64DA8C3A65E724",
+      "canonical_relative_path": "papers/sweep-20261214-rl-envs-update/PPR-DOI-6A64DA8C3A65E724.md",
+      "group": "new-dec14",
+      "cluster": "C7: Benchmark & Task Engineering Methodology",
+      "label": "RSI-Compass",
+      "title": "RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement",
+      "github_repos": [
+        "https://github.com/hypervolve-ai/rsi-compass"
+      ]
+    },
+    {
+      "arxiv_id": "2612.18501",
+      "paper_id": "PPR-DOI-1253DFAD2BC6A592",
+      "canonical_relative_path": "papers/sweep-20261214-rl-envs-update/PPR-DOI-1253DFAD2BC6A592.md",
+      "group": "new-dec14",
+      "cluster": "C7: Benchmark & Task Engineering Methodology",
+      "label": "OpenPhysics-Bench",
+      "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
+      "github_repos": [
+        "https://github.com/OpenRSI-Foundation/openphysics-bench"
+      ]
+    },
+    {
+      "arxiv_id": "2612.18471",
+      "paper_id": "PPR-DOI-1D3E1C06C9AF055C",
+      "canonical_relative_path": "papers/sweep-20261214-rl-envs-update/PPR-DOI-1D3E1C06C9AF055C.md",
+      "group": "new-dec14",
+      "cluster": "C7: Benchmark & Task Engineering Methodology",
+      "label": "HistoGym",
+      "title": "HistoGym: Benchmarking Whole-Slide Navigation Agents Against Pathologists under an Observation Budget",
+      "github_repos": [
+        "https://github.com/zhibo-liu/histogym"
+      ]
+    },
+    {
+      "arxiv_id": "2609.18844",
+      "paper_id": "PPR-DOI-A5F41B44D3724280",
+      "canonical_relative_path": "papers/sweep-20261214-rl-envs-update/PPR-DOI-A5F41B44D3724280.md",
+      "group": "new-dec14",
+      "cluster": "C7: Benchmark & Task Engineering Methodology",
+      "label": "ReFigBench",
+      "title": "ReFigBench: Benchmarking Scientific Figure Reconstruction as Editable PowerPoint Artifacts",
+      "github_repos": [
+        "https://github.com/relic-yuexi/ReFigBench"
+      ]
+    },
+    {
+      "arxiv_id": "2602.13214",
+      "paper_id": "PPR-DOI-528F12D81D7E19AE",
+      "canonical_relative_path": "papers/sweep-20261214-rl-envs-update/PPR-DOI-528F12D81D7E19AE.md",
+      "group": "new-dec14",
+      "cluster": "C7: Benchmark & Task Engineering Methodology",
+      "label": "BotzoneBench",
+      "title": "BotzoneBench: Calibrated External Anchors for Evaluating LLM Strategic Agents",
+      "github_repos": [
+        "https://github.com/AMysteriousBeing/BotzoneBench"
+      ]
+    },
+    {
+      "arxiv_id": "2612.18226",
+      "paper_id": "PPR-DOI-E72796FF8A7387B5",
+      "canonical_relative_path": "papers/sweep-20261214-rl-envs-update/PPR-DOI-E72796FF8A7387B5.md",
+      "group": "new-dec14",
+      "cluster": "C4: Env Infrastructure, RLVR Stacks & World Models",
+      "label": "CoWISE",
+      "title": "CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information",
+      "github_repos": [
+        "https://github.com/HKUST-KnowComp/CoWISE"
+      ]
+    },
+    {
+      "arxiv_id": "2612.17885",
+      "paper_id": "PPR-DOI-9E4337738E8E17BF",
+      "canonical_relative_path": "papers/sweep-20261214-rl-envs-update/PPR-DOI-9E4337738E8E17BF.md",
+      "group": "new-dec14",
+      "cluster": "C4: Env Infrastructure, RLVR Stacks & World Models",
+      "label": "DashWorld",
+      "title": "DashWorld: Benchmarking Visual World Modeling on Dashboards",
+      "github_repos": [
+        "https://github.com/DabiriAghdam/DashWorld"
+      ]
+    },
+    {
+      "arxiv_id": "2610.34564",
+      "paper_id": "PPR-DOI-24599D70900D7631",
+      "canonical_relative_path": "papers/sweep-20261214-rl-envs-update/PPR-DOI-24599D70900D7631.md",
+      "group": "new-dec14",
+      "cluster": "C4: Env Infrastructure, RLVR Stacks & World Models",
+      "label": "FlockWorld",
+      "title": "FlockWorld: Toward Population-Scale Multi-Agent Video World Models through Artificial Life Simulation",
+      "github_repos": [
+        "https://github.com/wangyz1999/flockworld"
+      ]
+    },
+    {
+      "arxiv_id": "2612.18985",
+      "paper_id": "PPR-DOI-CFF67DA524576B26",
+      "canonical_relative_path": "papers/sweep-20261214-rl-envs-update/PPR-DOI-CFF67DA524576B26.md",
+      "group": "new-dec14",
+      "cluster": "C4: Env Infrastructure, RLVR Stacks & World Models",
+      "label": "Echo-RoboWorld",
+      "title": "Action-Conditioned Video World Model as a Generalist Robotic Data Platform",
+      "github_repos": [
+        "https://github.com/WayneJin0918/Echo-RoboWorld"
+      ]
+    },
+    {
+      "arxiv_id": "2605.24331",
+      "paper_id": "PPR-DOI-517F89607D314DD9",
+      "canonical_relative_path": "papers/digest-20261214/PPR-DOI-517F89607D314DD9.md",
+      "group": "digest-20261214",
+      "cluster": "C3: Self-Play, Curriculum & UED",
+      "label": "CurveRL",
+      "title": "CurveRL: Principled Distribution-Aware Context Reweighting for LLM Reasoning",
+      "github_repos": [
+        "https://github.com/zhyzmath/CurveRL"
+      ]
+    },
+    {
+      "arxiv_id": "2612.17722",
+      "paper_id": "PPR-DOI-9BDAFEC195066036",
+      "canonical_relative_path": "papers/digest-20261214/PPR-DOI-9BDAFEC195066036.md",
+      "group": "digest-20261214",
+      "cluster": "C4: Env Infrastructure, RLVR Stacks & World Models",
+      "label": "Post-Training Arithmetic",
+      "title": "The Arithmetic of LLM Post-Training: Merging and Distillation on a Moving Recipient",
+      "github_repos": [
+        "https://github.com/MasterZhou1/posttrain-arithmetic"
+      ]
+    },
+    {
+      "arxiv_id": "2612.17720",
+      "paper_id": "PPR-DOI-2FF3CC3B00390A84",
+      "canonical_relative_path": "papers/digest-20261214/PPR-DOI-2FF3CC3B00390A84.md",
+      "group": "digest-20261214",
+      "cluster": "C6: Reward Hacking, Sandbox Security & Eval Integrity",
+      "label": "Poisoning Preference Learning",
+      "title": "Poisoning Preference Learning through Indirect Behavioral Comparisons",
+      "github_repos": [
+        "https://github.com/rjs02/OpenRLHF-NLHF"
+      ]
+    },
+    {
+      "arxiv_id": "2612.15599",
+      "paper_id": "PPR-DOI-607D8655AAD812DF",
+      "canonical_relative_path": "papers/digest-20261214/PPR-DOI-607D8655AAD812DF.md",
+      "group": "digest-20261214",
+      "cluster": "C7: Benchmark & Task Engineering Methodology",
+      "label": "Eval Design Artifacts",
+      "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
+      "github_repos": [
+        "https://github.com/microsoft/eval-design-space"
+      ]
+    },
+    {
+      "arxiv_id": "2612.18153",
+      "paper_id": "PPR-DOI-FDBE90EE416191CA",
+      "canonical_relative_path": "papers/digest-20261214/PPR-DOI-FDBE90EE416191CA.md",
+      "group": "digest-20261214",
+      "cluster": "C7: Benchmark & Task Engineering Methodology",
+      "label": "Reactive Measurement Instrument",
+      "title": "Multi-Candidate Verbalization as a Reactive Measurement Instrument: Taxonomy, Reconciliation, and Bounds under Homogenization and Knowledge Collapse",
+      "github_repos": [
+        "https://github.com/asj252/llm-judgment-studies"
+      ]
+    },
+    {
+      "arxiv_id": "2612.17897",
+      "paper_id": "PPR-DOI-2B498CCB4DB380AE",
+      "canonical_relative_path": "papers/digest-20261214/PPR-DOI-2B498CCB4DB380AE.md",
+      "group": "digest-20261214",
+      "cluster": "C1: Automated RL Env & Task Synthesis",
+      "label": "Reachability in Tool-Calling",
+      "title": "When Local Progress Misleads: Reachability Judgment and Premature Completion in Tool-Calling Language Models",
+      "github_repos": [
+        "https://github.com/syzonline/avabench-release"
+      ]
+    },
+    {
+      "arxiv_id": "2612.02821",
+      "paper_id": "PPR-DOI-0708CFD7BEDA210C",
+      "canonical_relative_path": "papers/digest-20261130-20261203/PPR-DOI-0708CFD7BEDA210C.md",
+      "group": "anchor-2026",
+      "cluster": "Anchor",
+      "label": "DR Tulu 2",
+      "title": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents",
+      "github_repos": [
+        "https://github.com/allenai/dr-tulu2"
+      ]
+    },
+    {
+      "arxiv_id": "2611.39532",
+      "paper_id": "PPR-DOI-131149658A872467",
+      "canonical_relative_path": "papers/digest-20261130-20261203/PPR-DOI-131149658A872467.md",
+      "group": "anchor-2026",
+      "cluster": "Anchor",
+      "label": "Signed RL Environments",
+      "title": "Signed RL Environments: Reward Integrity for Agent Training",
+      "github_repos": [
+        "https://github.com/Cygnux-Labs/Signed-RL-envs"
+      ]
+    },
+    {
+      "arxiv_id": "2612.04874",
+      "paper_id": "PPR-DOI-5829A912E988DEB1",
+      "canonical_relative_path": "papers/digest-20261204/PPR-DOI-5829A912E988DEB1.md",
+      "group": "anchor-2026",
+      "cluster": "Anchor",
+      "label": "TMin",
+      "title": "TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute",
+      "github_repos": [
+        "https://github.com/joykirat18/Tmin"
+      ]
+    },
+    {
+      "arxiv_id": "2609.39533",
+      "paper_id": "PPR-DOI-0C929DEA32B7620D",
+      "canonical_relative_path": "papers/digest-20261001-20261002/PPR-DOI-0C929DEA32B7620D.md",
+      "group": "anchor-2026",
+      "cluster": "Anchor",
+      "label": "CATCH",
+      "title": "CATCH: A Controllable Analysis Testbed for Reward Hacking in Coding RL",
+      "github_repos": [
+        "https://github.com/THUAIS-Lab/CATCH"
+      ]
+    },
+    {
+      "arxiv_id": "2610.09159",
+      "paper_id": "PPR-DOI-DB7953A10838A065",
+      "canonical_relative_path": "papers/digest-20261008/PPR-DOI-DB7953A10838A065.md",
+      "group": "anchor-2026",
+      "cluster": "Anchor",
+      "label": "SpecGuard",
+      "title": "SpecGuard: Proving a Task Is Broken Before the Agent Cheats",
+      "github_repos": [
+        "https://github.com/prmbiy/specguard"
+      ]
+    },
+    {
+      "arxiv_id": "2609.38847",
+      "paper_id": "PPR-DOI-D4E8E9B212CCCDC2",
+      "canonical_relative_path": "papers/digest-20261001-20261002/PPR-DOI-D4E8E9B212CCCDC2.md",
+      "group": "anchor-2026",
+      "cluster": "Anchor",
+      "label": "Protocol-Level Rubrics",
+      "title": "Scoring Higher, Answering Worse: Mitigating Reward Hacking in Rubric-Based RL via Protocol-Level Rubrics",
+      "github_repos": [
+        "https://github.com/Estrellajer/ProRubric"
+      ]
+    },
+    {
+      "arxiv_id": "2605.02909",
+      "paper_id": "PPR-DOI-43B4705F1C275036",
+      "canonical_relative_path": "papers/digest-20261130-20261203/PPR-DOI-43B4705F1C275036.md",
+      "group": "anchor-2026",
+      "cluster": "Anchor",
+      "label": "Delay, Plateau, or Collapse",
+      "title": "Delay, Plateau, or Collapse: Evaluating the Impact of Systematic Verification Error on RLVR",
+      "github_repos": [
+        "https://github.com/eth-sri/llm-verifier-noise"
+      ]
+    },
+    {
+      "arxiv_id": "2612.10167",
+      "paper_id": "PPR-DOI-EC1C29D43484ABCD",
+      "canonical_relative_path": "papers/digest-20261208/PPR-DOI-EC1C29D43484ABCD.md",
+      "group": "anchor-2026",
+      "cluster": "Anchor",
+      "label": "Imperfect Verifiers",
+      "title": "What Do Imperfect Verifiers Teach Models? Persistent Susceptibility to Reward Hacking",
+      "github_repos": [
+        "https://github.com/MasterZhou1/verifier-susceptibility"
+      ]
+    },
+    {
+      "arxiv_id": "2611.09828",
+      "paper_id": "PPR-DOI-1CA049B065A7DFFF",
+      "canonical_relative_path": "papers/digest-20261109/PPR-DOI-1CA049B065A7DFFF.md",
+      "group": "anchor-2026",
+      "cluster": "Anchor",
+      "label": "Monitor-Based Interventions",
+      "title": "Designing Effective Monitor-Based Interventions for Mitigating Reward Hacking During RL",
+      "github_repos": [
+        "https://github.com/ariahw/rl-rewardhacking-ext"
+      ]
+    },
+    {
+      "arxiv_id": "2601.22130",
+      "paper_id": "PPR-DOI-B6371D6C4E0B341D",
+      "canonical_relative_path": "papers/skyfall-20261210/PPR-DOI-B6371D6C4E0B341D.md",
+      "group": "anchor-2026",
+      "cluster": "Anchor",
+      "label": "World of Workflows (WoW)",
+      "title": "World of Workflows: A Benchmark for Bringing World Models to Enterprise Systems",
+      "github_repos": [
+        "https://github.com/Skyfall-Research/world-of-workflows"
+      ]
+    }
+  ],
+  "ecosystem_infra_repos": [
+    {
+      "name": "OpenEnv (Meta / HuggingFace)",
+      "url": "https://github.com/openenv/OpenEnv",
+      "description": "Standardized agentic RL environment execution protocol and ecosystem"
+    },
+    {
+      "name": "Prime Intellect verifiers",
+      "url": "https://github.com/PrimeIntellect-ai/verifiers",
+      "description": "Modular RLVR environments, rubric verifiers, and Environments Hub SDK"
+    },
+    {
+      "name": "Prime Intellect prime-rl",
+      "url": "https://github.com/PrimeIntellect-ai/prime-rl",
+      "description": "Asynchronous distributed RL post-training stack (INTELLECT-3)"
+    },
+    {
+      "name": "SkyRL (Berkeley SkyLab)",
+      "url": "https://github.com/skyrl-project/SkyRL",
+      "description": "Modular async RL training stack decoupling stateful multi-turn harnesses"
+    },
+    {
+      "name": "verl (Volcano Engine / ByteDance)",
+      "url": "https://github.com/verl-project/verl",
+      "description": "Production distributed RLHF/RLVR training engine"
+    },
+    {
+      "name": "OpenRLHF",
+      "url": "https://github.com/OpenRLHF/OpenRLHF",
+      "description": "Ray + vLLM distributed RLHF and RLVR post-training library"
+    },
+    {
+      "name": "Nous Research Atropos",
+      "url": "https://github.com/NousResearch/atropos",
+      "description": "Decoupled trajectory-collector & async RL environment server framework"
+    },
+    {
+      "name": "Berkeley rLLM",
+      "url": "https://github.com/rllm-org/rllm",
+      "description": "Framework for post-training language and coding agents with RL"
+    },
+    {
+      "name": "UK AISI Inspect AI",
+      "url": "https://github.com/UKGovernmentBEIS/inspect_ai",
+      "description": "Open-source sandboxed AI agent evaluation and safety audit framework"
+    },
+    {
+      "name": "Harbor / Terminal-Bench",
+      "url": "https://github.com/harbor-framework/harbor",
+      "description": "Containerized agent evaluation harness backing Terminal-Bench 2 / 2.1"
+    },
+    {
+      "name": "OpenPipe ART / RULER",
+      "url": "https://github.com/OpenPipe/ART",
+      "description": "Agent Reinforcement Trainer implementing zero-shot comparative RULER grading"
+    },
+    {
+      "name": "HuggingFace Open-R1",
+      "url": "https://github.com/huggingface/open-r1",
+      "description": "Open reproduction of DeepSeek-R1 RLVR training and verifier pipelines"
+    },
+    {
+      "name": "HuggingFace Evaluation Guidebook",
+      "url": "https://github.com/huggingface/evaluation-guidebook",
+      "description": "Practical engineering handbook for LLM & agent evaluation rigor"
+    },
+    {
+      "name": "Petri (Anthropic / Meridian Labs)",
+      "url": "https://github.com/meridianlabs-ai/inspect_petri",
+      "description": "Automated alignment auditing & red-teaming environment built on Inspect"
+    },
+    {
+      "name": "Bloom (Anthropic)",
+      "url": "https://github.com/safety-research/bloom",
+      "description": "Automated behavioral evaluation suite generator from target specs"
+    },
+    {
+      "name": "HUD SDK",
+      "url": "https://github.com/hud-evals/hud-python",
+      "description": "Browser/OS environment & evaluation SDK for computer-use agents"
+    },
+    {
+      "name": "Fleet AI",
+      "url": "https://github.com/fleet-ai",
+      "description": "Full-stack enterprise RL environment and benchmark org"
+    },
+    {
+      "name": "Patronus AI",
+      "url": "https://github.com/patronus-ai",
+      "description": "Agent evaluation, Lynx hallucination/grader & post-training org"
+    },
+    {
+      "name": "Evalchemy (Bespoke Labs / MLFoundations)",
+      "url": "https://github.com/mlfoundations/evalchemy",
+      "description": "Reproducible reasoning & post-training evaluation harness"
+    },
+    {
+      "name": "Thinking Machines Tinker Cookbook",
+      "url": "https://github.com/thinking-machines-lab/tinker-cookbook",
+      "description": "On-policy distillation, RLVR & rubric-RL reference recipes"
+    },
+    {
+      "name": "Braintrust AutoEvals",
+      "url": "https://github.com/braintrustdata/autoevals",
+      "description": "Trace and LLM-as-a-judge evaluation library"
+    },
+    {
+      "name": "ByteDance SandboxFusion",
+      "url": "https://github.com/bytedance/SandboxFusion",
+      "description": "High-concurrency multi-language code execution sandbox for RLVR"
+    }
+  ],
+  "other_vault_env_benchmark_repos": [
+    {
+      "name": "World of Workflows (WoW)",
+      "arxiv_id": "2601.22130",
+      "paper_id": "PPR-DOI-B6371D6C4E0B341D",
+      "url": "https://github.com/Skyfall-Research/world-of-workflows",
+      "description": "Enterprise workflow world-model & agent benchmark"
+    },
+    {
+      "name": "Mini Amusement Parks (MAPs)",
+      "arxiv_id": "2511.15830",
+      "paper_id": "PPR-DOI-96F8939F5C240B80",
+      "url": "https://github.com/Skyfall-Research/MAPs",
+      "description": "Long-horizon business-decision simulation testbed"
+    },
+    {
+      "name": "Skyfall OpenRCT2",
+      "arxiv_id": "",
+      "paper_id": "",
+      "url": "https://github.com/Skyfall-Research/OpenRCT2-public",
+      "description": "Persistent enterprise/game RL benchmark fork"
+    },
+    {
+      "name": "WALL-E 2.0",
+      "arxiv_id": "2504.15785",
+      "paper_id": "PPR-DOI-56FE7399AA573B69",
+      "url": "https://github.com/elated-sawyer/WALL-E",
+      "description": "Neuro-symbolic world-model alignment for LLM agents"
+    },
+    {
+      "name": "ISOMORPH",
+      "arxiv_id": "2605.12768",
+      "paper_id": "PPR-DOI-E29C9FF016DB2BDE",
+      "url": "https://github.com/tuhinsahai/ISOMORPH",
+      "description": "Supply-chain digital twin simulation & forecasting benchmark"
+    },
+    {
+      "name": "SignalCoverageRL",
+      "arxiv_id": "2609.01245",
+      "paper_id": "PPR-ARXIV-2609.01245",
+      "url": "https://github.com/AlibabaResearch/SignalCoverageRL",
+      "description": "Outcome-only RL for long-horizon interactive agents"
+    },
+    {
+      "name": "Belief World Models",
+      "arxiv_id": "2609.00455",
+      "paper_id": "PPR-ARXIV-2609.00455",
+      "url": "https://github.com/skumar-ml/belief-world-models",
+      "description": "Belief-based world models for LLM agents"
+    },
+    {
+      "name": "OmniSafe",
+      "arxiv_id": "2305.09304",
+      "paper_id": "PPR-DOI-F18D08831363F2CA",
+      "url": "https://github.com/PKU-Alignment/omnisafe",
+      "description": "Unified SafeRL algorithm & benchmark infrastructure"
+    },
+    {
+      "name": "GlucoSim",
+      "arxiv_id": "2601.21094",
+      "paper_id": "PPR-DOI-C61DCD0961377E74",
+      "url": "https://github.com/safe-autonomy-lab/GlucoSim",
+      "description": "Distribution-shift SafeRL clinical simulator testbed"
+    },
+    {
+      "name": "SafeBench",
+      "arxiv_id": "2206.09682",
+      "paper_id": "PPR-ARXIV-2206.09682",
+      "url": "https://github.com/trust-ai/SafeBench",
+      "description": "Autonomous-vehicle safety evaluation benchmark"
+    },
+    {
+      "name": "Safe-MARL Driving Benchmark",
+      "arxiv_id": "2405.18209",
+      "paper_id": "PPR-DOI-5ACA778952BD3E2C",
+      "url": "https://github.com/SafeRL-Lab/Safe-MARL-in-Autonomous-Driving",
+      "description": "SafeMARL autonomous driving benchmark & bilevel baselines"
+    },
+    {
+      "name": "BEHAVIOR-1K",
+      "arxiv_id": "2403.09227",
+      "paper_id": "PPR-ARXIV-2403.09227",
+      "url": "https://github.com/StanfordVL/BEHAVIOR-1K",
+      "description": "1,000 everyday-activity embodied AI simulation benchmark"
+    },
+    {
+      "name": "SafeAgentBench",
+      "arxiv_id": "2412.13178",
+      "paper_id": "PPR-ARXIV-2412.13178",
+      "url": "https://github.com/shengyin1224/SafeAgentBench",
+      "description": "Safe task-planning benchmark for embodied LLM agents"
+    },
+    {
+      "name": "LIBERO-PRO",
+      "arxiv_id": "2510.03827",
+      "paper_id": "PPR-ARXIV-2510.03827",
+      "url": "https://github.com/Zxy-MLlab/LIBERO-PRO",
+      "description": "Anti-memorization VLA evaluation benchmark"
+    },
+    {
+      "name": "LIBERO-RECOVER",
+      "arxiv_id": "2609.05178",
+      "paper_id": "PPR-DOI-CFEDB286429FF8CF",
+      "url": "https://github.com/liulin815/LIBERO-Recovery",
+      "description": "Failure-recovery benchmark for robotic manipulation"
+    },
+    {
+      "name": "Behavior-Skill",
+      "arxiv_id": "2608.30536",
+      "paper_id": "PPR-ARXIV-2608.30536",
+      "url": "https://github.com/nubot-nudt/Behavior-Skill",
+      "description": "Fine-grained long-horizon VLA policy benchmark"
+    },
+    {
+      "name": "FolDeX / Foldbench",
+      "arxiv_id": "",
+      "paper_id": "",
+      "url": "https://github.com/midea-ai/Foldbench",
+      "description": "Physical-world deformable manipulation benchmark"
+    },
+    {
+      "name": "ANNIE",
+      "arxiv_id": "2509.03383",
+      "paper_id": "PPR-ARXIV-2509.03383",
+      "url": "https://github.com/RLCLab/Annie",
+      "description": "Embodied robot safety benchmark"
+    },
+    {
+      "name": "BadRobot",
+      "arxiv_id": "2407.20242",
+      "paper_id": "PPR-ARXIV-2407.20242",
+      "url": "https://github.com/Rookie143/BadRobot",
+      "description": "Physical-world embodied LLM agent jailbreak benchmark"
+    },
+    {
+      "name": "OpenGVL",
+      "arxiv_id": "2509.17321",
+      "paper_id": "PPR-ARXIV-2509.17321",
+      "url": "https://github.com/budzianowski/opengvl",
+      "description": "Visual temporal progress evaluation benchmark"
+    },
+    {
+      "name": "Robot_World_Model Eval",
+      "arxiv_id": "2609.02811",
+      "paper_id": "PPR-ARXIV-2609.02811",
+      "url": "https://github.com/rdharini2001/Robot_World_Model",
+      "description": "Controlled world-model evaluation under closed-loop feedback"
+    },
+    {
+      "name": "FluxVLA Engine",
+      "arxiv_id": "2609.17210",
+      "paper_id": "PPR-DOI-70ACA272FE314E94",
+      "url": "https://github.com/FluxVLA/FluxVLA",
+      "description": "One-stop embodied VLA training & evaluation platform"
+    }
+  ]
+}
