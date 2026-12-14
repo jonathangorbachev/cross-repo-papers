@@ -559,3 +559,8 @@ Five consecutive dated collections covering Mon Nov 30 through Wed Dec 9, 2026 a
 76 new canonical metadata/abstract notes in `papers/sweep-20261211-saferl/` (76 `PPR-DOI-*`, 0 `PPR-ARXIV-*`) plus 0 pre-existing vault identities reused without duplication. Covers classical CMDP/shielding/Lyapunov/Safe-RLHF foundations and six 2026 SafeRL tracks (CMDP theory/last-iterate/parallelism, zero-violation/tail-risk, CBF/HJ/diffusion/world-models, SafeMARL, Constrained GRPO/Safe-RLHF, and Safe In-Context/Meta-RL).
 - Collection: [[papers/sweep-20261211-saferl/README|SafeRL Landscape Sweep (2026-12-11)]] (`generated/sweep-20261211-saferl-coverage.json`).
 - Sweep synthesis: [[SYN-SAFERL-LANDSCAPE-20261211]].
+
+### Latest SafeRL papers (Nov 23 – Dec 10, 2026) — 2026-12-13
+
+10 new canonical metadata/abstract notes in `papers/sweep-20261213-saferl-latest/` (10 `PPR-DOI-*`, 0 `PPR-ARXIV-*`; 0 duplicated), extending [[SYN-SAFERL-LANDSCAPE-20261211]] with the newest late-November and December 2026 SafeRL releases (`2612.17100` Predictive Dual Ascent, `2612.17024` DoS-VLA, `2612.12642` S2B-STAR, `2612.07728` Unified Risk-Constrained RL, `2611.30265` SGPC, plus five SafeMARL/CBF/shared-control papers).
+- Collection: [[papers/sweep-20261213-saferl-latest/README|Latest SafeRL Papers (Nov 23 – Dec 10, 2026)]] (`generated/sweep-20261213-saferl-latest-coverage.json`).

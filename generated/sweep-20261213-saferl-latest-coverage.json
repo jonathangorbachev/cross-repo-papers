@@ -1,0 +1,201 @@
+{
+  "receipt_type": "literature-sweep-extension",
+  "operation_id": "sweep-20261213-saferl-latest",
+  "date": "2026-12-13",
+  "corpus_snapshot": "corpus-92b04db81c08890e2d3e26df",
+  "records_disposition_counts": {
+    "new-canonical-note-doi-verified": 10,
+    "new-canonical-note-arxiv-only": 0
+  },
+  "records": [
+    {
+      "arxiv_id": "2612.17100",
+      "versioned": "2612.17100v1",
+      "published": "2026-12-10",
+      "paper_id": "PPR-DOI-BF9BE7DF0071A7BD",
+      "title": "Predictive Dual Ascent for Safe Reinforcement Learning",
+      "track": "Primal-Dual / CMDP Optimization",
+      "venue": "AAAI 2027 (Dec 2026)",
+      "summary_line": "Predictive dual ascent replacing reactive multiplier updates to damp primal-dual oscillations and prevent overshoot.",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261213-saferl-latest/PPR-DOI-BF9BE7DF0071A7BD.md",
+      "canonical_note_sha256": "9873f8bf9f4ae969efc6001c748a3b50cf0d2dee8888c148bef36df95321f595"
+    },
+    {
+      "arxiv_id": "2612.17024",
+      "versioned": "2612.17024v1",
+      "published": "2026-12-10",
+      "paper_id": "PPR-DOI-1EE835A97ECB9AE6",
+      "title": "DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models",
+      "track": "Safe Embodied / VLA RL",
+      "venue": "Dec 2026 preprint",
+      "summary_line": "DoS-VLA distilling SafeRL-optimized safety policies directly into Vision-Language-Action models.",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261213-saferl-latest/PPR-DOI-1EE835A97ECB9AE6.md",
+      "canonical_note_sha256": "5b4a7147472a0389b75c989bd7e4a6f5d6ac74de15955b5698161543723c4bcb"
+    },
+    {
+      "arxiv_id": "2612.12642",
+      "versioned": "2612.12642v1",
+      "published": "2026-12-08",
+      "paper_id": "PPR-DOI-EFBD4DF9CB0FAA13",
+      "title": "S2B-STAR: From Counterfactual Shadows to Boundary Feedback in Safe Reinforcement Learning",
+      "track": "Safe Exploration & Boundary Feedback",
+      "venue": "Dec 2026 preprint",
+      "summary_line": "S2B-STAR extracting safety-boundary feedback from unexecuted counterfactual risky actions.",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261213-saferl-latest/PPR-DOI-EFBD4DF9CB0FAA13.md",
+      "canonical_note_sha256": "0a1b723fc87b9650801116c2ba1ed21efaa9380d337bd2627ce943a283810d7b"
+    },
+    {
+      "arxiv_id": "2612.10422",
+      "versioned": "2612.10422v1",
+      "published": "2026-12-07",
+      "paper_id": "PPR-DOI-96F53FE916D2E0B2",
+      "title": "Distributed Natural Policy Gradient Primal-Dual Methods for Constrained Multi-Agent Reinforcement Learning",
+      "track": "Safe Multi-Agent RL (SafeMARL)",
+      "venue": "Dec 2026 preprint",
+      "summary_line": "Distributed natural policy gradient primal-dual methods for networked constrained MARL.",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261213-saferl-latest/PPR-DOI-96F53FE916D2E0B2.md",
+      "canonical_note_sha256": "0107a3a8c8d79f9916477b9cf5595acf65fa61443106cb3a7f0776eb59f9b7d8"
+    },
+    {
+      "arxiv_id": "2612.11025",
+      "versioned": "2612.11025v2",
+      "published": "2026-12-07",
+      "paper_id": "PPR-DOI-E406BFD4252C0880",
+      "title": "SPARE: Learning Safety-Aware Shared Control of Quadrotors",
+      "track": "Safe Control & Shared Autonomy",
+      "venue": "AAAI 2027 (Dec 2026)",
+      "summary_line": "SPARE safety-aware RL shared control managing local collision risk in unstructured environments.",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261213-saferl-latest/PPR-DOI-E406BFD4252C0880.md",
+      "canonical_note_sha256": "5976a5ca57a18a5bb173d805371b59f938159133ccb0fb89763de2b91f9cb928"
+    },
+    {
+      "arxiv_id": "2612.07728",
+      "versioned": "2612.07728v1",
+      "published": "2026-12-04",
+      "paper_id": "PPR-DOI-E689F894AEC9B9CB",
+      "title": "A Unified Approach to Risk-constrained Reinforcement Learning",
+      "track": "Risk-Constrained & Spectral Risk RL",
+      "venue": "Dec 2026 preprint",
+      "summary_line": "Unified framework conservatively reformulating any spectral risk-constrained finite-horizon MDP as a standard CMDP.",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261213-saferl-latest/PPR-DOI-E689F894AEC9B9CB.md",
+      "canonical_note_sha256": "536ee8608824a4bff9a89b5c41055a95deb51db2c3e6b2d2da3efa92446c2053"
+    },
+    {
+      "arxiv_id": "2612.07311",
+      "versioned": "2612.07311v1",
+      "published": "2026-12-04",
+      "paper_id": "PPR-DOI-43E031C83025D6B8",
+      "title": "Predictive Safety Filtering for Communication-Free Learning-Based Nonlinear Multi-Agent Systems",
+      "track": "Safety Filters & SafeMARL",
+      "venue": "Dec 2026 preprint",
+      "summary_line": "Communication-free predictive safety filtering for nonlinear multi-agent RL under limited sensing.",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261213-saferl-latest/PPR-DOI-43E031C83025D6B8.md",
+      "canonical_note_sha256": "3f1272d04f870487bb49da5a548ad19e8dbd364d314cca16ae596f998f3f3fd5"
+    },
+    {
+      "arxiv_id": "2612.05478",
+      "versioned": "2612.05478v1",
+      "published": "2026-12-03",
+      "paper_id": "PPR-DOI-91CAD0990E88CE17",
+      "title": "FSC-PPO: Multi-Agent Reinforcement Learning on ORCA Feasible Velocity Sets for Safe Navigation",
+      "track": "Safe Multi-Agent RL (SafeMARL)",
+      "venue": "Dec 2026 preprint",
+      "summary_line": "FSC-PPO constraining multi-agent PPO inside collision-free ORCA feasible velocity sets.",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261213-saferl-latest/PPR-DOI-91CAD0990E88CE17.md",
+      "canonical_note_sha256": "ab1b6230a6fbfe5762f16aa43742d04cc43a0acee52a8453618e78bec07c716f"
+    },
+    {
+      "arxiv_id": "2612.04327",
+      "versioned": "2612.04327v1",
+      "published": "2026-12-02",
+      "paper_id": "PPR-DOI-4A0FDBA6524F61EC",
+      "title": "Actor-Critic Neural Control Barrier Functions for Metric Temporal Logic Tasks",
+      "track": "Neural CBFs & Temporal Logic",
+      "venue": "Dec 2026 preprint",
+      "summary_line": "Actor-critic synthesis of neural Control Barrier Functions for Metric Temporal Logic specifications.",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261213-saferl-latest/PPR-DOI-4A0FDBA6524F61EC.md",
+      "canonical_note_sha256": "3a52469cda418b943f84eea48b4c61586e78c9cb21edf9fcdf1a2b2e04ca0c61"
+    },
+    {
+      "arxiv_id": "2611.30265",
+      "versioned": "2611.30265v1",
+      "published": "2026-11-23",
+      "paper_id": "PPR-DOI-0DCF7BFA22E6F052",
+      "title": "SGPC: Safety-Guiding Policy Constraint for Stable Off-Policy Safe Reinforcement Learning",
+      "track": "Off-Policy SafeRL Stability",
+      "venue": "Nov 2026 preprint",
+      "summary_line": "SGPC safety-guiding policy constraint stabilizing coupled reward-constraint optimization in off-policy SafeRL.",
+      "doi_identity_verified": true,
+      "datacite_flag": null,
+      "canonical_relative_path": "papers/sweep-20261213-saferl-latest/PPR-DOI-0DCF7BFA22E6F052.md",
+      "canonical_note_sha256": "8b3c4101b00b7a65b2f507d0e98e240357d613c5ea494d44f6da07c95595a697"
+    }
+  ],
+  "notes_manifest": {
+    "2612.17100": "9873f8bf9f4ae969efc6001c748a3b50cf0d2dee8888c148bef36df95321f595",
+    "2612.17024": "5b4a7147472a0389b75c989bd7e4a6f5d6ac74de15955b5698161543723c4bcb",
+    "2612.12642": "0a1b723fc87b9650801116c2ba1ed21efaa9380d337bd2627ce943a283810d7b",
+    "2612.10422": "0107a3a8c8d79f9916477b9cf5595acf65fa61443106cb3a7f0776eb59f9b7d8",
+    "2612.11025": "5976a5ca57a18a5bb173d805371b59f938159133ccb0fb89763de2b91f9cb928",
+    "2612.07728": "536ee8608824a4bff9a89b5c41055a95deb51db2c3e6b2d2da3efa92446c2053",
+    "2612.07311": "3f1272d04f870487bb49da5a548ad19e8dbd364d314cca16ae596f998f3f3fd5",
+    "2612.05478": "ab1b6230a6fbfe5762f16aa43742d04cc43a0acee52a8453618e78bec07c716f",
+    "2612.04327": "3a52469cda418b943f84eea48b4c61586e78c9cb21edf9fcdf1a2b2e04ca0c61",
+    "2611.30265": "8b3c4101b00b7a65b2f507d0e98e240357d613c5ea494d44f6da07c95595a697"
+  },
+  "curated_snapshot_id": "curated-4d3f51aec3806383c45b2a3b",
+  "curated_file_count": 3633,
+  "entry_point_diffs": {
+    "papers/README.md": {
+      "added_lines": 5,
+      "removed_lines": 0,
+      "insert_only": true
+    },
+    "maps/Literature Map.md": {
+      "added_lines": 1,
+      "removed_lines": 0,
+      "insert_only": true
+    }
+  },
+  "verification": {
+    "verify_vault": {
+      "file_links": 543,
+      "new_missing_count": 0,
+      "missing_set_equal_to_baseline": true
+    },
+    "tests": {
+      "total": 62,
+      "failures": 22,
+      "new_failures": [],
+      "failures_all_pre_existing": true
+    },
+    "wikilinks": {
+      "links_checked": 567,
+      "unresolved": 0,
+      "unresolved_list": []
+    },
+    "uniqueness": {
+      "new_notes": 10,
+      "total_vault_arxiv_papers": 3288,
+      "new_duplicates": 0
+    }
+  }
+}
