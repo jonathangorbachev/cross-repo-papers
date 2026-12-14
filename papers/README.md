@@ -575,3 +575,8 @@ Five consecutive dated collections covering Mon Nov 30 through Wed Dec 9, 2026 a
 52 new canonical notes in `papers/digest-20261214/` (51 `PPR-DOI-*`, 1 `PPR-ARXIV-*`) plus 2 pre-existing vault identities reused without duplication and 3 LessWrong/AF URL-only posts (no invented `PPR-*` IDs). Metadata/abstract level; pipeline full-text key results remain first-party triage.
 - Collection: [[papers/digest-20261214/README|December 14 collection]] ({'new-canonical-note': 52, 'reused-canonical-note-not-duplicated': 2}).
 - Import synthesis: [[SYN-ALL-TOPICS-ARXIV-DIGEST-20261214]].
+
+### SafeRL open problems P4 & P5 targeted sweep (competitive SafeMARL & non-stationary / dynamic-population safety, 2023–2026) — 2026-12-14
+
+56 new canonical metadata/abstract notes in `papers/sweep-20261214-saferl-p4-p5/` (56 `PPR-DOI-*`, 0 `PPR-ARXIV-*`; 0 pre-existing canonical notes reused, 0 duplicated), paired with [[SYN-SAFERL-P4-P5-COMPETITIVE-AND-NONSTATIONARY-20261214]] directly closing Section 6 Open Problems P4 (Constrained Markov Games, GNE/CCE, Constrained Mean-Field Games, Stackelberg & Adversarial SafeMARL) and P5 (Continual Online SafeRL / COSRL, non-stationary CMDPs, time-varying topologies & variable-agent-count SafeMARL) of [[PPR-DOI-C560051DB0DE15C8|2505.17342v2]].
+- Collection: [[papers/sweep-20261214-saferl-p4-p5/README|SafeRL Open Problems P4 & P5 Targeted Sweep (2023–2026)]] (`generated/sweep-20261214-saferl-p4-p5-coverage.json`).
