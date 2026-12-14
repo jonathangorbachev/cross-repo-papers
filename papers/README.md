@@ -564,3 +564,8 @@ Five consecutive dated collections covering Mon Nov 30 through Wed Dec 9, 2026 a
 
 10 new canonical metadata/abstract notes in `papers/sweep-20261213-saferl-latest/` (10 `PPR-DOI-*`, 0 `PPR-ARXIV-*`; 0 duplicated), extending [[SYN-SAFERL-LANDSCAPE-20261211]] with the newest late-November and December 2026 SafeRL releases (`2612.17100` Predictive Dual Ascent, `2612.17024` DoS-VLA, `2612.12642` S2B-STAR, `2612.07728` Unified Risk-Constrained RL, `2611.30265` SGPC, plus five SafeMARL/CBF/shared-control papers).
 - Collection: [[papers/sweep-20261213-saferl-latest/README|Latest SafeRL Papers (Nov 23 – Dec 10, 2026)]] (`generated/sweep-20261213-saferl-latest-coverage.json`).
+
+### RL tasks, environments, verifiers & agentic benchmarks sweep (2024–2026) — 2026-12-13
+
+142 new canonical metadata/abstract notes in `papers/sweep-20261213-rl-envs/` (142 `PPR-DOI-*`, 0 `PPR-ARXIV-*`; 4 pre-existing canonical notes reused, 0 duplicated), paired with [[SYN-RL-ENVIRONMENTS-AND-EVALS-20261213]] covering 7 thematic clusters (automated RL env/task synthesis, coding/SWE env scaling, self-play/UED, env standards & world models, verifiers/rubrics, reward hacking/sandbox security, and benchmark methodology) plus a URL-only directory of ~50 industry/frontier-lab engineering blogs.
+- Collection: [[papers/sweep-20261213-rl-envs/README|RL Tasks, Environments, Verifiers & Benchmarks Sweep (2024–2026)]] (`generated/sweep-20261213-rl-envs-coverage.json`).
