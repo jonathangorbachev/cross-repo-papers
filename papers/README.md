@@ -569,3 +569,9 @@ Five consecutive dated collections covering Mon Nov 30 through Wed Dec 9, 2026 a
 
 142 new canonical metadata/abstract notes in `papers/sweep-20261213-rl-envs/` (142 `PPR-DOI-*`, 0 `PPR-ARXIV-*`; 4 pre-existing canonical notes reused, 0 duplicated), paired with [[SYN-RL-ENVIRONMENTS-AND-EVALS-20261213]] covering 7 thematic clusters (automated RL env/task synthesis, coding/SWE env scaling, self-play/UED, env standards & world models, verifiers/rubrics, reward hacking/sandbox security, and benchmark methodology) plus a URL-only directory of ~50 industry/frontier-lab engineering blogs.
 - Collection: [[papers/sweep-20261213-rl-envs/README|RL Tasks, Environments, Verifiers & Benchmarks Sweep (2024–2026)]] (`generated/sweep-20261213-rl-envs-coverage.json`).
+
+### December 14, 2026 topic-scoped arXiv & LessWrong digest collection — 2026-12-14
+
+52 new canonical notes in `papers/digest-20261214/` (51 `PPR-DOI-*`, 1 `PPR-ARXIV-*`) plus 2 pre-existing vault identities reused without duplication and 3 LessWrong/AF URL-only posts (no invented `PPR-*` IDs). Metadata/abstract level; pipeline full-text key results remain first-party triage.
+- Collection: [[papers/digest-20261214/README|December 14 collection]] ({'new-canonical-note': 52, 'reused-canonical-note-not-duplicated': 2}).
+- Import synthesis: [[SYN-ALL-TOPICS-ARXIV-DIGEST-20261214]].
