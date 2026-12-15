@@ -1,0 +1,49 @@
+{
+ "artifact": "digest.md",
+ "files": {
+  "digest.md": {
+   "sha256": "a012deef81321fac4c1c43bdfb5a4b1dddcac44ce36c39724967b8ea6136ee42",
+   "bytes": 281953
+  },
+  "annotations.jsonl": {
+   "sha256": "410515cdb1dfc9573da9a208eaff7e0c2b2146874174d74764ae8984356a0ec8",
+   "bytes": 459314
+  },
+  "appendix-shortlist.md": {
+   "sha256": "64f0f45eb4db865d3c70a5b927d73dbae68b4eec04f2fb0c4f065997e6852a46",
+   "bytes": 102209
+  },
+  "digest-receipt.md": {
+   "sha256": "de1178772825f96b5161001ec954fd4f6a15e45d5b59b22eed7e7d5887dd0bc1",
+   "bytes": 1922
+  },
+  "coverage.md": {
+   "sha256": "c10c72baeda5ee021810d6e71b59604714481f873d949bc09291696bd30c1a2d",
+   "bytes": 2256
+  },
+  "lesswrong-annotations.jsonl": {
+   "sha256": "909a004a728e70b419b04e834bf06c8ee60658f0aed8b4ac7e46f108a943fed3",
+   "bytes": 25851
+  }
+ },
+ "copied_from": {
+  "digest.md": "/Users/jonathangorbachev/dev/lit-search-20261215/stageB/DIGEST.md",
+  "annotations.jsonl": "/Users/jonathangorbachev/dev/lit-search-20261215/stageB/ANNOTATIONS.jsonl",
+  "appendix-shortlist.md": "/Users/jonathangorbachev/dev/lit-search-20261215/stageB/APPENDIX-SHORTLIST.md",
+  "digest-receipt.md": "/Users/jonathangorbachev/dev/lit-search-20261215/stageB/DIGEST-RECEIPT.md",
+  "coverage.md": "/Users/jonathangorbachev/dev/lit-search-20261215/stageB/COVERAGE.md",
+  "lesswrong-annotations.jsonl": "/Users/jonathangorbachev/dev/lit-search-20261215/lesswrong/lw_dec15_annotations.jsonl"
+ },
+ "digest_of_record": "stageB/DIGEST.md",
+ "producer": "Antigravity literature-window-digests pipeline (first-party search artifact; 7 topic-scoped domains + LessWrong/Alignment Forum; screening and annotation agent-drafted, parent-verified inside the run); not external literature",
+ "run_directory": "/Users/jonathangorbachev/dev/lit-search-20261215/",
+ "listing": "December 15, 2026 topic-scoped arXiv digest (+ 11 LessWrong/Alignment Forum posts for Dec 14–15, 2026)",
+ "screened_records": 2977,
+ "shortlist": 488,
+ "annotated": 154,
+ "full_text_reads": 52,
+ "lesswrong_posts": 11,
+ "receipt_of_record": "stageB/DIGEST-RECEIPT.md",
+ "frozen_at_utc": "2026-12-15T19:53:47.834013+00:00",
+ "frozen_by": "parent agent (Dec 15 vault ingestion)"
+}

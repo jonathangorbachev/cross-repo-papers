@@ -585,3 +585,9 @@ Five consecutive dated collections covering Mon Nov 30 through Wed Dec 9, 2026 a
 
 18 new canonical metadata/abstract notes in `papers/sweep-20261214-rl-envs-update/` (18 `PPR-DOI-*`, 0 `PPR-ARXIV-*`; 0 duplicated) extending [[SYN-RL-ENVIRONMENTS-AND-EVALS-20261213]] with Dec 14 releases (`Nacra`, `MetaEnv`, `Agent-R1`, `RSI-Compass`, `OpenPhysics-Bench`, `HistoGym`, `ColorGUI`, `ReFigBench`, `BotzoneBench`, `CoWISE`, `CrashTransfer`, `DashWorld`, `FlockWorld`, `Echo-RoboWorld`, `ProPO`, `Encrypted Escape Channel`, etc.), cross-linking 12 RLVR/eval/reward-hacking papers already in `papers/digest-20261214/`, and publishing a live HTTP-200-verified GitHub directory (176 unique repos) in [[SYN-RL-ENVIRONMENTS-AND-EVALS-UPDATE-20261214]] (`generated/rl-envs-github-repos-20261214.json`).
 - Collection: [[papers/sweep-20261214-rl-envs-update/README|RL Environments, Evals & Tasks Dec 14 Update]] (`generated/sweep-20261214-rl-envs-update-coverage.json`).
+
+### December 15, 2026 topic-scoped arXiv & LessWrong digest collection — 2026-12-15
+
+132 new canonical notes in `papers/digest-20261215/` (132 `PPR-DOI-*`, 0 `PPR-ARXIV-*`) plus 22 pre-existing vault identities reused without duplication and 11 LessWrong/AF URL-only posts (no invented `PPR-*` IDs). Metadata/abstract level; pipeline full-text key results remain first-party triage.
+- Collection: [[papers/digest-20261215/README|December 15 collection]] ({'new-canonical-note': 132, 'reused-canonical-note-not-duplicated': 22}).
+- Import synthesis: [[SYN-ALL-TOPICS-ARXIV-DIGEST-20261215]].
