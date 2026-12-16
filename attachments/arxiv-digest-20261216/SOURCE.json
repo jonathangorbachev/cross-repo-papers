@@ -1,0 +1,39 @@
+{
+  "artifact": "digest.md",
+  "files": {
+    "digest.md": {
+      "sha256": "3078c171a9499373e9840ce9b984767fdd16d8af70ed9fb98971dd394e8550b5",
+      "bytes": 148361
+    },
+    "annotations.jsonl": {
+      "sha256": "ff643e5387cbe7b4d6bf4afee4c613152ce4d90f2c12f0fbb33d579f3a7b604e",
+      "bytes": 127412
+    },
+    "appendix-shortlist.md": {
+      "sha256": "df26d02a4b38228b61905f4529e95c7690931c2cdd90bd00c3127d70c74ec0a0",
+      "bytes": 74213
+    },
+    "coverage.md": {
+      "sha256": "463f2832a8522e67d9950a75aa40c8d70c677cfe517b5f975ea2df64efda655e",
+      "bytes": 2215
+    },
+    "lesswrong-annotations.jsonl": {
+      "sha256": "a62db5ac54d9157cc7db2a2f808c678d9c35e7a503503a3dd5ef78c15ade9c46",
+      "bytes": 36823
+    },
+    "digest-receipt.md": {
+      "sha256": "87db3e129b8940b3750b46001db5a50afd15b6ea85e1871c6c5d3e7dca089eca",
+      "bytes": 1930
+    }
+  },
+  "digest_of_record": "attachments/arxiv-digest-20261216/digest.md",
+  "producer": "Antigravity literature-window-digests pipeline (first-party search artifact; organized into SafeRL, Tasks/Envs/Benchmarks/Verifiers, and Remaining T1-T7 + LessWrong/Alignment Forum)",
+  "listing": "Wednesday, December 16, 2026 topic-scoped arXiv digest (23 categories) + 18 LessWrong/Alignment Forum posts (Dec 15-16, 2026)",
+  "screened_records": 1570,
+  "shortlist": 351,
+  "annotated": 152,
+  "withdrawn_preserved": 3,
+  "full_text_reads": 18,
+  "lesswrong_posts": 18,
+  "frozen_at_utc": "2026-12-16T18:57:48.407407+00:00"
+}
