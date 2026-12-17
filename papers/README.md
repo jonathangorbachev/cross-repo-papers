@@ -591,3 +591,9 @@ Five consecutive dated collections covering Mon Nov 30 through Wed Dec 9, 2026 a
 132 new canonical notes in `papers/digest-20261215/` (132 `PPR-DOI-*`, 0 `PPR-ARXIV-*`) plus 22 pre-existing vault identities reused without duplication and 11 LessWrong/AF URL-only posts (no invented `PPR-*` IDs). Metadata/abstract level; pipeline full-text key results remain first-party triage.
 - Collection: [[papers/digest-20261215/README|December 15 collection]] ({'new-canonical-note': 132, 'reused-canonical-note-not-duplicated': 22}).
 - Import synthesis: [[SYN-ALL-TOPICS-ARXIV-DIGEST-20261215]].
+
+### December 17, 2026 topic-scoped arXiv & LessWrong digest collection — 2026-12-17
+
+62 new canonical notes in `papers/digest-20261217/` (62 `PPR-DOI-*`, 0 `PPR-ARXIV-*`) plus 5 pre-existing vault identities reused without duplication and 18 LessWrong/AF URL-only posts (no invented `PPR-*` IDs). Metadata/abstract level; pipeline full-text key results remain first-party triage.
+- Collection: [[papers/digest-20261217/README|December 17 collection]] ({'new-canonical-note': 62, 'reused-canonical-note-not-duplicated': 5}).
+- Import synthesis: [[SYN-ALL-TOPICS-ARXIV-DIGEST-20261217]].
