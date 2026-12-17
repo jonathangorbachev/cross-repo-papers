@@ -597,3 +597,9 @@ Five consecutive dated collections covering Mon Nov 30 through Wed Dec 9, 2026 a
 62 new canonical notes in `papers/digest-20261217/` (62 `PPR-DOI-*`, 0 `PPR-ARXIV-*`) plus 5 pre-existing vault identities reused without duplication and 18 LessWrong/AF URL-only posts (no invented `PPR-*` IDs). Metadata/abstract level; pipeline full-text key results remain first-party triage.
 - Collection: [[papers/digest-20261217/README|December 17 collection]] ({'new-canonical-note': 62, 'reused-canonical-note-not-duplicated': 5}).
 - Import synthesis: [[SYN-ALL-TOPICS-ARXIV-DIGEST-20261217]].
+
+### December 17, 2026 SafeRL & Tasks/Envs/Benchmarks/Verifiers three-track extension — 2026-12-17
+
+69 new canonical notes in `papers/sweep-20261217-saferl-rlenvs/` (69 `PPR-DOI-*`, 0 `PPR-ARXIV-*`: 13 active full-text + 1 withdrawn SafeRL `2611.02888v2`; 55 active Tasks/Envs/Benchmarks/Verifiers with 14 flagship full-text reads; `pdf_saved: false`) plus 1 pre-existing vault note reused without duplication (`2612.19411` → `PPR-DOI-FE6BEF9BDE723464`), extending `papers/digest-20261217/` into a unified 137-paper, 71-full-text three-track digest (`attachments/arxiv-digest-20261217-three-track/digest-three-track.md`).
+- Collection: [[papers/sweep-20261217-saferl-rlenvs/README|December 17 SafeRL & Tasks/Envs/Benchmarks/Verifiers collection]] (`generated/sweep-20261217-saferl-rlenvs-coverage.json`).
+- Three-track synthesis: [[SYN-DIGEST-20261217-THREE-TRACK]].

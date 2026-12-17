@@ -1,0 +1,10 @@
+# Coverage & Reading Depth — December 17, 2026 Three-Track Extension
+
+- **Base digest (`f367bf1`, untouched):** `attachments/arxiv-digest-20261217/digest.md` (`67` annotated arXiv [`44` FT, `23` ABS], `181` appendix shortlist, `18` full-text LessWrong/AF posts; SHA-256 `5a51b1e1f3aedb70abf5a46d61faca63ee51d57f65ce19abde667888ead1ba10`).
+- **Live Dec 17 arXiv capture:** All **23** canonical topic-scoped categories (`2,095` entry blocks → `1,488` unique records: `716` new, `256` cross-list, `516` replacement; 0 fetch errors).
+- **Blind screening coverage:** 100.0% (`1,488 / 1,488` arXiv records + `18 / 18` LessWrong posts) screened across 7 parallel research subagents (`f367bf1` 67+18 track classifier, `f367bf1` 181-record appendix screener, and 5 × 248-record outside screeners), cross-checked against deterministic SafeRL keyword sweep (0 genuine SafeRL misses).
+- **Newly promoted canonical papers:** **70** verified identities (`70/70` official arXiv API + DataCite DOI verified; `0` `PPR-ARXIV-*` fallback): **69 new notes** in `papers/sweep-20261217-saferl-rlenvs/` (`13` active SafeRL + `1` withdrawn SafeRL `2611.02888v2` + `55` active Track 2) + **1 reused vault note** (`2612.19411` → `papers/digest-20261215/PPR-DOI-FE6BEF9BDE723464.md`, zero duplication).
+- **Unified closed-world arXiv denominator:** **137** annotated identities (`14` Track 1 SafeRL + `71` Track 2 Tasks/Envs/Benchmarks/Verifiers + `52` Track 3 Remaining `T1`–`T7`).
+- **Full-text lean capture (`pdf_saved: false`):** **71** total full-text reads (`44` preserved from `f367bf1` + `13/13` active SafeRL + `14` flagship Track 2 extracted in memory via `pdftotext - -`; **0** `.pdf` files saved to disk).
+- **Live withdrawal gate:** `1` withdrawn record caught and preserved as ineligible (`2611.02888v2` *A Universal Policy Wrapper With Guarantees*, withdrawn 2026-12-16).
+- **Live HTTP-200 verified GitHub repos:** `16` among the 70 newly promoted papers + `1` additional on `f367bf1` Track-2 (`17` total verified links in this pass).

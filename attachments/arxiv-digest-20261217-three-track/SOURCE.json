@@ -1,0 +1,36 @@
+{
+  "artifact": "digest-three-track.md",
+  "extends_base_commit": "f367bf1",
+  "extends_base_digest": "attachments/arxiv-digest-20261217/digest.md",
+  "extends_base_digest_sha256": "5a51b1e1f3aedb70abf5a46d61faca63ee51d57f65ce19abde667888ead1ba10",
+  "files": {
+    "digest-three-track.md": {
+      "sha256": "91a3911a3512d10ee7613e76794d270b68f4f04fa3da2c0b371087ecab69bb29",
+      "bytes": 288749
+    },
+    "coverage.md": {
+      "sha256": "5c37718a22e225cfd840f21757f8d8d14afe34ba74e7eac25df61153ad2b8ba2",
+      "bytes": 2032
+    }
+  },
+  "listing": "December 17, 2026 unified three-track arXiv & LessWrong digest (SafeRL \u00b7 Tasks/Envs/Benchmarks/Verifiers \u00b7 Remaining T1-T7)",
+  "screened_records": 1488,
+  "annotated_arxiv_total": 137,
+  "annotated_saferl": 14,
+  "annotated_saferl_active": 13,
+  "annotated_saferl_withdrawn": 1,
+  "annotated_track2_total": 71,
+  "annotated_track2_f367": 15,
+  "annotated_track2_new": 56,
+  "annotated_track3_remaining": 52,
+  "new_canonical_notes": 69,
+  "reused_vault_notes_extension": 1,
+  "reused_vault_notes_total_dec17": 6,
+  "full_text_reads_total": 71,
+  "full_text_reads_f367": 44,
+  "full_text_reads_new": 27,
+  "pdf_saved": false,
+  "lesswrong_posts": 18,
+  "appendix_s2_new": 52,
+  "frozen_at_utc": "2026-12-17T18:48:29.828521+00:00"
+}
