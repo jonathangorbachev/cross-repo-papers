@@ -150,3 +150,24 @@ Canonical notes extending `f367bf1`'s December 17, 2026 digest (`papers/digest-2
 - `C4` (P2) [Counterfactual Debugging the World Model Transfer Gap](https://www.lesswrong.com/posts/MBBLmJqWdewrepowm/counterfactual-debugging-the-world-model-transfer-gap-1) — Mingxuan Li (LW)
 - `C6` (P1) [Building a taxonomy around the “RL fried” personality in models](https://www.lesswrong.com/posts/pk3EFL7Bc2ggatzzR/building-a-taxonomy-around-the-rl-fried-personality-in) — Neil Shah (LW)
 - `C6` (P2) [Attack Selection In AI Control Evals: Research Notes & Insights](https://www.lesswrong.com/posts/2ARtvJMjg73RFne6L/attack-selection-in-ai-control-evals-research-notes-and) — Tobias Moser (LW)
+
+## Track 2 Company, Frontier Lab & Independent Eval Blogs (Dec 14–17, 2026; 18 Full-Text URL-Only; Zero Invented `PPR-*` IDs)
+
+- `C3` (P1, `2026-12-17`) [SmolSwarm: learning to collaborate through self-distillation](https://huggingface.co/blog/smolswarm) — Hugging Face
+- `C6` (P1, `2026-12-15`) [Active concealment of information](https://alignment.anthropic.com/reports/active-concealment-of-information/) — Anthropic Alignment Science
+- `C6` (P1, `2026-12-15`) [Measuring AI Abilities to Conceal and Detect Off Task Actions](https://metr.org/blog/2026-12-15-monitorability/) — METR
+- `C6` (P1, `2026-12-16`) [How agent harnesses reduce political censorship in open-weight models](https://modal.com/blog/what-happens-to-political-censorship-inside-an-agent-harness) — Modal
+- `C7` (P1, `2026-12-14`) [Faulty benchmarking could understate frontier AI progress](https://epoch.ai/data-insights/naive-eci-frontier) — Epoch AI
+- `C7` (P1, `2026-12-16`) [Testing the limits of inference scaling for research mathematics](https://epoch.ai/publications/inference-scaling-research-mathematics) — Epoch AI
+- `C7` (P1, `2026-12-17`) [Lies, Damned Lies, and AI Benchmarks](https://hamel.dev/blog/posts/benchmarks/) — Hamel Husain & Antaripa Saha
+- `C4` (P2, `2026-12-14`) [Windows Sandboxes: a window into the software that powers the world](https://modal.com/blog/windows-sandboxes-available-beta) — Modal
+- `C4` (P2, `2026-12-14`) [Meet Skydive](https://openai.com/index/meet-skydive/) — OpenAI
+- `C5` (P2, `2026-12-15`) [Gemini Decision 2: A frontier decision model](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/) — Google DeepMind
+- `C6` (P2, `2026-12-15`) [Policy principles for embedding independent evaluators in frontier AI companies](https://www.anthropic.com/news/policy-principles-embedded-evaluators) — Anthropic
+- `C6` (P2, `2026-12-16`) [Advancing frontier cyber defense with Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/) — Google DeepMind
+- `C7` (P2, `2026-12-15`) [What can a self-evolving agent learn from Langfuse traces?](https://langfuse.com/blog/2026-12-15-self-evolving-agent-langfuse-traces) — Langfuse (Jules Belveze, H Company)
+- `C7` (P2, `2026-12-15`) [Inside Agents’ Last Exam: Evaluating AI Agents on Real Work](https://snorkel.ai/blog/inside-agents-last-exam/) — Snorkel AI
+- `C7` (P2, `2026-12-16`) [Gemini 4 Live is faster than Gemini 3.8 Live, but less careful](https://veris.ai/blog/vamos-index-gemini-4-live) — Veris AI
+- `C7` (P2, `2026-12-17`) [GPT-6.3 Astra beats average human players in Slay the Spire 2's Dread Mode, but trails the top human](https://epoch.ai/data-insights/slay-the-spire-2-dread-mode) — Epoch AI
+- `C7` (P2, `2026-12-17`) [Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness](https://huggingface.co/blog/mapping-evaluation-ecosystem) — Hugging Face
+- `C7` (P3, `2026-12-15`) [Evaluating voice agents](https://www.braintrust.dev/blog/evaluating-voice-agents) — Braintrust

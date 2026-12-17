@@ -1,14 +1,14 @@
 ---
 type: curated-snapshot-receipt
-curated_snapshot_id: curated-dc9f51f0a79a602cedbb4551
+curated_snapshot_id: curated-e8a8292b7ff1aa4676a41caf
 corpus_snapshot_id: corpus-92b04db81c08890e2d3e26df
 status: content-addressed-uncommitted
 generated: true
 ---
 
-# Curated Snapshot Receipt — December 17, 2026 three-track arXiv & LessWrong digest extension
+# Curated Snapshot Receipt — December 17, 2026 three-track arXiv, LessWrong & company blogs digest extension
 
-Curated snapshot: `curated-dc9f51f0a79a602cedbb4551`
+Curated snapshot: `curated-e8a8292b7ff1aa4676a41caf`
 
 Corpus snapshot: [[Corpus Snapshot Receipt|`corpus-92b04db81c08890e2d3e26df`]]
 

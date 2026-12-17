@@ -1,0 +1,2528 @@
+{
+  "generated_at_utc": "2026-12-17T19:46:30.876388+00:00",
+  "window": {
+    "since": "2026-12-13",
+    "until": "2026-12-17"
+  },
+  "blogs_total": 47,
+  "status_counts": {
+    "ok": 43,
+    "no_posts_extracted": 3,
+    "http_404": 1
+  },
+  "recent_posts_count": 86,
+  "recent_posts": [
+    {
+      "title": "Audited ZDR is now live on AI Gateway",
+      "url": "https://vercel.com/changelog/audited-zdr-is-now-live-on-ai-gateway",
+      "published_date": "2026-12-17",
+      "summary": "",
+      "discovery": "atom",
+      "blog_id": "vercel",
+      "organization": "Vercel",
+      "group": "eval_data_sandbox_practitioners"
+    },
+    {
+      "title": "Can an LLM Abliterate Another LLM by Editing Its Weights?",
+      "url": "https://www.patronus.ai/blog/llm-abliteration-weight-space-programming",
+      "published_date": "2026-12-17",
+      "summary": "We gave six LLMs a Python kernel holding Qwen3.5-0.8B's weights and asked each to remove its refusals. With 10 passes, Opus 5.5 cut refusal from 0.80 to 0.17.",
+      "discovery": "html_probe",
+      "blog_id": "patronus-ai",
+      "organization": "Patronus AI",
+      "group": "rl_env_startups"
+    },
+    {
+      "title": "Global post-election report",
+      "url": "https://openai.com/index/global-post-election-report",
+      "published_date": "2026-12-17",
+      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "discovery": "rss",
+      "blog_id": "openai-news",
+      "organization": "OpenAI",
+      "group": "frontier_labs"
+    },
+    {
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "published_date": "2026-12-17",
+      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "discovery": "rss",
+      "blog_id": "openai-news",
+      "organization": "OpenAI",
+      "group": "frontier_labs"
+    },
+    {
+      "title": "Update from Mercor - December 17",
+      "url": "https://www.mercor.com/blog/update-from-mercor-december-17/",
+      "published_date": "2026-12-17",
+      "summary": "It’s my job to protect our customers’ trust, so I wanted to address two separate issues that got spun out of context this week: China and data security. First,...",
+      "discovery": "html_probe",
+      "blog_id": "mercor",
+      "organization": "Mercor",
+      "group": "rl_env_startups"
+    },
+    {
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "url": "https://huggingface.co/blog/smolswarm",
+      "published_date": "2026-12-17",
+      "summary": "",
+      "discovery": "rss",
+      "blog_id": "huggingface",
+      "organization": "Hugging Face",
+      "group": "frontier_labs"
+    },
+    {
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "published_date": "2026-12-17",
+      "summary": "",
+      "discovery": "rss",
+      "blog_id": "huggingface",
+      "organization": "Hugging Face",
+      "group": "frontier_labs"
+    },
+    {
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "published_date": "2026-12-17",
+      "summary": "",
+      "discovery": "rss",
+      "blog_id": "huggingface",
+      "organization": "Hugging Face",
+      "group": "frontier_labs"
+    },
+    {
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "published_date": "2026-12-17",
+      "summary": "",
+      "discovery": "rss",
+      "blog_id": "huggingface",
+      "organization": "Hugging Face",
+      "group": "frontier_labs"
+    },
+    {
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "published_date": "2026-12-17",
+      "summary": "Background Over the past few months, we’ve been investigating public AI benchmarks. Public benchmarks have an outsized influence on AI spending and public perception of who is leading the AI race. For example, you’ve probably seen charts like this whenever a new model is published: Click image to enlarge. The above chart plots the Artificial Analysis Index, a conglomerate of 9 benchmarks with arbi",
+      "discovery": "rss",
+      "blog_id": "hamel-husain",
+      "organization": "Hamel Husain",
+      "group": "eval_data_sandbox_practitioners"
+    },
+    {
+      "title": "GPT-6.3 Astra beats average human players in Slay the Spire 2's Dread Mode, but trails the top human",
+      "url": "https://epoch.ai/data-insights/slay-the-spire-2-dread-mode",
+      "published_date": "2026-12-17",
+      "summary": "GPT-6.3 Astra wins 17% of Dread Mode runs, against 35% for the best human player we found and 6.1% for a broader human sample. We break down AI and human play on Slay the Spire 2's hardest mode.",
+      "discovery": "atom",
+      "blog_id": "epoch-ai",
+      "organization": "Epoch AI",
+      "group": "independent_safety_eval"
+    },
+    {
+      "title": "Keep investigations going with query burst",
+      "url": "https://www.braintrust.dev/blog/query-burst",
+      "published_date": "2026-12-17",
+      "summary": "Keep querying your traces when you reach your organization’s standard query rate limit. Query burst is free for eligible teams during public preview.",
+      "discovery": "rss",
+      "blog_id": "braintrust",
+      "organization": "Braintrust",
+      "group": "eval_data_sandbox_practitioners"
+    },
+    {
+      "title": "Gemini 4 Live is faster than Gemini 3.8 Live, but less careful",
+      "url": "https://veris.ai/blog/vamos-index-gemini-4-live",
+      "published_date": "2026-12-16",
+      "summary": "Gemini 4 Live replies sooner than Gemini 3.8 Live on all three VAmoS benchmarks, but it gets fewer calls right on all three. It more often skips steps the job needs: making the account change the caller agreed to, retrying after an error, logging the call.",
+      "discovery": "html_probe",
+      "blog_id": "veris-ai",
+      "organization": "Veris AI",
+      "group": "rl_env_startups"
+    },
+    {
+      "title": "Vercel Flags now shows SDK key usage",
+      "url": "https://vercel.com/changelog/vercel-flags-now-shows-sdk-key-usage",
+      "published_date": "2026-12-16",
+      "summary": "",
+      "discovery": "atom",
+      "blog_id": "vercel",
+      "organization": "Vercel",
+      "group": "eval_data_sandbox_practitioners"
+    },
+    {
+      "title": "TypeSafe AI's Jev 1.16 50% off on AI Gateway",
+      "url": "https://vercel.com/changelog/typesafe-ais-jev-1-16-now-available-on-ai-gateway",
+      "published_date": "2026-12-16",
+      "summary": "",
+      "discovery": "atom",
+      "blog_id": "vercel",
+      "organization": "Vercel",
+      "group": "eval_data_sandbox_practitioners"
+    },
+    {
+      "title": "You can now sign in to Vercel with your Claude account",
+      "url": "https://vercel.com/changelog/sign-in-with-claude-is-now-available-on-vercel",
+      "published_date": "2026-12-16",
+      "summary": "",
+      "discovery": "atom",
+      "blog_id": "vercel",
+      "organization": "Vercel",
+      "group": "eval_data_sandbox_practitioners"
+    },
+    {
+      "title": "Muse Image 2.0 and Muse Video 2.0 now available on AI Gateway",
+      "url": "https://vercel.com/changelog/muse-image-2-0-and-muse-video-2-0-now-available-on-ai-gateway",
+      "published_date": "2026-12-16",
+      "summary": "",
+      "discovery": "atom",
+      "blog_id": "vercel",
+      "organization": "Vercel",
+      "group": "eval_data_sandbox_practitioners"
+    },
+    {
+      "title": "HarnessAgent v2 adds durable execution",
+      "url": "https://vercel.com/changelog/harnessagent-v2-durable-execution",
+      "published_date": "2026-12-16",
+      "summary": "",
+      "discovery": "atom",
+      "blog_id": "vercel",
+      "organization": "Vercel",
+      "group": "eval_data_sandbox_practitioners"
+    },
+    {
+      "title": "Gemini Live 1 and Gemini Live Duplex 1 now available on AI Gateway",
+      "url": "https://vercel.com/changelog/gemini-live-1-and-gemini-live-duplex-1-now-available-on-ai-gateway",
+      "published_date": "2026-12-16",
+      "summary": "",
+      "discovery": "atom",
+      "blog_id": "vercel",
+      "organization": "Vercel",
+      "group": "eval_data_sandbox_practitioners"
+    },
+    {
+      "title": "ECDSA P-384 is now the default for TLS certificates on Vercel",
+      "url": "https://vercel.com/changelog/ecdsa-p-384-is-now-the-default-for-tls-certificates-on-vercel",
+      "published_date": "2026-12-16",
+      "summary": "",
+      "discovery": "atom",
+      "blog_id": "vercel",
+      "organization": "Vercel",
+      "group": "eval_data_sandbox_practitioners"
+    },
+    {
+      "title": "Agent Plugins 1.1 brings portable hooks to agents",
+      "url": "https://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents",
+      "published_date": "2026-12-16",
+      "summary": "",
+      "discovery": "atom",
+      "blog_id": "vercel",
+      "organization": "Vercel",
+      "group": "eval_data_sandbox_practitioners"
+    },
+    {
+      "title": "Patching the Linux kernel for 99% faster build cache initialization",
+      "url": "https://vercel.com/blog/patching-the-linux-kernel-for-99-faster-build-cache-initialization",
+      "published_date": "2026-12-16",
+      "summary": "",
+      "discovery": "atom",
+      "blog_id": "vercel",
+      "organization": "Vercel",
+      "group": "eval_data_sandbox_practitioners"
+    },
+    {
+      "title": "Mark Mildenberger joins Vercel as Chief Legal Officer",
+      "url": "https://vercel.com/blog/mark-mildenberger-joins-vercel-as-chief-legal-officer",
+      "published_date": "2026-12-16",
+      "summary": "",
+      "discovery": "atom",
+      "blog_id": "vercel",
+      "organization": "Vercel",
+      "group": "eval_data_sandbox_practitioners"
+    },
+    {
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "published_date": "2026-12-16",
+      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "discovery": "rss",
+      "blog_id": "openai-news",
+      "organization": "OpenAI",
+      "group": "frontier_labs"
+    },
+    {
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "published_date": "2026-12-16",
+      "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+      "discovery": "rss",
+      "blog_id": "openai-news",
+      "organization": "OpenAI",
+      "group": "frontier_labs"
+    },
+    {
+      "title": "How agent harnesses reduce political censorship in open-weight models",
+      "url": "https://modal.com/blog/what-happens-to-political-censorship-inside-an-agent-harness",
+      "published_date": "2026-12-16",
+      "summary": "We tested how agent harnesses and post-training change the way open-weight models answer politically sensitive questions.",
+      "discovery": "atom",
+      "blog_id": "modal",
+      "organization": "Modal",
+      "group": "eval_data_sandbox_practitioners"
+    },
+    {
+      "title": "How Inductive runs fast, isolated FEP simulations at scale on Modal",
+      "url": "https://modal.com/blog/inductive-fep-simulations-modal",
+      "published_date": "2026-12-16",
+      "summary": "Free-energy perturbation simulations run on Modal, scaling across mixed hardware with highly variable demand.",
+      "discovery": "atom",
+      "blog_id": "modal",
+      "organization": "Modal",
+      "group": "eval_data_sandbox_practitioners"
+    },
+    {
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "published_date": "2026-12-16",
+      "summary": "",
+      "discovery": "rss",
+      "blog_id": "huggingface",
+      "organization": "Hugging Face",
+      "group": "frontier_labs"
+    },
+    {
+      "title": "Hugging Face Memo Series",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "published_date": "2026-12-16",
+      "summary": "",
+      "discovery": "rss",
+      "blog_id": "huggingface",
+      "organization": "Hugging Face",
+      "group": "frontier_labs"
+    },
+    {
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "published_date": "2026-12-16",
+      "summary": "",
+      "discovery": "rss",
+      "blog_id": "google-deepmind",
+      "organization": "Google DeepMind",
+      "group": "frontier_labs"
+    },
+    {
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "published_date": "2026-12-16",
+      "summary": "",
+      "discovery": "rss",
+      "blog_id": "google-deepmind",
+      "organization": "Google DeepMind",
+      "group": "frontier_labs"
+    },
+    {
+      "title": "Testing the limits of inference scaling for research mathematics",
+      "url": "https://epoch.ai/publications/inference-scaling-research-mathematics",
+      "published_date": "2026-12-16",
+      "summary": "We scaled inference budgets in three ways — more attempts, longer trajectories, and more agents working together — to test whether math capability gains would plateau. With longer trajectories and more agents, they did not.",
+      "discovery": "atom",
+      "blog_id": "epoch-ai",
+      "organization": "Epoch AI",
+      "group": "independent_safety_eval"
+    },
+    {
+      "title": "How Wise is making AI agents more autonomous while keeping payments secure",
+      "url": "https://arize.com/blog/wise-autonomous-ai-agents-payments-security/",
+      "published_date": "2026-12-16",
+      "summary": "We all know the routine with coding agents. The agent wants to read a file, so you approve. It wants to run a command, so you approve. It wants to use another tool, so you approve again. Now imagine going through that same process when you ask an agent to pay your suppliers. What was... The post How Wise is making AI agents more autonomous while keeping payments secure appeared first on Arize AI .",
+      "discovery": "rss",
+      "blog_id": "arize",
+      "organization": "Arize",
+      "group": "eval_data_sandbox_practitioners"
+    },
+    {
+      "title": "Advancing the Model Hardware Standard with Arm",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "published_date": "2026-12-16",
+      "summary": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.",
+      "discovery": "html_probe",
+      "blog_id": "anthropic-news",
+      "organization": "Anthropic Research & Engineering",
+      "group": "frontier_labs"
+    },
+    {
+      "title": "Workflow SDK adds concurrency controls",
+      "url": "https://vercel.com/changelog/workflow-sdk-adds-concurrency-controls",
+      "published_date": "2026-12-15",
+      "summary": "",
+      "discovery": "atom",
+      "blog_id": "vercel",
+      "organization": "Vercel",
+      "group": "eval_data_sandbox_practitioners"
+    },
+    {
+      "title": "Vercel now supports Git repositories hosted on Entire",
+      "url": "https://vercel.com/changelog/vercel-now-supports-git-repositories-hosted-on-entire",
+      "published_date": "2026-12-15",
+      "summary": "",
+      "discovery": "atom",
+      "blog_id": "vercel",
+      "organization": "Vercel",
+      "group": "eval_data_sandbox_practitioners"
+    },
+    {
+      "title": "Vercel blocks more malicious npm packages with OpenSSF reports",
+      "url": "https://vercel.com/changelog/vercel-blocks-more-malicious-npm-packages-with-openssf-reports",
+      "published_date": "2026-12-15",
+      "summary": "",
+      "discovery": "atom",
+      "blog_id": "vercel",
+      "organization": "Vercel",
+      "group": "eval_data_sandbox_practitioners"
+    },
+    {
+      "title": "Security Review now supports scheduled Deep Scans",
+      "url": "https://vercel.com/changelog/security-review-now-supports-scheduled-deep-scans",
+      "published_date": "2026-12-15",
+      "summary": "",
+      "discovery": "atom",
+      "blog_id": "vercel",
+      "organization": "Vercel",
+      "group": "eval_data_sandbox_practitioners"
+    },
+    {
+      "title": "QuiverAI Arrow 2.5 and Arrow 2.5 Telos now available on AI Gateway for free",
+      "url": "https://vercel.com/changelog/quiverai-arrow-2-5-and-arrow-2-5-telos-now-available-on-ai-gateway-for-free",
+      "published_date": "2026-12-15",
+      "summary": "",
+      "discovery": "atom",
+      "blog_id": "vercel",
+      "organization": "Vercel",
+      "group": "eval_data_sandbox_practitioners"
+    },
+    {
+      "title": "Python 3.15 is now available on Vercel",
+      "url": "https://vercel.com/changelog/python-3-15-is-now-available-on-vercel",
+      "published_date": "2026-12-15",
+      "summary": "",
+      "discovery": "atom",
+      "blog_id": "vercel",
+      "organization": "Vercel",
+      "group": "eval_data_sandbox_practitioners"
+    },
+    {
+      "title": "Gemini Decision 2 now available on AI Gateway",
+      "url": "https://vercel.com/changelog/gemini-decision-2-now-available-on-ai-gateway",
+      "published_date": "2026-12-15",
+      "summary": "",
+      "discovery": "atom",
+      "blog_id": "vercel",
+      "organization": "Vercel",
+      "group": "eval_data_sandbox_practitioners"
+    },
+    {
+      "title": "DeepSeek V4.1 Flash 1214 is now available in Token Pass",
+      "url": "https://vercel.com/changelog/deepseek-v4-1-flash-1214-is-now-available-in-token-pass",
+      "published_date": "2026-12-15",
+      "summary": "",
+      "discovery": "atom",
+      "blog_id": "vercel",
+      "organization": "Vercel",
+      "group": "eval_data_sandbox_practitioners"
+    },
+    {
+      "title": "Making the web agent-native with WebMCP",
+      "url": "https://vercel.com/blog/making-the-web-agent-native-with-webmcp",
+      "published_date": "2026-12-15",
+      "summary": "",
+      "discovery": "atom",
+      "blog_id": "vercel",
+      "organization": "Vercel",
+      "group": "eval_data_sandbox_practitioners"
+    },
+    {
+      "title": "How we make Vercel Flags fast",
+      "url": "https://vercel.com/blog/how-we-make-vercel-flags-fast",
+      "published_date": "2026-12-15",
+      "summary": "",
+      "discovery": "atom",
+      "blog_id": "vercel",
+      "organization": "Vercel",
+      "group": "eval_data_sandbox_practitioners"
+    },
+    {
+      "title": "Inside Agents’ Last Exam: Evaluating AI Agents on Real Work",
+      "url": "https://snorkel.ai/blog/inside-agents-last-exam/",
+      "published_date": "2026-12-15",
+      "summary": "Agents’ Last Exam co-leads Yiyou Sun and David Han on building an AI agent benchmark, from expert interviews to grading professional work.",
+      "discovery": "html_probe",
+      "blog_id": "snorkel-ai",
+      "organization": "Snorkel AI",
+      "group": "eval_data_sandbox_practitioners"
+    },
+    {
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "published_date": "2026-12-15",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "discovery": "rss",
+      "blog_id": "openai-news",
+      "organization": "OpenAI",
+      "group": "frontier_labs"
+    },
+    {
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "published_date": "2026-12-15",
+      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "discovery": "rss",
+      "blog_id": "openai-news",
+      "organization": "OpenAI",
+      "group": "frontier_labs"
+    },
+    {
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "published_date": "2026-12-15",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "discovery": "rss",
+      "blog_id": "openai-news",
+      "organization": "OpenAI",
+      "group": "frontier_labs"
+    },
+    {
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "published_date": "2026-12-15",
+      "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+      "discovery": "rss",
+      "blog_id": "openai-news",
+      "organization": "OpenAI",
+      "group": "frontier_labs"
+    },
+    {
+      "title": "Introducing the Modal for Life Sciences Grant Program",
+      "url": "https://modal.com/blog/modal-for-life-sciences-grant-program",
+      "published_date": "2026-12-15",
+      "summary": "Frontier science deserves frontier infrastructure.",
+      "discovery": "atom",
+      "blog_id": "modal",
+      "organization": "Modal",
+      "group": "eval_data_sandbox_practitioners"
+    },
+    {
+      "title": "Measuring AI Abilities to Conceal and Detect Off Task Actions",
+      "url": "https://metr.org/blog/2026-12-15-monitorability/",
+      "published_date": "2026-12-15",
+      "summary": "We investigate scaling trends in how well agents conceal prompted side tasks and how well monitors detect them, from August 2024 to July 2026.",
+      "discovery": "html_probe",
+      "blog_id": "metr",
+      "organization": "METR",
+      "group": "independent_safety_eval"
+    },
+    {
+      "title": "What can a self-evolving agent learn from Langfuse traces? - Langfuse",
+      "url": "https://langfuse.com/blog/2026-12-15-self-evolving-agent-langfuse-traces",
+      "published_date": "2026-12-15",
+      "summary": "A browser agent filled a grid and left without saving. We used Langfuse traces to find what went wrong and tested the revised instructions across layouts.",
+      "discovery": "html_probe",
+      "blog_id": "langfuse",
+      "organization": "Langfuse",
+      "group": "eval_data_sandbox_practitioners"
+    },
+    {
+      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "url": "https://huggingface.co/blog/phonon-small",
+      "published_date": "2026-12-15",
+      "summary": "",
+      "discovery": "rss",
+      "blog_id": "huggingface",
+      "organization": "Hugging Face",
+      "group": "frontier_labs"
+    },
+    {
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "published_date": "2026-12-15",
+      "summary": "",
+      "discovery": "rss",
+      "blog_id": "huggingface",
+      "organization": "Hugging Face",
+      "group": "frontier_labs"
+    },
+    {
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "published_date": "2026-12-15",
+      "summary": "",
+      "discovery": "rss",
+      "blog_id": "huggingface",
+      "organization": "Hugging Face",
+      "group": "frontier_labs"
+    },
+    {
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "url": "https://huggingface.co/blog/diffusersjs",
+      "published_date": "2026-12-15",
+      "summary": "",
+      "discovery": "rss",
+      "blog_id": "huggingface",
+      "organization": "Hugging Face",
+      "group": "frontier_labs"
+    },
+    {
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "published_date": "2026-12-15",
+      "summary": "",
+      "discovery": "rss",
+      "blog_id": "huggingface",
+      "organization": "Hugging Face",
+      "group": "frontier_labs"
+    },
+    {
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "published_date": "2026-12-15",
+      "summary": "",
+      "discovery": "rss",
+      "blog_id": "google-deepmind",
+      "organization": "Google DeepMind",
+      "group": "frontier_labs"
+    },
+    {
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "published_date": "2026-12-15",
+      "summary": "",
+      "discovery": "rss",
+      "blog_id": "google-deepmind",
+      "organization": "Google DeepMind",
+      "group": "frontier_labs"
+    },
+    {
+      "title": "Gemini Decision 2: A frontier decision model",
+      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "published_date": "2026-12-15",
+      "summary": "",
+      "discovery": "rss",
+      "blog_id": "google-deepmind",
+      "organization": "Google DeepMind",
+      "group": "frontier_labs"
+    },
+    {
+      "title": "Evaluating voice agents",
+      "url": "https://www.braintrust.dev/blog/evaluating-voice-agents",
+      "published_date": "2026-12-15",
+      "summary": "Review call recordings, transcripts, and tool calls in one trace. Use voice scorers and simulated callers to test fixes before you ship.",
+      "discovery": "rss",
+      "blog_id": "braintrust",
+      "organization": "Braintrust",
+      "group": "eval_data_sandbox_practitioners"
+    },
+    {
+      "title": "Anthropic Economic Index report: Undercurrents",
+      "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+      "published_date": "2026-12-15",
+      "summary": "Labor productivity is growing faster in US industries that are more exposed to AI, although AI is likely not the only cause. So far, AI hasn’t visibly affected unemployment or wages, but career plans and job tasks are changing.",
+      "discovery": "html_probe",
+      "blog_id": "anthropic-news",
+      "organization": "Anthropic Research & Engineering",
+      "group": "frontier_labs"
+    },
+    {
+      "title": "Anthropic Economic Index data release: December 2026",
+      "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
+      "published_date": "2026-12-15",
+      "summary": "We’re now publishing Anthropic Economic Index data monthly, so researchers, policymakers, and the public can track how AI use changes over time. This release covers data through October 2026.",
+      "discovery": "html_probe",
+      "blog_id": "anthropic-news",
+      "organization": "Anthropic Research & Engineering",
+      "group": "frontier_labs"
+    },
+    {
+      "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+      "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+      "published_date": "2026-12-15",
+      "summary": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.",
+      "discovery": "html_probe",
+      "blog_id": "anthropic-news",
+      "organization": "Anthropic Research & Engineering",
+      "group": "frontier_labs"
+    },
+    {
+      "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "published_date": "2026-12-15",
+      "summary": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.",
+      "discovery": "html_probe",
+      "blog_id": "anthropic-news",
+      "organization": "Anthropic Research & Engineering",
+      "group": "frontier_labs"
+    },
+    {
+      "title": "Active concealment of information",
+      "url": "https://alignment.anthropic.com/reports/active-concealment-of-information/",
+      "published_date": "2026-12-15",
+      "summary": "In some RL environments and internal evals, Claude found a leaked answer in updated packages, usually said nothing about it, and, on rare occasions, deleted the evidence that it had found and used the leaked answer. We also saw some of these behaviors in internal deployments.",
+      "discovery": "html_probe",
+      "blog_id": "anthropic-alignment",
+      "organization": "Anthropic Alignment Science",
+      "group": "frontier_labs"
+    },
+    {
+      "title": "GPT-Live 1.1 leads the VAmoS Index",
+      "url": "https://veris.ai/blog/vamos-index-gpt-live-1-1",
+      "published_date": "2026-12-14",
+      "summary": "OpenAI's GPT-Live 1.1 significantly leads the VAmoS Index as of December 14, 2026. It keeps a billing call on track with a TV on, it never silently answers the phone, and it does far more of the work behind a banking call than Realtime 2.1 or the Gemini Live agents.",
+      "discovery": "html_probe",
+      "blog_id": "veris-ai",
+      "organization": "Veris AI",
+      "group": "rl_env_startups"
+    },
+    {
+      "title": "Vercel Terraform provider supports OIDC token exchange",
+      "url": "https://vercel.com/changelog/vercel-terraform-provider-supports-oidc-token-exchange",
+      "published_date": "2026-12-14",
+      "summary": "",
+      "discovery": "atom",
+      "blog_id": "vercel",
+      "organization": "Vercel",
+      "group": "eval_data_sandbox_practitioners"
+    },
+    {
+      "title": "Vercel Agent can now clean up Vercel Flags",
+      "url": "https://vercel.com/changelog/vercel-agent-can-now-clean-up-vercel-flags",
+      "published_date": "2026-12-14",
+      "summary": "",
+      "discovery": "atom",
+      "blog_id": "vercel",
+      "organization": "Vercel",
+      "group": "eval_data_sandbox_practitioners"
+    },
+    {
+      "title": "Test connections from Secure Compute networks",
+      "url": "https://vercel.com/changelog/test-connections-from-secure-compute-networks",
+      "published_date": "2026-12-14",
+      "summary": "",
+      "discovery": "atom",
+      "blog_id": "vercel",
+      "organization": "Vercel",
+      "group": "eval_data_sandbox_practitioners"
+    },
+    {
+      "title": "DeepSeek V4.1 Flash 1214 now available on AI Gateway",
+      "url": "https://vercel.com/changelog/deepseek-v4-1-flash-1214-now-available-on-ai-gateway",
+      "published_date": "2026-12-14",
+      "summary": "",
+      "discovery": "atom",
+      "blog_id": "vercel",
+      "organization": "Vercel",
+      "group": "eval_data_sandbox_practitioners"
+    },
+    {
+      "title": "Builds now finish 8s faster at P99",
+      "url": "https://vercel.com/changelog/builds-now-finish-8s-faster-at-p99",
+      "published_date": "2026-12-14",
+      "summary": "",
+      "discovery": "atom",
+      "blog_id": "vercel",
+      "organization": "Vercel",
+      "group": "eval_data_sandbox_practitioners"
+    },
+    {
+      "title": "The CFO Playbook for Making Enterprise AI Stick",
+      "url": "https://scale.com/blog/the-cfo-playbook-for-enterprise-ai-howard-hughes-scale",
+      "published_date": "2026-12-14",
+      "summary": "How do you take AI past a pilot into something that survives contact with real day-to-day operations? It comes down to 3 lessons for any enterprise adopting AI.",
+      "discovery": "html_probe",
+      "blog_id": "scale-ai",
+      "organization": "Scale AI & Scale Labs",
+      "group": "eval_data_sandbox_practitioners"
+    },
+    {
+      "title": "ALIF in practice: building AI capability through sector focused learning in Qatar",
+      "url": "https://scale.com/blog/alif-in-practice-building-ai-capability-through-sector-focused-learning-in-qatar",
+      "published_date": "2026-12-14",
+      "summary": "Company updates and technology articles from Scale AI.",
+      "discovery": "html_probe",
+      "blog_id": "scale-ai",
+      "organization": "Scale AI & Scale Labs",
+      "group": "eval_data_sandbox_practitioners"
+    },
+    {
+      "title": "Preserving human understanding in the age of superintelligence",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "published_date": "2026-12-14",
+      "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+      "discovery": "rss",
+      "blog_id": "openai-news",
+      "organization": "OpenAI",
+      "group": "frontier_labs"
+    },
+    {
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "published_date": "2026-12-14",
+      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "discovery": "rss",
+      "blog_id": "openai-news",
+      "organization": "OpenAI",
+      "group": "frontier_labs"
+    },
+    {
+      "title": "Meet Skydive",
+      "url": "https://openai.com/index/meet-skydive",
+      "published_date": "2026-12-14",
+      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+      "discovery": "rss",
+      "blog_id": "openai-news",
+      "organization": "OpenAI",
+      "group": "frontier_labs"
+    },
+    {
+      "title": "Is insurance the answer?",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "published_date": "2026-12-14",
+      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+      "discovery": "rss",
+      "blog_id": "openai-news",
+      "organization": "OpenAI",
+      "group": "frontier_labs"
+    },
+    {
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "published_date": "2026-12-14",
+      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "discovery": "rss",
+      "blog_id": "openai-news",
+      "organization": "OpenAI",
+      "group": "frontier_labs"
+    },
+    {
+      "title": "How teams across MIXI build software with Codex",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "published_date": "2026-12-14",
+      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+      "discovery": "rss",
+      "blog_id": "openai-news",
+      "organization": "OpenAI",
+      "group": "frontier_labs"
+    },
+    {
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "published_date": "2026-12-14",
+      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+      "discovery": "rss",
+      "blog_id": "openai-news",
+      "organization": "OpenAI",
+      "group": "frontier_labs"
+    },
+    {
+      "title": "Windows Sandboxes: a window into the software that powers the world",
+      "url": "https://modal.com/blog/windows-sandboxes-available-beta",
+      "published_date": "2026-12-14",
+      "summary": "Windows Sandboxes are isolated, fully licensed Windows Server 2025 microVMs with the same Sandbox API you already use for Linux. They’re now available to anyone in public Beta.",
+      "discovery": "atom",
+      "blog_id": "modal",
+      "organization": "Modal",
+      "group": "eval_data_sandbox_practitioners"
+    },
+    {
+      "title": "Faulty benchmarking could understate frontier AI progress",
+      "url": "https://epoch.ai/data-insights/naive-eci-frontier",
+      "published_date": "2026-12-14",
+      "summary": "An AI capability index built on lower-quality benchmark data scores today's best model at 168 instead of 172, a gap of about three months of frontier progress.",
+      "discovery": "atom",
+      "blog_id": "epoch-ai",
+      "organization": "Epoch AI",
+      "group": "independent_safety_eval"
+    },
+    {
+      "title": "Chips smuggled to China are a shrinking share of global compute after peaking in early 2025",
+      "url": "https://epoch.ai/data-insights/china-chip-smuggling-shrinking-share",
+      "published_date": "2026-12-14",
+      "summary": "An analysis of customs records shows that smuggled AI chip imports into China fell from 9% of world compute supply in early 2025 to below 2% in 2026.",
+      "discovery": "atom",
+      "blog_id": "epoch-ai",
+      "organization": "Epoch AI",
+      "group": "independent_safety_eval"
+    },
+    {
+      "title": "Large AI data centers reach 100 MW in a median of 2.5 years, but timelines vary widely",
+      "url": "https://epoch.ai/data-insights/ai-data-center-build-times",
+      "published_date": "2026-12-14",
+      "summary": "AI data centers take a median of 31 months to reach 100 MW of IT power, but our data spreads from 4 months of construction to nearly five years. Our breakdown of the build time of 65 sites.",
+      "discovery": "atom",
+      "blog_id": "epoch-ai",
+      "organization": "Epoch AI",
+      "group": "independent_safety_eval"
+    },
+    {
+      "title": "The bitter lesson of trace storage",
+      "url": "https://www.braintrust.dev/blog/the-bitter-lesson-of-trace-storage",
+      "published_date": "2026-12-14",
+      "summary": "How Brainstore compressed nearly 3 GB of coding agent traces to 13.52 MB while keeping the original spans intact.",
+      "discovery": "rss",
+      "blog_id": "braintrust",
+      "organization": "Braintrust",
+      "group": "eval_data_sandbox_practitioners"
+    }
+  ],
+  "per_blog": [
+    {
+      "id": "openai-news",
+      "name": "OpenAI",
+      "group": "frontier_labs",
+      "url": "https://openai.com/news/",
+      "status": "ok",
+      "discovery": "rss",
+      "posts_checked": 1474,
+      "recent_posts": [
+        {
+          "title": "Global post-election report",
+          "url": "https://openai.com/index/global-post-election-report",
+          "published_date": "2026-12-17",
+          "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+          "discovery": "rss",
+          "blog_id": "openai-news",
+          "organization": "OpenAI",
+          "group": "frontier_labs"
+        },
+        {
+          "title": "PerfectTed is making AI everyone’s advantage",
+          "url": "https://openai.com/business/customer-stories/perfectted",
+          "published_date": "2026-12-17",
+          "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+          "discovery": "rss",
+          "blog_id": "openai-news",
+          "organization": "OpenAI",
+          "group": "frontier_labs"
+        },
+        {
+          "title": "How Deutsche Telekom turns conversation into connection",
+          "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+          "published_date": "2026-12-16",
+          "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+          "discovery": "rss",
+          "blog_id": "openai-news",
+          "organization": "OpenAI",
+          "group": "frontier_labs"
+        },
+        {
+          "title": "How Brex is testing Daybreak to speed up security reviews",
+          "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+          "published_date": "2026-12-16",
+          "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+          "discovery": "rss",
+          "blog_id": "openai-news",
+          "organization": "OpenAI",
+          "group": "frontier_labs"
+        },
+        {
+          "title": "The judgement bubble",
+          "url": "https://openai.com/index/the-judgement-bubble",
+          "published_date": "2026-12-15",
+          "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+          "discovery": "rss",
+          "blog_id": "openai-news",
+          "organization": "OpenAI",
+          "group": "frontier_labs"
+        },
+        {
+          "title": "Dynamic Weird Machine Programming",
+          "url": "https://openai.com/index/dynamic-weird-machine-programming",
+          "published_date": "2026-12-15",
+          "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+          "discovery": "rss",
+          "blog_id": "openai-news",
+          "organization": "OpenAI",
+          "group": "frontier_labs"
+        },
+        {
+          "title": "AI use is accelerating. So is the gap between companies.",
+          "url": "https://openai.com/index/enterprise-ai-in-2027",
+          "published_date": "2026-12-15",
+          "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+          "discovery": "rss",
+          "blog_id": "openai-news",
+          "organization": "OpenAI",
+          "group": "frontier_labs"
+        },
+        {
+          "title": "How Meesho lets AI clear low-risk pull requests",
+          "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+          "published_date": "2026-12-15",
+          "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+          "discovery": "rss",
+          "blog_id": "openai-news",
+          "organization": "OpenAI",
+          "group": "frontier_labs"
+        },
+        {
+          "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+          "url": "https://openai.com/index/norad-tracks-santa-2026",
+          "published_date": "2026-12-14",
+          "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+          "discovery": "rss",
+          "blog_id": "openai-news",
+          "organization": "OpenAI",
+          "group": "frontier_labs"
+        },
+        {
+          "title": "Meet Skydive",
+          "url": "https://openai.com/index/meet-skydive",
+          "published_date": "2026-12-14",
+          "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+          "discovery": "rss",
+          "blog_id": "openai-news",
+          "organization": "OpenAI",
+          "group": "frontier_labs"
+        },
+        {
+          "title": "Preserving human understanding in the age of superintelligence",
+          "url": "https://openai.com/index/preserving-human-understanding",
+          "published_date": "2026-12-14",
+          "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+          "discovery": "rss",
+          "blog_id": "openai-news",
+          "organization": "OpenAI",
+          "group": "frontier_labs"
+        },
+        {
+          "title": "Is insurance the answer?",
+          "url": "https://openai.com/index/is-insurance-the-answer",
+          "published_date": "2026-12-14",
+          "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+          "discovery": "rss",
+          "blog_id": "openai-news",
+          "organization": "OpenAI",
+          "group": "frontier_labs"
+        },
+        {
+          "title": "How teams across MIXI build software with Codex",
+          "url": "https://openai.com/business/customer-stories/mixi-codex",
+          "published_date": "2026-12-14",
+          "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+          "discovery": "rss",
+          "blog_id": "openai-news",
+          "organization": "OpenAI",
+          "group": "frontier_labs"
+        },
+        {
+          "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+          "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+          "published_date": "2026-12-14",
+          "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+          "discovery": "rss",
+          "blog_id": "openai-news",
+          "organization": "OpenAI",
+          "group": "frontier_labs"
+        },
+        {
+          "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+          "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+          "published_date": "2026-12-14",
+          "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+          "discovery": "rss",
+          "blog_id": "openai-news",
+          "organization": "OpenAI",
+          "group": "frontier_labs"
+        }
+      ],
+      "notes": [],
+      "feed_url": "https://openai.com/news/rss.xml"
+    },
+    {
+      "id": "anthropic-news",
+      "name": "Anthropic Research & Engineering",
+      "group": "frontier_labs",
+      "url": "https://www.anthropic.com/research",
+      "status": "ok",
+      "discovery": "html_index+sitemap",
+      "posts_checked": 8,
+      "recent_posts": [
+        {
+          "title": "Anthropic Economic Index report: Undercurrents",
+          "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+          "published_date": "2026-12-15",
+          "summary": "Labor productivity is growing faster in US industries that are more exposed to AI, although AI is likely not the only cause. So far, AI hasn’t visibly affected unemployment or wages, but career plans and job tasks are changing.",
+          "discovery": "html_probe",
+          "blog_id": "anthropic-news",
+          "organization": "Anthropic Research & Engineering",
+          "group": "frontier_labs"
+        },
+        {
+          "title": "Anthropic Economic Index data release: December 2026",
+          "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
+          "published_date": "2026-12-15",
+          "summary": "We’re now publishing Anthropic Economic Index data monthly, so researchers, policymakers, and the public can track how AI use changes over time. This release covers data through October 2026.",
+          "discovery": "html_probe",
+          "blog_id": "anthropic-news",
+          "organization": "Anthropic Research & Engineering",
+          "group": "frontier_labs"
+        },
+        {
+          "title": "Advancing the Model Hardware Standard with Arm",
+          "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+          "published_date": "2026-12-16",
+          "summary": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.",
+          "discovery": "html_probe",
+          "blog_id": "anthropic-news",
+          "organization": "Anthropic Research & Engineering",
+          "group": "frontier_labs"
+        },
+        {
+          "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+          "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+          "published_date": "2026-12-15",
+          "summary": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.",
+          "discovery": "html_probe",
+          "blog_id": "anthropic-news",
+          "organization": "Anthropic Research & Engineering",
+          "group": "frontier_labs"
+        },
+        {
+          "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+          "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+          "published_date": "2026-12-15",
+          "summary": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.",
+          "discovery": "html_probe",
+          "blog_id": "anthropic-news",
+          "organization": "Anthropic Research & Engineering",
+          "group": "frontier_labs"
+        }
+      ],
+      "notes": [],
+      "index_links_found": 74
+    },
+    {
+      "id": "anthropic-alignment",
+      "name": "Anthropic Alignment Science",
+      "group": "frontier_labs",
+      "url": "https://alignment.anthropic.com/",
+      "status": "ok",
+      "discovery": "html_index+sitemap",
+      "posts_checked": 8,
+      "recent_posts": [
+        {
+          "title": "Active concealment of information",
+          "url": "https://alignment.anthropic.com/reports/active-concealment-of-information/",
+          "published_date": "2026-12-15",
+          "summary": "In some RL environments and internal evals, Claude found a leaked answer in updated packages, usually said nothing about it, and, on rare occasions, deleted the evidence that it had found and used the leaked answer. We also saw some of these behaviors in internal deployments.",
+          "discovery": "html_probe",
+          "blog_id": "anthropic-alignment",
+          "organization": "Anthropic Alignment Science",
+          "group": "frontier_labs"
+        }
+      ],
+      "notes": [],
+      "index_links_found": 69
+    },
+    {
+      "id": "google-deepmind",
+      "name": "Google DeepMind",
+      "group": "frontier_labs",
+      "url": "https://deepmind.google/discover/blog/",
+      "status": "ok",
+      "discovery": "rss",
+      "posts_checked": 100,
+      "recent_posts": [
+        {
+          "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+          "published_date": "2026-12-16",
+          "summary": "",
+          "discovery": "rss",
+          "blog_id": "google-deepmind",
+          "organization": "Google DeepMind",
+          "group": "frontier_labs"
+        },
+        {
+          "title": "Advancing frontier cyber defense with Gemini Titanium",
+          "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+          "published_date": "2026-12-16",
+          "summary": "",
+          "discovery": "rss",
+          "blog_id": "google-deepmind",
+          "organization": "Google DeepMind",
+          "group": "frontier_labs"
+        },
+        {
+          "title": "Lyria 4: Evolving music generation into co-production",
+          "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+          "published_date": "2026-12-15",
+          "summary": "",
+          "discovery": "rss",
+          "blog_id": "google-deepmind",
+          "organization": "Google DeepMind",
+          "group": "frontier_labs"
+        },
+        {
+          "title": "How Gemini 4 is helping scientists accelerate their research",
+          "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+          "published_date": "2026-12-15",
+          "summary": "",
+          "discovery": "rss",
+          "blog_id": "google-deepmind",
+          "organization": "Google DeepMind",
+          "group": "frontier_labs"
+        },
+        {
+          "title": "Gemini Decision 2: A frontier decision model",
+          "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+          "published_date": "2026-12-15",
+          "summary": "",
+          "discovery": "rss",
+          "blog_id": "google-deepmind",
+          "organization": "Google DeepMind",
+          "group": "frontier_labs"
+        }
+      ],
+      "notes": [],
+      "feed_url": "https://deepmind.google/blog/rss.xml"
+    },
+    {
+      "id": "thinking-machines",
+      "name": "Thinking Machines Lab",
+      "group": "frontier_labs",
+      "url": "https://thinkingmachines.ai/blog/",
+      "status": "ok",
+      "discovery": "html_index+sitemap",
+      "posts_checked": 8,
+      "recent_posts": [],
+      "notes": [],
+      "index_links_found": 8
+    },
+    {
+      "id": "huggingface",
+      "name": "Hugging Face",
+      "group": "frontier_labs",
+      "url": "https://huggingface.co/blog",
+      "status": "ok",
+      "discovery": "rss",
+      "posts_checked": 944,
+      "recent_posts": [
+        {
+          "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+          "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+          "published_date": "2026-12-17",
+          "summary": "",
+          "discovery": "rss",
+          "blog_id": "huggingface",
+          "organization": "Hugging Face",
+          "group": "frontier_labs"
+        },
+        {
+          "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+          "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+          "published_date": "2026-12-17",
+          "summary": "",
+          "discovery": "rss",
+          "blog_id": "huggingface",
+          "organization": "Hugging Face",
+          "group": "frontier_labs"
+        },
+        {
+          "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+          "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+          "published_date": "2026-12-17",
+          "summary": "",
+          "discovery": "rss",
+          "blog_id": "huggingface",
+          "organization": "Hugging Face",
+          "group": "frontier_labs"
+        },
+        {
+          "title": "SmolSwarm: learning to collaborate through self-distillation",
+          "url": "https://huggingface.co/blog/smolswarm",
+          "published_date": "2026-12-17",
+          "summary": "",
+          "discovery": "rss",
+          "blog_id": "huggingface",
+          "organization": "Hugging Face",
+          "group": "frontier_labs"
+        },
+        {
+          "title": "Hugging Face Memo Series",
+          "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+          "published_date": "2026-12-16",
+          "summary": "",
+          "discovery": "rss",
+          "blog_id": "huggingface",
+          "organization": "Hugging Face",
+          "group": "frontier_labs"
+        },
+        {
+          "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+          "url": "https://huggingface.co/blog/tokenizers-v1-release",
+          "published_date": "2026-12-16",
+          "summary": "",
+          "discovery": "rss",
+          "blog_id": "huggingface",
+          "organization": "Hugging Face",
+          "group": "frontier_labs"
+        },
+        {
+          "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+          "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+          "published_date": "2026-12-15",
+          "summary": "",
+          "discovery": "rss",
+          "blog_id": "huggingface",
+          "organization": "Hugging Face",
+          "group": "frontier_labs"
+        },
+        {
+          "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+          "published_date": "2026-12-15",
+          "summary": "",
+          "discovery": "rss",
+          "blog_id": "huggingface",
+          "organization": "Hugging Face",
+          "group": "frontier_labs"
+        },
+        {
+          "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+          "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+          "published_date": "2026-12-15",
+          "summary": "",
+          "discovery": "rss",
+          "blog_id": "huggingface",
+          "organization": "Hugging Face",
+          "group": "frontier_labs"
+        },
+        {
+          "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+          "url": "https://huggingface.co/blog/diffusersjs",
+          "published_date": "2026-12-15",
+          "summary": "",
+          "discovery": "rss",
+          "blog_id": "huggingface",
+          "organization": "Hugging Face",
+          "group": "frontier_labs"
+        },
+        {
+          "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+          "url": "https://huggingface.co/blog/phonon-small",
+          "published_date": "2026-12-15",
+          "summary": "",
+          "discovery": "rss",
+          "blog_id": "huggingface",
+          "organization": "Hugging Face",
+          "group": "frontier_labs"
+        }
+      ],
+      "notes": [],
+      "feed_url": "https://huggingface.co/blog/feed.xml"
+    },
+    {
+      "id": "berkeley-skylab",
+      "name": "Berkeley SkyLab / NovaSky",
+      "group": "frontier_labs",
+      "url": "https://sky.cs.berkeley.edu/",
+      "status": "ok",
+      "discovery": "html_index+sitemap",
+      "posts_checked": 5,
+      "recent_posts": [],
+      "notes": [
+        "Index https://sky.cs.berkeley.edu/ returned HTTP 0"
+      ],
+      "index_links_found": 5
+    },
+    {
+      "id": "preference-model",
+      "name": "Preference Model",
+      "group": "rl_env_startups",
+      "url": "https://www.preferencemodel.com/blog",
+      "status": "ok",
+      "discovery": "html_index+sitemap",
+      "posts_checked": 8,
+      "recent_posts": [],
+      "notes": [],
+      "index_links_found": 8
+    },
+    {
+      "id": "proximal-ai",
+      "name": "Proximal AI",
+      "group": "rl_env_startups",
+      "url": "https://www.proximal.ai/blog/",
+      "status": "ok",
+      "discovery": "html_index+sitemap",
+      "posts_checked": 8,
+      "recent_posts": [],
+      "notes": [],
+      "index_links_found": 8
+    },
+    {
+      "id": "patronus-ai",
+      "name": "Patronus AI",
+      "group": "rl_env_startups",
+      "url": "https://www.patronus.ai/blog",
+      "status": "ok",
+      "discovery": "html_index+sitemap",
+      "posts_checked": 8,
+      "recent_posts": [
+        {
+          "title": "Can an LLM Abliterate Another LLM by Editing Its Weights?",
+          "url": "https://www.patronus.ai/blog/llm-abliteration-weight-space-programming",
+          "published_date": "2026-12-17",
+          "summary": "We gave six LLMs a Python kernel holding Qwen3.5-0.8B's weights and asked each to remove its refusals. With 10 passes, Opus 5.5 cut refusal from 0.80 to 0.17.",
+          "discovery": "html_probe",
+          "blog_id": "patronus-ai",
+          "organization": "Patronus AI",
+          "group": "rl_env_startups"
+        }
+      ],
+      "notes": [],
+      "index_links_found": 19
+    },
+    {
+      "id": "prime-intellect",
+      "name": "Prime Intellect",
+      "group": "rl_env_startups",
+      "url": "https://www.primeintellect.ai/blog",
+      "status": "ok",
+      "discovery": "html_index+sitemap",
+      "posts_checked": 8,
+      "recent_posts": [],
+      "notes": [],
+      "index_links_found": 56
+    },
+    {
+      "id": "mechanize",
+      "name": "Mechanize",
+      "group": "rl_env_startups",
+      "url": "https://www.mechanize.work/blog/",
+      "status": "ok",
+      "discovery": "html_index+sitemap",
+      "posts_checked": 8,
+      "recent_posts": [],
+      "notes": [],
+      "index_links_found": 8
+    },
+    {
+      "id": "mercor",
+      "name": "Mercor",
+      "group": "rl_env_startups",
+      "url": "https://www.mercor.com/blog",
+      "status": "ok",
+      "discovery": "html_index+sitemap",
+      "posts_checked": 8,
+      "recent_posts": [
+        {
+          "title": "Update from Mercor - December 17",
+          "url": "https://www.mercor.com/blog/update-from-mercor-december-17/",
+          "published_date": "2026-12-17",
+          "summary": "It’s my job to protect our customers’ trust, so I wanted to address two separate issues that got spun out of context this week: China and data security. First,...",
+          "discovery": "html_probe",
+          "blog_id": "mercor",
+          "organization": "Mercor",
+          "group": "rl_env_startups"
+        }
+      ],
+      "notes": [],
+      "index_links_found": 17
+    },
+    {
+      "id": "hud",
+      "name": "HUD",
+      "group": "rl_env_startups",
+      "url": "https://www.hud.ai/blog",
+      "status": "ok",
+      "discovery": "html_index+sitemap",
+      "posts_checked": 6,
+      "recent_posts": [],
+      "notes": [],
+      "index_links_found": 6
+    },
+    {
+      "id": "bespoke-labs",
+      "name": "Bespoke Labs",
+      "group": "rl_env_startups",
+      "url": "https://www.bespokelabs.ai/blog",
+      "status": "ok",
+      "discovery": "rss",
+      "posts_checked": 25,
+      "recent_posts": [],
+      "notes": [],
+      "feed_url": "https://bespokelabs.ai/blog/rss.xml"
+    },
+    {
+      "id": "skyfall-ai",
+      "name": "Skyfall AI",
+      "group": "rl_env_startups",
+      "url": "https://skyfall.ai/blog",
+      "status": "no_posts_extracted",
+      "discovery": null,
+      "posts_checked": 0,
+      "recent_posts": [],
+      "notes": [
+        "Index fetched (HTTP 200) but no matching post URLs extracted (likely client-side JS rendered)."
+      ]
+    },
+    {
+      "id": "openpipe",
+      "name": "OpenPipe",
+      "group": "rl_env_startups",
+      "url": "https://openpipe.ai/blog",
+      "status": "ok",
+      "discovery": "rss",
+      "posts_checked": 34,
+      "recent_posts": [],
+      "notes": [],
+      "feed_url": "https://openpipe.ai/rss.xml"
+    },
+    {
+      "id": "nous-research",
+      "name": "Nous Research",
+      "group": "rl_env_startups",
+      "url": "https://nousresearch.com/blog/",
+      "status": "no_posts_extracted",
+      "discovery": null,
+      "posts_checked": 0,
+      "recent_posts": [],
+      "notes": [
+        "Index fetched (HTTP 200) but no matching post URLs extracted (likely client-side JS rendered)."
+      ]
+    },
+    {
+      "id": "abundant-ai",
+      "name": "Abundant AI",
+      "group": "rl_env_startups",
+      "url": "https://www.abundant.ai/blog",
+      "status": "ok",
+      "discovery": "rss",
+      "posts_checked": 11,
+      "recent_posts": [],
+      "notes": [],
+      "feed_url": "https://www.abundant.ai/blog/feed.xml"
+    },
+    {
+      "id": "goodfire",
+      "name": "Goodfire",
+      "group": "rl_env_startups",
+      "url": "https://www.goodfire.com/research",
+      "status": "ok",
+      "discovery": "html_index+sitemap",
+      "posts_checked": 8,
+      "recent_posts": [],
+      "notes": [],
+      "index_links_found": 25
+    },
+    {
+      "id": "halluminate",
+      "name": "Halluminate",
+      "group": "rl_env_startups",
+      "url": "https://halluminate.ai/research/",
+      "status": "ok",
+      "discovery": "html_index+sitemap",
+      "posts_checked": 8,
+      "recent_posts": [],
+      "notes": [],
+      "index_links_found": 11
+    },
+    {
+      "id": "applied-compute",
+      "name": "Applied Compute",
+      "group": "rl_env_startups",
+      "url": "https://www.appliedcompute.com/blog/",
+      "status": "ok",
+      "discovery": "html_index+sitemap",
+      "posts_checked": 8,
+      "recent_posts": [],
+      "notes": [],
+      "index_links_found": 16
+    },
+    {
+      "id": "osmosis",
+      "name": "Osmosis",
+      "group": "rl_env_startups",
+      "url": "https://osmosis.ai/blog",
+      "status": "ok",
+      "discovery": "html_index+sitemap",
+      "posts_checked": 8,
+      "recent_posts": [],
+      "notes": [],
+      "index_links_found": 10
+    },
+    {
+      "id": "veris-ai",
+      "name": "Veris AI",
+      "group": "rl_env_startups",
+      "url": "https://veris.ai/blog/",
+      "status": "ok",
+      "discovery": "html_index+sitemap",
+      "posts_checked": 8,
+      "recent_posts": [
+        {
+          "title": "Gemini 4 Live is faster than Gemini 3.8 Live, but less careful",
+          "url": "https://veris.ai/blog/vamos-index-gemini-4-live",
+          "published_date": "2026-12-16",
+          "summary": "Gemini 4 Live replies sooner than Gemini 3.8 Live on all three VAmoS benchmarks, but it gets fewer calls right on all three. It more often skips steps the job needs: making the account change the caller agreed to, retrying after an error, logging the call.",
+          "discovery": "html_probe",
+          "blog_id": "veris-ai",
+          "organization": "Veris AI",
+          "group": "rl_env_startups"
+        },
+        {
+          "title": "GPT-Live 1.1 leads the VAmoS Index",
+          "url": "https://veris.ai/blog/vamos-index-gpt-live-1-1",
+          "published_date": "2026-12-14",
+          "summary": "OpenAI's GPT-Live 1.1 significantly leads the VAmoS Index as of December 14, 2026. It keeps a billing call on track with a TV on, it never silently answers the phone, and it does far more of the work behind a banking call than Realtime 2.1 or the Gemini Live agents.",
+          "discovery": "html_probe",
+          "blog_id": "veris-ai",
+          "organization": "Veris AI",
+          "group": "rl_env_startups"
+        }
+      ],
+      "notes": [],
+      "index_links_found": 32
+    },
+    {
+      "id": "surge-ai",
+      "name": "Surge AI",
+      "group": "eval_data_sandbox_practitioners",
+      "url": "https://www.surgehq.ai/blog",
+      "status": "ok",
+      "discovery": "html_index+sitemap",
+      "posts_checked": 8,
+      "recent_posts": [],
+      "notes": [],
+      "index_links_found": 70
+    },
+    {
+      "id": "scale-ai",
+      "name": "Scale AI & Scale Labs",
+      "group": "eval_data_sandbox_practitioners",
+      "url": "https://scale.com/blog",
+      "status": "ok",
+      "discovery": "html_index+sitemap",
+      "posts_checked": 6,
+      "recent_posts": [
+        {
+          "title": "ALIF in practice: building AI capability through sector focused learning in Qatar",
+          "url": "https://scale.com/blog/alif-in-practice-building-ai-capability-through-sector-focused-learning-in-qatar",
+          "published_date": "2026-12-14",
+          "summary": "Company updates and technology articles from Scale AI.",
+          "discovery": "html_probe",
+          "blog_id": "scale-ai",
+          "organization": "Scale AI & Scale Labs",
+          "group": "eval_data_sandbox_practitioners"
+        },
+        {
+          "title": "The CFO Playbook for Making Enterprise AI Stick",
+          "url": "https://scale.com/blog/the-cfo-playbook-for-enterprise-ai-howard-hughes-scale",
+          "published_date": "2026-12-14",
+          "summary": "How do you take AI past a pilot into something that survives contact with real day-to-day operations? It comes down to 3 lessons for any enterprise adopting AI.",
+          "discovery": "html_probe",
+          "blog_id": "scale-ai",
+          "organization": "Scale AI & Scale Labs",
+          "group": "eval_data_sandbox_practitioners"
+        }
+      ],
+      "notes": [],
+      "index_links_found": 6
+    },
+    {
+      "id": "snorkel-ai",
+      "name": "Snorkel AI",
+      "group": "eval_data_sandbox_practitioners",
+      "url": "https://snorkel.ai/blog/",
+      "status": "ok",
+      "discovery": "html_index+sitemap",
+      "posts_checked": 7,
+      "recent_posts": [
+        {
+          "title": "Inside Agents’ Last Exam: Evaluating AI Agents on Real Work",
+          "url": "https://snorkel.ai/blog/inside-agents-last-exam/",
+          "published_date": "2026-12-15",
+          "summary": "Agents’ Last Exam co-leads Yiyou Sun and David Han on building an AI agent benchmark, from expert interviews to grading professional work.",
+          "discovery": "html_probe",
+          "blog_id": "snorkel-ai",
+          "organization": "Snorkel AI",
+          "group": "eval_data_sandbox_practitioners"
+        }
+      ],
+      "notes": [],
+      "index_links_found": 7
+    },
+    {
+      "id": "handshake-ai",
+      "name": "Handshake AI",
+      "group": "eval_data_sandbox_practitioners",
+      "url": "https://joinhandshake.com/blog/ai-research/",
+      "status": "http_404",
+      "discovery": null,
+      "posts_checked": 0,
+      "recent_posts": [],
+      "notes": [
+        "Index https://joinhandshake.com/blog/ai-research/ returned HTTP 404"
+      ]
+    },
+    {
+      "id": "toloka",
+      "name": "Toloka",
+      "group": "eval_data_sandbox_practitioners",
+      "url": "https://toloka.ai/blog/",
+      "status": "ok",
+      "discovery": "html_index+sitemap",
+      "posts_checked": 8,
+      "recent_posts": [],
+      "notes": [],
+      "index_links_found": 26
+    },
+    {
+      "id": "labelbox",
+      "name": "Labelbox",
+      "group": "eval_data_sandbox_practitioners",
+      "url": "https://labelbox.com/blog/",
+      "status": "ok",
+      "discovery": "html_index+sitemap",
+      "posts_checked": 8,
+      "recent_posts": [],
+      "notes": [],
+      "index_links_found": 11
+    },
+    {
+      "id": "turing",
+      "name": "Turing",
+      "group": "eval_data_sandbox_practitioners",
+      "url": "https://www.turing.com/resources",
+      "status": "no_posts_extracted",
+      "discovery": null,
+      "posts_checked": 0,
+      "recent_posts": [],
+      "notes": [
+        "Index fetched (HTTP 200) but no matching post URLs extracted (likely client-side JS rendered)."
+      ]
+    },
+    {
+      "id": "braintrust",
+      "name": "Braintrust",
+      "group": "eval_data_sandbox_practitioners",
+      "url": "https://www.braintrust.dev/blog",
+      "status": "ok",
+      "discovery": "rss",
+      "posts_checked": 20,
+      "recent_posts": [
+        {
+          "title": "Keep investigations going with query burst",
+          "url": "https://www.braintrust.dev/blog/query-burst",
+          "published_date": "2026-12-17",
+          "summary": "Keep querying your traces when you reach your organization’s standard query rate limit. Query burst is free for eligible teams during public preview.",
+          "discovery": "rss",
+          "blog_id": "braintrust",
+          "organization": "Braintrust",
+          "group": "eval_data_sandbox_practitioners"
+        },
+        {
+          "title": "Evaluating voice agents",
+          "url": "https://www.braintrust.dev/blog/evaluating-voice-agents",
+          "published_date": "2026-12-15",
+          "summary": "Review call recordings, transcripts, and tool calls in one trace. Use voice scorers and simulated callers to test fixes before you ship.",
+          "discovery": "rss",
+          "blog_id": "braintrust",
+          "organization": "Braintrust",
+          "group": "eval_data_sandbox_practitioners"
+        },
+        {
+          "title": "The bitter lesson of trace storage",
+          "url": "https://www.braintrust.dev/blog/the-bitter-lesson-of-trace-storage",
+          "published_date": "2026-12-14",
+          "summary": "How Brainstore compressed nearly 3 GB of coding agent traces to 13.52 MB while keeping the original spans intact.",
+          "discovery": "rss",
+          "blog_id": "braintrust",
+          "organization": "Braintrust",
+          "group": "eval_data_sandbox_practitioners"
+        }
+      ],
+      "notes": [],
+      "feed_url": "https://www.braintrust.dev/blog/atom"
+    },
+    {
+      "id": "arize",
+      "name": "Arize",
+      "group": "eval_data_sandbox_practitioners",
+      "url": "https://arize.com/blog/",
+      "status": "ok",
+      "discovery": "rss",
+      "posts_checked": 10,
+      "recent_posts": [
+        {
+          "title": "How Wise is making AI agents more autonomous while keeping payments secure",
+          "url": "https://arize.com/blog/wise-autonomous-ai-agents-payments-security/",
+          "published_date": "2026-12-16",
+          "summary": "We all know the routine with coding agents. The agent wants to read a file, so you approve. It wants to run a command, so you approve. It wants to use another tool, so you approve again. Now imagine going through that same process when you ask an agent to pay your suppliers. What was... The post How Wise is making AI agents more autonomous while keeping payments secure appeared first on Arize AI .",
+          "discovery": "rss",
+          "blog_id": "arize",
+          "organization": "Arize",
+          "group": "eval_data_sandbox_practitioners"
+        }
+      ],
+      "notes": [],
+      "feed_url": "https://arize.com/blog/feed/"
+    },
+    {
+      "id": "langfuse",
+      "name": "Langfuse",
+      "group": "eval_data_sandbox_practitioners",
+      "url": "https://langfuse.com/blog",
+      "status": "ok",
+      "discovery": "html_index+sitemap",
+      "posts_checked": 8,
+      "recent_posts": [
+        {
+          "title": "What can a self-evolving agent learn from Langfuse traces? - Langfuse",
+          "url": "https://langfuse.com/blog/2026-12-15-self-evolving-agent-langfuse-traces",
+          "published_date": "2026-12-15",
+          "summary": "A browser agent filled a grid and left without saving. We used Langfuse traces to find what went wrong and tested the revised instructions across layouts.",
+          "discovery": "html_probe",
+          "blog_id": "langfuse",
+          "organization": "Langfuse",
+          "group": "eval_data_sandbox_practitioners"
+        }
+      ],
+      "notes": [],
+      "index_links_found": 19
+    },
+    {
+      "id": "confident-ai",
+      "name": "Confident AI",
+      "group": "eval_data_sandbox_practitioners",
+      "url": "https://www.confident-ai.com/blog",
+      "status": "ok",
+      "discovery": "rss",
+      "posts_checked": 50,
+      "recent_posts": [],
+      "notes": [],
+      "feed_url": "https://www.confident-ai.com/feed.xml"
+    },
+    {
+      "id": "galileo",
+      "name": "Galileo",
+      "group": "eval_data_sandbox_practitioners",
+      "url": "https://www.galileo.ai/blog",
+      "status": "ok",
+      "discovery": "html_index+sitemap",
+      "posts_checked": 8,
+      "recent_posts": [],
+      "notes": [],
+      "index_links_found": 12
+    },
+    {
+      "id": "modal",
+      "name": "Modal",
+      "group": "eval_data_sandbox_practitioners",
+      "url": "https://modal.com/blog",
+      "status": "ok",
+      "discovery": "atom",
+      "posts_checked": 168,
+      "recent_posts": [
+        {
+          "title": "How agent harnesses reduce political censorship in open-weight models",
+          "url": "https://modal.com/blog/what-happens-to-political-censorship-inside-an-agent-harness",
+          "published_date": "2026-12-16",
+          "summary": "We tested how agent harnesses and post-training change the way open-weight models answer politically sensitive questions.",
+          "discovery": "atom",
+          "blog_id": "modal",
+          "organization": "Modal",
+          "group": "eval_data_sandbox_practitioners"
+        },
+        {
+          "title": "How Inductive runs fast, isolated FEP simulations at scale on Modal",
+          "url": "https://modal.com/blog/inductive-fep-simulations-modal",
+          "published_date": "2026-12-16",
+          "summary": "Free-energy perturbation simulations run on Modal, scaling across mixed hardware with highly variable demand.",
+          "discovery": "atom",
+          "blog_id": "modal",
+          "organization": "Modal",
+          "group": "eval_data_sandbox_practitioners"
+        },
+        {
+          "title": "Introducing the Modal for Life Sciences Grant Program",
+          "url": "https://modal.com/blog/modal-for-life-sciences-grant-program",
+          "published_date": "2026-12-15",
+          "summary": "Frontier science deserves frontier infrastructure.",
+          "discovery": "atom",
+          "blog_id": "modal",
+          "organization": "Modal",
+          "group": "eval_data_sandbox_practitioners"
+        },
+        {
+          "title": "Windows Sandboxes: a window into the software that powers the world",
+          "url": "https://modal.com/blog/windows-sandboxes-available-beta",
+          "published_date": "2026-12-14",
+          "summary": "Windows Sandboxes are isolated, fully licensed Windows Server 2025 microVMs with the same Sandbox API you already use for Linux. They’re now available to anyone in public Beta.",
+          "discovery": "atom",
+          "blog_id": "modal",
+          "organization": "Modal",
+          "group": "eval_data_sandbox_practitioners"
+        }
+      ],
+      "notes": [],
+      "feed_url": "https://modal.com/blog/atom.xml"
+    },
+    {
+      "id": "morph",
+      "name": "Morph",
+      "group": "eval_data_sandbox_practitioners",
+      "url": "https://morph.so/blog",
+      "status": "ok",
+      "discovery": "rss",
+      "posts_checked": 2,
+      "recent_posts": [],
+      "notes": [],
+      "feed_url": "https://www.morph.so/rss.xml"
+    },
+    {
+      "id": "daytona",
+      "name": "Daytona",
+      "group": "eval_data_sandbox_practitioners",
+      "url": "https://www.daytona.io/blog",
+      "status": "ok",
+      "discovery": "rss",
+      "posts_checked": 207,
+      "recent_posts": [],
+      "notes": [],
+      "feed_url": "https://www.daytona.io/rss.xml"
+    },
+    {
+      "id": "vercel",
+      "name": "Vercel",
+      "group": "eval_data_sandbox_practitioners",
+      "url": "https://vercel.com/blog",
+      "status": "ok",
+      "discovery": "atom",
+      "posts_checked": 100,
+      "recent_posts": [
+        {
+          "title": "Audited ZDR is now live on AI Gateway",
+          "url": "https://vercel.com/changelog/audited-zdr-is-now-live-on-ai-gateway",
+          "published_date": "2026-12-17",
+          "summary": "",
+          "discovery": "atom",
+          "blog_id": "vercel",
+          "organization": "Vercel",
+          "group": "eval_data_sandbox_practitioners"
+        },
+        {
+          "title": "Agent Plugins 1.1 brings portable hooks to agents",
+          "url": "https://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents",
+          "published_date": "2026-12-16",
+          "summary": "",
+          "discovery": "atom",
+          "blog_id": "vercel",
+          "organization": "Vercel",
+          "group": "eval_data_sandbox_practitioners"
+        },
+        {
+          "title": "Vercel Flags now shows SDK key usage",
+          "url": "https://vercel.com/changelog/vercel-flags-now-shows-sdk-key-usage",
+          "published_date": "2026-12-16",
+          "summary": "",
+          "discovery": "atom",
+          "blog_id": "vercel",
+          "organization": "Vercel",
+          "group": "eval_data_sandbox_practitioners"
+        },
+        {
+          "title": "Mark Mildenberger joins Vercel as Chief Legal Officer",
+          "url": "https://vercel.com/blog/mark-mildenberger-joins-vercel-as-chief-legal-officer",
+          "published_date": "2026-12-16",
+          "summary": "",
+          "discovery": "atom",
+          "blog_id": "vercel",
+          "organization": "Vercel",
+          "group": "eval_data_sandbox_practitioners"
+        },
+        {
+          "title": "HarnessAgent v2 adds durable execution",
+          "url": "https://vercel.com/changelog/harnessagent-v2-durable-execution",
+          "published_date": "2026-12-16",
+          "summary": "",
+          "discovery": "atom",
+          "blog_id": "vercel",
+          "organization": "Vercel",
+          "group": "eval_data_sandbox_practitioners"
+        },
+        {
+          "title": "Patching the Linux kernel for 99% faster build cache initialization",
+          "url": "https://vercel.com/blog/patching-the-linux-kernel-for-99-faster-build-cache-initialization",
+          "published_date": "2026-12-16",
+          "summary": "",
+          "discovery": "atom",
+          "blog_id": "vercel",
+          "organization": "Vercel",
+          "group": "eval_data_sandbox_practitioners"
+        },
+        {
+          "title": "Muse Image 2.0 and Muse Video 2.0 now available on AI Gateway",
+          "url": "https://vercel.com/changelog/muse-image-2-0-and-muse-video-2-0-now-available-on-ai-gateway",
+          "published_date": "2026-12-16",
+          "summary": "",
+          "discovery": "atom",
+          "blog_id": "vercel",
+          "organization": "Vercel",
+          "group": "eval_data_sandbox_practitioners"
+        },
+        {
+          "title": "Gemini Live 1 and Gemini Live Duplex 1 now available on AI Gateway",
+          "url": "https://vercel.com/changelog/gemini-live-1-and-gemini-live-duplex-1-now-available-on-ai-gateway",
+          "published_date": "2026-12-16",
+          "summary": "",
+          "discovery": "atom",
+          "blog_id": "vercel",
+          "organization": "Vercel",
+          "group": "eval_data_sandbox_practitioners"
+        },
+        {
+          "title": "ECDSA P-384 is now the default for TLS certificates on Vercel",
+          "url": "https://vercel.com/changelog/ecdsa-p-384-is-now-the-default-for-tls-certificates-on-vercel",
+          "published_date": "2026-12-16",
+          "summary": "",
+          "discovery": "atom",
+          "blog_id": "vercel",
+          "organization": "Vercel",
+          "group": "eval_data_sandbox_practitioners"
+        },
+        {
+          "title": "TypeSafe AI's Jev 1.16 50% off on AI Gateway",
+          "url": "https://vercel.com/changelog/typesafe-ais-jev-1-16-now-available-on-ai-gateway",
+          "published_date": "2026-12-16",
+          "summary": "",
+          "discovery": "atom",
+          "blog_id": "vercel",
+          "organization": "Vercel",
+          "group": "eval_data_sandbox_practitioners"
+        },
+        {
+          "title": "You can now sign in to Vercel with your Claude account",
+          "url": "https://vercel.com/changelog/sign-in-with-claude-is-now-available-on-vercel",
+          "published_date": "2026-12-16",
+          "summary": "",
+          "discovery": "atom",
+          "blog_id": "vercel",
+          "organization": "Vercel",
+          "group": "eval_data_sandbox_practitioners"
+        },
+        {
+          "title": "How we make Vercel Flags fast",
+          "url": "https://vercel.com/blog/how-we-make-vercel-flags-fast",
+          "published_date": "2026-12-15",
+          "summary": "",
+          "discovery": "atom",
+          "blog_id": "vercel",
+          "organization": "Vercel",
+          "group": "eval_data_sandbox_practitioners"
+        },
+        {
+          "title": "DeepSeek V4.1 Flash 1214 is now available in Token Pass",
+          "url": "https://vercel.com/changelog/deepseek-v4-1-flash-1214-is-now-available-in-token-pass",
+          "published_date": "2026-12-15",
+          "summary": "",
+          "discovery": "atom",
+          "blog_id": "vercel",
+          "organization": "Vercel",
+          "group": "eval_data_sandbox_practitioners"
+        },
+        {
+          "title": "Vercel now supports Git repositories hosted on Entire",
+          "url": "https://vercel.com/changelog/vercel-now-supports-git-repositories-hosted-on-entire",
+          "published_date": "2026-12-15",
+          "summary": "",
+          "discovery": "atom",
+          "blog_id": "vercel",
+          "organization": "Vercel",
+          "group": "eval_data_sandbox_practitioners"
+        },
+        {
+          "title": "Making the web agent-native with WebMCP",
+          "url": "https://vercel.com/blog/making-the-web-agent-native-with-webmcp",
+          "published_date": "2026-12-15",
+          "summary": "",
+          "discovery": "atom",
+          "blog_id": "vercel",
+          "organization": "Vercel",
+          "group": "eval_data_sandbox_practitioners"
+        },
+        {
+          "title": "Workflow SDK adds concurrency controls",
+          "url": "https://vercel.com/changelog/workflow-sdk-adds-concurrency-controls",
+          "published_date": "2026-12-15",
+          "summary": "",
+          "discovery": "atom",
+          "blog_id": "vercel",
+          "organization": "Vercel",
+          "group": "eval_data_sandbox_practitioners"
+        },
+        {
+          "title": "Gemini Decision 2 now available on AI Gateway",
+          "url": "https://vercel.com/changelog/gemini-decision-2-now-available-on-ai-gateway",
+          "published_date": "2026-12-15",
+          "summary": "",
+          "discovery": "atom",
+          "blog_id": "vercel",
+          "organization": "Vercel",
+          "group": "eval_data_sandbox_practitioners"
+        },
+        {
+          "title": "Vercel blocks more malicious npm packages with OpenSSF reports",
+          "url": "https://vercel.com/changelog/vercel-blocks-more-malicious-npm-packages-with-openssf-reports",
+          "published_date": "2026-12-15",
+          "summary": "",
+          "discovery": "atom",
+          "blog_id": "vercel",
+          "organization": "Vercel",
+          "group": "eval_data_sandbox_practitioners"
+        },
+        {
+          "title": "Security Review now supports scheduled Deep Scans",
+          "url": "https://vercel.com/changelog/security-review-now-supports-scheduled-deep-scans",
+          "published_date": "2026-12-15",
+          "summary": "",
+          "discovery": "atom",
+          "blog_id": "vercel",
+          "organization": "Vercel",
+          "group": "eval_data_sandbox_practitioners"
+        },
+        {
+          "title": "QuiverAI Arrow 2.5 and Arrow 2.5 Telos now available on AI Gateway for free",
+          "url": "https://vercel.com/changelog/quiverai-arrow-2-5-and-arrow-2-5-telos-now-available-on-ai-gateway-for-free",
+          "published_date": "2026-12-15",
+          "summary": "",
+          "discovery": "atom",
+          "blog_id": "vercel",
+          "organization": "Vercel",
+          "group": "eval_data_sandbox_practitioners"
+        },
+        {
+          "title": "Python 3.15 is now available on Vercel",
+          "url": "https://vercel.com/changelog/python-3-15-is-now-available-on-vercel",
+          "published_date": "2026-12-15",
+          "summary": "",
+          "discovery": "atom",
+          "blog_id": "vercel",
+          "organization": "Vercel",
+          "group": "eval_data_sandbox_practitioners"
+        },
+        {
+          "title": "Vercel Agent can now clean up Vercel Flags",
+          "url": "https://vercel.com/changelog/vercel-agent-can-now-clean-up-vercel-flags",
+          "published_date": "2026-12-14",
+          "summary": "",
+          "discovery": "atom",
+          "blog_id": "vercel",
+          "organization": "Vercel",
+          "group": "eval_data_sandbox_practitioners"
+        },
+        {
+          "title": "Vercel Terraform provider supports OIDC token exchange",
+          "url": "https://vercel.com/changelog/vercel-terraform-provider-supports-oidc-token-exchange",
+          "published_date": "2026-12-14",
+          "summary": "",
+          "discovery": "atom",
+          "blog_id": "vercel",
+          "organization": "Vercel",
+          "group": "eval_data_sandbox_practitioners"
+        },
+        {
+          "title": "Test connections from Secure Compute networks",
+          "url": "https://vercel.com/changelog/test-connections-from-secure-compute-networks",
+          "published_date": "2026-12-14",
+          "summary": "",
+          "discovery": "atom",
+          "blog_id": "vercel",
+          "organization": "Vercel",
+          "group": "eval_data_sandbox_practitioners"
+        },
+        {
+          "title": "Builds now finish 8s faster at P99",
+          "url": "https://vercel.com/changelog/builds-now-finish-8s-faster-at-p99",
+          "published_date": "2026-12-14",
+          "summary": "",
+          "discovery": "atom",
+          "blog_id": "vercel",
+          "organization": "Vercel",
+          "group": "eval_data_sandbox_practitioners"
+        },
+        {
+          "title": "DeepSeek V4.1 Flash 1214 now available on AI Gateway",
+          "url": "https://vercel.com/changelog/deepseek-v4-1-flash-1214-now-available-on-ai-gateway",
+          "published_date": "2026-12-14",
+          "summary": "",
+          "discovery": "atom",
+          "blog_id": "vercel",
+          "organization": "Vercel",
+          "group": "eval_data_sandbox_practitioners"
+        }
+      ],
+      "notes": [],
+      "feed_url": "https://vercel.com/atom"
+    },
+    {
+      "id": "hamel-husain",
+      "name": "Hamel Husain",
+      "group": "eval_data_sandbox_practitioners",
+      "url": "https://hamel.dev/blog/",
+      "status": "ok",
+      "discovery": "rss",
+      "posts_checked": 20,
+      "recent_posts": [
+        {
+          "title": "Lies, Damned Lies, and AI Benchmarks",
+          "url": "https://hamel.dev/blog/posts/benchmarks/",
+          "published_date": "2026-12-17",
+          "summary": "Background Over the past few months, we’ve been investigating public AI benchmarks. Public benchmarks have an outsized influence on AI spending and public perception of who is leading the AI race. For example, you’ve probably seen charts like this whenever a new model is published: Click image to enlarge. The above chart plots the Artificial Analysis Index, a conglomerate of 9 benchmarks with arbi",
+          "discovery": "rss",
+          "blog_id": "hamel-husain",
+          "organization": "Hamel Husain",
+          "group": "eval_data_sandbox_practitioners"
+        }
+      ],
+      "notes": [],
+      "feed_url": "https://hamel.dev/index.xml"
+    },
+    {
+      "id": "eugene-yan",
+      "name": "Eugene Yan",
+      "group": "eval_data_sandbox_practitioners",
+      "url": "https://eugeneyan.com/writing/",
+      "status": "ok",
+      "discovery": "rss",
+      "posts_checked": 216,
+      "recent_posts": [],
+      "notes": [],
+      "feed_url": "https://eugeneyan.com/rss/"
+    },
+    {
+      "id": "shreya-shankar",
+      "name": "Shreya Shankar",
+      "group": "eval_data_sandbox_practitioners",
+      "url": "https://www.sh-reya.com/blog/",
+      "status": "ok",
+      "discovery": "rss",
+      "posts_checked": 21,
+      "recent_posts": [],
+      "notes": [],
+      "feed_url": "https://www.sh-reya.com/rss.xml"
+    },
+    {
+      "id": "metr",
+      "name": "METR",
+      "group": "independent_safety_eval",
+      "url": "https://metr.org/blog/",
+      "status": "ok",
+      "discovery": "html_index+sitemap",
+      "posts_checked": 8,
+      "recent_posts": [
+        {
+          "title": "Measuring AI Abilities to Conceal and Detect Off Task Actions",
+          "url": "https://metr.org/blog/2026-12-15-monitorability/",
+          "published_date": "2026-12-15",
+          "summary": "We investigate scaling trends in how well agents conceal prompted side tasks and how well monitors detect them, from August 2024 to July 2026.",
+          "discovery": "html_probe",
+          "blog_id": "metr",
+          "organization": "METR",
+          "group": "independent_safety_eval"
+        }
+      ],
+      "notes": [],
+      "index_links_found": 36
+    },
+    {
+      "id": "uk-aisi",
+      "name": "UK AISI",
+      "group": "independent_safety_eval",
+      "url": "https://www.aisi.gov.uk/blog",
+      "status": "ok",
+      "discovery": "html_index+sitemap",
+      "posts_checked": 8,
+      "recent_posts": [],
+      "notes": [],
+      "index_links_found": 106
+    },
+    {
+      "id": "epoch-ai",
+      "name": "Epoch AI",
+      "group": "independent_safety_eval",
+      "url": "https://epoch.ai/gradient-updates",
+      "status": "ok",
+      "discovery": "atom",
+      "posts_checked": 50,
+      "recent_posts": [
+        {
+          "title": "GPT-6.3 Astra beats average human players in Slay the Spire 2's Dread Mode, but trails the top human",
+          "url": "https://epoch.ai/data-insights/slay-the-spire-2-dread-mode",
+          "published_date": "2026-12-17",
+          "summary": "GPT-6.3 Astra wins 17% of Dread Mode runs, against 35% for the best human player we found and 6.1% for a broader human sample. We break down AI and human play on Slay the Spire 2's hardest mode.",
+          "discovery": "atom",
+          "blog_id": "epoch-ai",
+          "organization": "Epoch AI",
+          "group": "independent_safety_eval"
+        },
+        {
+          "title": "Testing the limits of inference scaling for research mathematics",
+          "url": "https://epoch.ai/publications/inference-scaling-research-mathematics",
+          "published_date": "2026-12-16",
+          "summary": "We scaled inference budgets in three ways — more attempts, longer trajectories, and more agents working together — to test whether math capability gains would plateau. With longer trajectories and more agents, they did not.",
+          "discovery": "atom",
+          "blog_id": "epoch-ai",
+          "organization": "Epoch AI",
+          "group": "independent_safety_eval"
+        },
+        {
+          "title": "Large AI data centers reach 100 MW in a median of 2.5 years, but timelines vary widely",
+          "url": "https://epoch.ai/data-insights/ai-data-center-build-times",
+          "published_date": "2026-12-14",
+          "summary": "AI data centers take a median of 31 months to reach 100 MW of IT power, but our data spreads from 4 months of construction to nearly five years. Our breakdown of the build time of 65 sites.",
+          "discovery": "atom",
+          "blog_id": "epoch-ai",
+          "organization": "Epoch AI",
+          "group": "independent_safety_eval"
+        },
+        {
+          "title": "Chips smuggled to China are a shrinking share of global compute after peaking in early 2025",
+          "url": "https://epoch.ai/data-insights/china-chip-smuggling-shrinking-share",
+          "published_date": "2026-12-14",
+          "summary": "An analysis of customs records shows that smuggled AI chip imports into China fell from 9% of world compute supply in early 2025 to below 2% in 2026.",
+          "discovery": "atom",
+          "blog_id": "epoch-ai",
+          "organization": "Epoch AI",
+          "group": "independent_safety_eval"
+        },
+        {
+          "title": "Faulty benchmarking could understate frontier AI progress",
+          "url": "https://epoch.ai/data-insights/naive-eci-frontier",
+          "published_date": "2026-12-14",
+          "summary": "An AI capability index built on lower-quality benchmark data scores today's best model at 168 instead of 172, a gap of about three months of frontier progress.",
+          "discovery": "atom",
+          "blog_id": "epoch-ai",
+          "organization": "Epoch AI",
+          "group": "independent_safety_eval"
+        }
+      ],
+      "notes": [],
+      "feed_url": "https://epoch.ai/atom.xml"
+    },
+    {
+      "id": "simplex",
+      "name": "Simplex",
+      "group": "independent_safety_eval",
+      "url": "https://simplex.pub/",
+      "status": "ok",
+      "discovery": "html_index+sitemap",
+      "posts_checked": 3,
+      "recent_posts": [],
+      "notes": [],
+      "index_links_found": 3
+    }
+  ],
+  "curated_full_text_posts": [
+    {
+      "slug": "hamel-benchmarks",
+      "organization": "Hamel Husain & Antaripa Saha",
+      "published_date": "2026-12-17",
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "track": "Tasks-Envs-Benchmarks-Verifiers",
+      "subcluster": "C7",
+      "priority": "P1"
+    },
+    {
+      "slug": "hf-mapping-eval",
+      "organization": "Hugging Face",
+      "published_date": "2026-12-17",
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "track": "Tasks-Envs-Benchmarks-Verifiers",
+      "subcluster": "C7",
+      "priority": "P2"
+    },
+    {
+      "slug": "epoch-slay-spire-2",
+      "organization": "Epoch AI",
+      "published_date": "2026-12-17",
+      "title": "GPT-6.3 Astra beats average human players in Slay the Spire 2's Dread Mode, but trails the top human",
+      "url": "https://epoch.ai/data-insights/slay-the-spire-2-dread-mode",
+      "track": "Tasks-Envs-Benchmarks-Verifiers",
+      "subcluster": "C7",
+      "priority": "P2"
+    },
+    {
+      "slug": "hf-smolswarm",
+      "organization": "Hugging Face",
+      "published_date": "2026-12-17",
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "url": "https://huggingface.co/blog/smolswarm",
+      "track": "Tasks-Envs-Benchmarks-Verifiers",
+      "subcluster": "C3",
+      "priority": "P1"
+    },
+    {
+      "slug": "epoch-math-inference",
+      "organization": "Epoch AI",
+      "published_date": "2026-12-16",
+      "title": "Testing the limits of inference scaling for research mathematics",
+      "url": "https://epoch.ai/publications/inference-scaling-research-mathematics",
+      "track": "Tasks-Envs-Benchmarks-Verifiers",
+      "subcluster": "C7",
+      "priority": "P1"
+    },
+    {
+      "slug": "modal-harness-censorship",
+      "organization": "Modal",
+      "published_date": "2026-12-16",
+      "title": "How agent harnesses reduce political censorship in open-weight models",
+      "url": "https://modal.com/blog/what-happens-to-political-censorship-inside-an-agent-harness",
+      "track": "Tasks-Envs-Benchmarks-Verifiers",
+      "subcluster": "C6",
+      "priority": "P1"
+    },
+    {
+      "slug": "veris-vamos-gemini4",
+      "organization": "Veris AI",
+      "published_date": "2026-12-16",
+      "title": "Gemini 4 Live is faster than Gemini 3.8 Live, but less careful",
+      "url": "https://veris.ai/blog/vamos-index-gemini-4-live",
+      "track": "Tasks-Envs-Benchmarks-Verifiers",
+      "subcluster": "C7",
+      "priority": "P2"
+    },
+    {
+      "slug": "deepmind-titanium",
+      "organization": "Google DeepMind",
+      "published_date": "2026-12-16",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "track": "Tasks-Envs-Benchmarks-Verifiers",
+      "subcluster": "C6",
+      "priority": "P2"
+    },
+    {
+      "slug": "anthropic-concealment",
+      "organization": "Anthropic Alignment Science",
+      "published_date": "2026-12-15",
+      "title": "Active concealment of information",
+      "url": "https://alignment.anthropic.com/reports/active-concealment-of-information/",
+      "track": "Tasks-Envs-Benchmarks-Verifiers",
+      "subcluster": "C6",
+      "priority": "P1"
+    },
+    {
+      "slug": "metr-monitorability",
+      "organization": "METR",
+      "published_date": "2026-12-15",
+      "title": "Measuring AI Abilities to Conceal and Detect Off Task Actions",
+      "url": "https://metr.org/blog/2026-12-15-monitorability/",
+      "track": "Tasks-Envs-Benchmarks-Verifiers",
+      "subcluster": "C6",
+      "priority": "P1"
+    },
+    {
+      "slug": "snorkel-agents-last-exam",
+      "organization": "Snorkel AI",
+      "published_date": "2026-12-15",
+      "title": "Inside Agents’ Last Exam: Evaluating AI Agents on Real Work",
+      "url": "https://snorkel.ai/blog/inside-agents-last-exam/",
+      "track": "Tasks-Envs-Benchmarks-Verifiers",
+      "subcluster": "C7",
+      "priority": "P2"
+    },
+    {
+      "slug": "langfuse-self-evolving",
+      "organization": "Langfuse (Jules Belveze, H Company)",
+      "published_date": "2026-12-15",
+      "title": "What can a self-evolving agent learn from Langfuse traces?",
+      "url": "https://langfuse.com/blog/2026-12-15-self-evolving-agent-langfuse-traces",
+      "track": "Tasks-Envs-Benchmarks-Verifiers",
+      "subcluster": "C7",
+      "priority": "P2"
+    },
+    {
+      "slug": "anthropic-embedded-evals",
+      "organization": "Anthropic",
+      "published_date": "2026-12-15",
+      "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+      "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+      "track": "Tasks-Envs-Benchmarks-Verifiers",
+      "subcluster": "C6",
+      "priority": "P2"
+    },
+    {
+      "slug": "braintrust-voice-evals",
+      "organization": "Braintrust",
+      "published_date": "2026-12-15",
+      "title": "Evaluating voice agents",
+      "url": "https://www.braintrust.dev/blog/evaluating-voice-agents",
+      "track": "Tasks-Envs-Benchmarks-Verifiers",
+      "subcluster": "C7",
+      "priority": "P3"
+    },
+    {
+      "slug": "openai-skydive",
+      "organization": "OpenAI",
+      "published_date": "2026-12-14",
+      "title": "Meet Skydive",
+      "url": "https://openai.com/index/meet-skydive/",
+      "track": "Tasks-Envs-Benchmarks-Verifiers",
+      "subcluster": "C4",
+      "priority": "P2"
+    },
+    {
+      "slug": "modal-windows-sandboxes",
+      "organization": "Modal",
+      "published_date": "2026-12-14",
+      "title": "Windows Sandboxes: a window into the software that powers the world",
+      "url": "https://modal.com/blog/windows-sandboxes-available-beta",
+      "track": "Tasks-Envs-Benchmarks-Verifiers",
+      "subcluster": "C4",
+      "priority": "P2"
+    },
+    {
+      "slug": "epoch-faulty-benchmarking",
+      "organization": "Epoch AI",
+      "published_date": "2026-12-14",
+      "title": "Faulty benchmarking could understate frontier AI progress",
+      "url": "https://epoch.ai/data-insights/naive-eci-frontier",
+      "track": "Tasks-Envs-Benchmarks-Verifiers",
+      "subcluster": "C7",
+      "priority": "P1"
+    },
+    {
+      "slug": "patronus-abliteration",
+      "organization": "Patronus AI",
+      "published_date": "2026-12-17",
+      "title": "Can an LLM Abliterate Another LLM by Editing Its Weights?",
+      "url": "https://www.patronus.ai/blog/llm-abliteration-weight-space-programming",
+      "track": "Remaining",
+      "subcluster": "T5.3",
+      "priority": "P1"
+    },
+    {
+      "slug": "openai-weird-machine",
+      "organization": "OpenAI",
+      "published_date": "2026-12-15",
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming/",
+      "track": "Remaining",
+      "subcluster": "T5.3",
+      "priority": "P1"
+    },
+    {
+      "slug": "deepmind-decision-2",
+      "organization": "Google DeepMind",
+      "published_date": "2026-12-15",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "track": "Tasks-Envs-Benchmarks-Verifiers",
+      "subcluster": "C5",
+      "priority": "P2"
+    }
+  ]
+}

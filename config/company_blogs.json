@@ -1,0 +1,438 @@
+{
+  "schema_version": "1.0",
+  "description": "Tracked AI lab, RL-environment, eval/data, sandbox, practitioner, and independent safety blogs for daily digest & targeted RL-env sweeps (synced with WEB-SOURCES.md).",
+  "blogs": [
+    {
+      "id": "openai-news",
+      "name": "OpenAI",
+      "group": "frontier_labs",
+      "url": "https://openai.com/news/",
+      "feed_urls": ["https://openai.com/news/rss.xml"],
+      "post_url_patterns": ["/index/"],
+      "topics": ["evals", "graders", "rft", "cot-monitoring", "benchmarks"]
+    },
+    {
+      "id": "anthropic-news",
+      "name": "Anthropic Research & Engineering",
+      "group": "frontier_labs",
+      "url": "https://www.anthropic.com/research",
+      "extra_index_urls": [
+        "https://www.anthropic.com/engineering",
+        "https://www.anthropic.com/news"
+      ],
+      "feed_urls": [],
+      "post_url_patterns": ["/research/", "/engineering/", "/news/"],
+      "topics": ["agent-evals", "mech-interp", "alignment", "reward-hacking"]
+    },
+    {
+      "id": "anthropic-alignment",
+      "name": "Anthropic Alignment Science",
+      "group": "frontier_labs",
+      "url": "https://alignment.anthropic.com/",
+      "extra_index_urls": ["https://alignment.anthropic.com/reports/"],
+      "feed_urls": ["https://alignment.anthropic.com/feed.xml"],
+      "post_url_patterns": ["/2025/", "/2026/", "/reports/"],
+      "topics": ["alignment", "audits", "reward-hacking", "evals"]
+    },
+    {
+      "id": "google-deepmind",
+      "name": "Google DeepMind",
+      "group": "frontier_labs",
+      "url": "https://deepmind.google/discover/blog/",
+      "feed_urls": ["https://deepmind.google/blog/rss.xml"],
+      "post_url_patterns": ["/discover/blog/", "/blog/"],
+      "topics": ["world-models", "verifiers", "safety", "rl-envs"]
+    },
+    {
+      "id": "thinking-machines",
+      "name": "Thinking Machines Lab",
+      "group": "frontier_labs",
+      "url": "https://thinkingmachines.ai/blog/",
+      "feed_urls": ["https://thinkingmachines.ai/blog/rss.xml"],
+      "post_url_patterns": ["/blog/"],
+      "topics": ["post-training", "rl-systems", "distillation", "determinism"]
+    },
+    {
+      "id": "huggingface",
+      "name": "Hugging Face",
+      "group": "frontier_labs",
+      "url": "https://huggingface.co/blog",
+      "feed_urls": ["https://huggingface.co/blog/feed.xml"],
+      "post_url_patterns": ["/blog/"],
+      "topics": ["openenv", "rlvr", "post-training", "datasets", "evals"]
+    },
+    {
+      "id": "berkeley-skylab",
+      "name": "Berkeley SkyLab / NovaSky",
+      "group": "frontier_labs",
+      "url": "https://sky.cs.berkeley.edu/",
+      "extra_index_urls": ["https://novasky-ai.github.io/"],
+      "feed_urls": ["https://sky.cs.berkeley.edu/feed.xml"],
+      "post_url_patterns": ["/2025/", "/2026/", "/blog/", "/posts/"],
+      "topics": ["skyrl", "rllm", "async-rlvr", "systems"]
+    },
+    {
+      "id": "preference-model",
+      "name": "Preference Model",
+      "group": "rl_env_startups",
+      "url": "https://www.preferencemodel.com/blog",
+      "feed_urls": [],
+      "post_url_patterns": ["/blog/"],
+      "topics": ["rl-envs", "sandboxing", "benchmarks", "verifiers"]
+    },
+    {
+      "id": "proximal-ai",
+      "name": "Proximal AI",
+      "group": "rl_env_startups",
+      "url": "https://www.proximal.ai/blog/",
+      "feed_urls": [],
+      "post_url_patterns": ["/blog/"],
+      "topics": ["post-training-infra", "swe-envs", "cyber-rl"]
+    },
+    {
+      "id": "patronus-ai",
+      "name": "Patronus AI",
+      "group": "rl_env_startups",
+      "url": "https://www.patronus.ai/blog",
+      "feed_urls": [],
+      "post_url_patterns": ["/blog/"],
+      "topics": ["post-training", "reward-hacking", "agent-benchmarks"]
+    },
+    {
+      "id": "prime-intellect",
+      "name": "Prime Intellect",
+      "group": "rl_env_startups",
+      "url": "https://www.primeintellect.ai/blog",
+      "feed_urls": [],
+      "post_url_patterns": ["/blog/"],
+      "topics": ["environments-hub", "verifiers", "sandboxes", "rlvr"]
+    },
+    {
+      "id": "mechanize",
+      "name": "Mechanize",
+      "group": "rl_env_startups",
+      "url": "https://www.mechanize.work/blog/",
+      "feed_urls": [],
+      "post_url_patterns": ["/blog/"],
+      "topics": ["rl-tasks", "swe-envs", "task-quality"]
+    },
+    {
+      "id": "mercor",
+      "name": "Mercor",
+      "group": "rl_env_startups",
+      "url": "https://www.mercor.com/blog",
+      "feed_urls": [],
+      "post_url_patterns": ["/blog/"],
+      "topics": ["rl-training", "evals", "tasknet"]
+    },
+    {
+      "id": "hud",
+      "name": "HUD",
+      "group": "rl_env_startups",
+      "url": "https://www.hud.ai/blog",
+      "feed_urls": [],
+      "post_url_patterns": ["/blog/"],
+      "topics": ["agent-evals", "rl-envs", "benchmarks"]
+    },
+    {
+      "id": "bespoke-labs",
+      "name": "Bespoke Labs",
+      "group": "rl_env_startups",
+      "url": "https://www.bespokelabs.ai/blog",
+      "feed_urls": ["https://bespokelabs.ai/blog/rss.xml"],
+      "post_url_patterns": ["/blog/"],
+      "topics": ["reward-hacking", "envopt", "evalchemy"]
+    },
+    {
+      "id": "skyfall-ai",
+      "name": "Skyfall AI",
+      "group": "rl_env_startups",
+      "url": "https://skyfall.ai/blog",
+      "feed_urls": [],
+      "post_url_patterns": ["/blog/"],
+      "topics": ["world-models", "enterprise-envs", "continual-rl"]
+    },
+    {
+      "id": "openpipe",
+      "name": "OpenPipe",
+      "group": "rl_env_startups",
+      "url": "https://openpipe.ai/blog",
+      "feed_urls": ["https://openpipe.ai/rss.xml"],
+      "post_url_patterns": ["/blog/"],
+      "topics": ["verifiers", "rubrics", "rl-post-training"]
+    },
+    {
+      "id": "nous-research",
+      "name": "Nous Research",
+      "group": "rl_env_startups",
+      "url": "https://nousresearch.com/blog/",
+      "feed_urls": ["https://nousresearch.com/feed/"],
+      "post_url_patterns": ["/blog/", "/2025/", "/2026/"],
+      "topics": ["atropos", "async-rl-envs", "post-training"]
+    },
+    {
+      "id": "abundant-ai",
+      "name": "Abundant AI",
+      "group": "rl_env_startups",
+      "url": "https://www.abundant.ai/blog",
+      "feed_urls": ["https://www.abundant.ai/blog/feed.xml"],
+      "post_url_patterns": ["/blog/"],
+      "topics": ["rl-env-qa", "verification"]
+    },
+    {
+      "id": "goodfire",
+      "name": "Goodfire",
+      "group": "rl_env_startups",
+      "url": "https://www.goodfire.com/research",
+      "extra_index_urls": ["https://www.goodfire.com/blog"],
+      "feed_urls": [],
+      "post_url_patterns": ["/blog/", "/research/"],
+      "topics": ["mech-interp", "features-as-rewards"]
+    },
+    {
+      "id": "halluminate",
+      "name": "Halluminate",
+      "group": "rl_env_startups",
+      "url": "https://halluminate.ai/research/",
+      "feed_urls": [],
+      "post_url_patterns": ["/research/", "/blog/"],
+      "topics": ["rl-envs", "agent-evals"]
+    },
+    {
+      "id": "applied-compute",
+      "name": "Applied Compute",
+      "group": "rl_env_startups",
+      "url": "https://www.appliedcompute.com/blog/",
+      "feed_urls": [],
+      "post_url_patterns": ["/blog/", "/research/"],
+      "topics": ["rl-envs", "post-training"]
+    },
+    {
+      "id": "osmosis",
+      "name": "Osmosis",
+      "group": "rl_env_startups",
+      "url": "https://osmosis.ai/blog",
+      "feed_urls": [],
+      "post_url_patterns": ["/blog/", "/blogs/"],
+      "topics": ["rl-post-training", "reward-systems"]
+    },
+    {
+      "id": "veris-ai",
+      "name": "Veris AI",
+      "group": "rl_env_startups",
+      "url": "https://veris.ai/blog/",
+      "feed_urls": [],
+      "post_url_patterns": ["/blog/"],
+      "topics": ["simulated-rl-envs", "agent-training"]
+    },
+    {
+      "id": "surge-ai",
+      "name": "Surge AI",
+      "group": "eval_data_sandbox_practitioners",
+      "url": "https://www.surgehq.ai/blog",
+      "feed_urls": [],
+      "post_url_patterns": ["/blog/"],
+      "topics": ["post-training-data", "reward-hacking", "enterprise-benchmarks"]
+    },
+    {
+      "id": "scale-ai",
+      "name": "Scale AI & Scale Labs",
+      "group": "eval_data_sandbox_practitioners",
+      "url": "https://scale.com/blog",
+      "extra_index_urls": ["https://labs.scale.com/research"],
+      "feed_urls": [],
+      "post_url_patterns": ["/blog/", "/research/"],
+      "topics": ["agentenv", "rubrics", "benchmarks"]
+    },
+    {
+      "id": "snorkel-ai",
+      "name": "Snorkel AI",
+      "group": "eval_data_sandbox_practitioners",
+      "url": "https://snorkel.ai/blog/",
+      "feed_urls": ["https://snorkel.ai/feed/"],
+      "post_url_patterns": ["/blog/"],
+      "topics": ["rl-envs", "rubrics", "terminal-bench"]
+    },
+    {
+      "id": "handshake-ai",
+      "name": "Handshake AI",
+      "group": "eval_data_sandbox_practitioners",
+      "url": "https://joinhandshake.com/blog/ai-research/",
+      "feed_urls": [],
+      "post_url_patterns": ["/blog/ai-research/"],
+      "topics": ["verifiers", "expert-data"]
+    },
+    {
+      "id": "toloka",
+      "name": "Toloka",
+      "group": "eval_data_sandbox_practitioners",
+      "url": "https://toloka.ai/blog/",
+      "feed_urls": [],
+      "post_url_patterns": ["/blog/"],
+      "topics": ["human-eval", "post-training-data"]
+    },
+    {
+      "id": "labelbox",
+      "name": "Labelbox",
+      "group": "eval_data_sandbox_practitioners",
+      "url": "https://labelbox.com/blog/",
+      "feed_urls": [],
+      "post_url_patterns": ["/blog/"],
+      "topics": ["rubric-evals", "rl-data"]
+    },
+    {
+      "id": "turing",
+      "name": "Turing",
+      "group": "eval_data_sandbox_practitioners",
+      "url": "https://www.turing.com/resources",
+      "feed_urls": [],
+      "post_url_patterns": ["/resources/", "/blog/"],
+      "topics": ["post-training", "coding-evals"]
+    },
+    {
+      "id": "braintrust",
+      "name": "Braintrust",
+      "group": "eval_data_sandbox_practitioners",
+      "url": "https://www.braintrust.dev/blog",
+      "feed_urls": ["https://www.braintrust.dev/blog/atom"],
+      "post_url_patterns": ["/blog/"],
+      "topics": ["sandboxed-evals", "trace-grading"]
+    },
+    {
+      "id": "arize",
+      "name": "Arize",
+      "group": "eval_data_sandbox_practitioners",
+      "url": "https://arize.com/blog/",
+      "feed_urls": ["https://arize.com/blog/feed/"],
+      "post_url_patterns": ["/blog/"],
+      "topics": ["agent-as-a-judge", "evals", "observability"]
+    },
+    {
+      "id": "langfuse",
+      "name": "Langfuse",
+      "group": "eval_data_sandbox_practitioners",
+      "url": "https://langfuse.com/blog",
+      "feed_urls": [],
+      "post_url_patterns": ["/blog/"],
+      "topics": ["trace-eval", "agent-evals"]
+    },
+    {
+      "id": "confident-ai",
+      "name": "Confident AI",
+      "group": "eval_data_sandbox_practitioners",
+      "url": "https://www.confident-ai.com/blog",
+      "feed_urls": ["https://www.confident-ai.com/feed.xml"],
+      "post_url_patterns": ["/blog/"],
+      "topics": ["eval-metrics", "agent-evals"]
+    },
+    {
+      "id": "galileo",
+      "name": "Galileo",
+      "group": "eval_data_sandbox_practitioners",
+      "url": "https://www.galileo.ai/blog",
+      "feed_urls": [],
+      "post_url_patterns": ["/blog/"],
+      "topics": ["agent-reliability", "leaderboards"]
+    },
+    {
+      "id": "modal",
+      "name": "Modal",
+      "group": "eval_data_sandbox_practitioners",
+      "url": "https://modal.com/blog",
+      "feed_urls": ["https://modal.com/blog/atom.xml"],
+      "post_url_patterns": ["/blog/"],
+      "topics": ["rl-infra", "sandbox-sidecars"]
+    },
+    {
+      "id": "morph",
+      "name": "Morph",
+      "group": "eval_data_sandbox_practitioners",
+      "url": "https://morph.so/blog",
+      "feed_urls": ["https://www.morph.so/rss.xml"],
+      "post_url_patterns": ["/blog/"],
+      "topics": ["rl-infra", "branching-sandboxes"]
+    },
+    {
+      "id": "daytona",
+      "name": "Daytona",
+      "group": "eval_data_sandbox_practitioners",
+      "url": "https://www.daytona.io/blog",
+      "feed_urls": ["https://www.daytona.io/rss.xml"],
+      "post_url_patterns": ["/blog/"],
+      "topics": ["coding-sandboxes", "state-search"]
+    },
+    {
+      "id": "vercel",
+      "name": "Vercel",
+      "group": "eval_data_sandbox_practitioners",
+      "url": "https://vercel.com/blog",
+      "feed_urls": ["https://vercel.com/atom"],
+      "post_url_patterns": ["/blog/"],
+      "topics": ["production-agent-evals"]
+    },
+    {
+      "id": "hamel-husain",
+      "name": "Hamel Husain",
+      "group": "eval_data_sandbox_practitioners",
+      "url": "https://hamel.dev/blog/",
+      "feed_urls": ["https://hamel.dev/index.xml"],
+      "post_url_patterns": ["/blog/posts/"],
+      "topics": ["applied-evals", "error-analysis"]
+    },
+    {
+      "id": "eugene-yan",
+      "name": "Eugene Yan",
+      "group": "eval_data_sandbox_practitioners",
+      "url": "https://eugeneyan.com/writing/",
+      "feed_urls": ["https://eugeneyan.com/rss/"],
+      "post_url_patterns": ["/writing/"],
+      "topics": ["llm-evals", "systems"]
+    },
+    {
+      "id": "shreya-shankar",
+      "name": "Shreya Shankar",
+      "group": "eval_data_sandbox_practitioners",
+      "url": "https://www.sh-reya.com/blog/",
+      "feed_urls": ["https://www.sh-reya.com/rss.xml"],
+      "post_url_patterns": ["/blog/"],
+      "topics": ["eval-criteria", "human-llm-alignment"]
+    },
+    {
+      "id": "metr",
+      "name": "METR",
+      "group": "independent_safety_eval",
+      "url": "https://metr.org/blog/",
+      "feed_urls": ["https://metr.org/blog/rss.xml"],
+      "post_url_patterns": ["/blog/"],
+      "topics": ["reward-hacking", "task-standard", "capability-evals"]
+    },
+    {
+      "id": "uk-aisi",
+      "name": "UK AISI",
+      "group": "independent_safety_eval",
+      "url": "https://www.aisi.gov.uk/blog",
+      "feed_urls": [],
+      "post_url_patterns": ["/blog/", "/work/"],
+      "topics": ["inspect-ai", "sandboxing", "safety-evals"]
+    },
+    {
+      "id": "epoch-ai",
+      "name": "Epoch AI",
+      "group": "independent_safety_eval",
+      "url": "https://epoch.ai/gradient-updates",
+      "extra_index_urls": ["https://epoch.ai/blog"],
+      "feed_urls": ["https://epoch.ai/atom.xml"],
+      "post_url_patterns": ["/gradient-updates/", "/blog/", "/data-insights/"],
+      "topics": ["scaling", "benchmark-critiques"]
+    },
+    {
+      "id": "simplex",
+      "name": "Simplex",
+      "group": "independent_safety_eval",
+      "url": "https://simplex.pub/",
+      "feed_urls": [],
+      "post_url_patterns": ["/"],
+      "topics": ["computational-mechanics", "belief-geometry"]
+    }
+  ]
+}

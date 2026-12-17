@@ -1,6 +1,6 @@
 {
   "corpus_snapshot_id": "corpus-92b04db81c08890e2d3e26df",
-  "curated_snapshot_id": "curated-dc9f51f0a79a602cedbb4551",
+  "curated_snapshot_id": "curated-e8a8292b7ff1aa4676a41caf",
   "file_count": 4149,
   "files": [
     {
@@ -24,9 +24,9 @@
       "sha256": "c47d3669fb683038378fefe6d35c4b924aa66e5cdfbfd92b0a5986de918e406c"
     },
     {
-      "byte_count": 16898,
+      "byte_count": 18721,
       "path": "WEB-SOURCES.md",
-      "sha256": "847327ee29c09028675e14439b14b8f8c3786851cf56565de833fd29c5cec8dd"
+      "sha256": "02623d8c394466d04fd35dad983240943a15008bcedda06f2f78d5a5b6517996"
     },
     {
       "byte_count": 5196,
@@ -324,14 +324,14 @@
       "sha256": "5a51b1e1f3aedb70abf5a46d61faca63ee51d57f65ce19abde667888ead1ba10"
     },
     {
-      "byte_count": 2032,
+      "byte_count": 2679,
       "path": "attachments/arxiv-digest-20261217-three-track/coverage.md",
-      "sha256": "5c37718a22e225cfd840f21757f8d8d14afe34ba74e7eac25df61153ad2b8ba2"
+      "sha256": "3574357f5a48c2d8e8c65416b7068d49263109740515794e2ee2c0ab3d841ec7"
     },
     {
-      "byte_count": 288749,
+      "byte_count": 341578,
       "path": "attachments/arxiv-digest-20261217-three-track/digest-three-track.md",
-      "sha256": "91a3911a3512d10ee7613e76794d270b68f4f04fa3da2c0b371087ecab69bb29"
+      "sha256": "0092a591ecc790eff2b1a4cb08de77c74f26a4b834c99dfeccc49e561e0c940b"
     },
     {
       "byte_count": 12462,
@@ -659,9 +659,9 @@
       "sha256": "db9d2a3b5d6eb991dd9bb27bebbe424b0a72857db040e62a43def21b0111a517"
     },
     {
-      "byte_count": 31979,
+      "byte_count": 32212,
       "path": "maps/Literature Map.md",
-      "sha256": "7a553eab2f985d2d1ca9b2762b348db8551a37120103922cc63235260f8f9909"
+      "sha256": "18aae47be8d472d9cec326161cfcb66ab52f933ee92bbad4f794060ed7296ee7"
     },
     {
       "byte_count": 3185,
@@ -20439,9 +20439,9 @@
       "sha256": "ffca508ae7990a1693c9df1ba67cb1ce6839ce05230b512a1e9ac7d73dac173c"
     },
     {
-      "byte_count": 25849,
+      "byte_count": 28955,
       "path": "papers/sweep-20261217-saferl-rlenvs/README.md",
-      "sha256": "ed4cd31eb17736d8eef7b678912b2ff1015da50c1788ec61b394829b15e0c375"
+      "sha256": "268ce24a8d75ccf39cb142ce59c5ffc64cbd18ba58508716964c8f63e39af4a6"
     },
     {
       "byte_count": 4178,
@@ -20469,9 +20469,9 @@
       "sha256": "4a01059fe7c9275ad3cdfba7c091394e360b09bfbb995a86b12e1eddc6b2f368"
     },
     {
-      "byte_count": 21277,
+      "byte_count": 21403,
       "path": "syntheses/README.md",
-      "sha256": "71e7226a8f6da01a77b1c117ddc7dc656485a56d002a98a3820a974c54c1368c"
+      "sha256": "96f86d30aa3c09f67bbbe140b96e3cbe3bdde4fba7a10b6892bc5d5f2bb5776e"
     },
     {
       "byte_count": 25373,
@@ -20684,9 +20684,9 @@
       "sha256": "26d64d0ded22f4d7560dffbeac2b2868a02d7bb59ec0b2a5d3528ef37a26dc7e"
     },
     {
-      "byte_count": 29022,
+      "byte_count": 42212,
       "path": "syntheses/digest-20261217/SYN-DIGEST-20261217-THREE-TRACK.md",
-      "sha256": "3381835cc88604389ab0a3253dbfbbc58171cf1cb53bfb08d7078c6980ff5126"
+      "sha256": "04abf1a7b707697658f1c8089331569b1711fc8ec8a9a0605524ff1257ac4baa"
     },
     {
       "byte_count": 9317,
@@ -20749,7 +20749,7 @@
       "sha256": "75d74998072e0093de5f0a5fc61c2dc94188e7b5136661c5eb67f2406faeb784"
     }
   ],
-  "generated_at_utc": "2026-12-17T18:48:59.024743+00:00",
+  "generated_at_utc": "2026-12-17T19:56:29.022500+00:00",
   "git_commit": null,
   "schema_version": 1,
   "source_revisions": {

@@ -6,7 +6,7 @@
   "extends_base_synthesis": "syntheses/digest-20261217/SYN-ALL-TOPICS-ARXIV-DIGEST-20261217.md",
   "three_track_synthesis": "syntheses/digest-20261217/SYN-DIGEST-20261217-THREE-TRACK.md",
   "three_track_digest": "attachments/arxiv-digest-20261217-three-track/digest-three-track.md",
-  "three_track_digest_sha256": "91a3911a3512d10ee7613e76794d270b68f4f04fa3da2c0b371087ecab69bb29",
+  "three_track_digest_sha256": "0092a591ecc790eff2b1a4cb08de77c74f26a4b834c99dfeccc49e561e0c940b",
   "collection_dir": "papers/sweep-20261217-saferl-rlenvs",
   "screened_unique_arxiv_records": 1488,
   "screened_categories_count": 23,
@@ -32,7 +32,13 @@
     "lesswrong_url_only": 18,
     "appendix_s2_new": 52,
     "verified_github_repos": 17,
-    "pdf_files_saved": 0
+    "pdf_files_saved": 0,
+    "company_blogs_endpoints_swept": 47,
+    "company_blogs_endpoints_ok": 43,
+    "company_blogs_recent_discovered": 86,
+    "company_blogs_url_only_curated": 20,
+    "company_blogs_track2": 18,
+    "company_blogs_track3": 2
   },
   "reused_extension_identities": [
     {
@@ -1378,6 +1384,211 @@
       "pdf_saved": false,
       "verified_github": null,
       "title": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation"
+    }
+  ],
+  "company_blogs_watcher_script": "scripts/fetch_company_blogs.py",
+  "company_blogs_config": "config/company_blogs.json",
+  "company_blogs_sweep_artifact": "attachments/arxiv-digest-20261217-three-track/company-blogs-sweep-20261213-20261217.json",
+  "company_blogs_url_only": [
+    {
+      "slug": "hf-smolswarm",
+      "organization": "Hugging Face",
+      "published_date": "2026-12-17",
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "url": "https://huggingface.co/blog/smolswarm",
+      "track": "Tasks-Envs-Benchmarks-Verifiers",
+      "subcluster": "C3",
+      "priority": "P1"
+    },
+    {
+      "slug": "anthropic-concealment",
+      "organization": "Anthropic Alignment Science",
+      "published_date": "2026-12-15",
+      "title": "Active concealment of information",
+      "url": "https://alignment.anthropic.com/reports/active-concealment-of-information/",
+      "track": "Tasks-Envs-Benchmarks-Verifiers",
+      "subcluster": "C6",
+      "priority": "P1"
+    },
+    {
+      "slug": "metr-monitorability",
+      "organization": "METR",
+      "published_date": "2026-12-15",
+      "title": "Measuring AI Abilities to Conceal and Detect Off Task Actions",
+      "url": "https://metr.org/blog/2026-12-15-monitorability/",
+      "track": "Tasks-Envs-Benchmarks-Verifiers",
+      "subcluster": "C6",
+      "priority": "P1"
+    },
+    {
+      "slug": "modal-harness-censorship",
+      "organization": "Modal",
+      "published_date": "2026-12-16",
+      "title": "How agent harnesses reduce political censorship in open-weight models",
+      "url": "https://modal.com/blog/what-happens-to-political-censorship-inside-an-agent-harness",
+      "track": "Tasks-Envs-Benchmarks-Verifiers",
+      "subcluster": "C6",
+      "priority": "P1"
+    },
+    {
+      "slug": "epoch-faulty-benchmarking",
+      "organization": "Epoch AI",
+      "published_date": "2026-12-14",
+      "title": "Faulty benchmarking could understate frontier AI progress",
+      "url": "https://epoch.ai/data-insights/naive-eci-frontier",
+      "track": "Tasks-Envs-Benchmarks-Verifiers",
+      "subcluster": "C7",
+      "priority": "P1"
+    },
+    {
+      "slug": "epoch-math-inference",
+      "organization": "Epoch AI",
+      "published_date": "2026-12-16",
+      "title": "Testing the limits of inference scaling for research mathematics",
+      "url": "https://epoch.ai/publications/inference-scaling-research-mathematics",
+      "track": "Tasks-Envs-Benchmarks-Verifiers",
+      "subcluster": "C7",
+      "priority": "P1"
+    },
+    {
+      "slug": "hamel-benchmarks",
+      "organization": "Hamel Husain & Antaripa Saha",
+      "published_date": "2026-12-17",
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "track": "Tasks-Envs-Benchmarks-Verifiers",
+      "subcluster": "C7",
+      "priority": "P1"
+    },
+    {
+      "slug": "modal-windows-sandboxes",
+      "organization": "Modal",
+      "published_date": "2026-12-14",
+      "title": "Windows Sandboxes: a window into the software that powers the world",
+      "url": "https://modal.com/blog/windows-sandboxes-available-beta",
+      "track": "Tasks-Envs-Benchmarks-Verifiers",
+      "subcluster": "C4",
+      "priority": "P2"
+    },
+    {
+      "slug": "openai-skydive",
+      "organization": "OpenAI",
+      "published_date": "2026-12-14",
+      "title": "Meet Skydive",
+      "url": "https://openai.com/index/meet-skydive/",
+      "track": "Tasks-Envs-Benchmarks-Verifiers",
+      "subcluster": "C4",
+      "priority": "P2"
+    },
+    {
+      "slug": "deepmind-decision-2",
+      "organization": "Google DeepMind",
+      "published_date": "2026-12-15",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "track": "Tasks-Envs-Benchmarks-Verifiers",
+      "subcluster": "C5",
+      "priority": "P2"
+    },
+    {
+      "slug": "anthropic-embedded-evals",
+      "organization": "Anthropic",
+      "published_date": "2026-12-15",
+      "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+      "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+      "track": "Tasks-Envs-Benchmarks-Verifiers",
+      "subcluster": "C6",
+      "priority": "P2"
+    },
+    {
+      "slug": "deepmind-titanium",
+      "organization": "Google DeepMind",
+      "published_date": "2026-12-16",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "track": "Tasks-Envs-Benchmarks-Verifiers",
+      "subcluster": "C6",
+      "priority": "P2"
+    },
+    {
+      "slug": "langfuse-self-evolving",
+      "organization": "Langfuse (Jules Belveze, H Company)",
+      "published_date": "2026-12-15",
+      "title": "What can a self-evolving agent learn from Langfuse traces?",
+      "url": "https://langfuse.com/blog/2026-12-15-self-evolving-agent-langfuse-traces",
+      "track": "Tasks-Envs-Benchmarks-Verifiers",
+      "subcluster": "C7",
+      "priority": "P2"
+    },
+    {
+      "slug": "snorkel-agents-last-exam",
+      "organization": "Snorkel AI",
+      "published_date": "2026-12-15",
+      "title": "Inside Agents’ Last Exam: Evaluating AI Agents on Real Work",
+      "url": "https://snorkel.ai/blog/inside-agents-last-exam/",
+      "track": "Tasks-Envs-Benchmarks-Verifiers",
+      "subcluster": "C7",
+      "priority": "P2"
+    },
+    {
+      "slug": "veris-vamos-gemini4",
+      "organization": "Veris AI",
+      "published_date": "2026-12-16",
+      "title": "Gemini 4 Live is faster than Gemini 3.8 Live, but less careful",
+      "url": "https://veris.ai/blog/vamos-index-gemini-4-live",
+      "track": "Tasks-Envs-Benchmarks-Verifiers",
+      "subcluster": "C7",
+      "priority": "P2"
+    },
+    {
+      "slug": "epoch-slay-spire-2",
+      "organization": "Epoch AI",
+      "published_date": "2026-12-17",
+      "title": "GPT-6.3 Astra beats average human players in Slay the Spire 2's Dread Mode, but trails the top human",
+      "url": "https://epoch.ai/data-insights/slay-the-spire-2-dread-mode",
+      "track": "Tasks-Envs-Benchmarks-Verifiers",
+      "subcluster": "C7",
+      "priority": "P2"
+    },
+    {
+      "slug": "hf-mapping-eval",
+      "organization": "Hugging Face",
+      "published_date": "2026-12-17",
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "track": "Tasks-Envs-Benchmarks-Verifiers",
+      "subcluster": "C7",
+      "priority": "P2"
+    },
+    {
+      "slug": "braintrust-voice-evals",
+      "organization": "Braintrust",
+      "published_date": "2026-12-15",
+      "title": "Evaluating voice agents",
+      "url": "https://www.braintrust.dev/blog/evaluating-voice-agents",
+      "track": "Tasks-Envs-Benchmarks-Verifiers",
+      "subcluster": "C7",
+      "priority": "P3"
+    },
+    {
+      "slug": "openai-weird-machine",
+      "organization": "OpenAI",
+      "published_date": "2026-12-15",
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming/",
+      "track": "Remaining",
+      "subcluster": "T5.3",
+      "priority": "P1"
+    },
+    {
+      "slug": "patronus-abliteration",
+      "organization": "Patronus AI",
+      "published_date": "2026-12-17",
+      "title": "Can an LLM Abliterate Another LLM by Editing Its Weights?",
+      "url": "https://www.patronus.ai/blog/llm-abliteration-weight-space-programming",
+      "track": "Remaining",
+      "subcluster": "T5.3",
+      "priority": "P1"
     }
   ]
 }

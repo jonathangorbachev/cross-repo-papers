@@ -1,7 +1,7 @@
 ---
 type: registry
 title: "External Web Sources, Feeds, APIs, and Research Blogs"
-updated_on: 2026-12-15
+updated_on: 2026-12-17
 taxonomy_sha256: cb1d03e747d8abf5704ac693141f9c0e65b19612deed920180a9a0dccea584db
 tags: [registry, sources, feeds, arxiv, lesswrong, blogs, daily-digest]
 ---
@@ -16,7 +16,7 @@ Master catalog of every external website, preprint feed, metadata API, and resea
 
 ## 1. Daily Digest Automated Feeds
 
-Every daily digest captures and screens **two primary automated streams** across the active 7-topic taxonomy (`T1`–`T7`), chaining submission windows continuously with zero gaps.
+Every daily digest captures and screens **three primary automated streams** across the active three-track & 7-topic taxonomy (`SafeRL`, `Tasks/Envs/Benchmarks/Verifiers C1–C7`, and `Remaining T1–T7`), chaining submission windows continuously with zero gaps.
 
 ### 1.1 arXiv Daily Listings (`23` Topic-Scoped Categories)
 
@@ -55,7 +55,14 @@ Every daily digest captures and screens **two primary automated streams** across
 - **Fetch endpoint:** `https://www.lesswrong.com/graphql` (fetches recent non-event posts across both LessWrong and Alignment Forum via `af` flag, deduplicated against all prior digest runs).
 - **Screening & output:** Every newly published technical post relevant to `T1`–`T7` is read in full, mechanically number-checked against its source text, included in Section 8 of each daily digest, and ingested as a **URL-only resource** (no invented `PPR-*` ID).
 
-### 1.3 Active 7-Topic Screening Taxonomy (`T1`–`T7`)
+### 1.3 Company, Frontier Lab, RL-Env & Independent Eval Blogs (`46` Organizations / `47` Endpoints)
+
+- **Registry & watcher CLI:** `config/company_blogs.json` and `scripts/fetch_company_blogs.py` (stdlib-only; unit-tested in `tests/test_company_blogs.py`).
+- **Invocation:** `python3 scripts/fetch_company_blogs.py --since <YYYY-MM-DD> --until <YYYY-MM-DD> --output <report.json>`
+- **Discovery & anti-bot discipline:** Checks explicit and auto-discovered RSS/Atom feeds first, then falls back to public XML sitemaps and top-of-index HTML metadata (`JSON-LD`, `article:published_time`, `<time>`). Cleanly detects and skips Cloudflare/CAPTCHA/anti-bot challenges (`status: "blocked_antibot"`) without bypassing them.
+- **Screening & output:** Newly published technical posts on RL environments, benchmarks, task/verifier creation, reward hacking, sandboxes, SafeRL, or core ML/safety are read in full, number-checked against the fetched post text, folded into Track 2 (`C1`–`C7`) or Track 3 (`T1`–`T7`) of each daily digest, and curated strictly as **URL-only typed resources** (zero invented `PPR-*` IDs). Full source table lives in **Section 3** below.
+
+### 1.4 Active 7-Topic Screening Taxonomy (`T1`–`T7`)
 
 Frozen taxonomy SHA-256: `cb1d03e747d8abf5704ac693141f9c0e65b19612deed920180a9a0dccea584db`
 
@@ -97,11 +104,11 @@ Used during targeted literature sweeps and thematic reviews (curated as **URL-on
 | Organization | Blog / Docs URL | Tracked Topics |
 |---|---|---|
 | **OpenAI** | https://openai.com/research · https://developers.openai.com/api/docs/guides/evaluation-best-practices | Evals, graders, RFT, CoT monitoring, benchmark audits |
-| **Anthropic** | https://www.anthropic.com/research · https://www.anthropic.com/engineering · https://alignment.anthropic.com | Agent evals, mech interp, alignment audits (Petri, Bloom), sabotage/reward hacking |
-| **Google DeepMind** | https://deepmind.google/blog/ | World models (Genie, SIMA), evolutionary/programmatic verifiers (AlphaEvolve), safety |
+| **Anthropic** | https://www.anthropic.com/research · https://www.anthropic.com/engineering · https://alignment.anthropic.com · https://alignment.anthropic.com/reports/ | Agent evals, mech interp, alignment audits (Petri, Bloom, active concealment), sabotage/reward hacking |
+| **Google DeepMind** | https://deepmind.google/discover/blog/ (`https://deepmind.google/blog/rss.xml`) | World models (Genie, SIMA), verifiers (AlphaEvolve, Gemini Decision 2), cyber/safety (Gemini Titanium) |
 | **Thinking Machines Lab** | https://thinkingmachines.ai/blog/ | Batch-invariant inference kernels, on-policy distillation, post-training science |
-| **Hugging Face** | https://huggingface.co/blog | OpenEnv, Open-R1, open post-training & dataset engineering |
-| **Berkeley SkyLab** | https://sky.cs.berkeley.edu/ | SkyRL, rLLM, async RLVR & post-training systems |
+| **Hugging Face** | https://huggingface.co/blog (`https://huggingface.co/blog/feed.xml`) | OpenEnv, Open-R1, SmolSwarm, eval ecosystem mapping, open post-training & dataset engineering |
+| **Berkeley SkyLab / NovaSky** | https://sky.cs.berkeley.edu/ · https://novasky-ai.github.io/ | SkyRL, rLLM, async RLVR & post-training systems |
 
 ### 3.2 RL Environment, Post-Training & World-Model Startups
 
@@ -119,10 +126,10 @@ Used during targeted literature sweeps and thematic reviews (curated as **URL-on
 | **OpenPipe** | https://openpipe.ai/blog | Relative rubric verifiers (RULER) & RL post-training |
 | **Nous Research** | https://nousresearch.com/blog | Atropos async RL environment framework |
 | **Abundant AI** | https://www.abundant.ai/blog | RL environment QA & verification |
-| **Goodfire** | https://www.goodfire.ai/blog | Mechanistic interpretability, features-as-rewards (RLFR) |
+| **Goodfire** | https://www.goodfire.com/research · https://www.goodfire.com/blog | Mechanistic interpretability, features-as-rewards (RLFR), safety monitors |
 | **Halluminate** | https://halluminate.ai/research/ | RL environments & agentic evaluation research |
-| **Applied Compute** | https://www.appliedcompute.com/blog/ | RL environments & post-training compute |
-| **Osmosis** | https://www.osmosis.ai/blog/ | RL post-training & reward systems |
+| **Applied Compute** | https://www.appliedcompute.com/blog/ (posts under `/research/`) | RL environments, post-training compute, monitors & routing |
+| **Osmosis** | https://osmosis.ai/blog (posts under `/blogs/`) | RL post-training & reward systems |
 | **Veris AI** | https://veris.ai/blog/ | Simulated RL environments for agent training |
 
 ### 3.3 Post-Training Data, Eval Platforms, Sandbox Infra & Practitioners
@@ -140,7 +147,7 @@ Used during targeted literature sweeps and thematic reviews (curated as **URL-on
 | **Arize** | https://arize.com/blog | Agent-as-a-Judge & observability |
 | **Langfuse** | https://langfuse.com/blog | Agent trace evaluation |
 | **Confident AI** | https://www.confident-ai.com/blog | Agent evaluation metrics & workflows |
-| **Galileo** | https://www.galileo.ai/blog | Agent reliability & leaderboards |
+| **Galileo** | https://www.galileo.ai/blog *(redirects to Splunk Agent Observability)* | Agent reliability & leaderboards |
 | **Modal** | https://modal.com/blog | RL rollout infrastructure, sandbox sidecars |
 | **Morph** | https://morph.so/blog | RL rollout infrastructure & branching sandboxes (Infinibranch) |
 | **Daytona** | https://www.daytona.io/blog | Coding-agent sandbox state search |
@@ -162,7 +169,7 @@ Used during targeted literature sweeps and thematic reviews (curated as **URL-on
 
 ## 4. Maintenance & Provenance Conventions
 
-1. **Adding a daily feed or blog:** Append the source to the relevant table above (with exact URL and topic role). Daily digests pull automatically from **Section 1** (`23` arXiv categories + LessWrong/Alignment Forum); targeted sweeps draw from **Sections 2–3**.
+1. **Adding a daily feed or blog:** Append the source both to the relevant table in Section 3 above and to `config/company_blogs.json` (with exact URL, optional `feed_urls`, and `post_url_patterns`). Daily digests pull automatically from **Section 1** (`23` arXiv categories + LessWrong/Alignment Forum + `scripts/fetch_company_blogs.py` over `config/company_blogs.json`); deep historical sweeps additionally draw from **Section 2**.
 2. **Identity discipline:**
    - arXiv papers verified via arXiv Export API + DataCite DOI → `PPR-DOI-<SHA256[:16]>`
    - arXiv papers verified via arXiv Export API only → `PPR-ARXIV-<id>`
