@@ -7,7 +7,7 @@
   "x_api_calls_total": 64,
   "watchlist_checked": 52,
   "candidates_screened": 542,
-  "posts_included": 31,
+  "posts_included": 32,
   "duplicates_skipped": 6,
   "posts": [
     {
@@ -611,6 +611,27 @@
       "thread_length": 2
     },
     {
+      "tweet_id": "2133955468905058305",
+      "root_url": "https://x.com/cwolferesearch/status/2133955468905058305",
+      "author_handle": "@cwolferesearch",
+      "author_name": "Cameron R. Wolfe, Ph.D.",
+      "posted_at_utc": "2026-12-18T16:00:05.000Z",
+      "track": "Track 2: Tasks, Environments, Benchmarks & Verifiers",
+      "subcluster": "C7",
+      "priority": "P2",
+      "summary": "Author-reported X/Twitter triage (unverified): Walkthrough of the RSI Bench task curation pipeline as a staged filter for building agent tasks and evals, introducing more expensive checks later so curation can scale. A task has an environment with a reproducible baseline, a task specification, a resource budget, and a verifier. The attached diagram says RSI Bench uses Harbor task formats and extends the verification workflow developed for Terminal-Bench to this iterative research setting. Steps: (1) proposal review / vibe check of whether the task is useful, focused on problem design rather than technical validity; (2) static heuristics for obvious problems such as missing parts; (3) verdict rubrics for requirements every task should meet (continuous rewards, same interface for dev and test, reproducibility) and recommendation rubrics for scientific quality (true generalization, whether the reward captures important tradeoffs); (4) no-op tests so incomplete solutions are invalid, then repeated baseline runs to estimate performance and noise; (5) multiple agents to measure whether the task discriminates among models; (5.5) inspect those trajectories for task issues, invalid solutions, or bad verification rules; (6) audit rollouts for reward hacking and run adversarial agents instructed to find reward hacks, then patch shortcomings in the task and its validation logic; (7) approval by two independent researchers, including agreement on whether the task requires research taste or is worthwhile. A second image shows the task setup: the researcher agent iterates inside a fixed budget against validation feedback, then a hidden evaluation runs once on the final submission and reports percentage improvement over baseline.",
+      "key_metrics_verbatim": [],
+      "limitations_or_caveats": "Methodology explainer of RSI Bench's curation pipeline, not a results release; the post states no scores or task counts. Diagrams are attached images. In a reply, the author says adversarial agents would be directed to solve the task by hacking and their rollout used to identify the hack, while a normal auditing agent would get the full task plus the rollout. That reply is conversational, so thread_length is 1.",
+      "linked_urls": [
+        "https://x.com/cwolferesearch/status/2133955468905058305/photo/1",
+        "https://x.com/cwolferesearch/status/2133955468905058305/photo/2"
+      ],
+      "linked_github_repos": [],
+      "linked_arxiv_ids": [],
+      "thread_length": 1,
+      "added_on_request": "Added 2026-12-18 at Jonathan's request. Posted at 2026-12-18T16:00:05Z, after the 14:07Z scheduled run, and absent from every branch before this addition."
+    },
+    {
       "tweet_id": "2133618932598866056",
       "root_url": "https://x.com/cwolferesearch/status/2133618932598866056",
       "author_handle": "@cwolferesearch",
@@ -826,6 +847,12 @@
       "root_url": "https://x.com/aadityabuilds/status/2133611665522610467",
       "author_handle": "@aadityabuilds",
       "reason": "Added on 2026-12-18 at Jonathan's request. The post is an X Article on reward hacks in DeepRSI and FrontierML and was not recorded by either earlier run."
+    },
+    {
+      "tweet_id": "2133955468905058305",
+      "root_url": "https://x.com/cwolferesearch/status/2133955468905058305",
+      "author_handle": "@cwolferesearch",
+      "reason": "Added on 2026-12-18 at Jonathan's request. Walkthrough of the RSI Bench task curation pipeline, posted after the morning scheduled run and not present on any branch."
     }
   ]
 }
