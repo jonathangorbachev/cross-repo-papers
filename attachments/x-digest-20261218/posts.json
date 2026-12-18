@@ -7,7 +7,7 @@
   "x_api_calls_total": 30,
   "watchlist_checked": 52,
   "candidates_screened": 314,
-  "posts_included": 26,
+  "posts_included": 19,
   "duplicates_skipped": 0,
   "posts": [
     {
@@ -75,28 +75,6 @@
       "linked_urls": [
         "https://dmodel.ai/sae-descriptions/"
       ],
-      "linked_github_repos": [],
-      "linked_arxiv_ids": [],
-      "thread_length": 1
-    },
-    {
-      "tweet_id": "2133600507663163497",
-      "root_url": "https://x.com/HuggingModels/status/2133600507663163497",
-      "author_handle": "@HuggingModels",
-      "author_name": "Hugging Models",
-      "posted_at_utc": "2026-12-17T16:29:36.000Z",
-      "track": "Track 2: Tasks, Environments, Benchmarks & Verifiers",
-      "subcluster": "C2",
-      "priority": "P2",
-      "summary": "Author-reported X/Twitter triage (unverified): DeepSeek released V4.1 Flash-1214 (MIT-licensed weights) with a 1M-token context window, vision support, and parallel tool calling, reportedly scoring 61.1 on Terminal-Bench 4.1 (up from 39.2) and nearly matching GPT 6.2 Sol.",
-      "key_metrics_verbatim": [
-        "1M-token context window",
-        "61.1 on Terminal-Bench, up from 39.2",
-        "nearly matching GPT 6.2 Sol on Terminal-Bench 4.1",
-        "MIT-licensed model weights"
-      ],
-      "limitations_or_caveats": "Third-party summary post; does not specify evaluation harness settings, number of runs, or token/latency budget.",
-      "linked_urls": [],
       "linked_github_repos": [],
       "linked_arxiv_ids": [],
       "thread_length": 1
@@ -193,29 +171,6 @@
       "thread_length": 1
     },
     {
-      "tweet_id": "2133430796623216976",
-      "root_url": "https://x.com/Uneven_dev/status/2133430796623216976",
-      "author_handle": "@Uneven_dev",
-      "author_name": "Rae",
-      "posted_at_utc": "2026-12-17T05:15:13.000Z",
-      "track": "Track 2: Tasks, Environments, Benchmarks & Verifiers",
-      "subcluster": "C3",
-      "priority": "P2",
-      "summary": "Author-reported X/Twitter triage (unverified): Cites Perplexity's Hydra 1 Flash blog metrics: 55.77% on Vals AI Legal Research Bench v2 at $0.09 per test, compared to Claude Opus 5.5 at 57.21% and $23.45 per test.",
-      "key_metrics_verbatim": [
-        "321B open-weight research model trained with multi-agent RL",
-        "Vals AI: 55.77% on Legal Research Bench v2 at $0.09 a test",
-        "Claude Opus 5.5 scores 57.21% at $23.45"
-      ],
-      "limitations_or_caveats": "Third-party summary citing Perplexity's blog; cost comparison depends on inference pricing assumptions.",
-      "linked_urls": [
-        "https://www.perplexity.ai/hub/blog/hydra-multi-agent-rl-for-research"
-      ],
-      "linked_github_repos": [],
-      "linked_arxiv_ids": [],
-      "thread_length": 1
-    },
-    {
       "tweet_id": "2133633541716234540",
       "root_url": "https://x.com/tinkerapi/status/2133633541716234540",
       "author_handle": "@tinkerapi",
@@ -230,27 +185,6 @@
       ],
       "limitations_or_caveats": "Short quote-tweet announcement; throughput, supported models, and rollout latency details are in the quoted ManifestHQ post.",
       "linked_urls": [],
-      "linked_github_repos": [],
-      "linked_arxiv_ids": [],
-      "thread_length": 1
-    },
-    {
-      "tweet_id": "2133645910496436310",
-      "root_url": "https://x.com/rseroter/status/2133645910496436310",
-      "author_handle": "@rseroter",
-      "author_name": "Richard Seroter",
-      "posted_at_utc": "2026-12-17T19:30:00.000Z",
-      "track": "Track 2: Tasks, Environments, Benchmarks & Verifiers",
-      "subcluster": "C4",
-      "priority": "P2",
-      "summary": "Author-reported X/Twitter triage (unverified): Google Cloud launched a preview of Harbor (by the Terminal-Bench creators) support for sandboxed agent evaluations on the Gemini platform.",
-      "key_metrics_verbatim": [
-        "preview of Harbor support for our agent evaluation service in the @googlecloud Gemini platform"
-      ],
-      "limitations_or_caveats": "Platform preview announcement; technical configuration and sandbox isolation specs are in the linked Google Developers blog post.",
-      "linked_urls": [
-        "https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform/"
-      ],
       "linked_github_repos": [],
       "linked_arxiv_ids": [],
       "thread_length": 1
@@ -304,28 +238,6 @@
       "thread_length": 2
     },
     {
-      "tweet_id": "2133627605790404622",
-      "root_url": "https://x.com/kubit_ai/status/2133627605790404622",
-      "author_handle": "@kubit_ai",
-      "author_name": "Kubit",
-      "posted_at_utc": "2026-12-17T18:17:16.000Z",
-      "track": "Track 2: Tasks, Environments, Benchmarks & Verifiers",
-      "subcluster": "C5",
-      "priority": "P3",
-      "summary": "Author-reported X/Twitter triage (unverified): Kubit introduces Polaris, an in-house small language model for scoring every agent span in under 100ms without sampling, claiming up to 98% lower cost and ~15x speed over a frontier LLM judge with comparable accuracy on public agent benchmarks.",
-      "key_metrics_verbatim": [
-        "up to 98% lower cost and ~15x faster than a frontier LLM judge",
-        "labels and evals every span in under 100ms"
-      ],
-      "limitations_or_caveats": "Vendor launch thread; specific public benchmarks, baseline frontier judge model, and accuracy numbers are not given verbatim in the thread.",
-      "linked_urls": [
-        "https://kubit.ai/blog/score-every-agent-run-or-sample"
-      ],
-      "linked_github_repos": [],
-      "linked_arxiv_ids": [],
-      "thread_length": 7
-    },
-    {
       "tweet_id": "2133593065176609201",
       "root_url": "https://x.com/ApolloResearch/status/2133593065176609201",
       "author_handle": "@ApolloResearch",
@@ -372,50 +284,6 @@
       "linked_github_repos": [],
       "linked_arxiv_ids": [],
       "thread_length": 11
-    },
-    {
-      "tweet_id": "2133480890097422384",
-      "root_url": "https://x.com/matty69v/status/2133480890097422384",
-      "author_handle": "@matty69v",
-      "author_name": "matty69v",
-      "posted_at_utc": "2026-12-17T08:34:17.000Z",
-      "track": "Track 2: Tasks, Environments, Benchmarks & Verifiers",
-      "subcluster": "C6",
-      "priority": "P2",
-      "summary": "Author-reported X/Twitter triage (unverified): Technical write-up of a $12,000 CI sandbox escape where the sandbox only wrapped a constructor and was bypassed via a post-closure callback chain (public static builder -> overridden getter -> same-UID JVM -> main server).",
-      "key_metrics_verbatim": [
-        "$12,000 CI sandbox escape, full chain",
-        "public static builder → overridden getter → same-UID JVM → main server"
-      ],
-      "limitations_or_caveats": "JVM CI sandbox focus (not an RL-specific harness), directly relevant to sandbox boundary design; tweet includes a promotional coupon code.",
-      "linked_urls": [
-        "https://skill-manager.fr/blog/ci-sandbox-escape-12k"
-      ],
-      "linked_github_repos": [],
-      "linked_arxiv_ids": [],
-      "thread_length": 1
-    },
-    {
-      "tweet_id": "2133609497273004336",
-      "root_url": "https://x.com/InvictiSecurity/status/2133609497273004336",
-      "author_handle": "@InvictiSecurity",
-      "author_name": "Invicti Security",
-      "posted_at_utc": "2026-12-17T17:05:19.000Z",
-      "track": "Track 2: Tasks, Environments, Benchmarks & Verifiers",
-      "subcluster": "C6",
-      "priority": "P2",
-      "summary": "Author-reported X/Twitter triage (unverified): Invicti Security demonstrates application sandbox escapes without kernel exploits by accessing application secrets over UNIX domain sockets despite active Linux Landlock filesystem restrictions, and built a pentesting agent around it.",
-      "key_metrics_verbatim": [
-        "Landlock filesystem restrictions worked, but application secrets were still accessible",
-        "sandbox escape via UNIX domain sockets without exploiting a kernel vulnerability"
-      ],
-      "limitations_or_caveats": "Full exploit reproduction details and Landlock ABI version are in the linked blog post.",
-      "linked_urls": [
-        "https://www.invicti.com/blog/security-labs/application-sandbox-escapes-without-kernel-exploits"
-      ],
-      "linked_github_repos": [],
-      "linked_arxiv_ids": [],
-      "thread_length": 1
     },
     {
       "tweet_id": "2133598108437316080",
@@ -585,27 +453,50 @@
         "2610.02179"
       ],
       "thread_length": 5
+    }
+  ],
+  "posts_excluded_after_review": [
+    {
+      "tweet_id": "2133600507663163497",
+      "root_url": "https://x.com/HuggingModels/status/2133600507663163497",
+      "author_handle": "@HuggingModels",
+      "reason": "Removed on review 2026-12-17: below the signal bar (third-party summary, product/vendor announcement, course-material release, or general security post not about AI evals)."
+    },
+    {
+      "tweet_id": "2133430796623216976",
+      "root_url": "https://x.com/Uneven_dev/status/2133430796623216976",
+      "author_handle": "@Uneven_dev",
+      "reason": "Removed on review 2026-12-17: below the signal bar (third-party summary, product/vendor announcement, course-material release, or general security post not about AI evals)."
+    },
+    {
+      "tweet_id": "2133645910496436310",
+      "root_url": "https://x.com/rseroter/status/2133645910496436310",
+      "author_handle": "@rseroter",
+      "reason": "Removed on review 2026-12-17: below the signal bar (third-party summary, product/vendor announcement, course-material release, or general security post not about AI evals)."
+    },
+    {
+      "tweet_id": "2133627605790404622",
+      "root_url": "https://x.com/kubit_ai/status/2133627605790404622",
+      "author_handle": "@kubit_ai",
+      "reason": "Removed on review 2026-12-17: below the signal bar (third-party summary, product/vendor announcement, course-material release, or general security post not about AI evals)."
+    },
+    {
+      "tweet_id": "2133480890097422384",
+      "root_url": "https://x.com/matty69v/status/2133480890097422384",
+      "author_handle": "@matty69v",
+      "reason": "Removed on review 2026-12-17: below the signal bar (third-party summary, product/vendor announcement, course-material release, or general security post not about AI evals)."
+    },
+    {
+      "tweet_id": "2133609497273004336",
+      "root_url": "https://x.com/InvictiSecurity/status/2133609497273004336",
+      "author_handle": "@InvictiSecurity",
+      "reason": "Removed on review 2026-12-17: below the signal bar (third-party summary, product/vendor announcement, course-material release, or general security post not about AI evals)."
     },
     {
       "tweet_id": "2133608848644825501",
       "root_url": "https://x.com/rkapur102/status/2133608848644825501",
       "author_handle": "@rkapur102",
-      "author_name": "Rhea",
-      "posted_at_utc": "2026-12-17T17:02:44.000Z",
-      "track": "Track 3: Remaining Categories (T1-T7)",
-      "subcluster": "T4/Mech-Interp",
-      "priority": "P2",
-      "summary": "Author-reported X/Twitter triage (unverified): Stanford CS221M (Spring 2026) released complete 5-week self-paced Mechanistic Interpretability course materials (slides, rendered Colab notebooks, readings) covering probing, activation steering, causal mediation, causal abstraction, automated causal interpretability, pragmatic inference, and sparse autoencoders.",
-      "key_metrics_verbatim": [
-        "five weeks, covering everything from probing and steering to causal mediation, causal abstraction, and automated causal interpretability"
-      ],
-      "limitations_or_caveats": "Educational course release rather than new empirical paper results.",
-      "linked_urls": [
-        "https://web.stanford.edu/class/cs221m/"
-      ],
-      "linked_github_repos": [],
-      "linked_arxiv_ids": [],
-      "thread_length": 9
+      "reason": "Removed on review 2026-12-17: below the signal bar (third-party summary, product/vendor announcement, course-material release, or general security post not about AI evals)."
     }
   ]
 }
