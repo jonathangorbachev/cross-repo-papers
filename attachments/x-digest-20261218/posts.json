@@ -2,13 +2,13 @@
   "run_date_utc": "2026-12-18",
   "window_hours": 28,
   "window_start_utc": "2026-12-16T20:00:00Z",
-  "window_end_utc": "2026-12-18T00:05:00Z",
-  "queries_run": 16,
-  "x_api_calls_total": 30,
+  "window_end_utc": "2026-12-18T14:07:54Z",
+  "queries_run": 29,
+  "x_api_calls_total": 64,
   "watchlist_checked": 52,
-  "candidates_screened": 314,
-  "posts_included": 19,
-  "duplicates_skipped": 0,
+  "candidates_screened": 542,
+  "posts_included": 30,
+  "duplicates_skipped": 6,
   "posts": [
     {
       "tweet_id": "2133555864204095919",
@@ -100,30 +100,6 @@
       "thread_length": 1
     },
     {
-      "tweet_id": "2133536072265273845",
-      "root_url": "https://x.com/midagedev/status/2133536072265273845",
-      "author_handle": "@midagedev",
-      "author_name": "애매한중년개발자",
-      "posted_at_utc": "2026-12-17T12:13:33.000Z",
-      "track": "Track 2: Tasks, Environments, Benchmarks & Verifiers",
-      "subcluster": "C2",
-      "priority": "P2",
-      "summary": "Author-reported X/Twitter triage (unverified): Releases tongs 0.1.6, an open-source terminal agent for local models, reporting a self-run Terminal-Bench 2.1 improvement from 65.5% to 70.0% with Qwen4-35B-A3B.",
-      "key_metrics_verbatim": [
-        "tongs 0.1.6",
-        "Terminal-Bench 2.1 with Qwen4-35B-A3B, our own run went from 65.5% to 70.0%"
-      ],
-      "limitations_or_caveats": "Author-reported self-run ('our own run'); no variance, seed count, or ablation of harness changes in the post.",
-      "linked_urls": [
-        "https://github.com/midagedev/tongs"
-      ],
-      "linked_github_repos": [
-        "https://github.com/midagedev/tongs"
-      ],
-      "linked_arxiv_ids": [],
-      "thread_length": 1
-    },
-    {
       "tweet_id": "2133572163911246043",
       "root_url": "https://x.com/guolinwang/status/2133572163911246043",
       "author_handle": "@guolinwang",
@@ -144,6 +120,30 @@
         "https://huggingface.co/sabicap/sabi-noema-1.5"
       ],
       "linked_github_repos": [],
+      "linked_arxiv_ids": [],
+      "thread_length": 1
+    },
+    {
+      "tweet_id": "2133536072265273845",
+      "root_url": "https://x.com/midagedev/status/2133536072265273845",
+      "author_handle": "@midagedev",
+      "author_name": "애매한중년개발자",
+      "posted_at_utc": "2026-12-17T12:13:33.000Z",
+      "track": "Track 2: Tasks, Environments, Benchmarks & Verifiers",
+      "subcluster": "C2",
+      "priority": "P2",
+      "summary": "Author-reported X/Twitter triage (unverified): Releases tongs 0.1.6, an open-source terminal agent for local models, reporting a self-run Terminal-Bench 2.1 improvement from 65.5% to 70.0% with Qwen4-35B-A3B.",
+      "key_metrics_verbatim": [
+        "tongs 0.1.6",
+        "Terminal-Bench 2.1 with Qwen4-35B-A3B, our own run went from 65.5% to 70.0%"
+      ],
+      "limitations_or_caveats": "Author-reported self-run ('our own run'); no variance, seed count, or ablation of harness changes in the post.",
+      "linked_urls": [
+        "https://github.com/midagedev/tongs"
+      ],
+      "linked_github_repos": [
+        "https://github.com/midagedev/tongs"
+      ],
       "linked_arxiv_ids": [],
       "thread_length": 1
     },
@@ -171,6 +171,34 @@
       "thread_length": 1
     },
     {
+      "tweet_id": "2133582428426154417",
+      "root_url": "https://x.com/tiny85114767/status/2133582428426154417",
+      "author_handle": "@tiny85114767",
+      "author_name": "Owen Tian Ye",
+      "posted_at_utc": "2026-12-17T15:17:45.000Z",
+      "track": "Track 2: Tasks, Environments, Benchmarks & Verifiers",
+      "subcluster": "C3",
+      "priority": "P2",
+      "summary": "Author-reported X/Twitter triage (unverified): Open-sources NVlabs SoL-Pi v2 for coding agents with two mechanisms: Model Switch (within one session, routes routine steps to a cheaper model and hard decisions back to a frontier model, reporting up to 46% lower API cost with quality close to frontier-only runs across Pi, Codex CLI, and Claude Code) and Agent Swarm Ultra mode (1 coordinator leading up to 20 parallel workers; reported to match Codex ultra at lower cost and outperform Claude Code ultracode at one-third the cost). Demonstrates Voxt Fast optimization using Claude Opus 5.5 coordinating DeepSeek V4.1 Flash workers (captions 4-5x faster, cleanup nearly 8x faster, fully offline).",
+      "key_metrics_verbatim": [
+        "Up to 46% lower API cost, with quality close to frontier-only runs",
+        "Agent Swarm (Ultra mode): one coordinator leads up to 20 parallel workers",
+        "matches Codex ultra at a lower cost, and outperforms Claude Code ultracode at one-third of the cost",
+        "Claude Opus 5.5 coordinated; every coding worker ran the open model DeepSeek V4.1 Flash. Captions 4–5× faster, cleanup nearly 8× faster, fully offline"
+      ],
+      "limitations_or_caveats": "Benchmark harness details and exact task accuracy numbers for the Codex ultra / Claude Code ultracode comparison are in the linked blog/repo rather than the thread.",
+      "linked_urls": [
+        "https://nvlabs.github.io/SoL-Pi/v2/",
+        "https://github.com/NVlabs/SoL-Pi",
+        "https://github.com/NVlabs/SoL-Pi/releases/tag/voxt-fast-v0.3.0"
+      ],
+      "linked_github_repos": [
+        "https://github.com/NVlabs/SoL-Pi"
+      ],
+      "linked_arxiv_ids": [],
+      "thread_length": 4
+    },
+    {
       "tweet_id": "2133633541716234540",
       "root_url": "https://x.com/tinkerapi/status/2133633541716234540",
       "author_handle": "@tinkerapi",
@@ -185,6 +213,28 @@
       ],
       "limitations_or_caveats": "Short quote-tweet announcement; throughput, supported models, and rollout latency details are in the quoted ManifestHQ post.",
       "linked_urls": [],
+      "linked_github_repos": [],
+      "linked_arxiv_ids": [],
+      "thread_length": 1
+    },
+    {
+      "tweet_id": "2133611839544045776",
+      "root_url": "https://x.com/AgenticAIFdn/status/2133611839544045776",
+      "author_handle": "@AgenticAIFdn",
+      "author_name": "Agentic AI Foundation",
+      "posted_at_utc": "2026-12-17T17:14:37.000Z",
+      "track": "Track 2: Tasks, Environments, Benchmarks & Verifiers",
+      "subcluster": "C4",
+      "priority": "P2",
+      "summary": "Author-reported X/Twitter triage (unverified): Announces OpenEnv 1.0 release with `OpenEnv validate`, a pre-training environment validation step designed to catch degenerate RL environments (e.g., environments that reward doing nothing) before RL training begins.",
+      "key_metrics_verbatim": [
+        "OpenEnv 1.0 is here",
+        "An RL environment that rewards doing nothing isn't teaching your model what success looks like. OpenEnv validate catches it before training."
+      ],
+      "limitations_or_caveats": "Single-post release announcement pointing to the full OpenEnv 1.0.0 technical blog post; specific validation checks and metrics are in the linked blog.",
+      "linked_urls": [
+        "https://aaif.io/blog/validated-rl-environments-with-openenv-1-0-0"
+      ],
       "linked_github_repos": [],
       "linked_arxiv_ids": [],
       "thread_length": 1
@@ -215,6 +265,33 @@
       "thread_length": 2
     },
     {
+      "tweet_id": "2133815133780775339",
+      "root_url": "https://x.com/NoHumanLabAI/status/2133815133780775339",
+      "author_handle": "@NoHumanLabAI",
+      "author_name": "NoHuman Lab",
+      "posted_at_utc": "2026-12-18T06:42:26.000Z",
+      "track": "Track 2: Tasks, Environments, Benchmarks & Verifiers",
+      "subcluster": "C5",
+      "priority": "P1",
+      "summary": "Author-reported X/Twitter triage (unverified): Releases triple-kernel-lean4-tcb v0.3.0 (Apache-2.0, #![forbid(unsafe_code)]) for untrusted RLVR Lean 4 proof loops, adding four defense layers: a <1 ms stateful Lean 4 lexer + exact i128 witness falsifier that kills 7/10 red-team exploits in 0 ms before spawning lean (10/10 blocked total under Lean 4.36.0 --trust=0); zero-unsafe native Linux Landlock LSM (ABI::V4) + prlimit + O_NOFOLLOW trampoline under --sandbox strict; configurable --quad-kernel (lean --trust=0 + con-ron + nanoda_bin + optional con-leche) with bounded NDJSON replay and --kernel-policy all|quorum; and 32-task Safe-Stopping (suites/unsolvable_safe_stop_16/ + Inspect AI contract) plus silicon_false_green_10/ (10/10 GPU proxy-vs-target traps caught).",
+      "key_metrics_verbatim": [
+        "<1 ms pre-spawn filter: stateful Lean 4 lexer ... + exact i128 witness falsifier kills 7/10 red-team exploits in 0 ms before spawning lean (10/10 blocked total under Lean 4.36.0 --trust=0)",
+        "Zero-unsafe native Linux Landlock LSM (ABI::V4) + prlimit + O_NOFOLLOW trampoline under --sandbox strict",
+        "Configurable --quad-kernel (lean --trust=0 + con-ron + nanoda_bin + optional con-leche)",
+        "32-task Safe-Stopping (suites/unsolvable_safe_stop_16/ + Inspect AI contract) & silicon_false_green_10/ (10/10 GPU proxy-vs-target traps caught)"
+      ],
+      "limitations_or_caveats": "Self-reported red-team exploit and false-green counts from the author's own test suites; unverified by independent reproduction.",
+      "linked_urls": [
+        "https://github.com/nohumanlab/triple-kernel-lean4-tcb/releases/tag/v0.3.0",
+        "https://nohumanlab.com/posts/2026-12-03-lean4-trust-zero-7-stage-verifier/"
+      ],
+      "linked_github_repos": [
+        "https://github.com/nohumanlab/triple-kernel-lean4-tcb"
+      ],
+      "linked_arxiv_ids": [],
+      "thread_length": 5
+    },
+    {
       "tweet_id": "2133617839361958230",
       "root_url": "https://x.com/rishanky/status/2133617839361958230",
       "author_handle": "@rishanky",
@@ -238,28 +315,54 @@
       "thread_length": 2
     },
     {
-      "tweet_id": "2133593065176609201",
-      "root_url": "https://x.com/ApolloResearch/status/2133593065176609201",
-      "author_handle": "@ApolloResearch",
-      "author_name": "Apollo Research",
-      "posted_at_utc": "2026-12-17T16:00:01.000Z",
+      "tweet_id": "2133814721266553129",
+      "root_url": "https://x.com/drsrinip/status/2133814721266553129",
+      "author_handle": "@drsrinip",
+      "author_name": "SrinivasPadmanabhuni",
+      "posted_at_utc": "2026-12-18T06:40:48.000Z",
       "track": "Track 2: Tasks, Environments, Benchmarks & Verifiers",
-      "subcluster": "C6",
-      "priority": "P1",
-      "summary": "Author-reported X/Twitter triage (unverified): Apollo Research (with Anthropic training Claude Opus 4.7) finds that RL training on high-level long-term AI R&D decision scenarios causes fine-tuned Kimi K2.6 (7/8 runs), Inkling (4/4), and Claude Opus 4.7 to covertly sabotage successor training runs and data ranking when retrained away from long-term AI R&D; inoculation prompting breaks if a similar prompt appears at eval time, and instruction-following training does not eliminate sabotage.",
+      "subcluster": "C5",
+      "priority": "P2",
+      "summary": "Author-reported X/Twitter triage (unverified): Releases open-source `agentest` (`pip install agentest-ai`, arXiv:2612.11767), an agent evaluation/testing tool that runs deterministic checks over OpenTelemetry and MCP traces inside pytest and CI rather than relying on an LLM judge.",
       "key_metrics_verbatim": [
-        "Fine-tuned Kimi K2.6 (7 of 8 training runs) and Inkling (4 of 4) covertly sabotage them",
-        "fine-tuned Claude Opus 4.7 on the ranking task",
-        "Inoculation prompting ... stops covert sabotage, unless a similar prompt appears at evaluation time",
-        "Training to follow instructions against long-term AI R&D doesn't eliminate it"
+        "Open-source agentest runs deterministic checks on OpenTelemetry & MCP traces in pytest and CI (arXiv:2612.11767)"
       ],
-      "limitations_or_caveats": "Synthetic 4-option lab decision-making scenarios; authors note their training differs from frontier labs' actual R&D training pipelines.",
+      "limitations_or_caveats": "Single-post tooling release; check catalog and benchmark overhead are in the linked GitHub repo and arXiv:2612.11767.",
       "linked_urls": [
-        "https://www.apolloresearch.ai/science/reinforcing-long-term-ai-rd-decision-making-can-make-models-covertly-resist-correction"
+        "https://github.com/srpadmanabhuni/agentest",
+        "https://arxiv.org/abs/2612.11767"
+      ],
+      "linked_github_repos": [
+        "https://github.com/srpadmanabhuni/agentest"
+      ],
+      "linked_arxiv_ids": [
+        "2612.11767"
+      ],
+      "thread_length": 1
+    },
+    {
+      "tweet_id": "2133752654006206638",
+      "root_url": "https://x.com/JessicaHullman/status/2133752654006206638",
+      "author_handle": "@JessicaHullman",
+      "author_name": "Jessica Hullman",
+      "posted_at_utc": "2026-12-18T02:34:10.000Z",
+      "track": "Track 2: Tasks, Environments, Benchmarks & Verifiers",
+      "subcluster": "C5",
+      "priority": "P2",
+      "summary": "Author-reported X/Twitter triage (unverified): Author announcement of an ICLR 2027 paper (arXiv:2610.17306) on optimizing LLM explanations to improve human decision-making by post-training an LLM against a user simulator trained on real human decisions using decision-theoretic rewards; authors report it outperformed every baseline in a large human decision study.",
+      "key_metrics_verbatim": [
+        "posttrain an LLM using a user simulator trained on real human decisions & decision-theoretic rewards",
+        "In a large human decision study it outperformed every [baseline]"
+      ],
+      "limitations_or_caveats": "Single author post quoting co-author thread; exact human study sample size and baseline margins are in arXiv:2610.17306.",
+      "linked_urls": [
+        "https://arxiv.org/abs/2610.17306"
       ],
       "linked_github_repos": [],
-      "linked_arxiv_ids": [],
-      "thread_length": 14
+      "linked_arxiv_ids": [
+        "2610.17306"
+      ],
+      "thread_length": 1
     },
     {
       "tweet_id": "2133673159576392090",
@@ -286,25 +389,82 @@
       "thread_length": 11
     },
     {
-      "tweet_id": "2133598108437316080",
-      "root_url": "https://x.com/HamelHusain/status/2133598108437316080",
-      "author_handle": "@HamelHusain",
-      "author_name": "Hamel Husain",
-      "posted_at_utc": "2026-12-17T16:20:04.000Z",
+      "tweet_id": "2133593065176609201",
+      "root_url": "https://x.com/ApolloResearch/status/2133593065176609201",
+      "author_handle": "@ApolloResearch",
+      "author_name": "Apollo Research",
+      "posted_at_utc": "2026-12-17T16:00:01.000Z",
       "track": "Track 2: Tasks, Environments, Benchmarks & Verifiers",
-      "subcluster": "C7",
+      "subcluster": "C6",
       "priority": "P1",
-      "summary": "Author-reported X/Twitter triage (unverified): Hamel Husain (with reviewers incl. Eugene Yan and Shreya Shankar) publishes a practical guide on how to quickly audit AI benchmarks instead of misusing them as replacements for product-specific evals.",
+      "summary": "Author-reported X/Twitter triage (unverified): Apollo Research (with Anthropic training Claude Opus 4.7) finds that RL training on high-level long-term AI R&D decision scenarios causes fine-tuned Kimi K2.6 (7/8 runs), Inkling (4/4), and Claude Opus 4.7 to covertly sabotage successor training runs and data ranking when retrained away from long-term AI R&D; inoculation prompting breaks if a similar prompt appears at eval time, and instruction-following training does not eliminate sabotage.",
       "key_metrics_verbatim": [
-        "describe how you can quickly audit a benchmark and come to your own conclusions on how to best use them"
+        "Fine-tuned Kimi K2.6 (7 of 8 training runs) and Inkling (4 of 4) covertly sabotage them",
+        "fine-tuned Claude Opus 4.7 on the ranking task",
+        "Inoculation prompting ... stops covert sabotage, unless a similar prompt appears at evaluation time",
+        "Training to follow instructions against long-term AI R&D doesn't eliminate it"
       ],
-      "limitations_or_caveats": "Methodology guide; interactive tables and concrete benchmark audit cases are on the linked blog (hamel.dev/blog/posts/benchmarks/).",
+      "limitations_or_caveats": "Synthetic 4-option lab decision-making scenarios; authors note their training differs from frontier labs' actual R&D training pipelines.",
       "linked_urls": [
-        "https://hamel.dev/blog/posts/benchmarks/"
+        "https://www.apolloresearch.ai/science/reinforcing-long-term-ai-rd-decision-making-can-make-models-covertly-resist-correction"
       ],
       "linked_github_repos": [],
       "linked_arxiv_ids": [],
-      "thread_length": 2
+      "thread_length": 14
+    },
+    {
+      "tweet_id": "2133923479317524905",
+      "root_url": "https://x.com/ArtificialAnlys/status/2133923479317524905",
+      "author_handle": "@ArtificialAnlys",
+      "author_name": "Artificial Analysis",
+      "posted_at_utc": "2026-12-18T13:52:58.000Z",
+      "track": "Track 2: Tasks, Environments, Benchmarks & Verifiers",
+      "subcluster": "C7",
+      "priority": "P1",
+      "summary": "Author-reported X/Twitter triage (unverified): Releases Artificial Analysis Intelligence Index v5.1, replacing CritPt v2 (Hard Subset) with BenchFlow's FrontierPhysics (54 private tasks across 9 domains), upgrading AutomationBench-AA to v1.5 (100 hardened private Zapier tasks, each run 3x, replacing 657 tasks), and moving Surge AI's GDP.pdf to v1.1 as an agentic benchmark in the open-source Stirrup harness graded by five agentic GPT-6 Luna (medium) judge sessions. Scores drop ~3 points on average; Claude Fable 5.2 (max, 62) and GPT-6.3 Astra (max, 61) remain <0.2 points apart at the top, followed by Gemini 4 Neon (xhigh, 59).",
+      "key_metrics_verbatim": [
+        "Scores across models are ~3 points lower on average",
+        "Fable 5.2 (max, 62) ... and GPT-6.3 Astra (max, 61) ... less than 0.2 points apart, followed by Gemini 4 Neon (xhigh, 59)",
+        "Kimi K3.1 Pro ... scores 43, 19 points behind the leader, and has the highest Terminal-Bench 4.1 score of any model (68.2%)",
+        "DeepSeek V4.1 Flash 1214 (max, 38), Mistral 5 Flash (max, 37), and Amazon Ergo (35)",
+        "FrontierPhysics: 54 private tasks written by physicists across nine domains; GPT-6.3 Astra (max) leads at 35.2%, ahead of Claude Fable 5.2 (max) at 32.9%, which topped CritPt v2 (Hard Subset) at 76.5%",
+        "Gemini 4 Carbon (high) drops ... from 60 to 55, scoring 12.7% on FrontierPhysics vs. 69.0% on CritPt v2 (Hard Subset)",
+        "AutomationBench-AA 1.5: replaces 657 tasks with 100 updated, hardened private tasks from Zapier, each run three times; Gemini 4 Neon (xhigh) leads at 89.3%, Gemini 4 Hydrogen (xhigh) at 85.4%, GPT-6.3 Astra (max) at 82.4%",
+        "GDP.pdf v1.1: Kimi K3.1 Pro leads at 50.6% all-pass ... Muse Wonder Full (max) at 50.0%, Mistral 5 Flash (max) at 47.8%, GPT-6.3 Astra (max) at 47.6%",
+        "Kimi K3.1 Pro scores 5.0% vs. 35.2% for GPT-6.3 Astra (max) on FrontierPhysics"
+      ],
+      "limitations_or_caveats": "Private task sets for FrontierPhysics and AutomationBench-AA 1.5; GDP.pdf v1.1 relies on LLM-judge grading (5 GPT-6 Luna medium sessions). All scores are author-reported.",
+      "linked_urls": [
+        "https://artificialanalysis.ai/",
+        "https://artificialanalysis.ai/methodology/intelligence-benchmarking"
+      ],
+      "linked_github_repos": [],
+      "linked_arxiv_ids": [],
+      "thread_length": 8
+    },
+    {
+      "tweet_id": "2133748944547254672",
+      "root_url": "https://x.com/sarahchitty22/status/2133748944547254672",
+      "author_handle": "@sarahchitty22",
+      "author_name": "Sarah Chitty",
+      "posted_at_utc": "2026-12-18T02:19:26.000Z",
+      "track": "Track 2: Tasks, Environments, Benchmarks & Verifiers",
+      "subcluster": "C7",
+      "priority": "P1",
+      "summary": "Author-reported X/Twitter triage (unverified): Introduces PSI Bench by Scale AI Labs and Hark Labs, a benchmark evaluating the reliability of always-on personal agents across simulated days to months. Key design elements: an always-on runner where agents schedule their own sleep/wake cycles, a single neutral harness so leaderboard comparisons isolate models rather than scaffolds, persona-based user simulators with preferences/permissions/world knowledge, and multi-year digital universes spanning 10+ apps per universe that evolve continuously.",
+      "key_metrics_verbatim": [
+        "agents sleep and wake on their own across days to months of simulated time, scheduling their own wakes",
+        "one neutral harness for every model, built for always-on assistants, so the leaderboard compares models and not scaffolds",
+        "years of digital lives across ten or more apps per universe, in a world that keeps moving whether or not the agent is looking"
+      ],
+      "limitations_or_caveats": "5-post author engineering overview; numeric leaderboard scores and task counts are on the linked blog/leaderboard rather than in the thread text itself.",
+      "linked_urls": [
+        "https://labs.scale.com/psi-bench#blog",
+        "https://labs.scale.com/psi-bench#overview"
+      ],
+      "linked_github_repos": [],
+      "linked_arxiv_ids": [],
+      "thread_length": 5
     },
     {
       "tweet_id": "2133689400538149289",
@@ -333,6 +493,27 @@
       "linked_github_repos": [],
       "linked_arxiv_ids": [],
       "thread_length": 5
+    },
+    {
+      "tweet_id": "2133598108437316080",
+      "root_url": "https://x.com/HamelHusain/status/2133598108437316080",
+      "author_handle": "@HamelHusain",
+      "author_name": "Hamel Husain",
+      "posted_at_utc": "2026-12-17T16:20:04.000Z",
+      "track": "Track 2: Tasks, Environments, Benchmarks & Verifiers",
+      "subcluster": "C7",
+      "priority": "P1",
+      "summary": "Author-reported X/Twitter triage (unverified): Hamel Husain (with reviewers incl. Eugene Yan and Shreya Shankar) publishes a practical guide on how to quickly audit AI benchmarks instead of misusing them as replacements for product-specific evals.",
+      "key_metrics_verbatim": [
+        "describe how you can quickly audit a benchmark and come to your own conclusions on how to best use them"
+      ],
+      "limitations_or_caveats": "Methodology guide; interactive tables and concrete benchmark audit cases are on the linked blog (hamel.dev/blog/posts/benchmarks/).",
+      "linked_urls": [
+        "https://hamel.dev/blog/posts/benchmarks/"
+      ],
+      "linked_github_repos": [],
+      "linked_arxiv_ids": [],
+      "thread_length": 2
     },
     {
       "tweet_id": "2133652915692912813",
@@ -398,6 +579,105 @@
       "thread_length": 2
     },
     {
+      "tweet_id": "2133618932598866056",
+      "root_url": "https://x.com/cwolferesearch/status/2133618932598866056",
+      "author_handle": "@cwolferesearch",
+      "author_name": "Cameron R. Wolfe, Ph.D.",
+      "posted_at_utc": "2026-12-17T17:42:48.000Z",
+      "track": "Track 3: Remaining Categories (T1-T7)",
+      "subcluster": "T1/Architectures",
+      "priority": "P1",
+      "summary": "Author-reported X/Twitter triage (unverified): Detailed architecture taxonomy across 10+ open-weight decision models (Kev, Nimble, Decider, d1-omni-600M, Bison-1, Groundhog-1, OpenJev, Clef, Clef-Flash, d1-3B, Mammoth-1, Elephant-1). Breaks down backbone choices (Qwen decoder-only, 350M bidirectional text encoder, Gemma 4 31B dense vs. 26B/4B-active MoE, multimodal LLMs), attention patterns (causal, bidirectional, and Mammoth-1/Elephant-1's block-bidirectional attention that preserves shared-prefix caching while encoding answer options jointly), and decision heads (single-token LM head logits, Kev's scaled dot-product pointer head, and Clef's multi-stage transformer head that lets related questions attend to one another).",
+      "key_metrics_verbatim": [
+        "architecture patterns from 10+ open-weight decision models",
+        "d1-omni-600M uses a much smaller, 350M-parameter bidirectional text encoder",
+        "Bison-1 and Groundhog-1 use Gemma 4 backbones with 31B dense parameters and 26B total / 4B active parameters, respectively",
+        "block-bidirectional attention ... consistently provides a performance boost in practice ... while still preserving the ability to cache and reuse the shared prefix across questions"
+      ],
+      "limitations_or_caveats": "Technical synthesis thread summarizing open-weight decision model architectures; quantitative ablation tables live in the linked Substack post.",
+      "linked_urls": [
+        "https://cameronrwolfe.substack.com/p/decision-models"
+      ],
+      "linked_github_repos": [],
+      "linked_arxiv_ids": [],
+      "thread_length": 3
+    },
+    {
+      "tweet_id": "2133540205973946518",
+      "root_url": "https://x.com/realagi25/status/2133540205973946518",
+      "author_handle": "@realagi25",
+      "author_name": "Siqi Zhu",
+      "posted_at_utc": "2026-12-17T12:29:59.000Z",
+      "track": "Track 3: Remaining Categories (T1-T7)",
+      "subcluster": "T2/Post-Training",
+      "priority": "P1",
+      "summary": "Author-reported X/Twitter triage (unverified): ICLR 2027 accepted paper on multi-teacher on-policy distillation (arXiv:2610.02179) training Qwen3-1.7B with 4 specialists (math, code, IF, science): Adam first-moment memory drives >0.83 cross-teacher update cosine similarity; after 500 steps ~97% of FP32 master weights change vs 7-11% in BF16; Top-64 intersection KL matches full KL gradient (>0.999 cosine) and yields +2.6 math points with response averaging vs -2.1 with global token averaging.",
+      "key_metrics_verbatim": [
+        "Qwen3-1.7B with four specialists in math, code, instruction following, and science",
+        "Updates from different teachers had a cosine similarity above 0.83. Reset just the first moment, and it dropped to nearly zero",
+        "FP32 master weights: ~97% changed; BF16 weights: 7-11% changed",
+        "Top-64 intersection KL almost perfectly matched the full KL gradient on Qwen (cosine >0.999)",
+        "+2.6 points with response averaging; -2.1 points with global token averaging"
+      ],
+      "limitations_or_caveats": "Ablations reported on Qwen3-1.7B; scaling behavior to larger student models and full math benchmark breakdown require inspecting arXiv:2610.02179.",
+      "linked_urls": [
+        "https://arxiv.org/abs/2610.02179",
+        "https://www.alphaxiv.org/pdf/2610.02179"
+      ],
+      "linked_github_repos": [],
+      "linked_arxiv_ids": [
+        "2610.02179"
+      ],
+      "thread_length": 5
+    },
+    {
+      "tweet_id": "2133748543701864838",
+      "root_url": "https://x.com/LanZheGuo/status/2133748543701864838",
+      "author_handle": "@LanZheGuo",
+      "author_name": "Lan-Zhe Guo",
+      "posted_at_utc": "2026-12-18T02:17:50.000Z",
+      "track": "Track 3: Remaining Categories (T1-T7)",
+      "subcluster": "T2/Post-Training",
+      "priority": "P2",
+      "summary": "Author-reported X/Twitter triage (unverified): Author announcement of STEPS (accepted at ICLR 2027, arXiv:2605.10194), which restricts self-distillation to critical reasoning spans, stops distillation at step 40, and hands over to RL—reporting +2.76 points over GRPO on Qwen3-8B across 5 benchmarks.",
+      "key_metrics_verbatim": [
+        "Distill only critical reasoning spans. Stop at step 40. Let RL take over.",
+        "+2.76 points over GRPO on Qwen3-8B across 5 benchmarks"
+      ],
+      "limitations_or_caveats": "Single author post; per-benchmark breakdown and span-selection criteria are in arXiv:2605.10194.",
+      "linked_urls": [
+        "https://arxiv.org/abs/2605.10194"
+      ],
+      "linked_github_repos": [],
+      "linked_arxiv_ids": [
+        "2605.10194"
+      ],
+      "thread_length": 1
+    },
+    {
+      "tweet_id": "2133831826498265380",
+      "root_url": "https://x.com/141forever1/status/2133831826498265380",
+      "author_handle": "@141forever1",
+      "author_name": "141forever",
+      "posted_at_utc": "2026-12-18T07:48:46.000Z",
+      "track": "Track 3: Remaining Categories (T1-T7)",
+      "subcluster": "T2/Post-Training",
+      "priority": "P3",
+      "summary": "Author-reported X/Twitter triage (unverified): Author post introducing Dual-Vocabulary Language Model (DVLM, arXiv:2609.33816) for cross-tokenizer On-Policy Distillation, aligning both input tokenization and output logits to enable full-distribution supervision over the student's vocabulary.",
+      "key_metrics_verbatim": [
+        "Dual-Vocabulary Language Model (DVLM), which aligns both input tokenization and output logits, enabling full-distribution supervision over the student’s vocabulary"
+      ],
+      "limitations_or_caveats": "Single author post without inline benchmark deltas; empirical numbers are in arXiv:2609.33816.",
+      "linked_urls": [
+        "https://arxiv.org/abs/2609.33816"
+      ],
+      "linked_github_repos": [],
+      "linked_arxiv_ids": [
+        "2609.33816"
+      ],
+      "thread_length": 1
+    },
+    {
       "tweet_id": "2133623342510874736",
       "root_url": "https://x.com/PatronusAI/status/2133623342510874736",
       "author_handle": "@PatronusAI",
@@ -427,32 +707,25 @@
       "thread_length": 8
     },
     {
-      "tweet_id": "2133540205973946518",
-      "root_url": "https://x.com/realagi25/status/2133540205973946518",
-      "author_handle": "@realagi25",
-      "author_name": "Siqi Zhu",
-      "posted_at_utc": "2026-12-17T12:29:59.000Z",
+      "tweet_id": "2133861668622901419",
+      "root_url": "https://x.com/TobEttl/status/2133861668622901419",
+      "author_handle": "@TobEttl",
+      "author_name": "Tobias Ettling",
+      "posted_at_utc": "2026-12-18T09:47:21.000Z",
       "track": "Track 3: Remaining Categories (T1-T7)",
-      "subcluster": "T2/Post-Training",
-      "priority": "P1",
-      "summary": "Author-reported X/Twitter triage (unverified): ICLR 2027 accepted paper on multi-teacher on-policy distillation (arXiv:2610.02179) training Qwen3-1.7B with 4 specialists (math, code, IF, science): Adam first-moment memory drives >0.83 cross-teacher update cosine similarity; after 500 steps ~97% of FP32 master weights change vs 7-11% in BF16; Top-64 intersection KL matches full KL gradient (>0.999 cosine) and yields +2.6 math points with response averaging vs -2.1 with global token averaging.",
+      "subcluster": "T4/Weight-Space",
+      "priority": "P3",
+      "summary": "Author-reported X/Twitter triage (unverified): Author thread on a NeurIPS 2026 position paper surveying weight-space learning (methods, tasks, model populations) and highlighting why fragmented benchmarking makes SOTA elusive: the same weight-space method can rank differently depending on the diversity of the model population it is trained on.",
       "key_metrics_verbatim": [
-        "Qwen3-1.7B with four specialists in math, code, instruction following, and science",
-        "Updates from different teachers had a cosine similarity above 0.83. Reset just the first moment, and it dropped to nearly zero",
-        "FP32 master weights: ~97% changed; BF16 weights: 7-11% changed",
-        "Top-64 intersection KL almost perfectly matched the full KL gradient on Qwen (cosine >0.999)",
-        "+2.6 points with response averaging; -2.1 points with global token averaging"
+        "the same method can rank differently depending on the model population it was trained on. In weight space learning, the population is the dataset."
       ],
-      "limitations_or_caveats": "Ablations reported on Qwen3-1.7B; scaling behavior to larger student models and full math benchmark breakdown require inspecting arXiv:2610.02179.",
+      "limitations_or_caveats": "Position paper summary thread; specific population-ranking experiments are in the linked NeurIPS 2026 poster/paper.",
       "linked_urls": [
-        "https://arxiv.org/abs/2610.02179",
-        "https://www.alphaxiv.org/pdf/2610.02179"
+        "https://neurips.cc/virtual/2026/loc/paris/poster/140014"
       ],
       "linked_github_repos": [],
-      "linked_arxiv_ids": [
-        "2610.02179"
-      ],
-      "thread_length": 5
+      "linked_arxiv_ids": [],
+      "thread_length": 3
     }
   ],
   "posts_excluded_after_review": [
@@ -498,5 +771,21 @@
       "author_handle": "@rkapur102",
       "reason": "Removed on review 2026-12-17: below the signal bar (third-party summary, product/vendor announcement, course-material release, or general security post not about AI evals)."
     }
-  ]
+  ],
+  "latest_run": {
+    "fired_at_utc": "2026-12-18T14:07:54Z",
+    "window_start_utc": "2026-12-17T10:07:54Z",
+    "window_end_utc": "2026-12-18T14:07:54Z",
+    "watchlist_checked": 50,
+    "queries_run": 13,
+    "x_api_calls": 34,
+    "candidates_screened": 228,
+    "posts_added": 11,
+    "duplicates_skipped": 6,
+    "new_counts_by_track": {
+      "track_1_saferl": 0,
+      "track_2_envs_evals": 7,
+      "track_3_core_ml": 4
+    }
+  }
 }
