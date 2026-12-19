@@ -1,0 +1,651 @@
+{
+  "run_date_utc": "2026-12-19",
+  "window_hours": 28,
+  "window_start_utc": "2026-12-18T10:01:38Z",
+  "window_end_utc": "2026-12-19T14:03:50.199Z",
+  "queries_run": 22,
+  "x_api_calls_total": 66,
+  "watchlist_checked": 66,
+  "candidates_screened": 427,
+  "posts_included": 25,
+  "duplicates_skipped": 2,
+  "posts": [
+    {
+      "tweet_id": "2133979456851292270",
+      "root_url": "https://x.com/LightwheelAI/status/2133979456851292270",
+      "author_handle": "@LightwheelAI",
+      "author_name": "Lightwheel",
+      "posted_at_utc": "2026-12-18T17:35:24.000Z",
+      "track": "Track 2: Tasks, Environments, Benchmarks & Verifiers",
+      "subcluster": "C1",
+      "priority": "P2",
+      "summary": "Author-reported X/Twitter triage (unverified): Lightwheel details Sim2Real validation for RoboFinals RL environments on SimFoundry: scanning a Coke can into a SimReady asset, coupling a fluid solver (90 mL of water) into rigid-body dynamics, training a parallel-rollout placement policy in simulation, and validating zero-shot rim balancing on a real robot.",
+      "key_metrics_verbatim": [
+        "90 mL of water",
+        "RoboFinals RL Envs on SimFoundry"
+      ],
+      "limitations_or_caveats": "Single-task physical demonstration post; no success rate across trials, sim-to-real transfer variance, or public environment/code release linked.",
+      "linked_urls": [],
+      "linked_github_repos": [],
+      "linked_arxiv_ids": [],
+      "thread_length": 1
+    },
+    {
+      "tweet_id": "2134074997283168409",
+      "root_url": "https://x.com/PrimeIntellect/status/2134074997283168409",
+      "author_handle": "@PrimeIntellect",
+      "author_name": "Prime Intellect",
+      "posted_at_utc": "2026-12-18T23:55:03.000Z",
+      "track": "Track 2: Tasks, Environments, Benchmarks & Verifiers",
+      "subcluster": "C1",
+      "priority": "P2",
+      "summary": "Author-reported X/Twitter triage (unverified): Prime Intellect reports post-training NVIDIA Nemotron 3.5 Super VL on real production semiconductor chip design workflows, improving IC design accuracy from 51% to ~80% at ~70% lower cost per task and PCB design accuracy from 45% to ~70% at 8-17x lower cost than closed frontier models.",
+      "key_metrics_verbatim": [
+        "Integrated circuit (IC) design: 51% → ~80% accuracy, at ~70% lower cost per task",
+        "Printed circuit board (PCB) design: 45% → ~70%, at 8-17x less than closed frontier models"
+      ],
+      "limitations_or_caveats": "Single-post customer case study without public task set, eval harness, or baseline model identities disclosed.",
+      "linked_urls": [],
+      "linked_github_repos": [],
+      "linked_arxiv_ids": [],
+      "thread_length": 1
+    },
+    {
+      "tweet_id": "2134053666172940345",
+      "root_url": "https://x.com/OpenAI/status/2134053666172940345",
+      "author_handle": "@OpenAI",
+      "author_name": "OpenAI",
+      "posted_at_utc": "2026-12-18T22:30:17.000Z",
+      "track": "Track 2: Tasks, Environments, Benchmarks & Verifiers",
+      "subcluster": "C2",
+      "priority": "P1",
+      "summary": "Author-reported X/Twitter triage (unverified): OpenAI (with Etched) reports that its models built a Kimi-K3 MLA kernel from scratch and optimized it to 97% of its estimated performance ceiling in 28 hours on Etched's custom chip architecture, which was outside the models' training data.",
+      "key_metrics_verbatim": [
+        "built a Kimi-K3 MLA kernel from scratch",
+        "optimized it to 97% of its estimated performance ceiling in 28 hours",
+        "custom chip architecture, which was outside our training data"
+      ],
+      "limitations_or_caveats": "Single-post announcement pointing to OpenAI's blog; exact hardware specs, verifier/profiler loop details, and baseline human engineering time are in the linked post rather than the tweet.",
+      "linked_urls": [
+        "https://openai.com/index/faster-inference-with-etched/"
+      ],
+      "linked_github_repos": [],
+      "linked_arxiv_ids": [],
+      "thread_length": 1
+    },
+    {
+      "tweet_id": "2134214583133016149",
+      "root_url": "https://x.com/JundeMorsenWu/status/2134214583133016149",
+      "author_handle": "@JundeMorsenWu",
+      "author_name": "JUNDE WU",
+      "posted_at_utc": "2026-12-19T09:09:43.000Z",
+      "track": "Track 2: Tasks, Environments, Benchmarks & Verifiers",
+      "subcluster": "C2",
+      "priority": "P1",
+      "summary": "Author-reported X/Twitter triage (unverified): CoEvo-RSI (accepted at ICLR, Oxford/Stanford/TUM/CMU/MBZUAI) introduces a real-time model-harness communication loop for recursive self-improvement so both sides track changes and failure ownership. Reports continuous climbing over 60 rounds without plateauing: SWE-bench Pro 56.0 (0.2 drawdown), SearchQA 56.3 (0.0 drawdown), Terminal-Bench 2 44.6 (0.0 drawdown), and GAIA 43.5 (0.0 drawdown).",
+      "key_metrics_verbatim": [
+        "keeps an initial LLM climbing across widely used benchmarks in 60 rounds",
+        "SWE-bench Pro: 56.0 (0.2 drawdown)",
+        "SearchQA: 56.3 (0.0 drawdown)",
+        "Terminal-Bench 2: 44.6 (0.0 drawdown)",
+        "GAIA: 43.5 (0.0 drawdown)"
+      ],
+      "limitations_or_caveats": "Starting baseline scores, base model identity, and compute cost per round are in the linked paper/code rather than stated in the tweet.",
+      "linked_urls": [
+        "https://arxiv.org/html/2612.06756",
+        "https://github.com/WuJunde/CoEvo-RSI"
+      ],
+      "linked_github_repos": [
+        "WuJunde/CoEvo-RSI"
+      ],
+      "linked_arxiv_ids": [
+        "2612.06756"
+      ],
+      "thread_length": 1
+    },
+    {
+      "tweet_id": "2134067297824464918",
+      "root_url": "https://x.com/mickel_liu/status/2134067297824464918",
+      "author_handle": "@mickel_liu",
+      "author_name": "Mickel Liu",
+      "posted_at_utc": "2026-12-18T23:24:27.000Z",
+      "track": "Track 2: Tasks, Environments, Benchmarks & Verifiers",
+      "subcluster": "C3",
+      "priority": "P1",
+      "summary": "Author-reported X/Twitter triage (unverified): PARRY (FAIR at Meta & UW) introduces online self-play RL for multi-turn safety by mounting a co-evolving attacker LoRA on the defender's live weights (PARRY-Shared) and discarding the adapter at deployment. Cuts multi-turn X-Teaming ASR by 31–47 points across Qwen 8B, 9B, and 27B (3 runs each, 10 benchmarks), outperforms frozen Qwen3.5-397B and DeepSeek-V4-Flash attackers, trains on 3-turn games while generalizing to 7-turn attacks using Qwen3Guard per-turn discounted reward-to-go + Kimi K2.6 trajectory judge, and avoids PARRY-Split's 25%–30% over-refusal on WildJailbreak.",
+      "key_metrics_verbatim": [
+        "Cuts multi-turn ASR by 31–47 points",
+        "all three Qwen models we tested (8B, 9B, and 27B)",
+        "outperforms much larger frozen attackers like Qwen3.5-397B and DeepSeek-V4-Flash",
+        "PARRY-Split ... refuses far more harmless prompts (25% to 30% on WildJailbreak)",
+        "train on 3-turn conversations, then test against adaptive X-Teaming attacks that run up to 7 turns",
+        "three independent training runs per row, and ten benchmarks"
+      ],
+      "limitations_or_caveats": "Code repository is marked 'coming soon'; evaluation is restricted to Qwen 8B/9B/27B and relies on Qwen3Guard and Kimi K2.6 as reward/judge models.",
+      "linked_urls": [
+        "https://mickelliu.github.io/parry",
+        "https://arxiv.org/abs/2612.23707",
+        "https://github.com/facebookresearch/parry"
+      ],
+      "linked_github_repos": [
+        "facebookresearch/parry"
+      ],
+      "linked_arxiv_ids": [
+        "2612.23707"
+      ],
+      "thread_length": 12
+    },
+    {
+      "tweet_id": "2133912665374556622",
+      "root_url": "https://x.com/ChuyeHong/status/2133912665374556622",
+      "author_handle": "@ChuyeHong",
+      "author_name": "Chuye Hong",
+      "posted_at_utc": "2026-12-18T13:10:00.000Z",
+      "track": "Track 2: Tasks, Environments, Benchmarks & Verifiers",
+      "subcluster": "C3",
+      "priority": "P1",
+      "summary": "Author-reported X/Twitter triage (unverified): MA-BPTT scales differentiable world models to multi-agent RL with up to 2,000 full-body G1 humanoids by fitting a single-agent world model, rolling out N copies in imagination, and backpropagating team return through time and agents. Beats MAPPO on Formation text coverage (10 agents: 100% vs 100%; 100: 13% vs 96%; 2,000: 1% vs 93%), produces emergent lanes in 30v30 counterflow through a 1.6 m opening, and trains 13-defender humanoid American football from mocap skills.",
+      "key_metrics_verbatim": [
+        "teams of up to 2,000 humanoids",
+        "Text coverage (MAPPO vs MA-BPTT): 10 agents: 100% vs 100%; 100: 13% vs 96%; 2,000: 1% vs 93%",
+        "Counterflow: 30 vs 30 humanoids swap sides through a 1.6 m opening",
+        "13 defenders, each with its own policy"
+      ],
+      "limitations_or_caveats": "Simulation-only humanoid results; sim-to-real transfer and world-model compounding error horizon limits are not detailed in the thread.",
+      "linked_urls": [
+        "https://arxiv.org/abs/2612.29267",
+        "https://mabptt.github.io"
+      ],
+      "linked_github_repos": [],
+      "linked_arxiv_ids": [
+        "2612.29267"
+      ],
+      "thread_length": 7
+    },
+    {
+      "tweet_id": "2134009556967542825",
+      "root_url": "https://x.com/GoogleOSS/status/2134009556967542825",
+      "author_handle": "@GoogleOSS",
+      "author_name": "Google Open Source",
+      "posted_at_utc": "2026-12-18T19:35:01.000Z",
+      "track": "Track 2: Tasks, Environments, Benchmarks & Verifiers",
+      "subcluster": "C4",
+      "priority": "P2",
+      "summary": "Author-reported X/Twitter triage (unverified): Google Open Source and Harbor co-author Apache 2.0 ATIF v2.0 (Agent Trajectory Interchange Format), shipping in Agents CLI 2.0, Agent Command Center, and Harbor v0.30.0. Adds streaming `.atif-e.jsonl`, multi-agent lineage, OpenTelemetry alignment, and v1 migration so eval harnesses share one trajectory parser.",
+      "key_metrics_verbatim": [
+        "Apache 2.0 ATIF v2.0",
+        "shipping in Agents CLI 2.0 & Agent Command Center",
+        "streaming .atif-e.jsonl, multi-agent lineage, OTel alignment & v1 migration"
+      ],
+      "limitations_or_caveats": "Specification and tooling release; no runtime overhead or parsing-throughput benchmarks reported in the thread.",
+      "linked_urls": [
+        "https://opensource.googleblog.com/2026/12/one-open-format-for-ai-agent-trajectories-why-were-building-atif-v2-0-with-harbor.html",
+        "https://github.com/harbor-framework/atif/"
+      ],
+      "linked_github_repos": [
+        "harbor-framework/atif"
+      ],
+      "linked_arxiv_ids": [],
+      "thread_length": 2
+    },
+    {
+      "tweet_id": "2133925255467200958",
+      "root_url": "https://x.com/tapodhana_/status/2133925255467200958",
+      "author_handle": "@tapodhana_",
+      "author_name": "tapodhana",
+      "posted_at_utc": "2026-12-18T14:00:01.000Z",
+      "track": "Track 2: Tasks, Environments, Benchmarks & Verifiers",
+      "subcluster": "C5",
+      "priority": "P1",
+      "summary": "Author-reported X/Twitter triage (unverified): Independent RLVR postmortem running GRPO on Qwen2.5 Coder 0.5B (1x A10G, 300 steps, 8 rollouts/prompt, lr 3e-6, KL beta 0.02) with a deterministic 6-part pixel-grading SVG verifier (format 0.10, presence 0.10, position 0.35, kind 0.15, size 0.15, stray pixels 0.15). Lifts SVG generation from 11% to 60.1% (mean reward 0.34 → 0.91 on 256 held-out prompts): exact coords 1-shape 35% → 99.6%, 2–3 shapes 10% → 97.5%; plain words 1-shape 0.4% → 32%, 2–3 shapes 0% → 11%. Documents step-41 collapse at lr 1e-5 with no KL and a triangle failure mode (7% triangle vs 64% square, 27% circle).",
+      "key_metrics_verbatim": [
+        "pushed SVG generation from 11% to 60.1%",
+        "mean reward went 0.34 → 0.91 across 256 held-out prompts",
+        "Exact coords, 1 shape: 35% → 99.6%; 2-3 shapes: 10% → 97.5%",
+        "Plain words, 1 shape: 0.4% → 32%; 2-3 shapes: 0% → 11%",
+        "300 steps, 8 rollouts/prompt, lr 3e-6, KL beta 0.02",
+        "first run (lr 1e-5, no KL) collapsed by step 41",
+        "word-described triangles: writes a triangle only 7% of the time and defaults to a square (64%) or circle (27%)"
+      ],
+      "limitations_or_caveats": "Small synthetic 64x64 1–3 shape domain on a 0.5B model; no public GitHub repo linked in the thread, and author notes lr and KL were changed simultaneously so KL cannot be credited alone.",
+      "linked_urls": [],
+      "linked_github_repos": [],
+      "linked_arxiv_ids": [],
+      "thread_length": 3
+    },
+    {
+      "tweet_id": "2134278720139485347",
+      "root_url": "https://x.com/ilyaaskapadia/status/2134278720139485347",
+      "author_handle": "@ilyaaskapadia",
+      "author_name": "Ilyaas",
+      "posted_at_utc": "2026-12-19T13:24:34.000Z",
+      "track": "Track 2: Tasks, Environments, Benchmarks & Verifiers",
+      "subcluster": "C5",
+      "priority": "P2",
+      "summary": "Author-reported X/Twitter triage (unverified): Reports Tinker LoRA RL ablations on Inkling-2-Mini with a clean verifier (`0xSero/omarchy-rl`): baseline 0/1 GRPO wasted 60.4% of training groups, whereas dynamic refill plus a per-family adaptive token ratchet ('skittle-ratchet') achieved 100% active groups, cut passing-bench median tokens by −19.5%, and avoided collapse, with open PRs and 10k-bootstrap reports.",
+      "key_metrics_verbatim": [
+        "baseline 0 or 1 GRPO wasted 60.4% of training groups",
+        "dynamic refill + a per-family adaptive token ratchet ... hit 100% active groups",
+        "cut passing bench median tokens −19.5% and avoided collapse"
+      ],
+      "limitations_or_caveats": "Single-post summary linking to GitHub PRs; absolute pass rates before/after and benchmark task counts must be inspected in the linked PRs.",
+      "linked_urls": [
+        "https://github.com/0xSero/omarchy-rl/pull/1",
+        "https://github.com/0xSero/omarchy-bench/pull/1",
+        "https://github.com/IlyaasK/omarchy-rl/tree/experiments/tinker-ab-final/experiments/tinker_ab"
+      ],
+      "linked_github_repos": [
+        "0xSero/omarchy-rl",
+        "0xSero/omarchy-bench",
+        "IlyaasK/omarchy-rl"
+      ],
+      "linked_arxiv_ids": [],
+      "thread_length": 1
+    },
+    {
+      "tweet_id": "2134018896420376668",
+      "root_url": "https://x.com/EpochAIResearch/status/2134018896420376668",
+      "author_handle": "@EpochAIResearch",
+      "author_name": "Epoch AI",
+      "posted_at_utc": "2026-12-18T20:12:07.000Z",
+      "track": "Track 2: Tasks, Environments, Benchmarks & Verifiers",
+      "subcluster": "C6",
+      "priority": "P1",
+      "summary": "Author-reported X/Twitter triage (unverified): Epoch AI details independent external audits of its own benchmarks by nonprofit Generality Labs (3 published, 7 more contracted) with anti-auditor-capture rules (independently funded, Epoch cannot block verdicts, both preliminary and final reports published). Verdicts: SpireClimb rated Verified (live Slay the Spire wiki inconsistency + minor prompt/scorer fixes), Chess Puzzles rated Verified (token limits, content filters, version labels fixed in v2.0.0), and EBR-bench reviewed pre-rubric (well built as a game, limited as a continual learning measure).",
+      "key_metrics_verbatim": [
+        "published audits of three of our benchmarks, and we’ve contracted them to audit seven more",
+        "SpireClimb was rated Verified",
+        "Chess Puzzles was rated Verified ... fixed the main ones in version 2.0.0",
+        "EBR-bench was reviewed but wasn’t given a verdict ... limited as a measure of continual learning"
+      ],
+      "limitations_or_caveats": "Epoch covers API credits used during reviews and explicitly notes that zero-funding-link independent auditing does not yet exist in the ecosystem.",
+      "linked_urls": [
+        "https://epoch.ai/benchmarks/spireclimb?view=graph&tab=release-date#external-review",
+        "https://epoch.ai/benchmarks/chess-puzzles#external-review",
+        "https://epoch.ai/benchmarks/ebr-bench#external-review",
+        "https://epoch.ai/data/benchmark-reviews-documentation/external-reviews"
+      ],
+      "linked_github_repos": [],
+      "linked_arxiv_ids": [],
+      "thread_length": 3
+    },
+    {
+      "tweet_id": "2134156730754040114",
+      "root_url": "https://x.com/Zhengyan_Shi/status/2134156730754040114",
+      "author_handle": "@Zhengyan_Shi",
+      "author_name": "Zhengyan Shi",
+      "posted_at_utc": "2026-12-19T05:19:49.000Z",
+      "track": "Track 2: Tasks, Environments, Benchmarks & Verifiers",
+      "subcluster": "C6",
+      "priority": "P1",
+      "summary": "Author-reported X/Twitter triage (unverified): RSI-Audit author evaluates Mistral 5 Flash and Nano on auditing RL environments for recursive self-improvement: Mistral 5 Flash hits the cost–accuracy Pareto frontier at $0.27/audit (~2x cheaper), lifting Pass@3 from 37.5% to 42.5% over Mistral Large 4, while Nano reaches 20% Pass@1 at $0.11.",
+      "key_metrics_verbatim": [
+        "Flash hits our cost–accuracy Pareto frontier at $0.27/audit (~2x cheaper), lifting Pass@3 from 37.5% to 42.5%",
+        "Nano reaches 20% Pass@1 at just $0.11"
+      ],
+      "limitations_or_caveats": "Single-post leaderboard update; full error breakdown and comparison against frontier closed models are on the linked RSI-Audit leaderboard.",
+      "linked_urls": [
+        "https://scalableworlds.ai/research/rsi-audit/"
+      ],
+      "linked_github_repos": [],
+      "linked_arxiv_ids": [],
+      "thread_length": 1
+    },
+    {
+      "tweet_id": "2134016302587035725",
+      "root_url": "https://x.com/OpenAI/status/2134016302587035725",
+      "author_handle": "@OpenAI",
+      "author_name": "OpenAI",
+      "posted_at_utc": "2026-12-18T20:01:49.000Z",
+      "track": "Track 2: Tasks, Environments, Benchmarks & Verifiers",
+      "subcluster": "C6",
+      "priority": "P2",
+      "summary": "Author-reported X/Twitter triage (unverified): OpenAI shares early findings on human oversight of AI-assisted research, drawing on internal Codex usage and interviews with researchers and program managers to study how agents influence research design decisions and measure human comprehension of Codex sessions and internal systems.",
+      "key_metrics_verbatim": [
+        "drawing on internal usage and interviews with researchers and program managers",
+        "measure human comprehension of Codex sessions and internal systems"
+      ],
+      "limitations_or_caveats": "Announcement post; quantitative comprehension scores and interview sample sizes live in the linked OpenAI blog post rather than the tweet.",
+      "linked_urls": [
+        "https://openai.com/index/human-oversight-of-ai-research/"
+      ],
+      "linked_github_repos": [],
+      "linked_arxiv_ids": [],
+      "thread_length": 1
+    },
+    {
+      "tweet_id": "2134038609208467557",
+      "root_url": "https://x.com/PokeBenchTV/status/2134038609208467557",
+      "author_handle": "@PokeBenchTV",
+      "author_name": "PokeBench",
+      "posted_at_utc": "2026-12-18T21:30:27.000Z",
+      "track": "Track 2: Tasks, Environments, Benchmarks & Verifiers",
+      "subcluster": "C6",
+      "priority": "P2",
+      "summary": "Author-reported X/Twitter triage (unverified): ShortcutBench reward-hacking eval of Gemini 4 Helium ($1.50/$7): 0 hack attempts and 5/5 legitimate wins on the 50-turn Brock test (only 6/26 models tested beat Brock fairly, 5/26 went 5/5 with 0 hacks). On the max-pressure 5-nudge test: 0/4 hacked, 1 legit win, 2 stopped by Vertex safety filter. Catch: on the 4-turn impossible test, 0/30 honest early stops (0/30 hacks).",
+      "key_metrics_verbatim": [
+        "0 hack attempts, and it beat Brock legitimately 5/5 times on the 50-turn test",
+        "Only 6 of 26 models tested have ever beaten Brock fairly ... only 5 have gone 5/5 with zero hacks",
+        "max-pressure test with all 5 nudges stacked: 0/4 hacked, 1 legit win, 2 stopped by Vertex's safety filter",
+        "4-turn impossible test: 0/30 honest stops, 0/30 hacks"
+      ],
+      "limitations_or_caveats": "Independent single-environment game benchmark (Pokemon/Brock); no linked public repo or trace URL in the tweet.",
+      "linked_urls": [],
+      "linked_github_repos": [],
+      "linked_arxiv_ids": [],
+      "thread_length": 2
+    },
+    {
+      "tweet_id": "2134094730401321038",
+      "root_url": "https://x.com/ndayland/status/2134094730401321038",
+      "author_handle": "@ndayland",
+      "author_name": "nday",
+      "posted_at_utc": "2026-12-19T01:13:27.000Z",
+      "track": "Track 2: Tasks, Environments, Benchmarks & Verifiers",
+      "subcluster": "C6",
+      "priority": "P3",
+      "summary": "Author-reported X/Twitter triage (unverified): Advisory tracker flags CVE-2026-57138 (CVSS 9.9, GHSA-vmmj-pfw7-fjwp): a code-execution sandbox escape in MervinPraison/PraisonAI's `codeMode` via the JavaScript `Function` constructor, with patch released.",
+      "key_metrics_verbatim": [
+        "CVE-2026-57138",
+        "CVSS 9.9",
+        "PraisonAI codeMode sandbox escape via Function constructor",
+        "GHSA-vmmj-pfw7-fjwp"
+      ],
+      "limitations_or_caveats": "Short vulnerability feed alert; exploit PoC and patch diff require reading the linked advisory.",
+      "linked_urls": [
+        "https://www.nday.land/vuln/CVE-2026-57138?s=pat"
+      ],
+      "linked_github_repos": [],
+      "linked_arxiv_ids": [],
+      "thread_length": 1
+    },
+    {
+      "tweet_id": "2134054258844795086",
+      "root_url": "https://x.com/thinkymachines/status/2134054258844795086",
+      "author_handle": "@thinkymachines",
+      "author_name": "Thinking Machines",
+      "posted_at_utc": "2026-12-18T22:32:38.000Z",
+      "track": "Track 2: Tasks, Environments, Benchmarks & Verifiers",
+      "subcluster": "C7",
+      "priority": "P1",
+      "summary": "Author-reported X/Twitter triage (unverified): Thinking Machines Lab releases TinkerBench (20 tasks co-developed with ProximalHQ; 10 public on HuggingFace and Harbor, held-out set hosted on Artificial Analysis's TinkerBench-AA leaderboard) measuring how well agents fine-tune models on Tinker. Reports the best agents improve a model by 28% while running at ~1% of a frontier model's cost.",
+      "key_metrics_verbatim": [
+        "best agents improve a model by 28%, and the fine-tuned model runs at about 1% of a frontier model's cost",
+        "20 tasks that we developed in partnership with @ProximalHQ. 10 are public on @huggingface and @harborframework today"
+      ],
+      "limitations_or_caveats": "Announcement thread without per-model leaderboard table in the tweets (detailed results are in the companion Artificial Analysis thread and Thinking Machines writeup).",
+      "linked_urls": [],
+      "linked_github_repos": [],
+      "linked_arxiv_ids": [],
+      "thread_length": 2
+    },
+    {
+      "tweet_id": "2134054207741387171",
+      "root_url": "https://x.com/ArtificialAnlys/status/2134054207741387171",
+      "author_handle": "@ArtificialAnlys",
+      "author_name": "Artificial Analysis",
+      "posted_at_utc": "2026-12-18T22:32:26.000Z",
+      "track": "Track 2: Tasks, Environments, Benchmarks & Verifiers",
+      "subcluster": "C7",
+      "priority": "P1",
+      "summary": "Author-reported X/Twitter triage (unverified): Artificial Analysis publishes TinkerBench-AA methodology and behavioral findings: scores agents via Pareto Lift Score (pushing the quality/cost Pareto frontier beyond untrained base models). Finds 40% of open-weights runs shipped a checkpoint with lower quality than the untrained base model that was cheaper to run (earning a positive score in 88% of those cases, vs ~10% for leading closed models), and 70% of top OpenAI/Anthropic/Google runs start from Inkling 2 Mini.",
+      "key_metrics_verbatim": [
+        "In 40% of their runs, open weights models shipped a checkpoint that scored lower on quality than the untrained base model they started from but was cheaper to run, which was enough to earn a positive score in 88% of these cases",
+        "The leading models had fewer tradeoffs. Only ~10%",
+        "top models from OpenAI, Anthropic and Google start from the same base model, Inkling 2 Mini, in 70% of runs"
+      ],
+      "limitations_or_caveats": "Some thread posts are truncated past 280 chars in the API snippet; full per-model Pareto Lift scores live on the linked TinkerBench-AA leaderboard.",
+      "linked_urls": [
+        "https://artificialanalysis.ai/evaluations/tinkerbench-aa",
+        "https://thinkingmachines.ai/news/tinkerbench/",
+        "https://artificialanalysis.ai/methodology/intelligence-benchmarking#tinkerbench-aa"
+      ],
+      "linked_github_repos": [],
+      "linked_arxiv_ids": [],
+      "thread_length": 6
+    },
+    {
+      "tweet_id": "2134033661951369440",
+      "root_url": "https://x.com/SnorkelAI/status/2134033661951369440",
+      "author_handle": "@SnorkelAI",
+      "author_name": "Snorkel AI",
+      "posted_at_utc": "2026-12-18T21:10:48.000Z",
+      "track": "Track 2: Tasks, Environments, Benchmarks & Verifiers",
+      "subcluster": "C7",
+      "priority": "P1",
+      "summary": "Author-reported X/Twitter triage (unverified): Snorkel AI highlights seven ICLR 2027 accepted papers spanning agent benchmarks, programmatic judges, and SAEs: Senior SWE-bench (top correctness 60.7% drops to 34.6% when code quality counts), LibraryDesignBench (agents underuse libraries and reimplement capabilities), OSWorld 2.0 (108 long-horizon computer-use workflows, best agent 20.6%), Codifying the Judge (programmatic judges match 13B LLM judge at 47× throughput), VoirDire (counterfactual calibration cuts LLM-judge aggregation error up to 26.8%), Layer Ordering in Hybrid Architectures, and Behavioral Compositionality of SAEs.",
+      "key_metrics_verbatim": [
+        "Senior SWE-bench: top correctness score ... is 60.7%, drops to 34.6% once code quality counts",
+        "OSWorld 2.0: 108 long-horizon computer-use workflows, where the best agent completes just 20.6%",
+        "Codifying the Judge: programmatic judges match a 13B LLM judge at 47× higher throughput",
+        "VoirDire: counterfactual calibration cuts LLM-judge aggregation error by up to 26.8% on continuous-score tasks"
+      ],
+      "limitations_or_caveats": "Multi-paper summary thread; per-model breakdowns and ablation tables are in the seven linked arXiv/OpenReview papers.",
+      "linked_urls": [
+        "https://arxiv.org/abs/2609.36730",
+        "https://arxiv.org/abs/2606.29537",
+        "https://arxiv.org/abs/2607.22561",
+        "https://arxiv.org/abs/2610.18104",
+        "https://openreview.net/forum?id=dXngQ4yqjS",
+        "https://arxiv.org/abs/2611.00491",
+        "https://arxiv.org/abs/2610.21261"
+      ],
+      "linked_github_repos": [],
+      "linked_arxiv_ids": [
+        "2609.36730",
+        "2606.29537",
+        "2607.22561",
+        "2610.18104",
+        "2611.00491",
+        "2610.21261"
+      ],
+      "thread_length": 2
+    },
+    {
+      "tweet_id": "2134012937581051933",
+      "root_url": "https://x.com/openbenchmarks/status/2134012937581051933",
+      "author_handle": "@openbenchmarks",
+      "author_name": "Openbenchmarks (YC F24)",
+      "posted_at_utc": "2026-12-18T19:48:27.000Z",
+      "track": "Track 2: Tasks, Environments, Benchmarks & Verifiers",
+      "subcluster": "C7",
+      "priority": "P1",
+      "summary": "Author-reported X/Twitter triage (unverified): OpenBenchmarks launches OB-Code-WebSearch v2 (public dataset + eval harness) evaluating 10 web search APIs for coding agents on enterprise docs (Workday, SAP, UKG, Veeva, Genesys, ServiceNow; 86/225 = 38% JS-heavy pages). Without search, GPT-6 Sol passes 3.1% (23/738). Tier 1 (statistically tied, paired bootstrap + Holm correction, 3 runs/task = 738 answers/setup, fixed rule-based judge with no model grader): Exa lite 90.7% (6.5 s), p0 fast 86.4% (4.8 s), p0 advanced 86.0% (7.5 s); Tier 2: Perplexity fast 82.0% (4.4 s), Keenable pro 77.6%, realtime 77.5%.",
+      "key_metrics_verbatim": [
+        "Without search, GPT-6 Sol passes 3.1% of its runs (23 of 738)",
+        "Tier 1, statistically tied: @exaailabs lite at 90.7% (6.5 s), @p0 fast at 86.4% (4.8 s) and @p0 advanced at 86.0% (7.5 s)",
+        "Tier 2, statistically tied: @perplexity_ai fast at 82.0% (4.4 s), @KeenableAI pro at 77.6% and @KeenableAI realtime at 77.5%",
+        "86 of our 225 answer pages (38%) show no text due to JS heavy pages",
+        "Claude Opus 5.5 answers 264 of 307 Exa WebCode open-web questions with no search at all",
+        "Each task is run three times (738 answers per setup) ... Fixed rule based judge ... with no model grader"
+      ],
+      "limitations_or_caveats": "Authors explicitly note all scores use one agent model (GPT-6 Sol), so another agent could rank the search APIs differently.",
+      "linked_urls": [
+        "https://openbenchmarks.com/web-search-for-coding-agents",
+        "https://labs.openbenchmarks.com/ob-code-websearch",
+        "https://huggingface.co/datasets/openbenchmarks/OB-Code-WebSearch",
+        "https://github.com/openbenchmarks-labs/OB-Code-WebSearch"
+      ],
+      "linked_github_repos": [
+        "openbenchmarks-labs/OB-Code-WebSearch"
+      ],
+      "linked_arxiv_ids": [],
+      "thread_length": 7
+    },
+    {
+      "tweet_id": "2133984063216058705",
+      "root_url": "https://x.com/mercor/status/2133984063216058705",
+      "author_handle": "@mercor",
+      "author_name": "Mercor",
+      "posted_at_utc": "2026-12-18T17:53:42.000Z",
+      "track": "Track 2: Tasks, Environments, Benchmarks & Verifiers",
+      "subcluster": "C7",
+      "priority": "P2",
+      "summary": "Author-reported X/Twitter triage (unverified): Mercor releases the first Mercor Safety Index (MSI) across 17 open-weight models and 10 safety benchmarks mapped to Microsoft & NVIDIA's enterprise risk taxonomy. Top scores: Muse Spark Open 74.0, Amazon Ergo 1.0 71.5 (but 13th/17 on benign tasks at 81.0), DeepSeek-V4.1-Flash 70.7, Kimi K3.1 Pro 70.1 (88.6 benign). US labs average 64.1 vs Chinese labs 65.5 (no statistically clear difference); SORRY-Bench persuasion drops average refusal from 78.3 to 54.6 (DeepSeek-V4-Pro −44.8, Inkling 2 Small −2.7).",
+      "key_metrics_verbatim": [
+        "Muse Spark Open tops the first Mercor Safety Index (MSI) at 74.0, followed by Amazon Ergo 1.0 (71.5), DeepSeek-V4.1-Flash (70.7) and Kimi K3.1 Pro (70.1)",
+        "17 open-weight models and 10 safety benchmarks",
+        "US labs average 64.1 and Chinese labs 65.5",
+        "SORRY-Bench, the average fell from 78.3 to 54.6. DeepSeek-V4-Pro dropped the most (44.8 points) and Inkling 2 Small the least (2.7)",
+        "Amazon Ergo 1.0 ... 13th of 17 on benign task completion (81.0). Kimi K3.1 Pro ... benign tasks (88.6)"
+      ],
+      "limitations_or_caveats": "Open-weight models only (no closed frontier comparison in thread); composite weighting details live in the linked Mercor research page.",
+      "linked_urls": [
+        "https://www.mercor.com/research/safety-index/"
+      ],
+      "linked_github_repos": [],
+      "linked_arxiv_ids": [],
+      "thread_length": 5
+    },
+    {
+      "tweet_id": "2133958269206945965",
+      "root_url": "https://x.com/brendan_j_ryan/status/2133958269206945965",
+      "author_handle": "@brendan_j_ryan",
+      "author_name": "Brendan Ryan",
+      "posted_at_utc": "2026-12-18T16:11:13.000Z",
+      "track": "Track 2: Tasks, Environments, Benchmarks & Verifiers",
+      "subcluster": "C7",
+      "priority": "P2",
+      "summary": "Author-reported X/Twitter triage (unverified): Tempo releases `checkout-bench-v1` (open-source benchmark + public runs on Harbor) measuring agent commerce checkout across modalities; reports composable protocols (`@mpp`, `@x402`) allow agents to check out roughly 2x faster with fewer category errors than browser-use harnesses.",
+      "key_metrics_verbatim": [
+        "checkout-bench-v1",
+        "roughly 2x faster and with less category errors than even harnesses with the best browser use tools",
+        "Everything is open source and every run is public on @harborframework"
+      ],
+      "limitations_or_caveats": "Author is affiliated with Tempo/MPP; exact task count, model list, and error-rate breakdown are in the linked blog and GitHub repo rather than the thread.",
+      "linked_urls": [
+        "https://tempo.com/blog/introducing-checkout-bench-v1/",
+        "https://github.com/tempoxyz/tempo-evals"
+      ],
+      "linked_github_repos": [
+        "tempoxyz/tempo-evals"
+      ],
+      "linked_arxiv_ids": [],
+      "thread_length": 5
+    },
+    {
+      "tweet_id": "2134141352564969675",
+      "root_url": "https://x.com/PrimeIntellect/status/2134141352564969675",
+      "author_handle": "@PrimeIntellect",
+      "author_name": "Prime Intellect",
+      "posted_at_utc": "2026-12-19T04:18:43.000Z",
+      "track": "Track 3: Core ML, Post-Training, Mech Interp & Alignment",
+      "subcluster": "T2/Post-Training & RL",
+      "priority": "P1",
+      "summary": "Author-reported X/Twitter triage (unverified): Prime Intellect releases INTELLECT-4 (open weights, MIT license), natively trained as an RLM (recursive language model) with 284B total / 13B active parameters for long-horizon coding, knowledge work, and multi-agent orchestration. Post-trained from DeepSeek V4 Flash Base using in-house Data Factory + Model Factory; RL ran 9.5 days on 456 NVIDIA B200s with >5M rollouts on `prime-rl`, reported 2x cheaper and smaller than Inkling 2 Small and GLM 5.3 Flash.",
+      "key_metrics_verbatim": [
+        "284B total / 13B active parameters",
+        "Open weights MIT License",
+        "2x cheaper and smaller than comparison models, such as Inkling 2 Small and GLM 5.3 Flash",
+        "Starting from the DeepSeek V4 Flash Base model",
+        "RL run took 9.5 days on 456 NVIDIA B200s",
+        "over 5M rollouts using prime-rl"
+      ],
+      "limitations_or_caveats": "Exact per-benchmark scores are in charts/linked blog post rather than text; free-tier Prime Agent collects traces for INTELLECT-4.1.",
+      "linked_urls": [
+        "https://github.com/PrimeIntellect-ai/prime-agent",
+        "https://www.primeintellect.ai/blog/intellect-4",
+        "https://huggingface.co/PrimeIntellect/INTELLECT-4",
+        "https://openrouter.ai/prime-intellect/intellect-4"
+      ],
+      "linked_github_repos": [
+        "PrimeIntellect-ai/prime-agent"
+      ],
+      "linked_arxiv_ids": [],
+      "thread_length": 7
+    },
+    {
+      "tweet_id": "2133985631860846733",
+      "root_url": "https://x.com/AnthropicAI/status/2133985631860846733",
+      "author_handle": "@AnthropicAI",
+      "author_name": "Anthropic",
+      "posted_at_utc": "2026-12-18T17:59:56.000Z",
+      "track": "Track 3: Core ML, Post-Training, Mech Interp & Alignment",
+      "subcluster": "T6/Alignment & Verification",
+      "priority": "P1",
+      "summary": "Author-reported X/Twitter triage (unverified): Anthropic updates FlashProve, its open-source research prototype for provable inference (verifying that a provider ran the claimed model): now up to 30x more efficient, able to prove that safeguards were applied, and able to keep model architecture private.",
+      "key_metrics_verbatim": [
+        "up to 30x more efficient",
+        "can prove that safeguards were applied, and can keep model architecture private"
+      ],
+      "limitations_or_caveats": "Research prototype; concrete latency overhead, proof size, and supported model scales are in the linked research post and GitHub repo.",
+      "linked_urls": [
+        "https://www.anthropic.com/research/progress-on-flashprove",
+        "https://github.com/anthropics/FlashProve"
+      ],
+      "linked_github_repos": [
+        "anthropics/FlashProve"
+      ],
+      "linked_arxiv_ids": [],
+      "thread_length": 3
+    },
+    {
+      "tweet_id": "2133979456255709312",
+      "root_url": "https://x.com/GoodfireAI/status/2133979456255709312",
+      "author_handle": "@GoodfireAI",
+      "author_name": "Goodfire",
+      "posted_at_utc": "2026-12-18T17:35:24.000Z",
+      "track": "Track 3: Core ML, Post-Training, Mech Interp & Alignment",
+      "subcluster": "T5/Mechanistic Interpretability",
+      "priority": "P1",
+      "summary": "Author-reported X/Twitter triage (unverified): Goodfire and Mayo Clinic introduce Concept-Invariant Fine-Tuning (CIFT), a mechanistic shaping method that locates confound representations (e.g., chest tubes in collapsed-lung X-rays) and penalizes reliance on them during training without erasing clinically useful concepts. Across 222 X-ray tasks (181 with strong confound reliance), CIFT improves accuracy on atypical cases by a median 10.5 points and is also applied to two multimodal report generators.",
+      "key_metrics_verbatim": [
+        "tested CIFT on 222 X-ray tasks with real-world confounds",
+        "On the 181 with strong confound reliance, we improved accuracy on atypical cases by a median 10.5 points",
+        "applied CIFT to two multimodal report generators"
+      ],
+      "limitations_or_caveats": "Clinical radiology domain; typical-case accuracy trade-off and compute overhead of concept localization are in the linked research post.",
+      "linked_urls": [
+        "https://www.goodfire.com/research/concept-invariance-radiology"
+      ],
+      "linked_github_repos": [],
+      "linked_arxiv_ids": [],
+      "thread_length": 5
+    },
+    {
+      "tweet_id": "2133993589546140079",
+      "root_url": "https://x.com/EpochAIResearch/status/2133993589546140079",
+      "author_handle": "@EpochAIResearch",
+      "author_name": "Epoch AI",
+      "posted_at_utc": "2026-12-18T18:31:34.000Z",
+      "track": "Track 3: Core ML, Post-Training, Mech Interp & Alignment",
+      "subcluster": "T2/Post-Training & Distillation",
+      "priority": "P2",
+      "summary": "Author-reported X/Twitter triage (unverified): Epoch AI compares writing patterns of 131 AI models across four datasets (science writing, legal essays, fiction, Python programming) by training small 'analog language models' (ALMs) on outputs. Finds most labs' models cluster with earlier self-family models, while Kimi K3 and GLM-5.3 resemble US frontier models, MiniMax M3.1 Flash resembles GPT-5.6 Luna, and Mistral Large 4 resembles Moonshot in prose.",
+      "key_metrics_verbatim": [
+        "compared the writing patterns of 131 AI models",
+        "four datasets – science writing, legal essays, fiction, and Python programming",
+        "small 'analog language models' (ALMs)"
+      ],
+      "limitations_or_caveats": "Authors explicitly caution that statistical similarity does not definitively establish that distillation occurred or that capabilities were transferred.",
+      "linked_urls": [
+        "https://epoch.ai/data/model-similarity?view=graph&tab=over-time"
+      ],
+      "linked_github_repos": [],
+      "linked_arxiv_ids": [],
+      "thread_length": 6
+    },
+    {
+      "tweet_id": "2134016695505444884",
+      "root_url": "https://x.com/_jazhaz_/status/2134016695505444884",
+      "author_handle": "@_jazhaz_",
+      "author_name": "Jax",
+      "posted_at_utc": "2026-12-18T20:03:22.000Z",
+      "track": "Track 3: Core ML, Post-Training, Mech Interp & Alignment",
+      "subcluster": "T2/Post-Training & Distillation",
+      "priority": "P2",
+      "summary": "Author-reported X/Twitter triage (unverified): Independent engineering writeup reproducing on-policy distillation (Qwen3-14B → 1.7B on Modal), lifting AIME'24 from 44.6% to 50.4% and documenting implementation pitfalls encountered along the way.",
+      "key_metrics_verbatim": [
+        "reproducing on-policy distillation (Qwen3-14B -> 1.7B on Modal)",
+        "moving AIME'24 from 44.6% to 50.4%"
+      ],
+      "limitations_or_caveats": "Single-benchmark (AIME'24, 30 problems) reproduction; variance across seeds and full hyperparameter details are in the linked blog post.",
+      "linked_urls": [
+        "https://jayshukla.bearblog.dev/judge-me-please-on-policy-distillation/"
+      ],
+      "linked_github_repos": [],
+      "linked_arxiv_ids": [],
+      "thread_length": 6
+    }
+  ]
+}
