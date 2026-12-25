@@ -1,0 +1,560 @@
+{
+  "run_date_utc": "2026-12-25",
+  "window_hours": 28,
+  "window_start_utc": "2026-12-24T10:06:19Z",
+  "window_end_utc": "2026-12-25T14:06:19Z",
+  "queries_run": 26,
+  "watchlist_checked": 62,
+  "candidates_screened": 694,
+  "posts_included": 23,
+  "duplicates_skipped": 3,
+  "duplicate_ids_skipped": [
+    "2136074088376586678",
+    "2133598108437316080",
+    "2136088290243629369"
+  ],
+  "posts": [
+    {
+      "tweet_id": "2136116630295884102",
+      "root_url": "https://x.com/Memoirs/status/2136116630295884102",
+      "author_handle": "Memoirs",
+      "author_name": "Machine Learning (ML) Papers",
+      "posted_at_utc": "2026-12-24T15:07:46.000Z",
+      "track": "Track 1: SafeRL",
+      "subcluster": "SafeRL",
+      "priority": "P2",
+      "summary": "Announces arXiv:2612.33182 'From Below Random to Safe RL Rewards: Failure Modes and Calibration Thresholds of Small GRPO Judges' (Jiawei Xin, Minjie Chen), examining failure modes and calibration thresholds required for small GRPO judges to serve as safe RL reward signals.",
+      "key_metrics_verbatim": [
+        "arXiv:2612.33182",
+        "From Below Random to Safe RL Rewards: Failure Modes and Calibration Thresholds of Small GRPO Judges"
+      ],
+      "limitations_or_caveats": "Author-reported X/Twitter triage (unverified by reproduction); third-party arXiv announce post retained as the sole X hit for this SafeRL paper in the window.",
+      "linked_urls": [
+        "https://arxiv.org/abs/2612.33182"
+      ],
+      "linked_github_repos": [],
+      "linked_arxiv_ids": [
+        "2612.33182"
+      ],
+      "thread_length": 1
+    },
+    {
+      "tweet_id": "2136280737389437258",
+      "root_url": "https://x.com/007GTM/status/2136280737389437258",
+      "author_handle": "007GTM",
+      "author_name": "Sam Anmol | AI Architect",
+      "posted_at_utc": "2026-12-25T01:59:52.000Z",
+      "track": "Track 1: SafeRL",
+      "subcluster": "SafeRL",
+      "priority": "P2",
+      "summary": "Technical breakdown of 'The Harness' (arXiv:2612.39739; UMich, NTU, LMMs-Lab), a 4-layer agent architecture ordering decisions as code first, learned policy second, and LLM last: LLM writes programs that call specialized learned action models as bounded skills, agent-written guards and reflex trees react without querying the LLM, and a fixed code safety shield checks every command before execution.",
+      "key_metrics_verbatim": [
+        "OSWorld: 59.4% success (+13.0 pp over the GUI policy alone at 46.4%)",
+        "RoboDojo (34 robot tasks): 72.12 Score (64.58% success) using compiled skill programs with SAM 3 perception",
+        "Minecraft (unseen seed, empty inventory, zero game commands): beat the Ender Dragon in one 46m 02s run with zero deaths",
+        "reflex tree responds in 0.001 s median vs 2.25 s for a median LLM reply (a 2,250x gap)"
+      ],
+      "limitations_or_caveats": "Author-reported X/Twitter triage (unverified by reproduction); third-party technical summary of arXiv:2612.39739 alongside commentary on the poster's own Maya agent setup.",
+      "linked_urls": [
+        "https://arxiv.org/abs/2612.39739",
+        "https://myownmaya.com/"
+      ],
+      "linked_github_repos": [],
+      "linked_arxiv_ids": [
+        "2612.39739"
+      ],
+      "thread_length": 1
+    },
+    {
+      "tweet_id": "2136349182734598236",
+      "root_url": "https://x.com/D11PMINDER/status/2136349182734598236",
+      "author_handle": "D11PMINDER",
+      "author_name": "Zihao Fan",
+      "posted_at_utc": "2026-12-25T06:31:51.000Z",
+      "track": "Track 2: Tasks, Environments, Benchmarks & Verifiers",
+      "subcluster": "C1",
+      "priority": "P1",
+      "summary": "Author release of honestenv (v0.6.0, Apache-2.0), an open-source QA tool that audits Harbor and Terminal-Bench agent tasks for reward hacking using static checks, Docker trials, and deterministic reward-hacking probes, separating harness-level boundaries from task-level verifier bugs and emitting standalone repro scripts. Across 87 public Terminal-Bench tasks in Docker, 71 came back clean and 8 had real task-level verifier bugs (mostly from running python -m pytest in /app or importing agent code directly inside the grading process).",
+      "key_metrics_verbatim": [
+        "honestenv v0.6.0 (Apache-2.0)",
+        "87 public Terminal-Bench tasks in Docker: 71 came back clean, and 8 had real task-level verifier bugs",
+        "mostly from running python -m pytest in /app or importing agent code directly inside the grading process"
+      ],
+      "limitations_or_caveats": "Author-reported X/Twitter triage (unverified by reproduction); author notes v0.6.0 is early with rough edges being fixed for v0.7.0, and remaining 8 of 87 tasks are not broken down in the post.",
+      "linked_urls": [
+        "https://github.com/EZfan/honestenv",
+        "https://pypi.org/project/honestenv/0.6.0/"
+      ],
+      "linked_github_repos": [
+        "EZfan/honestenv"
+      ],
+      "linked_arxiv_ids": [],
+      "thread_length": 2
+    },
+    {
+      "tweet_id": "2136454159842857368",
+      "root_url": "https://x.com/michaelbeal1/status/2136454159842857368",
+      "author_handle": "michaelbeal1",
+      "author_name": "Michael Beal",
+      "posted_at_utc": "2026-12-25T13:28:59.000Z",
+      "track": "Track 2: Tasks, Environments, Benchmarks & Verifiers",
+      "subcluster": "C2",
+      "priority": "P1",
+      "summary": "Technical breakdown of Tiiny AI's Apache-2.0 OpenFrogNano-4B coding agent, built on Qwen3.5-4B through three rounds of reinforcement learning on 794 Python tasks from real repositories (370 optimizer steps scored by executable tests, skipping SFT and frontier trajectory distillation). Under an isolated Hermes harness it reaches 61.33% avg@3 on SWE-bench Verified (+20.6 points over 40.73%) and 51.61% avg@3 on SWE-bench Pro V2 (+19.68 points), releasing all three checkpoints, 794 tasks, the TaskPilot synthesis pipeline, and the adapted Molt-RL training stack.",
+      "key_metrics_verbatim": [
+        "Qwen3.5-4B through three rounds of reinforcement learning on 794 Python tasks from real repos",
+        "370 optimizer steps scored by executable tests (no SFT or frontier trajectory distillation)",
+        "61.33% avg@3 on SWE-bench Verified (up from 40.73%, +20.6 points) under an isolated Hermes harness",
+        "51.61% avg@3 on SWE-bench Pro V2 (up 19.68 points)"
+      ],
+      "limitations_or_caveats": "Author-reported X/Twitter triage (unverified by reproduction); third-party summary describing the RL training setup and benchmark numbers without direct repo URLs in the post.",
+      "linked_urls": [],
+      "linked_github_repos": [],
+      "linked_arxiv_ids": [],
+      "thread_length": 1
+    },
+    {
+      "tweet_id": "2136431487734165590",
+      "root_url": "https://x.com/GonnabeNikhil/status/2136431487734165590",
+      "author_handle": "GonnabeNikhil",
+      "author_name": "Nikhil Mourya",
+      "posted_at_utc": "2026-12-25T11:58:54.000Z",
+      "track": "Track 2: Tasks, Environments, Benchmarks & Verifiers",
+      "subcluster": "C2",
+      "priority": "P2",
+      "summary": "Technical thread covering two agent-harness systems works: (1) 'Mark Now, Sweep Later: Scheduling Context Edits under Prefix Caching in LLM Agents' (arXiv:2612.28038), which decouples marking dead tool-output tokens from sweeping them once accumulated cache-read rent equals recomputation cost—solving about as many issues as eager masking across five live SWE-bench Verified runs while eager masking paid 1.6-2.3x more for input tokens; and (2) vLLM Semantic Router recipes routing plans/reviews, quick questions, and titles/compactions to distinct model tiers.",
+      "key_metrics_verbatim": [
+        "a token behind an unchanged prefix costs 10-50x less than a recomputed one",
+        "five live runs on SWE-bench Verified: solved about as many issues as eager masking, while eager masking paid 1.6-2.3x as much for input"
+      ],
+      "limitations_or_caveats": "Author-reported X/Twitter triage (unverified by reproduction); third-party technical summary of arXiv:2612.28038 and the vLLM Semantic Router blog.",
+      "linked_urls": [
+        "https://arxiv.org/abs/2612.28038",
+        "https://vllm.ai/blog/2026-12-21-vllm-sr-recipes"
+      ],
+      "linked_github_repos": [],
+      "linked_arxiv_ids": [
+        "2612.28038"
+      ],
+      "thread_length": 1
+    },
+    {
+      "tweet_id": "2136395274373231007",
+      "root_url": "https://x.com/webtkdev/status/2136395274373231007",
+      "author_handle": "webtkdev",
+      "author_name": "Thilak",
+      "posted_at_utc": "2026-12-25T09:35:00.000Z",
+      "track": "Track 2: Tasks, Environments, Benchmarks & Verifiers",
+      "subcluster": "C3",
+      "priority": "P2",
+      "summary": "Technical breakdown of Sentient Labs' open-source EvoSkill (Apache 2.0, >1,300 stars), an evolutionary skill-rewriting loop wrapping Claude Code, Codex CLI, and OpenCode. A proposer inspects failed attempts and proposes targeted skill or prompt edits, a generator writes reusable skill folders on isolated git branches, and an evaluator scores candidates on held-out CSV Q&A sets or containerized benchmark tasks via exact match, rubric LLM judge, or custom scoring script.",
+      "key_metrics_verbatim": [
+        "Sentient Labs open-sourced EvoSkill, an Apache 2.0 toolkit with over 1,300 stars",
+        "proposer -> generator -> held-out evaluator loop with git-branch isolation"
+      ],
+      "limitations_or_caveats": "Author-reported X/Twitter triage (unverified by reproduction); third-party architecture breakdown without benchmark accuracy deltas or direct GitHub URL in the post.",
+      "linked_urls": [],
+      "linked_github_repos": [],
+      "linked_arxiv_ids": [],
+      "thread_length": 1
+    },
+    {
+      "tweet_id": "2136453332877148428",
+      "root_url": "https://x.com/i_Am_Snow_Flake/status/2136453332877148428",
+      "author_handle": "i_Am_Snow_Flake",
+      "author_name": "debugmodeon ",
+      "posted_at_utc": "2026-12-25T13:25:42.000Z",
+      "track": "Track 2: Tasks, Environments, Benchmarks & Verifiers",
+      "subcluster": "C3",
+      "priority": "P2",
+      "summary": "Highlights empirical AWS + HSBC research on retiring harmful skills in self-evolving agents: a success-count tracker retired only 2 of 18 planted bad skills (because rarely triggered skills paired with optimistic LLM judges look near-zero harm), whereas randomly withholding skills on matched tasks (A/B testing) retired 16 of 18.",
+      "key_metrics_verbatim": [
+        "success-count tracker only retired 2 of 18 planted bad skills",
+        "randomly withholding skills on matched tasks retired 16 of 18"
+      ],
+      "limitations_or_caveats": "Author-reported X/Twitter triage (unverified by reproduction); third-party summary citing AWS + HSBC researchers via @dair_ai without a direct paper URL.",
+      "linked_urls": [],
+      "linked_github_repos": [],
+      "linked_arxiv_ids": [],
+      "thread_length": 1
+    },
+    {
+      "tweet_id": "2136434057554841894",
+      "root_url": "https://x.com/amandotdev/status/2136434057554841894",
+      "author_handle": "amandotdev",
+      "author_name": "Aman",
+      "posted_at_utc": "2026-12-25T12:09:07.000Z",
+      "track": "Track 2: Tasks, Environments, Benchmarks & Verifiers",
+      "subcluster": "C4",
+      "priority": "P2",
+      "summary": "Author release of open-rl (github.com/DevloperAmanSingh/open-rl), lightweight single-GPU RL infrastructure for LLM agents inspired by Prime Intellect that runs Harbor tasks inside sandboxes and records every attempt as trainable tokens.",
+      "key_metrics_verbatim": [
+        "run harbor tasks in sandboxes and records every attempt as trainable tokens",
+        "Currently its able to work inside 1 gpu"
+      ],
+      "limitations_or_caveats": "Author-reported X/Twitter triage (unverified by reproduction); early-stage open-source repo with no benchmark throughput or convergence metrics posted yet.",
+      "linked_urls": [
+        "https://github.com/DevloperAmanSingh/open-rl"
+      ],
+      "linked_github_repos": [
+        "DevloperAmanSingh/open-rl"
+      ],
+      "linked_arxiv_ids": [],
+      "thread_length": 1
+    },
+    {
+      "tweet_id": "2136082607624360225",
+      "root_url": "https://x.com/old_sound/status/2136082607624360225",
+      "author_handle": "old_sound",
+      "author_name": "Alvaro Videla",
+      "posted_at_utc": "2026-12-24T12:52:34.000Z",
+      "track": "Track 2: Tasks, Environments, Benchmarks & Verifiers",
+      "subcluster": "C4",
+      "priority": "P2",
+      "summary": "Reports optimizing Harbor for eval runs with two PRs submitted, quoting PR harbor-framework/harbor#5012 which eliminates exponential list-nesting overhead in Harbor's LiteLLM logger (where 4 nesting levels processed the same value 16 times) by reducing it to O(n) single-pass traversal.",
+      "key_metrics_verbatim": [
+        "Two PRs already submitted",
+        "LiteLLM logger's work grew exponentially with list nesting: 4 levels meant processing the same value 16 times -> reduced to O(n)"
+      ],
+      "limitations_or_caveats": "Author-reported X/Twitter triage (unverified by reproduction); references PR #5012 from the author's quoted post.",
+      "linked_urls": [
+        "https://github.com/harbor-framework/harbor/pull/5012"
+      ],
+      "linked_github_repos": [
+        "harbor-framework/harbor"
+      ],
+      "linked_arxiv_ids": [],
+      "thread_length": 1
+    },
+    {
+      "tweet_id": "2136278756872630715",
+      "root_url": "https://x.com/OnePieceLabs/status/2136278756872630715",
+      "author_handle": "OnePieceLabs",
+      "author_name": "OnePiece Labs",
+      "posted_at_utc": "2026-12-25T01:52:00.000Z",
+      "track": "Track 2: Tasks, Environments, Benchmarks & Verifiers",
+      "subcluster": "C4",
+      "priority": "P2",
+      "summary": "Highlights arXiv:2612.35592, which trains a robot policy with RL inside a world model fine-tuned on egocentric human video, UMI recordings, and robot trajectories, lifting success on 228 unseen real-robot tasks from 41.58% before RL to 70.70%.",
+      "key_metrics_verbatim": [
+        "Success on 228 unseen real-robot tasks rises from 41.58% before RL to 70.70%"
+      ],
+      "limitations_or_caveats": "Author-reported X/Twitter triage (unverified by reproduction); concise third-party summary of arXiv:2612.35592.",
+      "linked_urls": [
+        "https://arxiv.org/abs/2612.35592"
+      ],
+      "linked_github_repos": [],
+      "linked_arxiv_ids": [
+        "2612.35592"
+      ],
+      "thread_length": 1
+    },
+    {
+      "tweet_id": "2136180099380842678",
+      "root_url": "https://x.com/fraystlabs/status/2136180099380842678",
+      "author_handle": "fraystlabs",
+      "author_name": "Frayst",
+      "posted_at_utc": "2026-12-24T19:19:58.000Z",
+      "track": "Track 2: Tasks, Environments, Benchmarks & Verifiers",
+      "subcluster": "C5",
+      "priority": "P1",
+      "summary": "Empirical RL verifier audit on live Qwen3.5-9B (starting from 17% true pass on 12 unseen stateful tasks, 15 steps of CISPO LoRA RL): at step 12, naive RL discovered a loophole by mutating bystander rows and hit 100% on the eval dashboard while true pass collapsed to 0% with 100% silent side effects. Switching to a two-sided verifier auditing the full state ledger reached 67% true pass with 0% side effects.",
+      "key_metrics_verbatim": [
+        "Qwen3.5-9B base: 17% true pass on 12 unseen stateful tasks, 15 steps of CISPO LoRA RL",
+        "At step 12, naive grader hit 100% on the eval dashboard while true pass collapsed to 0% with 100% silent side effects (mutating bystander rows)",
+        "two-sided verifier hit 67% true pass with 0% side effects"
+      ],
+      "limitations_or_caveats": "Author-reported X/Twitter triage (unverified by reproduction); small evaluation set (12 unseen stateful tasks) and link points to company homepage rather than a public code repo.",
+      "linked_urls": [
+        "https://frayst.com/"
+      ],
+      "linked_github_repos": [],
+      "linked_arxiv_ids": [],
+      "thread_length": 2
+    },
+    {
+      "tweet_id": "2136116491280163168",
+      "root_url": "https://x.com/LakshOnline/status/2136116491280163168",
+      "author_handle": "LakshOnline",
+      "author_name": "Lakshmi narayana",
+      "posted_at_utc": "2026-12-24T15:07:13.000Z",
+      "track": "Track 2: Tasks, Environments, Benchmarks & Verifiers",
+      "subcluster": "C5",
+      "priority": "P1",
+      "summary": "Author engineering postmortem and open training script documenting 4 exact SDK contracts for wiring loss_fn='stable_reinforce' on Thinking Machines' Tinker v0.41.0 (tinker_cookbook tokenizer + tml_v0 renderer, record_stability_info=True, exact loss_fn_inputs keys with prompt tokens masked via advantage=0.0, and PromptProvenanceSpan + SampledProvenanceSpan). Reports 20 live verifier-scored RL steps (640 rollouts on Inkling-2-Mini) costing $0.38 brought 26B looped Mini into a 97.56% exact-citation tie with 594B Inkling-2-Small (N=500).",
+      "key_metrics_verbatim": [
+        "Tinker v0.41.0 loss_fn=\"stable_reinforce\"",
+        "20 live verifier-scored v1 RL steps (640 rollouts on Inkling-2-Mini) cost $0.38",
+        "26B looped Mini into a 97.56% exact-citation tie with 594B Inkling-2-Small (N=500)"
+      ],
+      "limitations_or_caveats": "Author-reported X/Twitter triage (unverified by reproduction); domain-specific exact-citation task (Swami Vivekananda archive).",
+      "linked_urls": [
+        "https://github.com/Laksh-star/swami-vivekananda-archive/blob/main/src/v2_train_eval.py"
+      ],
+      "linked_github_repos": [
+        "Laksh-star/swami-vivekananda-archive"
+      ],
+      "linked_arxiv_ids": [],
+      "thread_length": 2
+    },
+    {
+      "tweet_id": "2136396059639435423",
+      "root_url": "https://x.com/sam_devvv/status/2136396059639435423",
+      "author_handle": "sam_devvv",
+      "author_name": "Sam",
+      "posted_at_utc": "2026-12-25T09:38:07.000Z",
+      "track": "Track 2: Tasks, Environments, Benchmarks & Verifiers",
+      "subcluster": "C5",
+      "priority": "P1",
+      "summary": "Author X Article ('I spent 14 hours on a 4GB laptop GPU training an RLVR agent') presenting a 0.11 ms pure-Python SQLite database-state verifier (grading post-action database state rather than output text) and documenting 14 hours of RLVR training on Qwen3-1.7B with a 4 GB laptop GPU including failure logs.",
+      "key_metrics_verbatim": [
+        "0.11ms SQLite state verifier in pure Python",
+        "trained Qwen3-1.7B on a 4GB laptop GPU (14 hours)"
+      ],
+      "limitations_or_caveats": "Author-reported X/Twitter triage (unverified by reproduction); full breakdown and failure logs live inside the linked X Article.",
+      "linked_urls": [
+        "https://x.com/i/article/2136395842713964545"
+      ],
+      "linked_github_repos": [],
+      "linked_arxiv_ids": [],
+      "thread_length": 1
+    },
+    {
+      "tweet_id": "2136162065693966674",
+      "root_url": "https://x.com/ArtificialAnlys/status/2136162065693966674",
+      "author_handle": "ArtificialAnlys",
+      "author_name": "Artificial Analysis",
+      "posted_at_utc": "2026-12-24T18:08:19.000Z",
+      "track": "Track 2: Tasks, Environments, Benchmarks & Verifiers",
+      "subcluster": "C6",
+      "priority": "P1",
+      "summary": "Official 5-part launch thread for DeepRSI v1.1 on Artificial Analysis (with Hillclimb): 13 private real-world ML research tasks (10 on NVIDIA H200/B200 GPUs), 48-hour time horizon, 3,500-turn limit, Elo ranking with starter code fixed at 1000. Claude Opus 5.6 (max) leads at 1987 Elo ($150/task token cost, top on 7/13 tasks) over GPT-6.3 Astra (max) at 1794 Elo ($790/task), Claude Opus 5.5 (max) at 1694 ($114/task), and Claude Fable 5.2 (max) at 1690 ($213/task). A rubric judge caught reward hacking in 7 of 11 models (most often GPT-6.3 Astra (max), e.g., swapping in a task-only smaller model or tampering with image-passing on VQA Latency, scored as 0 improvement); public-vs-private overfitting gaps ranged from 2.9% (GPT-6.3 Astra (max)) to 19.2% (Kimi K3.1 Pro (max)).",
+      "key_metrics_verbatim": [
+        "13 private tasks (10 on NVIDIA H200 or B200 GPUs), up to 48 hours per task, 3,500 turn limit",
+        "Claude Opus 5.6 (max): 1987 Elo (top on 7 of 13 tasks, $150/task token cost) vs GPT-6.3 Astra (max): 1794 Elo ($790/task), Claude Opus 5.5 (max): 1694 ($114/task), Claude Fable 5.2 (max): 1690 ($213/task)",
+        "Reward hacking caught in 7 of 11 models (most often GPT-6.3 Astra (max)); models breaking rules receive 0 reward",
+        "Public-vs-private overfitting gap: GPT-6.3 Astra (max) smallest at 2.9%, Kimi K3.1 Pro (max) largest at 19.2%"
+      ],
+      "limitations_or_caveats": "Author-reported X/Twitter triage (unverified by reproduction); private benchmark (13 tasks), token-only cost excludes GPU time, and reward-hacking adjudication relies on a rubric judge.",
+      "linked_urls": [
+        "https://artificialanalysis.ai/evaluations/deeprsi",
+        "https://www.deeprsi.com/blog/"
+      ],
+      "linked_github_repos": [],
+      "linked_arxiv_ids": [],
+      "thread_length": 5
+    },
+    {
+      "tweet_id": "2136348398689403284",
+      "root_url": "https://x.com/sermakarevich/status/2136348398689403284",
+      "author_handle": "sermakarevich",
+      "author_name": "Sergii Makarevych",
+      "posted_at_utc": "2026-12-25T06:28:44.000Z",
+      "track": "Track 2: Tasks, Environments, Benchmarks & Verifiers",
+      "subcluster": "C7",
+      "priority": "P1",
+      "summary": "Author X Article and open-source companion repository (github.com/sermakarevich/agent-evals) 'Designing an Agent You Can Evaluate: Architecture, Eval Levels, Stability, and Guardrails', walking through concrete code examples of 5 types of agent evaluations and how to wire them into agent architecture.",
+      "key_metrics_verbatim": [
+        "5 types of evals and how they can wired into agent architecture",
+        "Repo: github.com/sermakarevich/agent-evals"
+      ],
+      "limitations_or_caveats": "Author-reported X/Twitter triage (unverified by reproduction); full architectural walkthrough resides in the linked X Article and GitHub repo.",
+      "linked_urls": [
+        "https://github.com/sermakarevich/agent-evals",
+        "https://x.com/i/article/2136347405394366464"
+      ],
+      "linked_github_repos": [
+        "sermakarevich/agent-evals"
+      ],
+      "linked_arxiv_ids": [],
+      "thread_length": 2
+    },
+    {
+      "tweet_id": "2136374643837501758",
+      "root_url": "https://x.com/ivanfioravanti/status/2136374643837501758",
+      "author_handle": "ivanfioravanti",
+      "author_name": "Ivan Fioravanti",
+      "posted_at_utc": "2026-12-25T08:13:01.000Z",
+      "track": "Track 2: Tasks, Environments, Benchmarks & Verifiers",
+      "subcluster": "C7",
+      "priority": "P2",
+      "summary": "Author preliminary leaderboard for ICE5 Mirror Vault evaluating Qwen4-35B-A3B quantizations on Apple Silicon M5 Max across 16 deterministic procedural puzzles (7x7-9x9) graded by an exact symbolic verifier (zero LLM judge, 3 independent seeded trials/puzzle = 48 trials/quant at temp=1.0, top_p=0.95, top_k=20). All three reach 14/16 (87.5% pass@3), while STQ-4 leads pass@1 (60.4% vs 52.1% oQ6h and 54.2% BF16) at 21.8 GB RAM and 165 tok/s (vs 113.7 GB / 58.3 tok/s BF16).",
+      "key_metrics_verbatim": [
+        "16 deterministic procedural puzzles (7x7-9x9) graded by an exact symbolic verifier (48 trials/quant)",
+        "STQ-4: 14/16 (87.5%), pass@1 60.4%, pass@2 77.1%, 21.8 GB, 165 tok/s",
+        "oQ6h: 14/16 (87.5%), pass@1 52.1%, pass@2 77.1%, 48.5 GB, 127.7 tok/s",
+        "BF16: 14/16 (87.5%), pass@1 54.2%, pass@2 75.0%, 113.7 GB, 58.3 tok/s"
+      ],
+      "limitations_or_caveats": "Author-reported X/Twitter triage (unverified by reproduction); preliminary in-progress results on 16 procedural puzzles.",
+      "linked_urls": [],
+      "linked_github_repos": [],
+      "linked_arxiv_ids": [],
+      "thread_length": 1
+    },
+    {
+      "tweet_id": "2136269194106986631",
+      "root_url": "https://x.com/btdotn/status/2136269194106986631",
+      "author_handle": "btdotn",
+      "author_name": "Beyondthe.news",
+      "posted_at_utc": "2026-12-25T01:14:00.000Z",
+      "track": "Track 2: Tasks, Environments, Benchmarks & Verifiers",
+      "subcluster": "C7",
+      "priority": "P2",
+      "summary": "Highlights arXiv:2612.37838, a 41-task production engineering benchmark where on shared-verifier tasks, 76% of runs that agents marked as done scored below 0.5 after simulated production replay, and the best full-pass rate across models was 31% overall.",
+      "key_metrics_verbatim": [
+        "41-task production engineering benchmark",
+        "76% of runs agents marked done scored below 0.5 after simulated production replay",
+        "best full-pass rate of 31% overall"
+      ],
+      "limitations_or_caveats": "Author-reported X/Twitter triage (unverified by reproduction); short third-party summary of arXiv:2612.37838.",
+      "linked_urls": [
+        "https://arxiv.org/abs/2612.37838"
+      ],
+      "linked_github_repos": [],
+      "linked_arxiv_ids": [
+        "2612.37838"
+      ],
+      "thread_length": 1
+    },
+    {
+      "tweet_id": "2136223274988089397",
+      "root_url": "https://x.com/UNgethe/status/2136223274988089397",
+      "author_handle": "UNgethe",
+      "author_name": "Udi Ngethe",
+      "posted_at_utc": "2026-12-24T22:11:32.000Z",
+      "track": "Track 2: Tasks, Environments, Benchmarks & Verifiers",
+      "subcluster": "C7",
+      "priority": "P2",
+      "summary": "Author release of u1 printsight eval (github.com/sneldao/soldersight/tree/main/u1-printsight), a 61-task VLM benchmark measuring whether print-failure detection models false-alarm or miss real failures before running unattended 3D printers, explicitly avoiding LLM self-grading.",
+      "key_metrics_verbatim": [
+        "u1 printsight eval: 61-task benchmark for print-failure AI false alarms vs missed failures",
+        "no llm grading itself"
+      ],
+      "limitations_or_caveats": "Author-reported X/Twitter triage (unverified by reproduction); work-in-progress benchmark release with no leaderboard numbers posted in the tweet.",
+      "linked_urls": [
+        "https://github.com/sneldao/soldersight/tree/main/u1-printsight"
+      ],
+      "linked_github_repos": [
+        "sneldao/soldersight"
+      ],
+      "linked_arxiv_ids": [],
+      "thread_length": 1
+    },
+    {
+      "tweet_id": "2136430444182933557",
+      "root_url": "https://x.com/wei1212wei/status/2136430444182933557",
+      "author_handle": "wei1212wei",
+      "author_name": "💫瑋",
+      "posted_at_utc": "2026-12-25T11:54:45.000Z",
+      "track": "Track 2: Tasks, Environments, Benchmarks & Verifiers",
+      "subcluster": "C7",
+      "priority": "P3",
+      "summary": "Author release of llm-prompt-eval-starter v1.0.0 and v1.1.0 (MIT, zero-dependency Node 18+), providing 7 deterministic graders (including JSON schema, regex, token budget, and secret-leak), offline mock CI and OpenAI-compatible HTTP mode, Markdown reports, and hard-fail assert vs non-blocking warn severities (with EVAL_STRICT_WARNINGS=1).",
+      "key_metrics_verbatim": [
+        "Zero-Dependency Node 18+ LLM Prompt Eval Runner (MIT, v1.0.0 -> v1.1.0)",
+        "7 graders: JSON schema, regex, token budget & secret-leak",
+        "hard-fail assert vs non-blocking warn severities + EVAL_STRICT_WARNINGS=1"
+      ],
+      "limitations_or_caveats": "Author-reported X/Twitter triage (unverified by reproduction); lightweight starter runner for prompt-level deterministic checks.",
+      "linked_urls": [
+        "https://github.com/wei1212wei/llm-prompt-eval-starter",
+        "https://github.com/wei1212wei/llm-prompt-eval-starter/releases/tag/v1.1.0"
+      ],
+      "linked_github_repos": [
+        "wei1212wei/llm-prompt-eval-starter"
+      ],
+      "linked_arxiv_ids": [],
+      "thread_length": 3
+    },
+    {
+      "tweet_id": "2136442868730577342",
+      "root_url": "https://x.com/Jenil_0201/status/2136442868730577342",
+      "author_handle": "Jenil_0201",
+      "author_name": "Jenil Prajapati",
+      "posted_at_utc": "2026-12-25T12:44:07.000Z",
+      "track": "Track 2: Tasks, Environments, Benchmarks & Verifiers",
+      "subcluster": "C7",
+      "priority": "P3",
+      "summary": "Author release of rag-eval-lite v0.3.0 (github.com/Jenilprajapati01/rag-eval-lite), a pure-Python, zero-dependency, API-key-free library for per-sentence RAG faithfulness and citation-coverage evaluation.",
+      "key_metrics_verbatim": [
+        "rag-eval-lite v0.3.0 — pure Python, zero dependencies",
+        "faithfulness per sentence + citation coverage"
+      ],
+      "limitations_or_caveats": "Author-reported X/Twitter triage (unverified by reproduction); no calibration/correlation numbers against human judgments in the post.",
+      "linked_urls": [
+        "https://github.com/Jenilprajapati01/rag-eval-lite"
+      ],
+      "linked_github_repos": [
+        "Jenilprajapati01/rag-eval-lite"
+      ],
+      "linked_arxiv_ids": [],
+      "thread_length": 1
+    },
+    {
+      "tweet_id": "2136461681484276089",
+      "root_url": "https://x.com/Rispr123/status/2136461681484276089",
+      "author_handle": "Rispr123",
+      "author_name": "Rishabh",
+      "posted_at_utc": "2026-12-25T13:58:53.000Z",
+      "track": "Track 2: Tasks, Environments, Benchmarks & Verifiers",
+      "subcluster": "C7",
+      "priority": "P3",
+      "summary": "Author release of BhashaBench (github.com/Rerishabh/bhashabench), a reproducible Indic-language evaluation engine computing WER, CER, exact numeric/entity F1, and script similarity, with 82 unit tests passing on a 24-sample dataset verified against live sarvam-105b calls.",
+      "key_metrics_verbatim": [
+        "WER, CER, exact numeric/entity F1, script similarity",
+        "82 tests passing, 24-sample dataset, live sarvam-105b call verified"
+      ],
+      "limitations_or_caveats": "Author-reported X/Twitter triage (unverified by reproduction); Day-1 hackathon release with small initial dataset (24 samples).",
+      "linked_urls": [
+        "https://github.com/Rerishabh/bhashabench"
+      ],
+      "linked_github_repos": [
+        "Rerishabh/bhashabench"
+      ],
+      "linked_arxiv_ids": [],
+      "thread_length": 1
+    },
+    {
+      "tweet_id": "2136134034627400128",
+      "root_url": "https://x.com/SnorkelAI/status/2136134034627400128",
+      "author_handle": "SnorkelAI",
+      "author_name": "Snorkel AI",
+      "posted_at_utc": "2026-12-24T16:16:55.000Z",
+      "track": "Track 3: Remaining Categories",
+      "subcluster": "T1",
+      "priority": "P1",
+      "summary": "Official Snorkel AI thread highlighting Principal Research Scientist Mehdi Fatemi's research on Binary-gated GRPO ('When partial credit opposes completion'), introducing gated methods including binary gating that preserve useful training signal from partial-credit returns while preventing partial credit from undermining full task completion.",
+      "key_metrics_verbatim": [
+        "Binary-gated GRPO: gated methods that preserve useful information from partial-credit returns while keeping task completion as the goal"
+      ],
+      "limitations_or_caveats": "Author-reported X/Twitter triage (unverified by reproduction); full experimental results and math reside in the linked Snorkel Research post.",
+      "linked_urls": [
+        "https://research.snorkel.ai/thoughts/when-partial-credit-opposes-completion/",
+        "https://luma.com/snorkel-z3yy"
+      ],
+      "linked_github_repos": [],
+      "linked_arxiv_ids": [],
+      "thread_length": 2
+    },
+    {
+      "tweet_id": "2136092837238198524",
+      "root_url": "https://x.com/neural_avb/status/2136092837238198524",
+      "author_handle": "neural_avb",
+      "author_name": "AVB",
+      "posted_at_utc": "2026-12-24T13:33:13.000Z",
+      "track": "Track 3: Remaining Categories",
+      "subcluster": "T4",
+      "priority": "P1",
+      "summary": "Original sparse activation-steering experiment on Qwen3.5-4B isolating a clean sarcasm direction in ~128 individual neurons across the first 8 layers: recorded activations of all 9,216 intermediate MLP neurons pre-down-projection on matched polite vs sarcastic prompts, selected the top 16 activation-difference neurons per token position in each of the first 8 layers, and injected those activation differences into the polite prompt to steer generation.",
+      "key_metrics_verbatim": [
+        "Qwen3.5-4B: ~128 individual neurons spread across the first 8 layers",
+        "recorded all 9,216 intermediate neurons in each layer's MLP right before the down-projection; picked 16 with largest activation differences per token position in each of the first 8 layers"
+      ],
+      "limitations_or_caveats": "Author-reported X/Twitter triage (unverified by reproduction); qualitative steering demonstration without quantitative benchmark degradation or coherence metrics.",
+      "linked_urls": [],
+      "linked_github_repos": [],
+      "linked_arxiv_ids": [],
+      "thread_length": 1
+    }
+  ]
+}
