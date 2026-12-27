@@ -1,0 +1,524 @@
+{
+  "run_date_utc": "2026-12-27",
+  "window_hours": 28,
+  "window_start_utc": "2026-12-26T10:09:29Z",
+  "window_end_utc": "2026-12-27T14:09:29Z",
+  "queries_run": 27,
+  "queries": [
+    "(from:OpenAI OR from:AnthropicAI OR from:GoogleDeepMind OR from:thinkymachines OR from:huggingface OR from:NovaSkyAI OR from:xai OR from:Alibaba_Qwen OR from:deepseek_ai OR from:Kimi_Moonshot OR from:Zai_org OR from:PrimeIntellect OR from:preferencemodel OR from:ProximalAI OR from:PatronusAI OR from:MechanizeWork OR from:hud_evals OR from:bespokelabsai OR from:skyfallai OR from:OpenPipeAI OR from:NousResearch OR from:GoodfireAI OR from:HalluminateAI OR from:appliedcompute OR from:HelloSurgeAI OR from:scale_AI OR from:SnorkelAI OR from:joinHandshake OR from:labelbox OR from:braintrust OR from:arizeai OR from:langfuse OR from:confident_ai OR from:modal OR from:morphllm OR from:daytonaio OR from:vercel OR from:METR_Evals OR from:AISecurityInst OR from:EpochAIResearch OR from:redwood_ai OR from:TransluceAI) -is:retweet -is:reply",
+    "(from:HamelHusain OR from:eugeneyan OR from:sh_reya OR from:johnschulman2 OR from:janleike OR from:ch402 OR from:NeelNanda5 OR from:natolambert OR from:EvanHub OR from:OwainEvans_UK OR from:cwolferesearch OR from:rasbt OR from:jxmnop OR from:sama OR from:DarioAmodei OR from:demishassabis OR from:ClementDelangue OR from:lilianweng OR from:ShunyuYao12 OR from:_lewtun OR from:sarahookr OR from:GregKamradt OR from:BeidiChen OR from:mercor OR from:ApolloResearch OR from:TolokaAI OR from:Teknium OR from:SpaceXAI OR from:Osmosis_AI OR from:veris_ai) -is:retweet -is:reply",
+    "(from:OpenAI OR from:AnthropicAI OR from:GoogleDeepMind OR from:thinkymachines OR from:huggingface OR from:NovaSkyAI OR from:xai OR from:Alibaba_Qwen OR from:deepseek_ai OR from:Kimi_Moonshot OR from:Zai_org OR from:PrimeIntellect OR from:preferencemodel OR from:ProximalAI OR from:PatronusAI OR from:MechanizeWork OR from:hud_evals OR from:bespokelabsai) -is:retweet",
+    "(from:skyfallai OR from:OpenPipeAI OR from:NousResearch OR from:GoodfireAI OR from:HalluminateAI OR from:appliedcompute OR from:HelloSurgeAI OR from:scale_AI OR from:SnorkelAI OR from:joinHandshake OR from:labelbox OR from:braintrust OR from:arizeai OR from:langfuse OR from:confident_ai OR from:modal OR from:morphllm OR from:daytonaio OR from:vercel OR from:METR_Evals) -is:retweet",
+    "(from:AISecurityInst OR from:EpochAIResearch OR from:redwood_ai OR from:TransluceAI OR from:HamelHusain OR from:eugeneyan OR from:sh_reya OR from:johnschulman2 OR from:janleike OR from:ch402 OR from:NeelNanda5 OR from:natolambert OR from:EvanHub OR from:OwainEvans_UK OR from:cwolferesearch OR from:rasbt OR from:jxmnop OR from:sama OR from:DarioAmodei) -is:retweet",
+    "(from:demishassabis OR from:ClementDelangue OR from:lilianweng OR from:ShunyuYao12 OR from:_lewtun OR from:sarahookr OR from:GregKamradt OR from:BeidiChen OR from:mercor OR from:ApolloResearch OR from:TolokaAI OR from:Teknium OR from:SpaceXAI OR from:Osmosis_AI OR from:veris_ai) -is:retweet",
+    "(\"safe RL\" OR \"safe reinforcement learning\" OR \"CMDP\" OR \"constrained MDP\" OR \"SafeMARL\" OR \"control barrier function\" OR \"safety filter\" OR \"safety shield\" OR \"shielded RL\" OR \"risk-sensitive RL\" OR \"CVaR RL\") -is:retweet",
+    "(\"RL environment\" OR \"RL environments\" OR \"task synthesis\" OR \"env synthesis\" OR \"synthetic tasks\") -is:retweet",
+    "(\"SWE-bench\" OR \"Terminal-Bench\" OR \"coding agent RL\" OR \"R2E-Gym\" OR \"SWE-rebench\" OR \"SWE-smith\") -is:retweet",
+    "(\"self-play RL\" OR \"open-ended curriculum\" OR \"multi-agent RL\" OR \"agent swarm\") -is:retweet",
+    "(\"OpenEnv\" OR \"SkyRL\" OR \"Atropos\" OR \"Harbor\" OR (\"sandbox\" \"RL\") OR (\"microVM\" \"agent\") OR (\"world model\" \"policy evaluation\")) -is:retweet",
+    "(\"RLVR\" OR (\"verifier\" \"RL\") OR \"rubrics as rewards\" OR \"process reward model\" OR \"agent-as-a-judge\" OR \"LLM judge\") -is:retweet",
+    "(\"reward hacking\" OR \"eval awareness\" OR \"specification gaming\" OR \"sandbox escape\" OR \"benchmark contamination\" OR \"monitorability\" OR \"grader bug\") -is:retweet",
+    "(\"new benchmark\" OR \"eval harness\" OR \"pass@k\" OR \"benchmark audit\" OR \"computer use benchmark\" OR \"OSWorld\") -is:retweet",
+    "(\"GRPO\" OR \"on-policy distillation\" OR \"mechanistic interpretability\" OR \"activation steering\" OR \"alignment faking\" OR \"weight-space\" OR \"scaling law\") -is:retweet",
+    "(benchmark OR \"RL environment\" OR verifier OR eval OR evals OR \"reward model\" OR RLVR OR GRPO OR agent) url:github.com -is:retweet",
+    "(benchmark OR \"RL environment\" OR verifier OR \"reinforcement learning\" OR RLVR OR GRPO OR \"reward hacking\" OR interpretability OR eval) url:arxiv.org -is:retweet",
+    "(benchmark OR dataset OR environment OR eval OR RL) url:huggingface.co -is:retweet",
+    "(\"RL environment\" OR \"RL environments\" OR \"task synthesis\" OR \"env synthesis\" OR \"synthetic tasks\") -is:retweet -is:reply lang:en  [sort_order=relevancy]",
+    "(\"SWE-bench\" OR \"Terminal-Bench\" OR \"coding agent RL\" OR \"R2E-Gym\" OR \"SWE-rebench\" OR \"SWE-smith\") -is:retweet -is:reply lang:en  [sort_order=relevancy]",
+    "(\"self-play RL\" OR \"open-ended curriculum\" OR \"multi-agent RL\" OR \"agent swarm\") -is:retweet -is:reply lang:en  [sort_order=relevancy]",
+    "(\"OpenEnv\" OR \"SkyRL\" OR \"Atropos\" OR \"Harbor\" OR (\"sandbox\" \"RL\") OR (\"microVM\" \"agent\") OR (\"world model\" \"policy evaluation\")) -is:retweet -is:reply lang:en  [sort_order=relevancy]",
+    "(\"RLVR\" OR (\"verifier\" \"RL\") OR \"rubrics as rewards\" OR \"process reward model\" OR \"agent-as-a-judge\" OR \"LLM judge\") -is:retweet -is:reply lang:en  [sort_order=relevancy]",
+    "(\"reward hacking\" OR \"eval awareness\" OR \"specification gaming\" OR \"sandbox escape\" OR \"benchmark contamination\" OR \"monitorability\" OR \"grader bug\") -is:retweet -is:reply lang:en  [sort_order=relevancy]",
+    "(\"new benchmark\" OR \"eval harness\" OR \"pass@k\" OR \"benchmark audit\" OR \"computer use benchmark\" OR \"OSWorld\") -is:retweet -is:reply lang:en  [sort_order=relevancy]",
+    "(\"GRPO\" OR \"on-policy distillation\" OR \"mechanistic interpretability\" OR \"activation steering\" OR \"alignment faking\" OR \"weight-space\" OR \"scaling law\") -is:retweet -is:reply lang:en  [sort_order=relevancy]",
+    "(benchmark OR \"RL environment\" OR verifier OR eval OR evals OR \"reward model\" OR RLVR OR GRPO OR agent) url:github.com -is:retweet -is:reply lang:en  [sort_order=relevancy]"
+  ],
+  "watchlist_checked": 72,
+  "watchlist_handles": [
+    "OpenAI",
+    "AnthropicAI",
+    "GoogleDeepMind",
+    "thinkymachines",
+    "huggingface",
+    "NovaSkyAI",
+    "xai",
+    "Alibaba_Qwen",
+    "deepseek_ai",
+    "Kimi_Moonshot",
+    "Zai_org",
+    "PrimeIntellect",
+    "preferencemodel",
+    "ProximalAI",
+    "PatronusAI",
+    "MechanizeWork",
+    "hud_evals",
+    "bespokelabsai",
+    "skyfallai",
+    "OpenPipeAI",
+    "NousResearch",
+    "GoodfireAI",
+    "HalluminateAI",
+    "appliedcompute",
+    "HelloSurgeAI",
+    "scale_AI",
+    "SnorkelAI",
+    "joinHandshake",
+    "labelbox",
+    "braintrust",
+    "arizeai",
+    "langfuse",
+    "confident_ai",
+    "modal",
+    "morphllm",
+    "daytonaio",
+    "vercel",
+    "METR_Evals",
+    "AISecurityInst",
+    "EpochAIResearch",
+    "redwood_ai",
+    "TransluceAI",
+    "HamelHusain",
+    "eugeneyan",
+    "sh_reya",
+    "johnschulman2",
+    "janleike",
+    "ch402",
+    "NeelNanda5",
+    "natolambert",
+    "EvanHub",
+    "OwainEvans_UK",
+    "cwolferesearch",
+    "rasbt",
+    "jxmnop",
+    "sama",
+    "DarioAmodei",
+    "demishassabis",
+    "ClementDelangue",
+    "lilianweng",
+    "ShunyuYao12",
+    "_lewtun",
+    "sarahookr",
+    "GregKamradt",
+    "BeidiChen",
+    "mercor",
+    "ApolloResearch",
+    "TolokaAI",
+    "Teknium",
+    "SpaceXAI",
+    "Osmosis_AI",
+    "veris_ai"
+  ],
+  "candidates_screened": 717,
+  "raw_posts_retrieved": 1352,
+  "posts_included": 17,
+  "duplicates_skipped": 1,
+  "duplicate_ids_skipped": [
+    "2136778766026469531"
+  ],
+  "per_track_counts": {
+    "Track 1": 3,
+    "Track 2": 10,
+    "Track 3": 4
+  },
+  "provenance": "Author-reported X/Twitter triage (unverified by reproduction). URL-only typed resources; no PPR-DOI-* or PPR-ARXIV-* notes created.",
+  "posts": [
+    {
+      "tweet_id": "2136985412292002281",
+      "root_url": "https://x.com/HangingContext/status/2136985412292002281",
+      "author_handle": "HangingContext",
+      "author_name": "Hanging Context",
+      "posted_at_utc": "2026-12-27T00:40:00Z",
+      "track": "Track 1",
+      "subcluster": "SafeRL",
+      "priority": "P3",
+      "summary": "Third-party story post on robot safety shields: one preprint reports a shield running at sub-millisecond latency, while a survey preprint found none of ten studies did independent field validation.",
+      "key_metrics_verbatim": [
+        "A robot safety shield runs at 0.075 to 0.115 ms latency, in a preprint.",
+        "Zero of ten surveyed studies did independent field validation, in another."
+      ],
+      "limitations_or_caveats": "Author-reported X/Twitter triage (unverified by reproduction); third-party news-style summary kept under the Track 1 zero-miss SafeRL policy; the underlying preprints are not named or linked in the thread itself, only via the linked story page.",
+      "linked_urls": [
+        "https://hangingcontext.com/stories/2026-12-26/physics-in-the-loop-still-needs-field-tests/"
+      ],
+      "linked_github_repos": [],
+      "linked_arxiv_ids": [],
+      "thread_length": 2
+    },
+    {
+      "tweet_id": "2136886742267433049",
+      "root_url": "https://x.com/Memoirs/status/2136886742267433049",
+      "author_handle": "Memoirs",
+      "author_name": "Machine Learning (ML) Papers",
+      "posted_at_utc": "2026-12-26T18:07:55Z",
+      "track": "Track 1",
+      "subcluster": "SafeRL",
+      "priority": "P3",
+      "summary": "Paper-feed post for 'Safe Policy Improvement From Abstracted Observations: Reliable Offline Reinforcement Learning at Scale' (Engelen, Suilen, Simão, Jansen, Oliehoek, Pérez), noted as accepted at AAAI 2027.",
+      "key_metrics_verbatim": [
+        "Accepted at AAAI 2027"
+      ],
+      "limitations_or_caveats": "Author-reported X/Twitter triage (unverified by reproduction); bare paper-feed post (title, authors, link) with no results in the post; kept under the Track 1 zero-miss SafeRL policy.",
+      "linked_urls": [
+        "https://arxiv.org/abs/2612.34767"
+      ],
+      "linked_github_repos": [],
+      "linked_arxiv_ids": [
+        "2612.34767"
+      ],
+      "thread_length": 1
+    },
+    {
+      "tweet_id": "2136815911730303231",
+      "root_url": "https://x.com/arnaudmercier/status/2136815911730303231",
+      "author_handle": "arnaudmercier",
+      "author_name": "Arnaud Mercier - #Entrepreneur #Versailles",
+      "posted_at_utc": "2026-12-26T13:26:28Z",
+      "track": "Track 1",
+      "subcluster": "SafeRL",
+      "priority": "P3",
+      "summary": "Link share of 'Constraint-Conditioned Policy Optimization for Versatile Safe Reinforcement Learning' (arXiv:2310.03718), a constraint-conditioned safe RL paper.",
+      "key_metrics_verbatim": [],
+      "limitations_or_caveats": "Author-reported X/Twitter triage (unverified by reproduction); bare link share of an older (2023) arXiv paper with no commentary; kept only under the Track 1 zero-miss SafeRL policy.",
+      "linked_urls": [
+        "https://arxiv.org/abs/2310.03718"
+      ],
+      "linked_github_repos": [],
+      "linked_arxiv_ids": [
+        "2310.03718"
+      ],
+      "thread_length": 1
+    },
+    {
+      "tweet_id": "2136819498359619960",
+      "root_url": "https://x.com/akshay_pachaar/status/2136819498359619960",
+      "author_handle": "akshay_pachaar",
+      "author_name": "Akshay 🚀",
+      "posted_at_utc": "2026-12-26T13:40:43Z",
+      "track": "Track 2",
+      "subcluster": "C1",
+      "priority": "P1",
+      "summary": "Detailed third-party breakdown of NVIDIA's Skill2Env (NVlabs/Skill2Env), which turns public Agent Skills (SKILL.md folders) into RL training environments via a plan → build → gate pipeline: a Codex agent splits a skill into final-state-checkable jobs, a second agent builds a sandbox with real repos/data plus tests and a rubric before writing the reference solution, and a gate drops any task where the reference solution doesn't score full marks or a do-nothing agent doesn't score zero.",
+      "key_metrics_verbatim": [
+        "from 3.4k public skills, NVIDIA built about 8k environments across 13 domains",
+        "training Qwen3.8-27B on just a slice of them was enough for it to beat GLM-5.3 and Gemini 3.8 Flash on NVIDIA's set of real agent use cases",
+        "open-sourced the entire code along with the 7.5k-task dataset"
+      ],
+      "limitations_or_caveats": "Author-reported X/Twitter triage (unverified by reproduction); aggregator post (kept because it describes the env-synthesis and gating setup); comparison is on NVIDIA's own internal set of agent use cases; the post's quoted link points to the poster's own earlier GRPO/RULER guide rather than the paper, and no arXiv ID is given.",
+      "linked_urls": [
+        "https://github.com/NVlabs/Skill2Env"
+      ],
+      "linked_github_repos": [
+        "NVlabs/Skill2Env"
+      ],
+      "linked_arxiv_ids": [],
+      "thread_length": 1
+    },
+    {
+      "tweet_id": "2136870751726711015",
+      "root_url": "https://x.com/SnorkelAI/status/2136870751726711015",
+      "author_handle": "SnorkelAI",
+      "author_name": "Snorkel AI",
+      "posted_at_utc": "2026-12-26T17:04:23Z",
+      "track": "Track 2",
+      "subcluster": "C1",
+      "priority": "P2",
+      "summary": "Snorkel AI clip of David Hall (@dlwh) on what Marin found when inspecting auto-generated agent tasks: tasks that are unsolvable because the environment lacks required code or tools.",
+      "key_metrics_verbatim": [
+        "a game ray tracer with none of the game's code in the environment",
+        "an Android app to publish with no Android tools or Play Store access"
+      ],
+      "limitations_or_caveats": "Author-reported X/Twitter triage (unverified by reproduction); podcast clip; qualitative examples only, no rate of broken tasks given in the post.",
+      "linked_urls": [
+        "https://x.com/SnorkelAI/status/2136870751726711015/video/1"
+      ],
+      "linked_github_repos": [],
+      "linked_arxiv_ids": [],
+      "thread_length": 1
+    },
+    {
+      "tweet_id": "2136826883450851740",
+      "root_url": "https://x.com/mandarparikh/status/2136826883450851740",
+      "author_handle": "mandarparikh",
+      "author_name": "Mandar Parikh",
+      "posted_at_utc": "2026-12-26T14:10:03Z",
+      "track": "Track 2",
+      "subcluster": "C2",
+      "priority": "P2",
+      "summary": "Short note on Zhou et al. (CLS-RSI, arXiv:2612.35114): a harness skill is admitted only if it fixes more than it breaks on paired probes, rather than whenever the benchmark mean rises.",
+      "key_metrics_verbatim": [
+        "They report 83.33% on Terminal-Bench 2.0 against 76.67%."
+      ],
+      "limitations_or_caveats": "Author-reported X/Twitter triage (unverified by reproduction); third-party one-post summary; baseline for the 76.67% figure is not specified in the post.",
+      "linked_urls": [
+        "https://arxiv.org/abs/2612.35114"
+      ],
+      "linked_github_repos": [],
+      "linked_arxiv_ids": [
+        "2612.35114"
+      ],
+      "thread_length": 1
+    },
+    {
+      "tweet_id": "2136944151161688518",
+      "root_url": "https://x.com/boyuan_chen/status/2136944151161688518",
+      "author_handle": "boyuan_chen",
+      "author_name": "Boyuan (Nemo) Chen",
+      "posted_at_utc": "2026-12-26T21:56:02Z",
+      "track": "Track 2",
+      "subcluster": "C6",
+      "priority": "P1",
+      "summary": "Boyuan (Nemo) Chen (in Chinese), quoting the TraceWatch / Trajectory Analysis Index launch, predicts much 2027 work on verifying environment robustness as compute shifts to RL, based on auditing internal environments: many environment descriptions and their verifiers were flawed, and a loophole that is small in eval gets amplified in RL rollouts.",
+      "key_metrics_verbatim": [
+        "在 eval 里只占 1% 的漏洞，放进 RL rollout 里就会被放大成 100% 的 reward"
+      ],
+      "limitations_or_caveats": "Author-reported X/Twitter triage (unverified by reproduction); practitioner observation from internal env audits; no environment names, counts, or traces shared. The quoted TraceWatch post (evolvymachines) predates the window and is not separately archived here.",
+      "linked_urls": [
+        "https://x.com/evolvymachines/status/2135462866539196656"
+      ],
+      "linked_github_repos": [],
+      "linked_arxiv_ids": [],
+      "thread_length": 1
+    },
+    {
+      "tweet_id": "2136882670273696182",
+      "root_url": "https://x.com/TheZvi/status/2136882670273696182",
+      "author_handle": "TheZvi",
+      "author_name": "Zvi Mowshowitz",
+      "posted_at_utc": "2026-12-26T17:51:44Z",
+      "track": "Track 2",
+      "subcluster": "C6",
+      "priority": "P3",
+      "summary": "Zvi Mowshowitz X Article 'METR at Anthropic: The Misalignment Report', a long-form analysis of METR's embedded-evaluator alignment report on Anthropic (obfuscated cheating examples, models weighing cheating strategies and fear of getting caught), plus replies arguing that training against observed misalignment teaches models not to get caught.",
+      "key_metrics_verbatim": [
+        "Anthropic let METR put embedded evaluators into Anthropic for two and a half months, from September 28 to December 11.",
+        "spent compute that at API prices would have cost roughly $100 million"
+      ],
+      "limitations_or_caveats": "Author-reported X/Twitter triage (unverified by reproduction); third-party commentary on METR's report (primary source: metr.org/blog/2026-12-22-anthropic-alignment-assessment); kept for its reward-hacking/monitorability analysis, but adds no new experiments.",
+      "linked_urls": [
+        "https://x.com/i/article/2136882065882894336",
+        "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/"
+      ],
+      "linked_github_repos": [],
+      "linked_arxiv_ids": [],
+      "thread_length": 5
+    },
+    {
+      "tweet_id": "2136875920594190408",
+      "root_url": "https://x.com/jieeijjie/status/2136875920594190408",
+      "author_handle": "jieeijjie",
+      "author_name": "Junjie Wu",
+      "posted_at_utc": "2026-12-26T17:24:55Z",
+      "track": "Track 2",
+      "subcluster": "C7",
+      "priority": "P1",
+      "summary": "Author thread for 'Beyond Outcomes: Dual-View Relational Learning for Efficient Agent Benchmarking' (ICLR 2027): DualViewEval learns from past runs which ~20 tasks to keep and how to predict a new agent's full score, using both per-task scores and six behavioral aspects (e.g. tool-call failure rate, how often agents check their work).",
+      "key_metrics_verbatim": [
+        "$10,900 for one benchmark run",
+        "evaluating Claude Opus 4.8 on all 480 APEX-Agents tasks",
+        "the mean absolute error was 4.20 percentage points on BFCL (800 tasks) and 3.79 on APEX-Agents (480 tasks)",
+        "That’s 14.5% and 28.2% lower than the best baselines, respectively."
+      ],
+      "limitations_or_caveats": "Author-reported X/Twitter triage (unverified by reproduction); cost figure is the authors' estimate; prediction quality depends on past-run history for the benchmark.",
+      "linked_urls": [
+        "https://arxiv.org/abs/2609.18909"
+      ],
+      "linked_github_repos": [],
+      "linked_arxiv_ids": [
+        "2609.18909"
+      ],
+      "thread_length": 5
+    },
+    {
+      "tweet_id": "2136945360966693069",
+      "root_url": "https://x.com/singularityhack/status/2136945360966693069",
+      "author_handle": "singularityhack",
+      "author_name": "0xJustice.eth 👹🔥",
+      "posted_at_utc": "2026-12-26T22:00:51Z",
+      "track": "Track 2",
+      "subcluster": "C7",
+      "priority": "P2",
+      "summary": "Third-party summary of PrimePCB (Evolvent AI, arXiv:2612.31262), a benchmark where agents build a circuit board from scratch; agents frequently declare success on failed runs.",
+      "key_metrics_verbatim": [
+        "Across 16 frontier systems, agents finish a circuit board from scratch in only 17.2% of trials, yet declare victory in 74.7% of their failures."
+      ],
+      "limitations_or_caveats": "Author-reported X/Twitter triage (unverified by reproduction); one-post third-party summary; task count and grading details are in the paper, not the post.",
+      "linked_urls": [
+        "https://arxiv.org/abs/2612.31262"
+      ],
+      "linked_github_repos": [],
+      "linked_arxiv_ids": [
+        "2612.31262"
+      ],
+      "thread_length": 1
+    },
+    {
+      "tweet_id": "2136817771811856571",
+      "root_url": "https://x.com/nikos_maroulis/status/2136817771811856571",
+      "author_handle": "nikos_maroulis",
+      "author_name": "Niko Maroulis",
+      "posted_at_utc": "2026-12-26T13:33:51Z",
+      "track": "Track 2",
+      "subcluster": "C7",
+      "priority": "P2",
+      "summary": "Author thread on a 50-project Elixir coding benchmark (OTP, Ecto, Phoenix, LiveView, Oban) across 15 models, graded with no LLM judge: the Elixir compiler with warnings as errors plus hidden ExUnit tests; results and CSV published on a Hugging Face Space.",
+      "key_metrics_verbatim": [
+        "Best closed: Claude Opus 5.6 and GPT-6.3 Astra, 47/50.",
+        "Best open: Kimi K3.1 Pro at 40/50, then DeepSeek V4.1 Flash and Inkling 2 Small at 37/50.",
+        "Seven open-weight models solved 30+ of 50.",
+        "Mistral NemoChonk Nano 32/5",
+        "Muse Glimmer 1.5 30B 30/50"
+      ],
+      "limitations_or_caveats": "Author-reported X/Twitter triage (unverified by reproduction); single-author benchmark; several categories (WebSockets, caching, Kafka, deployment, clustering) have one project each, and the author notes public tasks will saturate. 'NemoChonk Nano 32/5' is quoted as posted (likely 32/50).",
+      "linked_urls": [
+        "https://nmaroulis-elixir-llm-benchmark.static.hf.space/"
+      ],
+      "linked_github_repos": [],
+      "linked_arxiv_ids": [],
+      "thread_length": 5
+    },
+    {
+      "tweet_id": "2136892702755336295",
+      "root_url": "https://x.com/SrEdm00/status/2136892702755336295",
+      "author_handle": "SrEdm00",
+      "author_name": "Emi",
+      "posted_at_utc": "2026-12-26T18:31:36Z",
+      "track": "Track 2",
+      "subcluster": "C7",
+      "priority": "P3",
+      "summary": "Pointer to gBench v0.8 (google-deepmind/gbench), an open-source eval harness for open LLMs/VLMs with CLI, local web UI (gbench-web) and MCP support (gbench-mcp).",
+      "key_metrics_verbatim": [
+        "gBench v0.8"
+      ],
+      "limitations_or_caveats": "Author-reported X/Twitter triage (unverified by reproduction); tooling release share with no benchmark results; kept as an eval-capability tooling release.",
+      "linked_urls": [
+        "https://github.com/google-deepmind/gbench"
+      ],
+      "linked_github_repos": [
+        "google-deepmind/gbench"
+      ],
+      "linked_arxiv_ids": [],
+      "thread_length": 1
+    },
+    {
+      "tweet_id": "2137165705912938720",
+      "root_url": "https://x.com/RohanArun/status/2137165705912938720",
+      "author_handle": "RohanArun",
+      "author_name": "Rohan Arun",
+      "posted_at_utc": "2026-12-27T12:36:25Z",
+      "track": "Track 2",
+      "subcluster": "C7",
+      "priority": "P3",
+      "summary": "Vendor claim that Super Powers Mac + Gemini Neon holds #1 on OSWorld v2.1 and v1, crediting a computer-use cache and 'Code Mode'; the quoted earlier post states zero cache was used in the OSWorld run.",
+      "key_metrics_verbatim": [
+        "#1 83.77% Partial OSWorld v2.1",
+        "#1 55.34% Strict OSWorld v2.1",
+        "#1 91.6% OS World V1"
+      ],
+      "limitations_or_caveats": "Author-reported X/Twitter triage (unverified by reproduction); self-reported leaderboard claim from the vendor; no independent verification, and the 'hacks' are described only at a high level.",
+      "linked_urls": [
+        "https://twitter.com/RohanArun/status/2135733664310849851"
+      ],
+      "linked_github_repos": [],
+      "linked_arxiv_ids": [],
+      "thread_length": 1
+    },
+    {
+      "tweet_id": "2136783348504920090",
+      "root_url": "https://x.com/toankhontech/status/2136783348504920090",
+      "author_handle": "toankhontech",
+      "author_name": "Toan Le",
+      "posted_at_utc": "2026-12-26T11:17:04Z",
+      "track": "Track 3",
+      "subcluster": "T2",
+      "priority": "P2",
+      "summary": "Detailed summary of NII's LLM-jp-4.2 8B (Apache 2.0) post-training recipe: SFT + DPO, then three RL experts (math, competitive coding, bug fixing) merged with Task Arithmetic and distilled back via Multi-Teacher On-Policy Distillation; agent tasks regenerated with an MIT-licensed model and filtered with a 3-way container check (fail at baseline, pass with reference fix, still fail with a plausible wrong fix).",
+      "key_metrics_verbatim": [
+        "jumped its 5-domain average score from 55.45 to 67.14",
+        "lands right alongside Qwen3.5-9B at 67.02",
+        "rebuilt SWE-smith from 133 repos (including GPL) up to 593 permissive-license repos",
+        "Out of 319,945 raw tasks, only 47,794 survived.",
+        "EAGLE-3 speculative decoding draft model that gives 1.57x to 1.87x speedup at concurrency 1"
+      ],
+      "limitations_or_caveats": "Author-reported X/Twitter triage (unverified by reproduction); third-party summary of the NII blog (kept because it describes the training and task-filtering setup); knowledge and hard math/science (GPQA, AIME) still trail per the post. A second summary of the same release (@smartcoded) was not included.",
+      "linked_urls": [],
+      "linked_github_repos": [],
+      "linked_arxiv_ids": [],
+      "thread_length": 2
+    },
+    {
+      "tweet_id": "2137179192454496280",
+      "root_url": "https://x.com/tirth_gada/status/2137179192454496280",
+      "author_handle": "tirth_gada",
+      "author_name": "Tirth Gada",
+      "posted_at_utc": "2026-12-27T13:30:01Z",
+      "track": "Track 3",
+      "subcluster": "T2",
+      "priority": "P2",
+      "summary": "Author thread on fine-tuning the Ora VLA policy with GRPO in a calibrated MuJoCo reconstruction of their table setup (real → sim → real) on YAM arms, plus a second GRPO run in ABC Sim.",
+      "key_metrics_verbatim": [
+        "48 MuJoCo rollouts, 6 GRPO updates with LoRA on BF16 Ora. One A100, 3h 14m.",
+        "Balls in the box (30 sim layouts)  51/135 → 59/135",
+        "Hardware wins (our labels)  2/5 → 4/5",
+        "88 attempts, 9 updates. Base and tuned Ora tied at 3/4 on unseen layouts."
+      ],
+      "limitations_or_caveats": "Author-reported X/Twitter triage (unverified by reproduction); authors flag the hardware sample as tiny (5 trials, self-labelled).",
+      "linked_urls": [],
+      "linked_github_repos": [],
+      "linked_arxiv_ids": [],
+      "thread_length": 5
+    },
+    {
+      "tweet_id": "2136796619488342507",
+      "root_url": "https://x.com/HuggingPapers/status/2136796619488342507",
+      "author_handle": "HuggingPapers",
+      "author_name": "DailyPapers",
+      "posted_at_utc": "2026-12-26T12:09:48Z",
+      "track": "Track 3",
+      "subcluster": "T2",
+      "priority": "P3",
+      "summary": "Paper post for NetEase Youdao's Confucius4-T3PO, a simultaneous-translation LLM trained with SIBS plus FAT-GRPO on Qwen2.5-14B; paper, weights and code linked.",
+      "key_metrics_verbatim": [
+        "it hits 86.95 COMET at 4.50 source words per segment on ACL 60/60 En→Zh"
+      ],
+      "limitations_or_caveats": "Author-reported X/Twitter triage (unverified by reproduction); aggregator post; single-direction (En→Zh) headline number.",
+      "linked_urls": [
+        "https://paperswithcode.co/paper/2612.36232",
+        "https://huggingface.co/netease-youdao/Confucius4-T3PO",
+        "https://github.com/netease-youdao/Confucius4-T3PO"
+      ],
+      "linked_github_repos": [
+        "netease-youdao/Confucius4-T3PO"
+      ],
+      "linked_arxiv_ids": [
+        "2612.36232"
+      ],
+      "thread_length": 2
+    },
+    {
+      "tweet_id": "2136772211935731793",
+      "root_url": "https://x.com/_kei18/status/2136772211935731793",
+      "author_handle": "_kei18",
+      "author_name": "Keisuke Okumura",
+      "posted_at_utc": "2026-12-26T10:32:49Z",
+      "track": "Track 3",
+      "subcluster": "T2",
+      "priority": "P3",
+      "summary": "Author announcement of 'Map-Distribution Mixture-of-Experts for Multi-Agent Pathfinding' (AAMAS 2027 Findings): map-distribution experts trained with pretraining+SFT+GRPO work well, but a monolithic policy with the same recipe does better.",
+      "key_metrics_verbatim": [
+        "a monolithic policy with the same recipe performs even better"
+      ],
+      "limitations_or_caveats": "Author-reported X/Twitter triage (unverified by reproduction); negative/qualitative result only in the thread; numbers are in the paper.",
+      "linked_urls": [
+        "https://arxiv.org/abs/2610.25991",
+        "https://github.com/romanohu/MDMoE-MAPF"
+      ],
+      "linked_github_repos": [
+        "romanohu/MDMoE-MAPF"
+      ],
+      "linked_arxiv_ids": [
+        "2610.25991"
+      ],
+      "thread_length": 2
+    }
+  ]
+}
