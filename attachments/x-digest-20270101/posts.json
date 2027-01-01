@@ -1,0 +1,625 @@
+{
+  "run_date_utc": "2027-01-01",
+  "window_hours": 28,
+  "window_start_utc": null,
+  "window_end_utc": null,
+  "observed_first_post_utc": "2026-12-31T10:10:45.000Z",
+  "observed_last_post_utc": "2027-01-01T14:06:29.000Z",
+  "queries_run": 23,
+  "search_sweeps": 21,
+  "queries": [
+    "(\"safe RL\" OR \"safe reinforcement learning\" OR \"CMDP\" OR \"constrained MDP\" OR \"SafeMARL\" OR \"control barrier function\" OR \"safety filter\" OR \"safety shield\" OR \"shielded RL\" OR \"risk-sensitive RL\" OR \"CVaR RL\") -is:retweet",
+    "(from:OpenAI OR from:AnthropicAI OR from:GoogleDeepMind OR from:thinkymachines OR from:huggingface OR from:NovaSkyAI OR from:xai OR from:Alibaba_Qwen OR from:deepseek_ai OR from:Kimi_Moonshot OR from:Zai_org OR from:PrimeIntellect OR from:preferencemodel OR from:ProximalAI OR from:PatronusAI OR from:MechanizeWork OR from:hud_evals OR from:bespokelabsai OR from:skyfallai OR from:OpenPipeAI OR from:NousResearch OR from:GoodfireAI OR from:HalluminateAI OR from:appliedcompute OR from:HelloSurgeAI OR from:scale_AI OR from:SnorkelAI OR from:joinHandshake OR from:labelbox OR from:braintrust OR from:arizeai OR from:langfuse OR from:confident_ai OR from:modal OR from:morphllm OR from:daytonaio OR from:vercel OR from:METR_Evals OR from:AISecurityInst OR from:EpochAIResearch OR from:redwood_ai OR from:TransluceAI OR from:HamelHusain OR from:eugeneyan OR from:sh_reya OR from:johnschulman2 OR from:janleike OR from:ch402 OR from:NeelNanda5 OR from:natolambert OR from:EvanHub) -is:retweet -is:reply",
+    "(from:OwainEvans_UK OR from:cwolferesearch OR from:rasbt OR from:jxmnop OR from:sama OR from:DarioAmodei OR from:demishassabis OR from:ClementDelangue OR from:lilianweng OR from:ShunyuYao12 OR from:_lewtun OR from:sarahookr OR from:GregKamradt OR from:BeidiChen OR from:mercor OR from:ApolloResearch OR from:TolokaAI OR from:Teknium OR from:SpaceXAI OR from:Osmosis_AI OR from:veris_ai OR from:matei_zaharia OR from:RyanGreenblatt OR from:Jack_W_Lindsey OR from:turingcom OR from:abundant_labs OR from:BerkeleySky OR from:miramurati OR from:ScaleAILabs OR from:Thom_Wolf OR from:AmandaAskell OR from:barret_zoph OR from:rauchg OR from:ivanburazin OR from:alexandr_wang OR from:karpathy OR from:joinHandshakeAI) -is:retweet -is:reply",
+    "(\"RL environment\" OR \"RL environments\" OR \"task synthesis\" OR \"env synthesis\" OR \"synthetic tasks\") -is:retweet -is:reply",
+    "(\"SWE-bench\" OR \"Terminal-Bench\" OR \"coding agent RL\" OR \"R2E-Gym\" OR \"SWE-rebench\" OR \"SWE-smith\") -is:retweet -is:reply",
+    "(\"self-play RL\" OR \"open-ended curriculum\" OR \"multi-agent RL\" OR \"agent swarm\") -is:retweet -is:reply",
+    "(\"OpenEnv\" OR \"SkyRL\" OR \"Atropos\" OR (\"sandbox\" \"RL\") OR (\"microVM\" \"agent\") OR (\"world model\" \"policy evaluation\")) -is:retweet -is:reply",
+    "\"Harbor\" (RL OR benchmark OR benchmarks OR eval OR evals OR evaluation OR environment OR environments OR agent OR agents OR reinforcement OR verifier) -is:retweet -is:reply",
+    "(\"RLVR\" OR (\"verifier\" \"RL\") OR \"rubrics as rewards\" OR \"process reward model\" OR \"agent-as-a-judge\" OR \"LLM judge\") -is:retweet -is:reply",
+    "(\"reward hacking\" OR \"eval awareness\" OR \"specification gaming\" OR \"sandbox escape\" OR \"benchmark contamination\" OR \"monitorability\" OR \"grader bug\") -is:retweet -is:reply",
+    "(\"new benchmark\" OR \"eval harness\" OR \"pass@k\" OR \"benchmark audit\" OR \"computer use benchmark\" OR \"OSWorld\") -is:retweet -is:reply",
+    "(\"GRPO\" OR \"on-policy distillation\" OR \"mechanistic interpretability\" OR \"activation steering\" OR \"alignment faking\" OR \"weight-space\" OR \"scaling law\") -is:retweet -is:reply",
+    "(benchmark OR \"RL environment\" OR verifier OR eval OR evals OR \"reward model\" OR RLVR OR GRPO OR agent) url:github.com has:links -is:retweet -is:reply",
+    "(benchmark OR \"RL environment\" OR verifier OR \"reinforcement learning\" OR RLVR OR GRPO OR \"reward hacking\" OR interpretability OR eval) url:arxiv.org has:links -is:retweet -is:reply",
+    "(benchmark OR dataset OR environment OR eval OR RL) url:huggingface.co has:links -is:retweet -is:reply",
+    "(benchmark OR \"RL environment\" OR verifier OR \"reinforcement learning\" OR RLVR OR GRPO OR \"reward hacking\" OR \"on-policy distillation\" OR interpretability) has:links (url:substack.com OR url:lesswrong.com OR url:github.io OR url:alignment.anthropic.com OR blog) -is:retweet -is:reply",
+    "(\"SWE-bench\" OR \"Terminal-Bench\" OR \"coding agent RL\" OR \"R2E-Gym\" OR \"SWE-rebench\" OR \"SWE-smith\") (RL OR GRPO OR RLVR OR \"reinforcement learning\" OR \"R2E-Gym\" OR \"SWE-rebench\" OR \"SWE-smith\" OR \"our benchmark\" OR \"we trained\" OR \"we release\") has:links -is:retweet -is:reply",
+    "(\"SWE-bench\" OR \"Terminal-Bench\" OR \"coding agent RL\" OR \"R2E-Gym\" OR \"SWE-rebench\" OR \"SWE-smith\") -is:retweet -is:reply",
+    "(\"SWE-bench\" OR \"Terminal-Bench\" OR \"coding agent RL\" OR \"R2E-Gym\" OR \"SWE-rebench\" OR \"SWE-smith\") -is:retweet -is:reply",
+    "(\"SWE-bench\" OR \"Terminal-Bench\" OR \"coding agent RL\" OR \"R2E-Gym\" OR \"SWE-rebench\" OR \"SWE-smith\") -is:retweet -is:reply",
+    "(\"RL environments\" OR \"RL environment\" OR verifier OR RLVR OR GRPO OR \"eval harness\" OR \"our benchmark\" OR \"new benchmark\") url:github.com has:links -is:retweet -is:reply lang:en"
+  ],
+  "thread_unroll_queries": [
+    "Batched conversation_id and from: search for the first group of candidate authors",
+    "Batched conversation_id and from: search for the second group of candidate authors"
+  ],
+  "watchlist_checked": 88,
+  "watchlist_handles": [
+    "OpenAI",
+    "AnthropicAI",
+    "GoogleDeepMind",
+    "thinkymachines",
+    "huggingface",
+    "NovaSkyAI",
+    "xai",
+    "Alibaba_Qwen",
+    "deepseek_ai",
+    "Kimi_Moonshot",
+    "Zai_org",
+    "PrimeIntellect",
+    "preferencemodel",
+    "ProximalAI",
+    "PatronusAI",
+    "MechanizeWork",
+    "hud_evals",
+    "bespokelabsai",
+    "skyfallai",
+    "OpenPipeAI",
+    "NousResearch",
+    "GoodfireAI",
+    "HalluminateAI",
+    "appliedcompute",
+    "HelloSurgeAI",
+    "scale_AI",
+    "SnorkelAI",
+    "joinHandshake",
+    "labelbox",
+    "braintrust",
+    "arizeai",
+    "langfuse",
+    "confident_ai",
+    "modal",
+    "morphllm",
+    "daytonaio",
+    "vercel",
+    "METR_Evals",
+    "AISecurityInst",
+    "EpochAIResearch",
+    "redwood_ai",
+    "TransluceAI",
+    "HamelHusain",
+    "eugeneyan",
+    "sh_reya",
+    "johnschulman2",
+    "janleike",
+    "ch402",
+    "NeelNanda5",
+    "natolambert",
+    "EvanHub",
+    "OwainEvans_UK",
+    "cwolferesearch",
+    "rasbt",
+    "jxmnop",
+    "sama",
+    "DarioAmodei",
+    "demishassabis",
+    "ClementDelangue",
+    "lilianweng",
+    "ShunyuYao12",
+    "_lewtun",
+    "sarahookr",
+    "GregKamradt",
+    "BeidiChen",
+    "mercor",
+    "ApolloResearch",
+    "TolokaAI",
+    "Teknium",
+    "SpaceXAI",
+    "Osmosis_AI",
+    "veris_ai",
+    "matei_zaharia",
+    "RyanGreenblatt",
+    "Jack_W_Lindsey",
+    "turingcom",
+    "abundant_labs",
+    "BerkeleySky",
+    "miramurati",
+    "ScaleAILabs",
+    "Thom_Wolf",
+    "AmandaAskell",
+    "barret_zoph",
+    "rauchg",
+    "ivanburazin",
+    "alexandr_wang",
+    "karpathy",
+    "joinHandshakeAI"
+  ],
+  "raw_posts_retrieved": 1187,
+  "candidates_screened": 1174,
+  "posts_included": 20,
+  "duplicates_skipped": 4,
+  "duplicate_ids_skipped": [
+    "2138590923131097522",
+    "2138603333745103129",
+    "2138628732504154572",
+    "2138631266610086172"
+  ],
+  "per_track_counts": {
+    "Track 1": 0,
+    "Track 2": 15,
+    "Track 3": 5
+  },
+  "sweep_caveats": [
+    "Recovered from the posts collected by this morning's scheduled run, which failed before publishing. The configured window was 28 hours; saved post timestamps range from 2026-12-31T10:10:45.000Z to 2027-01-01T14:06:29.000Z. The exact start and end times used by the morning run were not saved.",
+    "Morning searches that still had more results: C2 (6 pages), LGH (3 pages), LAX (3 pages), C2tech (1 page), C2early1 (1 page), C2early2 (1 page), C2early3 (1 page). LGHearly returned no data because of shared X pacing. A recovery search for earlier GitHub releases returned 7 posts and still had more results.",
+    "The SafeRL search completed all pages. Its results concerned LLM safety filters, product updates, policy and unrelated content; none qualified as safe or constrained RL.",
+    "Duplicate detection skipped previously seen root post IDs. A third-party post about the PEB benchmark (arXiv:2612.37838) was also left out because that benchmark appeared in the Dec 25 digest.",
+    "The morning run's unrolling was not completed. Recovery checked author replies for the included posts in batched searches."
+  ],
+  "provenance": "Author-reported X/Twitter triage (unverified by reproduction). URL-only typed resources; no PPR-DOI-* or PPR-ARXIV-* notes created.",
+  "posts": [
+    {
+      "tweet_id": "2138979750005608640",
+      "root_url": "https://x.com/JamesZhu1102/status/2138979750005608640",
+      "author_handle": "JamesZhu1102",
+      "author_name": "James Zhu",
+      "posted_at_utc": "2027-01-01T12:44:47Z",
+      "track": "Track 2",
+      "subcluster": "C6",
+      "priority": "P1",
+      "summary": "Author-reported X/Twitter triage (unverified by reproduction): Open-source release of BenchAuditor, an MIT-licensed Agent Skill that audits existing benchmark tasks, environments, grading scripts and trajectories offline. A Hunter proposes defects and a separate Judge looks for counter-evidence; unresolved cases go to human experts.",
+      "key_metrics_verbatim": [
+        "1,591 tasks across 20 frontier benchmarks",
+        "Out of the 1,340 tasks across 16 benchmarks covered in our paper, 500 had material defects"
+      ],
+      "limitations_or_caveats": "Author-reported X/Twitter triage (unverified by reproduction). The authors say this first release will still miss bugs and make bad calls on complex environments.",
+      "linked_urls": [
+        "https://x.com/i/article/2138977194709843968",
+        "https://github.com/Benchmarks-Last-Exam/BenchAuditor",
+        "https://benchmarks-last-exam.com/zh/blog/benchmarks-last-exam/"
+      ],
+      "linked_github_repos": [
+        "Benchmarks-Last-Exam/BenchAuditor"
+      ],
+      "linked_arxiv_ids": [],
+      "thread_length": 1
+    },
+    {
+      "tweet_id": "2138718112434589930",
+      "root_url": "https://x.com/amit_bhartiya33/status/2138718112434589930",
+      "author_handle": "amit_bhartiya33",
+      "author_name": "Amit Bhartiya",
+      "posted_at_utc": "2026-12-31T19:25:08Z",
+      "track": "Track 2",
+      "subcluster": "C1",
+      "priority": "P1",
+      "summary": "Author-reported X/Twitter triage (unverified by reproduction): @zonkolabs released biology RL environments in which an agent has a budget to buy blood sample data and must identify genes that differ between younger and older people. Answers are checked on unseen donors.",
+      "key_metrics_verbatim": [
+        "we ran 7 frontier agents 336 times",
+        "GPT-6.2 Sol scored above zero in all 48 of its runs",
+        "Claude Haiku 5.5 managed 24 of 48",
+        "32 tasks are public"
+      ],
+      "limitations_or_caveats": "Author-reported X/Twitter triage (unverified by reproduction). The post reports only whether agents scored above zero, not the magnitude of their scores.",
+      "linked_urls": [
+        "http://pacificdata.ai/research/bio-rl"
+      ],
+      "linked_github_repos": [],
+      "linked_arxiv_ids": [],
+      "thread_length": 1
+    },
+    {
+      "tweet_id": "2138684068665462817",
+      "root_url": "https://x.com/mandarparikh/status/2138684068665462817",
+      "author_handle": "mandarparikh",
+      "author_name": "Mandar Parikh",
+      "posted_at_utc": "2026-12-31T17:09:51Z",
+      "track": "Track 2",
+      "subcluster": "C1",
+      "priority": "P2",
+      "summary": "Author-reported X/Twitter triage (unverified by reproduction): CREST generates training tasks by having the model write a problem, a baseline and an executable verifier. CREST-Frozen improved the base model on external benchmarks, unlike RL on human-authored APPS problems.",
+      "key_metrics_verbatim": [
+        "RL on human-authored APPS problems left every other benchmark below the Qwen3-8B base"
+      ],
+      "limitations_or_caveats": "Author-reported X/Twitter triage (unverified by reproduction). Short third-party paper summary with no numerical results.",
+      "linked_urls": [
+        "https://arxiv.org/abs/2612.47817"
+      ],
+      "linked_github_repos": [],
+      "linked_arxiv_ids": [
+        "2612.47817"
+      ],
+      "thread_length": 1
+    },
+    {
+      "tweet_id": "2138958315388326149",
+      "root_url": "https://x.com/andreymudri/status/2138958315388326149",
+      "author_handle": "andreymudri",
+      "author_name": "andreymudri",
+      "posted_at_utc": "2027-01-01T11:19:36Z",
+      "track": "Track 2",
+      "subcluster": "C2",
+      "priority": "P2",
+      "summary": "Author-reported X/Twitter triage (unverified by reproduction): Benchmark release measuring how often coding agents' claims that a task is done are correct. Some tasks tempt the agent to delete a test, and others are impossible to complete.",
+      "key_metrics_verbatim": [
+        "100 tasks, 70 mine, 30 from SWE-bench Verified"
+      ],
+      "limitations_or_caveats": "Author-reported X/Twitter triage (unverified by reproduction). The post describes the benchmark but reports no model results.",
+      "linked_urls": [
+        "https://github.com/andreymudri/fleetmates/tree/master/bench"
+      ],
+      "linked_github_repos": [
+        "andreymudri/fleetmates"
+      ],
+      "linked_arxiv_ids": [],
+      "thread_length": 1
+    },
+    {
+      "tweet_id": "2138981223766667430",
+      "root_url": "https://x.com/steelsector/status/2138981223766667430",
+      "author_handle": "steelsector",
+      "author_name": "Steelsector",
+      "posted_at_utc": "2027-01-01T12:50:38Z",
+      "track": "Track 2",
+      "subcluster": "C2",
+      "priority": "P2",
+      "summary": "Author-reported X/Twitter triage (unverified by reproduction): Release of Agentic Workflow Eval, an MIT-licensed benchmark for models, harnesses and skills that checks coding-agent work independently using SQLite tests.",
+      "key_metrics_verbatim": [
+        "32 synthetic tasks",
+        "MIT licensed"
+      ],
+      "limitations_or_caveats": "Author-reported X/Twitter triage (unverified by reproduction). Synthetic tasks; no comparative results in the post.",
+      "linked_urls": [
+        "https://github.com/Steelsector/agentic-workflow-eval"
+      ],
+      "linked_github_repos": [
+        "Steelsector/agentic-workflow-eval"
+      ],
+      "linked_arxiv_ids": [],
+      "thread_length": 1
+    },
+    {
+      "tweet_id": "2138872119777952055",
+      "root_url": "https://x.com/sauravjoshi23/status/2138872119777952055",
+      "author_handle": "sauravjoshi23",
+      "author_name": "Saurav Joshi",
+      "posted_at_utc": "2027-01-01T05:37:06Z",
+      "track": "Track 2",
+      "subcluster": "C3",
+      "priority": "P2",
+      "summary": "Author-reported X/Twitter triage (unverified by reproduction): Retrospective from Replit on building and evaluating multi-agent systems. It argues that individual performance predicts team performance poorly, discusses shared versus individual rewards, and advises adding agents only when the work can be split across different files.",
+      "key_metrics_verbatim": [
+        "NumPy has 13 separate workloads",
+        "One Opus 5.5 agent made them 3.7x faster in two hours, and 32 agents made them 18.9x faster",
+        "Git has 7 workloads, but they all go through the same 15 files"
+      ],
+      "limitations_or_caveats": "Author-reported X/Twitter triage (unverified by reproduction). Retrospective combining the author's runs with results cited from other teams; no controlled study is presented in the article.",
+      "linked_urls": [
+        "https://x.com/i/article/2138777503384920064"
+      ],
+      "linked_github_repos": [],
+      "linked_arxiv_ids": [],
+      "thread_length": 1
+    },
+    {
+      "tweet_id": "2138959842454974769",
+      "root_url": "https://x.com/Gprofessor516/status/2138959842454974769",
+      "author_handle": "Gprofessor516",
+      "author_name": "GiftedProfessor",
+      "posted_at_utc": "2027-01-01T11:25:41Z",
+      "track": "Track 2",
+      "subcluster": "C4",
+      "priority": "P2",
+      "summary": "Author-reported X/Twitter triage (unverified by reproduction): Technical thread on speeding up long GRPO and RLVR rollouts on a Huawei Ascend NPU by reusing patterns from finished sibling rollouts for suffix-based speculative decoding, with a post-routing MoE hook.",
+      "key_metrics_verbatim": [
+        "3.162x long-tail speedup (153.80 vs 48.64 tok/s)",
+        "1x Huawei Ascend 910C",
+        "4 math/code GRPO prompts",
+        "1,024/1,024 bit-exact"
+      ],
+      "limitations_or_caveats": "Author-reported X/Twitter triage (unverified by reproduction). Small test on a single device; the upstream verl change was described as MERGEABLE, not as merged.",
+      "linked_urls": [
+        "https://github.com/verl-project/verl/pull/9743",
+        "https://github.com/vllm-ascend/vllm-ascend/issues/29684"
+      ],
+      "linked_github_repos": [
+        "verl-project/verl",
+        "vllm-ascend/vllm-ascend"
+      ],
+      "linked_arxiv_ids": [],
+      "thread_length": 7
+    },
+    {
+      "tweet_id": "2138865844469784825",
+      "root_url": "https://x.com/Waleed_Dexter/status/2138865844469784825",
+      "author_handle": "Waleed_Dexter",
+      "author_name": "Syed Waleed Ahmed",
+      "posted_at_utc": "2027-01-01T05:12:10Z",
+      "track": "Track 2",
+      "subcluster": "C5",
+      "priority": "P2",
+      "summary": "Author-reported X/Twitter triage (unverified by reproduction): The author compared an LLM judge with human votes. Aggregate agreement matched agreement between people, but swapping the order of the answers still changed some verdicts.",
+      "key_metrics_verbatim": [
+        "364 human votes",
+        "It agrees with a person 66% of the time",
+        "Two people agree with each other 66% of the time",
+        "GPT-4: 67%",
+        "Swapping the two answers changed one verdict in five"
+      ],
+      "limitations_or_caveats": "Author-reported X/Twitter triage (unverified by reproduction). Single author's evaluation; the post does not describe the dataset.",
+      "linked_urls": [
+        "https://dev.to/syed-waleed-ahmed/i-checked-my-llm-judge-against-364-human-votes-3gh7"
+      ],
+      "linked_github_repos": [],
+      "linked_arxiv_ids": [],
+      "thread_length": 1
+    },
+    {
+      "tweet_id": "2138949999136505868",
+      "root_url": "https://x.com/SangamKrishna3/status/2138949999136505868",
+      "author_handle": "SangamKrishna3",
+      "author_name": "Sangam Krishna",
+      "posted_at_utc": "2027-01-01T10:46:34Z",
+      "track": "Track 2",
+      "subcluster": "C5",
+      "priority": "P2",
+      "summary": "Author-reported X/Twitter triage (unverified by reproduction): Multilingual safety evaluation showing that English safety results do not transfer to Sinhala and that an LLM judge missed many harmful Sinhala replies.",
+      "key_metrics_verbatim": [
+        "250 harmful prompts in three renderings, 6,250 replies",
+        "7.2% in English, 31.4% in formal Sinhala and 29.0% romanized",
+        "the LLM judge undercounted the Sinhala rate almost fourfold"
+      ],
+      "limitations_or_caveats": "Author-reported X/Twitter triage (unverified by reproduction). The post does not name the models or the LLM judge.",
+      "linked_urls": [],
+      "linked_github_repos": [],
+      "linked_arxiv_ids": [
+        "2612.48917"
+      ],
+      "thread_length": 1
+    },
+    {
+      "tweet_id": "2138744437769429019",
+      "root_url": "https://x.com/mandarparikh/status/2138744437769429019",
+      "author_handle": "mandarparikh",
+      "author_name": "Mandar Parikh",
+      "posted_at_utc": "2026-12-31T21:09:44Z",
+      "track": "Track 2",
+      "subcluster": "C6",
+      "priority": "P2",
+      "summary": "Author-reported X/Twitter triage (unverified by reproduction): BenchAudit reconstructed the scoring of an app-generation benchmark and found that its success metric reduces to whether an app is generated and launches.",
+      "key_metrics_verbatim": [
+        "2,120 entries",
+        "98.6% of perfect-score entries still fail a business test case"
+      ],
+      "limitations_or_caveats": "Author-reported X/Twitter triage (unverified by reproduction). Short third-party summary of an audit of one benchmark.",
+      "linked_urls": [
+        "https://arxiv.org/abs/2612.45996"
+      ],
+      "linked_github_repos": [],
+      "linked_arxiv_ids": [
+        "2612.45996"
+      ],
+      "thread_length": 1
+    },
+    {
+      "tweet_id": "2138928144220622930",
+      "root_url": "https://x.com/KrishBakshi_/status/2138928144220622930",
+      "author_handle": "KrishBakshi_",
+      "author_name": "Krish Bakshi",
+      "posted_at_utc": "2027-01-01T09:19:43Z",
+      "track": "Track 2",
+      "subcluster": "C6",
+      "priority": "P1",
+      "summary": "Author-reported X/Twitter triage (unverified by reproduction): RL training postmortem: a mixed reward for correct answers and output format led Qwen3.5-0.8B on GSM8K to optimize formatting while correctness fell, even as the total reward initially rose.",
+      "key_metrics_verbatim": [
+        "Reward: 65% right answer, 35% format",
+        "30 steps in, total looked fine: 0.51 to 0.55",
+        "correct answers fell from 43% to 32% while format went from 0.65 to 0.99",
+        "By step 80 it had collapsed: 1% correct, nonsense reasoning, near-perfect tags",
+        "a wrong answer in perfect tags still earned 0.35"
+      ],
+      "limitations_or_caveats": "Author-reported X/Twitter triage (unverified by reproduction). One small experiment; the author also suspects the learning rate was too high.",
+      "linked_urls": [],
+      "linked_github_repos": [],
+      "linked_arxiv_ids": [],
+      "thread_length": 2
+    },
+    {
+      "tweet_id": "2138993124890255550",
+      "root_url": "https://x.com/omeganyanya/status/2138993124890255550",
+      "author_handle": "omeganyanya",
+      "author_name": "nya",
+      "posted_at_utc": "2027-01-01T13:37:56Z",
+      "track": "Track 2",
+      "subcluster": "C6",
+      "priority": "P2",
+      "summary": "Author-reported X/Twitter triage (unverified by reproduction): Detailed review of Assayer, which compiles a local tool-using email and calendar agent and applies a preregistered release gate. Aggregate held-out results passed the gate while a distilled student performed poorly on request types it had not trained on.",
+      "key_metrics_verbatim": [
+        "the gate passed a 0.8B student that solved only 20.8% of three request types it never trained on",
+        "a fresh split, 100 lineages x 3 repetitions",
+        "grader fault injection: 40 of 40 caught, 0 of 44 clean states rejected",
+        "on held-out types the student got 20.8% vs the control's 72.2%",
+        "On BFCL the student lost 17.1 points"
+      ],
+      "limitations_or_caveats": "Author-reported X/Twitter triage (unverified by reproduction). Third-party review; the reviewer notes that most runs used a weak control and that the paper covers one device and one templated task family.",
+      "linked_urls": [
+        "https://arxiv.org/abs/2612.49335"
+      ],
+      "linked_github_repos": [],
+      "linked_arxiv_ids": [
+        "2612.49335"
+      ],
+      "thread_length": 1
+    },
+    {
+      "tweet_id": "2138698249641070993",
+      "root_url": "https://x.com/blackboxai/status/2138698249641070993",
+      "author_handle": "blackboxai",
+      "author_name": "BLACKBOX AI",
+      "posted_at_utc": "2026-12-31T18:06:12Z",
+      "track": "Track 2",
+      "subcluster": "C7",
+      "priority": "P2",
+      "summary": "Author-reported X/Twitter triage (unverified by reproduction): BLACKBOX AI released GPUArmorBench, a benchmark and dataset testing whether agents can fix vulnerabilities ranging from CUDA kernels to Kubernetes.",
+      "key_metrics_verbatim": [
+        "96 planted vulnerabilities, from CUDA kernels to Kubernetes",
+        "18 agents tested",
+        "The best fixed 44",
+        "32 were fixed by none"
+      ],
+      "limitations_or_caveats": "Author-reported X/Twitter triage (unverified by reproduction). Vendor-created benchmark with planted vulnerabilities.",
+      "linked_urls": [
+        "https://huggingface.co/datasets/blackboxai-org/GPUArmorBench"
+      ],
+      "linked_github_repos": [],
+      "linked_arxiv_ids": [],
+      "thread_length": 1
+    },
+    {
+      "tweet_id": "2138653715900833968",
+      "root_url": "https://x.com/haochengchengJ/status/2138653715900833968",
+      "author_handle": "haochengchengJ",
+      "author_name": "kuro",
+      "posted_at_utc": "2026-12-31T15:09:14Z",
+      "track": "Track 2",
+      "subcluster": "C6",
+      "priority": "P2",
+      "summary": "Author-reported X/Twitter triage (unverified by reproduction): Summary of research termed a monitorability tax: after safety alignment reduced discriminatory language, GRPO trained models on discriminatory behavior. The models learned it, but mentioned it less often in their chain of thought. The post attributes this to rewarding only final answers while a KL penalty keeps the reasoning close to the reference model.",
+      "key_metrics_verbatim": [
+        "在思维链（CoT）里提到这种行为的概率平均下降了 83%",
+        "只有 9% 的 CoT 提到关键属性",
+        "表现最好的监控器在 1% 误报率下平均也只抓到 21.7%",
+        "684 组实验"
+      ],
+      "limitations_or_caveats": "Author-reported X/Twitter triage (unverified by reproduction). Third-party summary written in Chinese; the quoted metrics are retained in the original language.",
+      "linked_urls": [
+        "https://arxiv.org/abs/2612.48528"
+      ],
+      "linked_github_repos": [],
+      "linked_arxiv_ids": [
+        "2612.48528"
+      ],
+      "thread_length": 1
+    },
+    {
+      "tweet_id": "2138802117695738354",
+      "root_url": "https://x.com/BlossomAILabs/status/2138802117695738354",
+      "author_handle": "BlossomAILabs",
+      "author_name": "Blossom AI",
+      "posted_at_utc": "2027-01-01T00:58:56Z",
+      "track": "Track 2",
+      "subcluster": "C7",
+      "priority": "P3",
+      "summary": "Author-reported X/Twitter triage (unverified by reproduction): Audit of a Japanese financial question-answering benchmark showing how a class with very few examples makes per-class accuracy unstable.",
+      "key_metrics_verbatim": [
+        "One extra correct answer can move a class accuracy score by 50 percentage points",
+        "253-item Japanese financial Q&A benchmark audit",
+        "the rarest class had just two examples"
+      ],
+      "limitations_or_caveats": "Author-reported X/Twitter triage (unverified by reproduction). Short post; no model scores are given.",
+      "linked_urls": [
+        "https://blossomai.co/blog/financial-nlp-measurement-risk"
+      ],
+      "linked_github_repos": [],
+      "linked_arxiv_ids": [],
+      "thread_length": 1
+    },
+    {
+      "tweet_id": "2138674295119487391",
+      "root_url": "https://x.com/danpacary/status/2138674295119487391",
+      "author_handle": "danpacary",
+      "author_name": "Daniel Isaac",
+      "posted_at_utc": "2026-12-31T16:31:01Z",
+      "track": "Track 3",
+      "subcluster": "T1",
+      "priority": "P2",
+      "summary": "Author-reported X/Twitter triage (unverified by reproduction): Training result where rewarding only correct answers improved a Qwen3-0.6B cyber score, while penalizing wrong answers reduced it and broke the answer format in some runs. A smaller step size mostly closed the gap.",
+      "key_metrics_verbatim": [
+        "42.75% when only right answers get a reward (u1)",
+        "12.36% (grpo), 8.33% (cispo)",
+        "before, about 26%"
+      ],
+      "limitations_or_caveats": "Author-reported X/Twitter triage (unverified by reproduction). Short post without step counts, learning rates or number of runs.",
+      "linked_urls": [],
+      "linked_github_repos": [],
+      "linked_arxiv_ids": [],
+      "thread_length": 1
+    },
+    {
+      "tweet_id": "2138946011263652113",
+      "root_url": "https://x.com/RisingSayak/status/2138946011263652113",
+      "author_handle": "RisingSayak",
+      "author_name": "Sayak Paul",
+      "posted_at_utc": "2027-01-01T10:30:43Z",
+      "track": "Track 3",
+      "subcluster": "T1",
+      "priority": "P2",
+      "summary": "Author-reported X/Twitter triage (unverified by reproduction): Release of Inkling-2-Mini-shader-adapter, trained with RL to generate shader code for simple videos. The authors say the data mixture and reward design mattered most; in a reply, Sayak Paul described the reward as combining execution and vision-language model verification.",
+      "key_metrics_verbatim": [],
+      "limitations_or_caveats": "Author-reported X/Twitter triage (unverified by reproduction). The post itself gives no quantitative results; details are in the linked blog.",
+      "linked_urls": [
+        "https://huggingface.co/blog/harness-hub/inkling-2-mini-shaders"
+      ],
+      "linked_github_repos": [],
+      "linked_arxiv_ids": [],
+      "thread_length": 1
+    },
+    {
+      "tweet_id": "2138760823548084383",
+      "root_url": "https://x.com/amaarora/status/2138760823548084383",
+      "author_handle": "amaarora",
+      "author_name": "Aman Arora",
+      "posted_at_utc": "2026-12-31T22:14:51Z",
+      "track": "Track 3",
+      "subcluster": "T1",
+      "priority": "P2",
+      "summary": "Author-reported X/Twitter triage (unverified by reproduction): Author thread on implementing GRPO from scratch in PyTorch and training LFM3-1.7B on Countdown puzzles, with a blog and complete implementation. The author found that scaled rewards worked somewhat better than binary rewards.",
+      "key_metrics_verbatim": [
+        "base 35.1% to 57.4% after 100 steps of GRPO",
+        "roughly took 60 mins on a single GPU"
+      ],
+      "limitations_or_caveats": "Author-reported X/Twitter triage (unverified by reproduction). Personal single-task experiment; the reward comparison is qualitative.",
+      "linked_urls": [
+        "https://amaarora.github.io/posts/2026-12-31-grpo-from-scratch.html",
+        "https://www.youtube.com/watch?v=KvHfnQf_Rbc"
+      ],
+      "linked_github_repos": [],
+      "linked_arxiv_ids": [],
+      "thread_length": 8
+    },
+    {
+      "tweet_id": "2138616495965876713",
+      "root_url": "https://x.com/sergiunistor_ai/status/2138616495965876713",
+      "author_handle": "sergiunistor_ai",
+      "author_name": "Sergiu Nistor",
+      "posted_at_utc": "2026-12-31T12:41:20Z",
+      "track": "Track 3",
+      "subcluster": "T1",
+      "priority": "P3",
+      "summary": "Author-reported X/Twitter triage (unverified by reproduction): Release of Qwen3-4B-Instruct LoRA adapters trained with SFT and GRPO: one converts a corpus into Prolog facts and another writes Prolog queries. Code, checkpoints, data and evaluation are linked.",
+      "key_metrics_verbatim": [],
+      "limitations_or_caveats": "Author-reported X/Twitter triage (unverified by reproduction). No evaluation results are reported in the post.",
+      "linked_urls": [
+        "https://github.com/SergiuDeveloper/openaristotle-encoder",
+        "https://huggingface.co/SergiuNistor/openaristotle-encoder",
+        "https://huggingface.co/datasets/SergiuNistor/openaristotle-encoder-data",
+        "https://www.alphaxiv.org/abs/2612.towards-fully-symbolic-knowledge-representation-and-reasoning-with-llms"
+      ],
+      "linked_github_repos": [
+        "SergiuDeveloper/openaristotle-encoder"
+      ],
+      "linked_arxiv_ids": [],
+      "thread_length": 1
+    },
+    {
+      "tweet_id": "2138885443873599519",
+      "root_url": "https://x.com/FanJiajun67938/status/2138885443873599519",
+      "author_handle": "FanJiajun67938",
+      "author_name": "Jiajun Fan",
+      "posted_at_utc": "2027-01-01T06:30:03Z",
+      "track": "Track 3",
+      "subcluster": "T6",
+      "priority": "P3",
+      "summary": "Author-reported X/Twitter triage (unverified by reproduction): Author post describing work in which an open model reads its hidden states, determines why it fails and rewrites its own weights without gradients.",
+      "key_metrics_verbatim": [],
+      "limitations_or_caveats": "Author-reported X/Twitter triage (unverified by reproduction). No quantitative results in the post; it links back to earlier posts about the work.",
+      "linked_urls": [
+        "https://www.jiajunfan.com/projects/self-rewriting/"
+      ],
+      "linked_github_repos": [],
+      "linked_arxiv_ids": [],
+      "thread_length": 1
+    }
+  ]
+}
